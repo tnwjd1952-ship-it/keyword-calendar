@@ -1,0 +1,807 @@
+{
+  "queries": [
+    "헬로키티 콜라보",
+    "헬로키티 한정",
+    "산리오 콜라보",
+    "쿠로미 콜라보",
+    "마이멜로디 콜라보",
+    "시나모롤 콜라보",
+    "포켓몬 콜라보",
+    "미피 콜라보",
+    "디즈니 콜라보 한정",
+    "짱구 콜라보",
+    "잔망루피 콜라보",
+    "올리브영 한정판",
+    "올리브영 콜라보",
+    "다이소 뷰티 한정",
+    "롬앤 콜라보",
+    "클리오 콜라보",
+    "3CE 한정판",
+    "설화수 한정판",
+    "이니스프리 콜라보",
+    "뷰티 한정판 출시",
+    "화장품 콜라보 출시",
+    "스타벅스 콜라보",
+    "스타벅스 굿즈",
+    "스타벅스 증정",
+    "투썸플레이스 콜라보",
+    "편의점 콜라보 한정",
+    "한정판 콜라보",
+    "팝업스토어 오픈",
+    "굿즈 오픈런",
+    "굿즈 품절 대란",
+    "리유저블컵 증정",
+    "프리퀀시 증정",
+    "갤럭시 언팩",
+    "삼성 신제품 공개",
+    "삼성전자 발표회",
+    "애플 신제품 발표",
+    "아이폰 공개",
+    "테슬라 공개 행사",
+    "테슬라 로드스터",
+    "신제품 발표회",
+    "신차 공개",
+    "LG전자 신제품 공개",
+    "닌텐도 신작 공개",
+    "아모레퍼시픽 출시",
+    "LG생활건강 출시",
+    "뷰티 콜라보",
+    "화장품 신제품 출시",
+    "명품 뷰티 한정판",
+    "올리브영 단독 출시"
+  ],
+  "exclude_words": [
+    "대통령",
+    "국회",
+    "국회의원",
+    "정당",
+    "선거",
+    "여당",
+    "야당",
+    "장관",
+    "탄핵",
+    "총리",
+    "청문회"
+  ],
+  "noise_words": [
+    "주가",
+    "주식",
+    "실적",
+    "영업이익",
+    "매출액",
+    "목표가",
+    "증권",
+    "소송",
+    "특허",
+    "노조",
+    "파업",
+    "리콜",
+    "배터리 화재",
+    "사망",
+    "사고"
+  ],
+  "results_per_query": 100,
+  "request_pause_seconds": 0.2,
+  "retention_days": 90,
+  "best_per_day": 3,
+  "min_score": 50,
+  "calendar_days_ahead": 30,
+  "ongoing_recent_days": 3,
+  "cluster_gap_days": 7,
+  "hidden_events": [],
+  "brands": [
+    {
+      "name": "LG전자",
+      "aliases": [],
+      "category": "테크"
+    },
+    {
+      "name": "LG생활건강",
+      "aliases": [
+        "LG생건"
+      ],
+      "category": "뷰티"
+    },
+    {
+      "name": "디올 뷰티",
+      "aliases": [
+        "디올"
+      ],
+      "category": "뷰티"
+    },
+    {
+      "name": "샤넬 뷰티",
+      "aliases": [],
+      "category": "뷰티"
+    },
+    {
+      "name": "무신사 뷰티",
+      "aliases": [],
+      "category": "뷰티"
+    },
+    {
+      "name": "스타벅스",
+      "aliases": [
+        "스벅",
+        "Starbucks"
+      ],
+      "category": "유통·식음료"
+    },
+    {
+      "name": "투썸플레이스",
+      "aliases": [
+        "투썸"
+      ],
+      "category": "유통·식음료"
+    },
+    {
+      "name": "올리브영",
+      "aliases": [],
+      "category": "뷰티"
+    },
+    {
+      "name": "다이소",
+      "aliases": [],
+      "category": "유통·식음료"
+    },
+    {
+      "name": "롬앤",
+      "aliases": [
+        "rom&nd"
+      ],
+      "category": "뷰티"
+    },
+    {
+      "name": "클리오",
+      "aliases": [
+        "CLIO"
+      ],
+      "category": "뷰티"
+    },
+    {
+      "name": "3CE",
+      "aliases": [],
+      "category": "뷰티"
+    },
+    {
+      "name": "설화수",
+      "aliases": [],
+      "category": "뷰티"
+    },
+    {
+      "name": "이니스프리",
+      "aliases": [],
+      "category": "뷰티"
+    },
+    {
+      "name": "에뛰드",
+      "aliases": [],
+      "category": "뷰티"
+    },
+    {
+      "name": "페리페라",
+      "aliases": [],
+      "category": "뷰티"
+    },
+    {
+      "name": "CU",
+      "aliases": [],
+      "category": "유통·식음료"
+    },
+    {
+      "name": "GS25",
+      "aliases": [],
+      "category": "유통·식음료"
+    },
+    {
+      "name": "세븐일레븐",
+      "aliases": [],
+      "category": "유통·식음료"
+    },
+    {
+      "name": "이마트24",
+      "aliases": [],
+      "category": "유통·식음료"
+    },
+    {
+      "name": "배스킨라빈스",
+      "aliases": [
+        "배라"
+      ],
+      "category": "유통·식음료"
+    },
+    {
+      "name": "파리바게뜨",
+      "aliases": [],
+      "category": "유통·식음료"
+    },
+    {
+      "name": "뚜레쥬르",
+      "aliases": [],
+      "category": "유통·식음료"
+    },
+    {
+      "name": "맥도날드",
+      "aliases": [],
+      "category": "유통·식음료"
+    },
+    {
+      "name": "롯데리아",
+      "aliases": [],
+      "category": "유통·식음료"
+    },
+    {
+      "name": "무신사",
+      "aliases": [],
+      "category": "유통·식음료"
+    },
+    {
+      "name": "유니클로",
+      "aliases": [],
+      "category": "유통·식음료"
+    },
+    {
+      "name": "스파오",
+      "aliases": [
+        "SPAO"
+      ],
+      "category": "유통·식음료"
+    },
+    {
+      "name": "아이소이",
+      "aliases": [],
+      "category": "뷰티"
+    },
+    {
+      "name": "삼성전자",
+      "aliases": [
+        "삼성"
+      ],
+      "category": "테크"
+    },
+    {
+      "name": "애플",
+      "aliases": [
+        "Apple"
+      ],
+      "category": "테크",
+      "skip_if": [
+        "애플시나몬",
+        "애플망고",
+        "애플파이",
+        "애플민트",
+        "그린애플",
+        "애플잼",
+        "파인애플",
+        "애플티",
+        "애플 시나몬"
+      ]
+    },
+    {
+      "name": "테슬라",
+      "aliases": [
+        "Tesla"
+      ],
+      "category": "테크"
+    },
+    {
+      "name": "현대자동차",
+      "aliases": [
+        "현대차"
+      ],
+      "category": "테크"
+    },
+    {
+      "name": "기아",
+      "aliases": [],
+      "category": "테크",
+      "skip_if": [
+        "기아대책"
+      ]
+    },
+    {
+      "name": "구글",
+      "aliases": [],
+      "category": "테크"
+    },
+    {
+      "name": "닌텐도",
+      "aliases": [],
+      "category": "테크"
+    },
+    {
+      "name": "소니",
+      "aliases": [],
+      "category": "테크",
+      "skip_if": [
+        "소니아"
+      ]
+    },
+    {
+      "name": "샤오미",
+      "aliases": [],
+      "category": "테크"
+    },
+    {
+      "name": "아모레퍼시픽",
+      "aliases": [
+        "아모레"
+      ],
+      "category": "뷰티"
+    },
+    {
+      "name": "헤라",
+      "aliases": [],
+      "category": "뷰티"
+    },
+    {
+      "name": "더후",
+      "aliases": [],
+      "category": "뷰티"
+    },
+    {
+      "name": "에스티로더",
+      "aliases": [],
+      "category": "뷰티"
+    },
+    {
+      "name": "랑콤",
+      "aliases": [],
+      "category": "뷰티"
+    },
+    {
+      "name": "시코르",
+      "aliases": [],
+      "category": "뷰티"
+    },
+    {
+      "name": "토니모리",
+      "aliases": [],
+      "category": "뷰티"
+    },
+    {
+      "name": "미샤",
+      "aliases": [],
+      "category": "뷰티"
+    },
+    {
+      "name": "닥터지",
+      "aliases": [],
+      "category": "뷰티"
+    },
+    {
+      "name": "메디힐",
+      "aliases": [],
+      "category": "뷰티"
+    },
+    {
+      "name": "조선미녀",
+      "aliases": [],
+      "category": "뷰티"
+    }
+  ],
+  "ips": [
+    {
+      "name": "헬로키티",
+      "aliases": [
+        "키티",
+        "Hello Kitty"
+      ],
+      "category": "캐릭터"
+    },
+    {
+      "name": "산리오",
+      "aliases": [
+        "산리오캐릭터즈"
+      ],
+      "category": "캐릭터"
+    },
+    {
+      "name": "쿠로미",
+      "aliases": [],
+      "category": "캐릭터"
+    },
+    {
+      "name": "마이멜로디",
+      "aliases": [
+        "마이 멜로디"
+      ],
+      "category": "캐릭터"
+    },
+    {
+      "name": "시나모롤",
+      "aliases": [],
+      "category": "캐릭터"
+    },
+    {
+      "name": "폼폼푸린",
+      "aliases": [],
+      "category": "캐릭터"
+    },
+    {
+      "name": "포챠코",
+      "aliases": [],
+      "category": "캐릭터"
+    },
+    {
+      "name": "포켓몬",
+      "aliases": [
+        "포켓몬스터",
+        "피카츄"
+      ],
+      "category": "캐릭터"
+    },
+    {
+      "name": "미피",
+      "aliases": [],
+      "category": "캐릭터"
+    },
+    {
+      "name": "디즈니",
+      "aliases": [],
+      "category": "캐릭터"
+    },
+    {
+      "name": "짱구",
+      "aliases": [],
+      "category": "캐릭터"
+    },
+    {
+      "name": "잔망루피",
+      "aliases": [],
+      "category": "캐릭터"
+    },
+    {
+      "name": "카카오프렌즈",
+      "aliases": [
+        "춘식이"
+      ],
+      "category": "캐릭터"
+    },
+    {
+      "name": "라인프렌즈",
+      "aliases": [
+        "브라운앤프렌즈"
+      ],
+      "category": "캐릭터"
+    },
+    {
+      "name": "치이카와",
+      "aliases": [],
+      "category": "캐릭터"
+    },
+    {
+      "name": "농담곰",
+      "aliases": [],
+      "category": "캐릭터"
+    },
+    {
+      "name": "망그러진곰",
+      "aliases": [],
+      "category": "캐릭터"
+    },
+    {
+      "name": "벨리곰",
+      "aliases": [],
+      "category": "캐릭터"
+    },
+    {
+      "name": "라부부",
+      "aliases": [
+        "팝마트"
+      ],
+      "category": "캐릭터"
+    },
+    {
+      "name": "갤럭시",
+      "aliases": [
+        "Galaxy",
+        "언팩"
+      ],
+      "brand": "삼성전자",
+      "category": "테크"
+    },
+    {
+      "name": "아이폰",
+      "aliases": [
+        "iPhone"
+      ],
+      "brand": "애플",
+      "category": "테크"
+    },
+    {
+      "name": "맥북",
+      "aliases": [],
+      "brand": "애플",
+      "category": "테크"
+    },
+    {
+      "name": "애플워치",
+      "aliases": [],
+      "brand": "애플",
+      "category": "테크"
+    },
+    {
+      "name": "로드스터",
+      "aliases": [],
+      "brand": "테슬라",
+      "category": "테크"
+    },
+    {
+      "name": "사이버트럭",
+      "aliases": [],
+      "brand": "테슬라",
+      "category": "테크"
+    },
+    {
+      "name": "옵티머스",
+      "aliases": [],
+      "brand": "테슬라",
+      "category": "테크"
+    },
+    {
+      "name": "로보택시",
+      "aliases": [],
+      "brand": "테슬라",
+      "category": "테크"
+    },
+    {
+      "name": "스위치",
+      "aliases": [
+        "닌텐도 스위치"
+      ],
+      "brand": "닌텐도",
+      "category": "테크",
+      "skip_if": [
+        "스위치온",
+        "스위치 온",
+        "스위치를"
+      ]
+    },
+    {
+      "name": "플레이스테이션",
+      "aliases": [
+        "PS5",
+        "PS6"
+      ],
+      "brand": "소니",
+      "category": "테크"
+    }
+  ],
+  "event_types": [
+    {
+      "label": "공개 발표회",
+      "group": "발표",
+      "words": [
+        "언팩",
+        "발표회",
+        "공개 행사",
+        "쇼케이스",
+        "키노트",
+        "신제품 공개",
+        "신차 공개",
+        "공개 예정",
+        "베일 벗",
+        "첫 공개",
+        "월드 프리미어",
+        "론칭 행사"
+      ]
+    },
+    {
+      "label": "사전예약",
+      "group": "출시",
+      "words": [
+        "사전예약",
+        "사전 예약",
+        "사전판매",
+        "사전 판매"
+      ]
+    },
+    {
+      "label": "리유저블컵 증정",
+      "group": "증정",
+      "words": [
+        "리유저블컵",
+        "리유저블 컵"
+      ]
+    },
+    {
+      "label": "프리퀀시",
+      "group": "증정",
+      "words": [
+        "프리퀀시"
+      ]
+    },
+    {
+      "label": "래플·추첨",
+      "group": "증정",
+      "words": [
+        "래플",
+        "추첨"
+      ]
+    },
+    {
+      "label": "증정 이벤트",
+      "group": "증정",
+      "words": [
+        "증정",
+        "사은품",
+        "선착순"
+      ]
+    },
+    {
+      "label": "팝업스토어",
+      "group": "팝업",
+      "words": [
+        "팝업"
+      ]
+    },
+    {
+      "label": "MD 출시",
+      "group": "출시",
+      "words": [
+        "MD",
+        "굿즈",
+        "텀블러",
+        "머그",
+        "키링",
+        "인형"
+      ]
+    },
+    {
+      "label": "기획세트",
+      "group": "출시",
+      "words": [
+        "기획세트",
+        "기획 세트",
+        "홀리데이 세트"
+      ]
+    },
+    {
+      "label": "한정판 출시",
+      "group": "출시",
+      "words": [
+        "한정판",
+        "한정 출시",
+        "리미티드",
+        "에디션"
+      ]
+    },
+    {
+      "label": "콜라보",
+      "group": "출시",
+      "words": [
+        "콜라보",
+        "협업",
+        "컬래버",
+        "컬래버레이션"
+      ]
+    },
+    {
+      "label": "신상 출시",
+      "group": "출시",
+      "words": [
+        "출시",
+        "신상",
+        "론칭",
+        "선보"
+      ]
+    }
+  ],
+  "limited_types": {
+    "수량한정": [
+      "한정 수량",
+      "한정수량",
+      "수량 한정",
+      "소진 시",
+      "소진시",
+      "선착순",
+      "재입고 불가",
+      "한정판"
+    ],
+    "기간한정": [
+      "기간 한정",
+      "기간한정",
+      "시즌 한정"
+    ],
+    "시즌반복": [
+      "매년",
+      "올해도",
+      "시즌 음료",
+      "돌아왔",
+      "재출시"
+    ]
+  },
+  "score": {
+    "spread": {
+      "label": "확산",
+      "points": 40,
+      "words": [
+        "품절",
+        "오픈런",
+        "대란",
+        "리셀",
+        "웃돈",
+        "재입고",
+        "매진",
+        "완판",
+        "줄 서",
+        "역대 최다",
+        "역대 최대",
+        "신기록",
+        "흥행",
+        "품귀"
+      ]
+    },
+    "event": {
+      "label": "이벤트·발표",
+      "points": 25,
+      "words": [
+        "증정",
+        "선착순",
+        "팝업",
+        "래플",
+        "추첨",
+        "프리퀀시",
+        "1+1",
+        "리유저블컵",
+        "언팩",
+        "발표회",
+        "쇼케이스",
+        "공개 행사"
+      ]
+    },
+    "limited": {
+      "label": "한정",
+      "points": 15,
+      "words": [
+        "한정",
+        "단독",
+        "소진",
+        "리미티드"
+      ]
+    },
+    "major": {
+      "label": "대형 IP·유통",
+      "points": 15,
+      "names": [
+        "헬로키티",
+        "산리오",
+        "포켓몬",
+        "디즈니",
+        "스타벅스",
+        "올리브영",
+        "다이소",
+        "삼성전자",
+        "애플",
+        "테슬라",
+        "아모레퍼시픽",
+        "LG생활건강"
+      ]
+    },
+    "articles": {
+      "per_article": 3,
+      "max": 30
+    },
+    "follow_up": {
+      "label": "후속 차수",
+      "points": 20
+    },
+    "major_launch": {
+      "label": "대형 발표회",
+      "points": 15
+    }
+  },
+  "trend": {
+    "enabled": true,
+    "check_after_hour": 9,
+    "baseline_days": 28,
+    "spike_ratio": 3.0,
+    "min_latest": 5,
+    "bonus": 20,
+    "max_keywords": 25,
+    "gender": "",
+    "ages": [],
+    "device": ""
+  }
+}

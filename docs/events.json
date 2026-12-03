@@ -1,0 +1,248 @@
+{
+ "updated_at": "2026-12-03T22:23:29+09:00",
+ "days_ahead": 30,
+ "min_score": 50,
+ "ongoing": [
+  {
+   "id": "a684531254",
+   "brand": "스타벅스",
+   "ip": "헬로키티",
+   "round": null,
+   "group": "출시",
+   "category": "캐릭터",
+   "title": "[스타벅스×헬로키티] 한정판 출시",
+   "date": "2026-12-01",
+   "end": null,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
+   "limited": "수량한정",
+   "article_count": 4,
+   "link": "https://www.viva100.com/article/20261201500454",
+   "articles": [
+    {
+     "title": "스타벅스, '차이 티 라떼' 2주 만에 20만 잔 판매… 헬로키티 협업 행사...",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1197449"
+    },
+    {
+     "title": "“대신 줄 서주세요”…스타벅스 ‘키티컵’에 대리구매 알바 등장",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=04083606645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+    },
+    {
+     "title": "‘굿즈 천재‘ 스벅, 헬로키티 컵 오픈런…무료로 준다?",
+     "link": "https://biz.sbs.co.kr/article_hub/20000350354?division=NAVER"
+    },
+    {
+     "title": "스타벅스, 헬로키티 한정판 상품 출시 1분만에 품절… 연말 특수 공략 ...",
+     "link": "https://www.viva100.com/article/20261201500454"
+    }
+   ],
+   "spread": true,
+   "score": 102,
+   "reasons": [
+    "확산",
+    "한정",
+    "대형 IP·유통",
+    "기사 4건",
+    "검색 10.72배"
+   ],
+   "trend": {
+    "latest": 29.59,
+    "baseline": 2.76,
+    "ratio": 10.72
+   }
+  },
+  {
+   "id": "6578b774ed",
+   "brand": "올리브영",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "뷰티",
+   "title": "[올리브영] 기획세트",
+   "date": "2026-11-23",
+   "end": null,
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-12-03",
+   "limited": "수량한정",
+   "article_count": 55,
+   "link": "https://www.news1.kr/industry/distribution/6360814",
+   "articles": [
+    {
+     "title": "오픈AI '닷츠', 한국 쇼핑 시장 진출…올리브영·무신사 상품 찾는다",
+     "link": "https://zdnet.co.kr/view/?no=20261203153925"
+    },
+    {
+     "title": "챗GPT로 올리브영·무신사 장보기…오픈AI '닷츠' 플러스로 확대",
+     "link": "https://www.betanews.net/article/view/beta202612030017"
+    },
+    {
+     "title": "챗GPT ‘닷츠’, 올리브영·무신사 등과 AI 쇼핑 협력",
+     "link": "https://www.munhwa.com/article/11636061?ref=naver"
+    },
+    {
+     "title": "오픈AI, 올리브영·무신사와 맞손…'닷츠' 韓 서비스 확대",
+     "link": "https://www.fnnews.com/news/202612031141305725"
+    },
+    {
+     "title": "챗GPT 에이전트 '닷츠', 올리브영·무신사·요기요 등 국내 8개 서비스와...",
+     "link": "https://platum.kr/archives/300155"
+    }
+   ],
+   "spread": true,
+   "score": 100,
+   "reasons": [
+    "확산",
+    "한정",
+    "대형 IP·유통",
+    "기사 55건"
+   ],
+   "trend": {
+    "latest": 70.52,
+    "baseline": 41.07,
+    "ratio": 1.72
+   }
+  },
+  {
+   "id": "e43842c4d2",
+   "brand": "삼성전자",
+   "ip": "갤럭시",
+   "round": null,
+   "group": "발표",
+   "category": "테크",
+   "title": "[삼성전자 갤럭시] 공개 발표회",
+   "date": "2026-11-24",
+   "end": null,
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-30",
+   "limited": "상시",
+   "article_count": 20,
+   "link": "https://www.startuptoday.co.kr/news/articleView.html?idxno=818986",
+   "articles": [
+    {
+     "title": "내년 초 출격하는 갤럭시 S27…전작과 얼마나 달라지나",
+     "link": "http://www.metroseoul.co.kr/article/20261130500539"
+    },
+    {
+     "title": "삼성 갤럭시S27 실물 모형 등장…'프로' 신설해 프리미엄 투트랙 갈까",
+     "link": "https://www.newsis.com/view/NISX20261129_0003887443"
+    },
+    {
+     "title": "원UI 9.5 코드에 ‘갤럭시 AI 프리미엄’…젠 비디오 클립 1개에 크레딧...",
+     "link": "https://www.wikitree.co.kr/articles/1178641"
+    },
+    {
+     "title": "갤럭시S27 울트라·프로 모형 나란히 포착…후면 디자인 보니",
+     "link": "https://zdnet.co.kr/view/?no=20261127084258"
+    },
+    {
+     "title": "갤럭시 S27 시리즈, 모델·지역별 탑재 칩 달라진다…엑시노스·스냅드...",
+     "link": "https://kbench.com/?q=node/283687"
+    }
+   ],
+   "spread": false,
+   "score": 85,
+   "reasons": [
+    "이벤트·발표",
+    "대형 IP·유통",
+    "대형 발표회",
+    "기사 20건"
+   ]
+  }
+ ],
+ "events": [
+  {
+   "id": "b34c6abbea",
+   "brand": "무신사",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "유통·식음료",
+   "title": "[무신사] 콜라보",
+   "date": "2026-12-03",
+   "end": null,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-12-03",
+   "limited": "상시",
+   "article_count": 16,
+   "link": "https://www.kukinews.com/article/view/kuk202611300054",
+   "articles": [
+    {
+     "title": "“하객룩 골라줘” 한마디에…챗GPT 닷츠, 무신사·올리브영 연동",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612030185"
+    },
+    {
+     "title": "\"10만원으로 결혼식 하객룩 골라줘\"…챗GPT가 무신사서 옷 찾아준다",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/03/2026120390158.html"
+    },
+    {
+     "title": "무신사, 강남에 '무신사 킥스 파르나스몰점' 4일 개점…오픈AI '닷츠' 협...",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363683"
+    },
+    {
+     "title": "무신사, 강남권 첫 신발 편집숍 '킥스 파르나스몰점' 오픈",
+     "link": "https://www.etnews.com/20261203000259"
+    },
+    {
+     "title": "오픈AI, 무신사·올리브영 쇼핑도 챗GPT로…AI 커머스 확대",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889821"
+    }
+   ],
+   "spread": true,
+   "score": 70,
+   "reasons": [
+    "확산",
+    "기사 16건"
+   ],
+   "trend": {
+    "latest": 71.16,
+    "baseline": 48.84,
+    "ratio": 1.46
+   }
+  },
+  {
+   "id": "30c9b0e903",
+   "brand": "삼성전자",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "테크",
+   "title": "[삼성전자] 신상 출시",
+   "date": "2026-12-10",
+   "end": null,
+   "first_seen": "2026-11-13",
+   "last_seen": "2026-11-24",
+   "limited": "상시",
+   "article_count": 92,
+   "link": "http://www.journalist.or.kr/news/article.html?no=62069",
+   "articles": [
+    {
+     "title": "LG이노텍 광학 매출 '맞수' 삼성전기 5.7배... 영업익 차이는 22억원 불과...",
+     "link": "https://www.meconomynews.com/news/articleView.html?idxno=203966"
+    },
+    {
+     "title": "'차량' 이성준 마스터·'모니터' 안기완 상무, 삼성디스플레이 부사장 ...",
+     "link": "https://zdnet.co.kr/view/?no=20261124170917"
+    },
+    {
+     "title": "[재계 인사이드] 인수 10년, 삼성전자 ‘하만(Harman)’에 무슨 일?",
+     "link": "https://www.news2day.co.kr/article/20261124500139"
+    },
+    {
+     "title": "삼성, 중동 스마트폰 시장 점유율 34%→45%…포트폴리오 다변화 적중",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=758353"
+    },
+    {
+     "title": "삼성디스플레이, 애플 첫 폴더블 양산 '일등공신' 승진자 명단에",
+     "link": "https://www.bloter.net/news/articleView.html?idxno=679509"
+    }
+   ],
+   "spread": true,
+   "score": 85,
+   "reasons": [
+    "확산",
+    "대형 IP·유통",
+    "기사 92건"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>키워드 캘린더</title>
+<meta name="description" content="대형 브랜드 발표회, 뷰티·캐릭터 콜라보 중 파급력 큰 것만 모은 한 달 캘린더">
+<style>
+  :root {
+    --bg: #f6f5f2;
+    --card: #ffffff;
+    --ink: #1d1d1f;
+    --muted: #6e6e73;
+    --line: #e4e2dc;
+    --accent: #d6336c;
+    --accent-soft: #fde8ef;
+    --today: #1d1d1f;
+    --dim: #c9c6bf;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141414;
+      --card: #1f1f21;
+      --ink: #f2f2f2;
+      --muted: #a1a1a6;
+      --line: #2e2e31;
+      --accent: #ff6b9a;
+      --accent-soft: #3a1f2a;
+      --today: #f2f2f2;
+      --dim: #48484c;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+    line-height: 1.45;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 1080px; margin: 0 auto; padding: 20px 16px 48px; }
+  header { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 18px; }
+  h1 { font-size: 22px; margin: 0; letter-spacing: -0.02em; }
+  .updated { font-size: 12px; color: var(--muted); }
+  h2 { font-size: 15px; margin: 26px 0 10px; color: var(--muted); font-weight: 600; }
+
+  /* 진행 중 */
+  .ongoing { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+    padding: 12px 14px; display: block; color: inherit; text-decoration: none;
+  }
+  .card:hover { border-color: var(--accent); }
+  .card .t { font-weight: 600; font-size: 15px; }
+  .meta { font-size: 12px; color: var(--muted); margin-top: 4px; }
+  .fire { margin-right: 3px; }
+  .badge {
+    display: inline-block; font-size: 11px; padding: 1px 6px; border-radius: 999px;
+    background: var(--accent-soft); color: var(--accent); margin-right: 4px; font-weight: 600;
+  }
+
+  .badge.cat { background: transparent; border: 1px solid var(--line); color: var(--muted); }
+
+  /* 달력 (넓은 화면) */
+  .grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; }
+  .dow { font-size: 12px; color: var(--muted); text-align: center; padding: 4px 0; }
+  .dow.sun { color: var(--accent); }
+  .day {
+    background: var(--card); border: 1px solid var(--line); border-radius: 10px;
+    min-height: 108px; padding: 6px 7px; overflow: hidden;
+  }
+  .day.out { background: transparent; border-style: dashed; border-color: var(--line); }
+  .day.out .num { color: var(--dim); }
+  .day.today { border: 2px solid var(--today); }
+  .num { font-size: 12px; font-weight: 600; color: var(--muted); }
+  .day.today .num { color: var(--ink); }
+  .day.sun .num { color: var(--accent); }
+  .day a {
+    display: block; font-size: 12px; margin-top: 4px; color: var(--ink); text-decoration: none;
+    padding: 3px 5px; border-radius: 6px; background: var(--accent-soft);
+    overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;
+  }
+  .day a:hover { outline: 1px solid var(--accent); }
+
+  /* 목록 (휴대폰) */
+  .list { display: none; }
+  .list .date { font-size: 13px; font-weight: 700; margin: 18px 0 6px; }
+  .list .date .wd { color: var(--muted); font-weight: 500; margin-left: 4px; }
+  .list .card { margin-bottom: 8px; }
+
+  .empty { color: var(--muted); font-size: 14px; padding: 14px; background: var(--card); border: 1px dashed var(--line); border-radius: 12px; }
+  .error { color: var(--accent); }
+  footer { margin-top: 32px; font-size: 11px; color: var(--muted); }
+
+  @media (max-width: 720px) {
+    .grid-wrap { display: none; }
+    .list { display: block; }
+    h1 { font-size: 20px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>키워드 캘린더</h1>
+    <span class="updated" id="updated"></span>
+  </header>
+
+  <section>
+    <h2>지금 진행 중</h2>
+    <div class="ongoing" id="ongoing"></div>
+  </section>
+
+  <section>
+    <h2 id="range-title">앞으로 한 달</h2>
+    <div class="grid-wrap"><div class="grid" id="grid"></div></div>
+    <div class="list" id="list"></div>
+  </section>
+
+  <footer>제목을 누르면 원문 기사로 이동해요. 🔥는 품절·오픈런 같은 확산 신호가 있는 행사예요.</footer>
+</main>
+
+<script>
+(function () {
+  var WD = ["일", "월", "화", "수", "목", "금", "토"];
+  var DAY = 86400000;
+
+  // 한국 시간 기준 오늘 (yyyy-mm-dd)
+  function kstToday() {
+    return new Date(Date.now() + 9 * 3600000).toISOString().slice(0, 10);
+  }
+  function parse(iso) { return new Date(iso + "T00:00:00Z"); }
+  function fmt(d) { return d.toISOString().slice(0, 10); }
+  function addDays(iso, n) { return fmt(new Date(parse(iso).getTime() + n * DAY)); }
+  function md(iso) { var d = parse(iso); return (d.getUTCMonth() + 1) + "/" + d.getUTCDate(); }
+
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    return e;
+  }
+
+  function link(ev, cls) {
+    var a = el("a", cls);
+    a.href = ev.link;
+    a.target = "_blank";
+    a.rel = "noopener noreferrer";
+    a.title = ev.title;
+    if (ev.spread) a.appendChild(el("span", "fire", "🔥"));
+    a.appendChild(document.createTextNode(ev.title));
+    return a;
+  }
+
+  function metaLine(ev) {
+    var m = el("div", "meta");
+    if (ev.category && ev.category !== "기타") m.appendChild(el("span", "badge cat", ev.category));
+    if (ev.limited && ev.limited !== "상시") m.appendChild(el("span", "badge", ev.limited));
+    var parts = [];
+    if (ev.end) parts.push("~" + md(ev.end));
+    parts.push("기사 " + ev.article_count + "건");
+    m.appendChild(document.createTextNode(parts.join(" · ")));
+    return m;
+  }
+
+  function card(ev) {
+    var a = link(ev, "card");
+    a.textContent = "";
+    var t = el("div", "t");
+    if (ev.spread) t.appendChild(el("span", "fire", "🔥"));
+    t.appendChild(document.createTextNode(ev.title));
+    a.appendChild(t);
+    a.appendChild(metaLine(ev));
+    return a;
+  }
+
+  function render(data) {
+    var today = kstToday();
+    var ahead = data.days_ahead || 30;
+    var last = addDays(today, ahead);
+
+    if (data.updated_at) {
+      var u = data.updated_at.replace("T", " ").slice(0, 16);
+      document.getElementById("updated").textContent = "업데이트 " + u;
+    }
+    document.getElementById("range-title").textContent =
+      "앞으로 한 달 (" + md(today) + " ~ " + md(last) + ")";
+
+    // 지금 진행 중
+    var ongoingBox = document.getElementById("ongoing");
+    var ongoing = (data.ongoing || []).filter(function (e) { return !e.end || e.end >= today; });
+    if (!ongoing.length) {
+      ongoingBox.appendChild(el("div", "empty", "지금 크게 화제가 되는 진행 중 행사는 없어요."));
+    } else {
+      ongoing.forEach(function (e) { ongoingBox.appendChild(card(e)); });
+    }
+
+    // 앞으로 한 달: 오늘 ~ ahead일 뒤까지만
+    var byDay = {};
+    (data.events || []).forEach(function (e) {
+      if (e.date < today || e.date > last) return;
+      (byDay[e.date] = byDay[e.date] || []).push(e);
+    });
+
+    // 넓은 화면: 이번 주 일요일부터 마지막 날이 있는 주 토요일까지
+    var grid = document.getElementById("grid");
+    WD.forEach(function (w, i) { grid.appendChild(el("div", "dow" + (i === 0 ? " sun" : ""), w)); });
+    var start = addDays(today, -parse(today).getUTCDay());
+    var stop = addDays(last, 6 - parse(last).getUTCDay());
+    for (var d = start; d <= stop; d = addDays(d, 1)) {
+      var inRange = d >= today && d <= last;
+      var cls = "day" + (inRange ? "" : " out") + (d === today ? " today" : "") +
+                (parse(d).getUTCDay() === 0 ? " sun" : "");
+      var box = el("div", cls);
+      var n = parse(d).getUTCDate();
+      box.appendChild(el("div", "num", n === 1 || d === today ? md(d) : String(n)));
+      if (inRange) (byDay[d] || []).forEach(function (e) { box.appendChild(link(e)); });
+      grid.appendChild(box);
+    }
+
+    // 휴대폰: 일정 있는 날만 목록으로
+    var list = document.getElementById("list");
+    var days = Object.keys(byDay).sort();
+    if (!days.length) {
+      list.appendChild(el("div", "empty", "앞으로 한 달 동안 예정된 큰 행사가 아직 없어요. 발표가 나오면 자동으로 채워져요."));
+    }
+    days.forEach(function (day) {
+      var h = el("div", "date", md(day));
+      h.appendChild(el("span", "wd", WD[parse(day).getUTCDay()] + (day === today ? " · 오늘" : "")));
+      list.appendChild(h);
+      byDay[day].forEach(function (e) { list.appendChild(card(e)); });
+    });
+  }
+
+  fetch("events.json?t=" + Date.now(), { cache: "no-store" })
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(render)
+    .catch(function () {
+      var box = document.getElementById("ongoing");
+      box.appendChild(el("div", "empty error",
+        "events.json을 불러오지 못했어요. 내 PC에서 볼 때는 docs 폴더에서 'python -m http.server 8000'을 실행한 뒤 http://localhost:8000 으로 열어 주세요."));
+    });
+})();
+</script>
+</body>
+</html>

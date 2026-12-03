@@ -1,0 +1,84 @@
+{
+ "checked_on": "2026-12-03",
+ "period": [
+  "2026-11-03",
+  "2026-12-02"
+ ],
+ "results": {
+  "스타벅스×헬로키티": {
+   "latest": 29.59,
+   "baseline": 2.76,
+   "ratio": 10.72
+  },
+  "올리브영": {
+   "latest": 70.52,
+   "baseline": 41.07,
+   "ratio": 1.72
+  },
+  "스타벅스": {
+   "latest": 37.57,
+   "baseline": 18.5,
+   "ratio": 2.03
+  },
+  "무신사": {
+   "latest": 71.16,
+   "baseline": 48.84,
+   "ratio": 1.46
+  },
+  "헬로키티": {
+   "latest": 1.45,
+   "baseline": 0.77,
+   "ratio": 1.89
+  },
+  "산리오": {
+   "latest": 3.78,
+   "baseline": 2.52,
+   "ratio": 1.5
+  },
+  "치이카와": {
+   "latest": 48.19,
+   "baseline": 70.32,
+   "ratio": 0.69
+  },
+  "세븐일레븐": {
+   "latest": 18.51,
+   "baseline": 13.47,
+   "ratio": 1.37
+  },
+  "롯데리아": {
+   "latest": 28.27,
+   "baseline": 28.56,
+   "ratio": 0.99
+  },
+  "클리오": {
+   "latest": 3.0,
+   "baseline": 2.59,
+   "ratio": 1.16
+  },
+  "파리바게뜨": {
+   "latest": 3.39,
+   "baseline": 3.5,
+   "ratio": 0.97
+  },
+  "CU": {
+   "latest": 17.41,
+   "baseline": 18.98,
+   "ratio": 0.92
+  },
+  "배스킨라빈스": {
+   "latest": 16.77,
+   "baseline": 13.58,
+   "ratio": 1.24
+  },
+  "뚜레쥬르": {
+   "latest": 30.97,
+   "baseline": 32.77,
+   "ratio": 0.94
+  },
+  "GS25": {
+   "latest": 21.34,
+   "baseline": 22.51,
+   "ratio": 0.95
+  }
+ }
+}
