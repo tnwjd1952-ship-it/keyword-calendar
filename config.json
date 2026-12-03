@@ -50,6 +50,33 @@
     "명품 뷰티 한정판",
     "올리브영 단독 출시"
   ],
+  "all_queries": [
+    "출시",
+    "신제품",
+    "공개",
+    "발표",
+    "발표회",
+    "개최",
+    "행사",
+    "이벤트",
+    "한정판",
+    "콜라보",
+    "협업",
+    "팝업스토어",
+    "사전예약",
+    "오픈",
+    "증정",
+    "품절",
+    "오픈런",
+    "축제",
+    "페스티벌",
+    "전시",
+    "컴백",
+    "개봉",
+    "신작",
+    "론칭",
+    "리뉴얼"
+  ],
   "exclude_words": [
     "대통령",
     "국회",
@@ -111,6 +138,9 @@
   "best_per_day": 3,
   "min_score": 30,
   "list_min_score": 10,
+  "important_min_articles": 10,
+  "list_min_articles": 5,
+  "important_min_signal": 10,
   "ongoing_max": 12,
   "calendar_days_ahead": 30,
   "ongoing_recent_days": 3,
@@ -810,8 +840,8 @@
       ]
     },
     "articles": {
-      "per_article": 3,
-      "max": 30
+      "scale": 10,
+      "max": 40
     },
     "follow_up": {
       "label": "후속 차수",
@@ -854,5 +884,6 @@
     "gender": "",
     "ages": [],
     "device": ""
-  }
+  },
+  "all_retention_days": 30
 }

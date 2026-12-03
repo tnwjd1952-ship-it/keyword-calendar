@@ -5,6 +5,7 @@ config.json의 검색어마다 네이버 뉴스 검색 API(NAVER API HUB)를 최
 기사 본문은 저장하지 않고, AI 요약도 쓰지 않는다.
 
 실행: python collect.py
+      python collect.py --all   (시험용: 분야 제한 없이 넓게 수집 → data/articles_all.json)
 """
 
 import html
@@ -177,8 +178,10 @@ def sort_key(a):
 
 
 def main():
+    global ARTICLES_PATH
     setup_console()
     load_env_file()
+    all_mode = "--all" in sys.argv[1:]
 
     client_id = os.environ.get("NAVER_CLIENT_ID", "").strip()
     client_secret = os.environ.get("NAVER_CLIENT_SECRET", "").strip()
@@ -192,7 +195,14 @@ def main():
         return 1
 
     config = load_config()
-    queries = [q.strip() for q in config.get("queries", []) if q.strip()]
+    if all_mode:
+        # 시험용 전체 모드: 넓은 검색어로 모으고, 정치만 뺀다. 결과는 따로 저장한다.
+        ARTICLES_PATH = BASE_DIR / "data" / "articles_all.json"
+        queries = [q.strip() for q in config.get("all_queries", []) if q.strip()]
+        config = dict(config, retention_days=config.get("all_retention_days", 30))
+        print("[전체 모드] 분야 제한 없이 수집합니다 (정치만 제외)")
+    else:
+        queries = [q.strip() for q in config.get("queries", []) if q.strip()]
     exclude_words = config.get("exclude_words", [])
     pause = float(config.get("request_pause_seconds", 0.2))
     display = int(config.get("results_per_query", 100))

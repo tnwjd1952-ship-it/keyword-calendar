@@ -9,3 +9,7 @@ venv/
 
 # 저장 중 임시 파일
 *.tmp
+
+# 전체 모드 시험 결과 (내 PC에서만 확인)
+data/articles_all.json
+docs/events_test.json

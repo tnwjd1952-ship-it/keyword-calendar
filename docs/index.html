@@ -280,7 +280,12 @@
     });
   }
 
-  fetch("events.json?t=" + Date.now(), { cache: "no-store" })
+  // 주소 끝에 ?test=1을 붙이면 전체 모드 시험 결과(events_test.json)를 보여준다
+  var testMode = /[?&]test=1/.test(location.search);
+  if (testMode) {
+    document.querySelector("h1").textContent = "키워드 캘린더 (전체 모드 시험)";
+  }
+  fetch((testMode ? "events_test.json" : "events.json") + "?t=" + Date.now(), { cache: "no-store" })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(render)
     .catch(function () {

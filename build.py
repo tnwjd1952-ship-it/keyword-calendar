@@ -14,6 +14,7 @@ AI 요약은 쓰지 않는다. 제목은 사전 단어를 조립하거나 원래
 import argparse
 import hashlib
 import json
+import math
 import os
 import re
 import sys
@@ -402,7 +403,10 @@ def base_score(event, cfg):
     if dated and event.get("has_date"):
         score += dated["points"]
         reasons.append(dated["label"])
-    art = min(event["article_count"] * s["articles"]["per_article"], s["articles"]["max"])
+    # 화제성의 중심은 기사 수: 1건 10점, 3건 20점, 7건 30점, 15건 이상 40점 (로그 비율)
+    ar = s["articles"]
+    art = min(round(ar.get("scale", 10) * math.log2(event["article_count"] + 1)), ar.get("max", 40))
+    event["signal"] = score  # 기사 수를 뺀 나머지 근거 점수 (🔥 판단에 씀)
     if art:
         score += art
         reasons.append(f"기사 {event['article_count']}건")
@@ -567,11 +571,18 @@ def pick_best(events, cfg, now):
 
     list_min = cfg.get("list_min_score", 10)
 
+    imp_articles = cfg.get("important_min_articles", 10)
+    list_articles = cfg.get("list_min_articles", 5)
+    min_signal = cfg.get("important_min_signal", 10)
+
     def ok(e):
-        """기준 점수 이상이면 '중요'(🔥), 기준 미만이어도 행사·이벤트가 확인되면 일반 일정으로 올린다."""
-        if e["id"] in hidden:
+        """기사가 적은 소식은 화제성이 없다고 보고 뺀다.
+        🔥 중요: 기준 점수 이상 + 기사 10건 이상 + 기사 수 외 근거 10점 이상
+        일반: 행사가 확인되고 기사 5건 이상 (숫자는 config.json 값을 따름)."""
+        if e["id"] in hidden or e["article_count"] < list_articles:
             return False
-        e["important"] = e["score"] >= min_score
+        e["important"] = (e["score"] >= min_score and e["article_count"] >= imp_articles
+                          and e.get("signal", 0) >= min_signal)
         return e["important"] or (e["group"] != "기타" and e["score"] >= list_min)
 
     def ranked(items, limit):
