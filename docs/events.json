@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-03T22:52:59+09:00",
+ "updated_at": "2026-12-04T01:27:16+09:00",
  "days_ahead": 30,
- "min_score": 50,
+ "min_score": 30,
  "ongoing": [
   {
    "id": "a684531254",
@@ -16,6 +16,7 @@
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-03",
    "limited": "수량한정",
+   "has_date": false,
    "article_count": 4,
    "link": "https://www.viva100.com/article/20261201500454",
    "articles": [
@@ -37,11 +38,13 @@
     }
    ],
    "spread": true,
-   "score": 102,
+   "score": 127,
    "reasons": [
     "확산",
+    "콜라보",
     "한정",
     "대형 IP·유통",
+    "캐릭터",
     "기사 4건",
     "검색 10.72배"
    ],
@@ -49,7 +52,8 @@
     "latest": 29.59,
     "baseline": 2.76,
     "ratio": 10.72
-   }
+   },
+   "important": true
   },
   {
    "id": "6578b774ed",
@@ -64,7 +68,8 @@
    "first_seen": "2026-11-23",
    "last_seen": "2026-12-03",
    "limited": "수량한정",
-   "article_count": 55,
+   "has_date": false,
+   "article_count": 54,
    "link": "https://www.news1.kr/industry/distribution/6360814",
    "articles": [
     {
@@ -89,67 +94,22 @@
     }
    ],
    "spread": true,
-   "score": 100,
+   "score": 125,
    "reasons": [
     "확산",
+    "콜라보",
     "한정",
     "대형 IP·유통",
-    "기사 55건"
+    "뷰티",
+    "기사 54건"
    ],
    "trend": {
     "latest": 70.52,
     "baseline": 41.07,
     "ratio": 1.72
-   }
+   },
+   "important": true
   },
-  {
-   "id": "e43842c4d2",
-   "brand": "삼성전자",
-   "ip": "갤럭시",
-   "round": null,
-   "group": "발표",
-   "category": "테크",
-   "title": "[삼성전자 갤럭시] 공개 발표회",
-   "date": "2026-11-24",
-   "end": null,
-   "first_seen": "2026-11-24",
-   "last_seen": "2026-11-30",
-   "limited": "상시",
-   "article_count": 20,
-   "link": "https://www.startuptoday.co.kr/news/articleView.html?idxno=818986",
-   "articles": [
-    {
-     "title": "내년 초 출격하는 갤럭시 S27…전작과 얼마나 달라지나",
-     "link": "http://www.metroseoul.co.kr/article/20261130500539"
-    },
-    {
-     "title": "삼성 갤럭시S27 실물 모형 등장…'프로' 신설해 프리미엄 투트랙 갈까",
-     "link": "https://www.newsis.com/view/NISX20261129_0003887443"
-    },
-    {
-     "title": "원UI 9.5 코드에 ‘갤럭시 AI 프리미엄’…젠 비디오 클립 1개에 크레딧...",
-     "link": "https://www.wikitree.co.kr/articles/1178641"
-    },
-    {
-     "title": "갤럭시S27 울트라·프로 모형 나란히 포착…후면 디자인 보니",
-     "link": "https://zdnet.co.kr/view/?no=20261127084258"
-    },
-    {
-     "title": "갤럭시 S27 시리즈, 모델·지역별 탑재 칩 달라진다…엑시노스·스냅드...",
-     "link": "https://kbench.com/?q=node/283687"
-    }
-   ],
-   "spread": false,
-   "score": 85,
-   "reasons": [
-    "이벤트·발표",
-    "대형 IP·유통",
-    "대형 발표회",
-    "기사 20건"
-   ]
-  }
- ],
- "events": [
   {
    "id": "b34c6abbea",
    "brand": "무신사",
@@ -163,6 +123,7 @@
    "first_seen": "2026-11-30",
    "last_seen": "2026-12-03",
    "limited": "상시",
+   "has_date": true,
    "article_count": 16,
    "link": "https://www.kukinews.com/article/view/kuk202611300054",
    "articles": [
@@ -188,17 +149,460 @@
     }
    ],
    "spread": true,
-   "score": 70,
+   "score": 95,
    "reasons": [
     "확산",
+    "콜라보",
+    "일정 확정",
     "기사 16건"
    ],
    "trend": {
     "latest": 71.16,
     "baseline": 48.84,
     "ratio": 1.46
-   }
+   },
+   "important": true
   },
+  {
+   "id": "0b6e80dcf5",
+   "brand": "테슬라",
+   "ip": null,
+   "round": null,
+   "group": "기타",
+   "category": "테크",
+   "title": "테슬라 주주총회, 한국시간 4일 오전 6시…머…",
+   "date": "2026-12-01",
+   "end": null,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 10,
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01974566645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "articles": [
+    {
+     "title": "테슬라 주주총회, 한국시간 4일 오전 6시…머스크 이사 재선임 표결",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849636"
+    },
+    {
+     "title": "“한국 굉장하다”던 일론 머스크 이유 있었네…테슬라, 국내 판매량 10...",
+     "link": "https://www.dailian.co.kr/news/view/1723176/?sc=Naver"
+    },
+    {
+     "title": "테슬라·중국차 거론한 정의선 “우리가 늦었다”⋯ 현대차 자율주행 반...",
+     "link": "https://www.viva100.com/article/20261203501039"
+    },
+    {
+     "title": "테슬라, 수입차 최초 연 10만대 돌파…국산차·수입차 동반 시험대",
+     "link": "https://www.etoday.co.kr/news/view/2656472"
+    },
+    {
+     "title": "킴벌 머스크 \"AI 승자는 소수\"…테슬라·스페이스X 합병에 힘 실어",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720276"
+    }
+   ],
+   "spread": true,
+   "score": 95,
+   "reasons": [
+    "확산",
+    "대형 IP·유통",
+    "테크",
+    "기사 10건"
+   ],
+   "important": true
+  },
+  {
+   "id": "6af56a1dfe",
+   "brand": "아모레퍼시픽",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "뷰티",
+   "title": "[아모레퍼시픽] 신상 출시",
+   "date": "2026-11-30",
+   "end": null,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-12-04",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 34,
+   "link": "https://www.mk.co.kr/article/12212543",
+   "articles": [
+    {
+     "title": "‘노화 지우기’에서 ‘건강한 피부 수명 연장’으로… 아모레퍼시픽, ...",
+     "link": "https://www.geconomy.co.kr/news/article.html?no=326503"
+    },
+    {
+     "title": "[뷰티 트렌드] 아모레퍼시픽, KTC와 피부 장수 연구 협력 강화… 안전성...",
+     "link": "https://www.ibabynews.com/news/articleView.html?idxno=157573"
+    },
+    {
+     "title": "서경배 회장, 차녀 지분 확대 가속…아모레퍼시픽 후계 구도 재편되나",
+     "link": "https://www.1conomynews.co.kr/news/articleView.html?idxno=51824"
+    },
+    {
+     "title": "[뷰티브리핑] 아모레퍼시픽, 한국기계전기전자시험연구원과 업무협약 체...",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=644782"
+    },
+    {
+     "title": "[유통 레이더] 우아한형제들·아모레퍼시픽·무신사, 상생·AI 행보…AI ...",
+     "link": "http://www.thevaluenews.co.kr/news/view.php?idx=203965"
+    }
+   ],
+   "spread": false,
+   "score": 85,
+   "reasons": [
+    "콜라보",
+    "한정",
+    "대형 IP·유통",
+    "뷰티",
+    "기사 34건"
+   ],
+   "important": true
+  },
+  {
+   "id": "63b0b408c7",
+   "brand": "스타벅스",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "유통·식음료",
+   "title": "[스타벅스] MD 출시",
+   "date": "2026-12-02",
+   "end": null,
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "limited": "시즌반복",
+   "has_date": false,
+   "article_count": 8,
+   "link": "https://zdnet.co.kr/view/?no=20261202084831",
+   "articles": [
+    {
+     "title": "스타벅스, 바다 안전 지키는 해양경찰 '마이 스타 커피'로 응원해요",
+     "link": "https://www.mk.co.kr/article/12224049"
+    },
+    {
+     "title": "[ESG전략] 온기 담은 캠페인 전개한 스타벅스, 환아 응원 지속하는 매일...",
+     "link": "https://kpenews.com/View.aspx?No=4340208"
+    },
+    {
+     "title": "정가 4배에 리셀…돌아온 스타벅스 곰돌이 컵",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=03404646645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+    },
+    {
+     "title": "[똑똑한나눔] 스타벅스, 매일유업, 빙그레, 쿠팡, CJ프레시웨이, 오비맥...",
+     "link": "https://www.ekn.kr/web/view.php?key=20261202025067631"
+    },
+    {
+     "title": "[오늘의식탁] CJ제일제당ㆍ오뚜기ㆍCJ프레시웨이ㆍ삼립ㆍ스타벅스ㆍ빙...",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612020930259360585"
+    }
+   ],
+   "spread": true,
+   "score": 79,
+   "reasons": [
+    "확산",
+    "대형 IP·유통",
+    "기사 8건"
+   ],
+   "trend": {
+    "latest": 37.57,
+    "baseline": 18.5,
+    "ratio": 2.03
+   },
+   "important": true
+  },
+  {
+   "id": "f3efd690ed",
+   "brand": "LG생활건강",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "뷰티",
+   "title": "[LG생활건강] 신상 출시",
+   "date": "2026-11-23",
+   "end": null,
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-12-02",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 47,
+   "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=50773",
+   "articles": [
+    {
+     "title": "[더벨][뷰티 디바이스 2라운드] LG생활건강, 프라엘 주력 ‘써마샷’ 내...",
+     "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611301538433560108161"
+    },
+    {
+     "title": "건조기 돌려도 향기가 30일간?… LG생활건강 신제품의 비밀",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1195946"
+    },
+    {
+     "title": "[Weekly 뷰티] 에이피알·콜마그룹 ·LG생활건강·오설록",
+     "link": "https://www.startuptoday.co.kr/news/articleView.html?idxno=820604"
+    },
+    {
+     "title": "LG생활건강 생활정원, '플라셀 나이트 콜라겐' 출시…콜라겐 3000mg 함유",
+     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=241963"
+    },
+    {
+     "title": "LG생활건강 생활정원, 저분자 콜라겐 3000㎎ 담은 '플라셀 나이트 콜라겐...",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215137"
+    }
+   ],
+   "spread": false,
+   "score": 70,
+   "reasons": [
+    "콜라보",
+    "대형 IP·유통",
+    "뷰티",
+    "기사 47건"
+   ],
+   "important": true
+  },
+  {
+   "id": "a47bacb05d",
+   "brand": "애플",
+   "ip": "아이폰",
+   "round": null,
+   "group": "출시",
+   "category": "테크",
+   "title": "[애플 아이폰] 신상 출시",
+   "date": "2026-12-01",
+   "end": null,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 20,
+   "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=716881",
+   "articles": [
+    {
+     "title": "[단독] 아이폰→갤럭시 갈아탔더니... 모바일 계정 못 쓴다는 '여기어때...",
+     "link": "https://www.meconomynews.com/news/articleView.html?idxno=204224"
+    },
+    {
+     "title": "애플 홈페이지 첫 화면에 아이폰 내리고 '흑백 추모사진' 한 장, 왜?",
+     "link": "https://www.wikitree.co.kr/articles/1180045"
+    },
+    {
+     "title": "애플 '아이폰 20 프로', 베젤 더 얇아진다⋯완전 무베젤은 난항",
+     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602698"
+    },
+    {
+     "title": "\"화면 쩍 갈리더니\"···아이폰 듀오, '크랙 게이트'에 수리 부품도 부...",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=644755"
+    },
+    {
+     "title": "아이폰 광고 내린 애플... 홈페이지 첫 화면에 버핏 띄웠다",
+     "link": "https://www.insight.co.kr/news/584597"
+    }
+   ],
+   "spread": false,
+   "score": 70,
+   "reasons": [
+    "한정",
+    "대형 IP·유통",
+    "테크",
+    "기사 20건"
+   ],
+   "important": true
+  },
+  {
+   "id": "4201aa7c2c",
+   "brand": "스타벅스",
+   "ip": null,
+   "round": null,
+   "group": "증정",
+   "category": "유통·식음료",
+   "title": "[스타벅스] 프리퀀시",
+   "date": "2026-11-24",
+   "end": null,
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-12-03",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 14,
+   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5086829",
+   "articles": [
+    {
+     "title": "[A오늘의 유통] 스타벅스·락앤락·배스킨라빈스·농심 外",
+     "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=274333"
+    },
+    {
+     "title": "'이 컵' 받으려고 알바까지 구했다…스타벅스 '진풍경' [이거 봤어?]",
+     "link": "https://www.hankyung.com/article/202612037391v"
+    },
+    {
+     "title": "스타벅스, '겨울 프리퀀시' 재개에 월간 결제액 증가…논란 이전 수준 ...",
+     "link": "https://www.newsis.com/view/NISX20261203_0003894154"
+    },
+    {
+     "title": "스타벅스, 생일쿠폰 내년부터 당일 발급⋯음력 설정도 폐지",
+     "link": "https://www.etoday.co.kr/news/view/2656226"
+    },
+    {
+     "title": "[똑똑한한끼] 팀홀튼, 스타벅스, 빽다방, 매드포갈릭, 풀무원, 오리온, ...",
+     "link": "https://www.ekn.kr/web/view.php?key=20261203025158086"
+    }
+   ],
+   "spread": false,
+   "score": 70,
+   "reasons": [
+    "이벤트·발표",
+    "대형 IP·유통",
+    "기사 14건"
+   ],
+   "trend": {
+    "latest": 37.57,
+    "baseline": 18.5,
+    "ratio": 2.03
+   },
+   "important": true
+  },
+  {
+   "id": "abd61b1b52",
+   "brand": "애플",
+   "ip": null,
+   "round": null,
+   "group": "발표",
+   "category": "테크",
+   "title": "[애플] 공개 발표회",
+   "date": "2026-11-26",
+   "end": null,
+   "first_seen": "2026-11-26",
+   "last_seen": "2026-12-01",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 9,
+   "link": "https://www.huffingtonpost.kr/article/262199",
+   "articles": [
+    {
+     "title": "애플, 3년 만에 에이즈 퇴치에 수익 기부 '레드' 신제품 공개",
+     "link": "https://www.yna.co.kr/view/AKR20261201089300091?input=1195m"
+    },
+    {
+     "title": "애플, 시리 AI 답변품질 높이려 언론사들과 제휴 계약",
+     "link": "https://www.yna.co.kr/view/AKR20261201028500009?input=1195m"
+    },
+    {
+     "title": "美 3분기 스마트폰 출하량 9% 감소...애플·삼성 점유율 확대",
+     "link": "https://www.m-economynews.com/news/article.html?no=73658"
+    },
+    {
+     "title": "애플, 2026년 마지막까지 바쁘다…신제품 공개·iOS 업데이트 줄줄이",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=718343"
+    },
+    {
+     "title": "\"애플, 연말까지 신제품 쏟아낸다…'레드 에어팟 맥스2'부터 iOS 27.3까지...",
+     "link": "https://zdnet.co.kr/view/?no=20261126111945"
+    }
+   ],
+   "spread": false,
+   "score": 67,
+   "reasons": [
+    "대형 IP·유통",
+    "대형 발표회",
+    "테크",
+    "기사 9건"
+   ],
+   "important": true
+  },
+  {
+   "id": "3747a495e2",
+   "brand": "스타벅스",
+   "ip": "헬로키티",
+   "round": 1,
+   "group": "증정",
+   "category": "캐릭터",
+   "title": "[스타벅스×헬로키티] 1차 리유저블컵 증정",
+   "date": "2026-12-03",
+   "end": null,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 3,
+   "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196535",
+   "articles": [
+    {
+     "title": "불매 멈췄나... 스타벅스 '헬로키티 리유저블 컵 1차' 오늘까지, 2차 일...",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1197317"
+    },
+    {
+     "title": "SNS에서 난리 난 스타벅스 '헬로키티 컵'…이렇게 해야 받을 수 있다",
+     "link": "https://www.wikitree.co.kr/articles/1179250"
+    },
+    {
+     "title": "스타벅스, 헬로키티 리유저블 컵 2종 출시... 이벤트 기간·대상 음료는...",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196535"
+    }
+   ],
+   "spread": false,
+   "score": 64,
+   "reasons": [
+    "대형 IP·유통",
+    "캐릭터",
+    "일정 확정",
+    "기사 3건",
+    "검색 10.72배"
+   ],
+   "trend": {
+    "latest": 29.59,
+    "baseline": 2.76,
+    "ratio": 10.72
+   },
+   "important": true
+  },
+  {
+   "id": "e050b3cd0d",
+   "brand": "애플",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "테크",
+   "title": "[애플] 신상 출시",
+   "date": "2026-11-30",
+   "end": null,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-12-03",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 27,
+   "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=370656",
+   "articles": [
+    {
+     "title": "시리 AI 확 바꾸고 신제품까지 쏟아낸다…애플 12월 업데이트 총정리",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720345"
+    },
+    {
+     "title": "애플이 그린 장애 부모의 하루…세계 장애인의 날 캠페인 'All Day Long'",
+     "link": "https://www.the-pr.co.kr/news/articleView.html?idxno=63622"
+    },
+    {
+     "title": "카뱅 이어 토뱅도 애플페이 합류…인뱅 간 간편결제 경쟁 '본격화'",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102574"
+    },
+    {
+     "title": "[금융권 이모저모]토스뱅크, 체크카드 애플페이 결제 지원 外",
+     "link": "https://www.businessplus.kr/news/articleView.html?idxno=120916"
+    },
+    {
+     "title": "[비즈톡톡] 워런 버핏 추모 위해 애플 홈페이지 통째로 내줬다… 2016년...",
+     "link": "https://biz.chosun.com/it-science/ict/2026/12/03/7T773UIMYBGKJPUTOKH7K6ITGY/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+    }
+   ],
+   "spread": false,
+   "score": 55,
+   "reasons": [
+    "대형 IP·유통",
+    "테크",
+    "기사 27건"
+   ],
+   "important": true
+  }
+ ],
+ "events": [
   {
    "id": "30c9b0e903",
    "brand": "삼성전자",
@@ -212,8 +616,9 @@
    "first_seen": "2026-11-13",
    "last_seen": "2026-11-24",
    "limited": "상시",
-   "article_count": 92,
-   "link": "http://www.journalist.or.kr/news/article.html?no=62069",
+   "has_date": true,
+   "article_count": 90,
+   "link": "https://www.news2day.co.kr/article/20261111500255",
    "articles": [
     {
      "title": "LG이노텍 광학 매출 '맞수' 삼성전기 5.7배... 영업익 차이는 22억원 불과...",
@@ -236,13 +641,16 @@
      "link": "https://www.bloter.net/news/articleView.html?idxno=679509"
     }
    ],
-   "spread": true,
-   "score": 85,
+   "spread": false,
+   "score": 80,
    "reasons": [
-    "확산",
+    "콜라보",
     "대형 IP·유통",
-    "기사 92건"
-   ]
+    "테크",
+    "일정 확정",
+    "기사 90건"
+   ],
+   "important": true
   }
  ]
 }
