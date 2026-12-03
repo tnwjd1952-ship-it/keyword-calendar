@@ -396,8 +396,10 @@ def base_score(event, cfg):
         score += keynote["points"]
         reasons.append(keynote["label"])
     interest = s.get("interest")
+    interest_pts = 0
     if interest and event.get("category") in interest["categories"]:
-        score += interest["points"]
+        interest_pts = interest["points"]
+        score += interest_pts
         reasons.append(f"{event['category']}")
     dated = s.get("dated")
     if dated and event.get("has_date"):
@@ -406,7 +408,9 @@ def base_score(event, cfg):
     # 화제성의 중심은 기사 수: 1건 10점, 3건 20점, 7건 30점, 15건 이상 40점 (로그 비율)
     ar = s["articles"]
     art = min(round(ar.get("scale", 10) * math.log2(event["article_count"] + 1)), ar.get("max", 40))
-    event["signal"] = score  # 기사 수를 뺀 나머지 근거 점수 (🔥 판단에 씀)
+    # 🔥 판단용 근거 점수: 기사 수와 관심 카테고리(뷰티·테크·캐릭터) 점수는 뺀다
+    # (카테고리는 행사 내용이 아니라 분야일 뿐이라, 기사만 많은 테크 소식이 🔥가 되는 것을 막는다)
+    event["signal"] = score - interest_pts
     if art:
         score += art
         reasons.append(f"기사 {event['article_count']}건")
