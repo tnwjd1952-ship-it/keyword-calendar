@@ -78,15 +78,45 @@
     "리콜",
     "배터리 화재",
     "사망",
-    "사고"
+    "사고",
+    "야구",
+    "프로야구",
+    "KBO",
+    "타이거즈",
+    "라이온즈",
+    "트윈스",
+    "베어스",
+    "랜더스",
+    "자이언츠",
+    "이글스",
+    "히어로즈",
+    "다이노스",
+    "위즈",
+    "축구",
+    "K리그",
+    "농구",
+    "배구",
+    "골프",
+    "우승",
+    "시구",
+    "구단",
+    "선수",
+    "감독",
+    "특별판",
+    "호외",
+    "지면",
+    "신문",
+    "구독"
   ],
+  "best_per_day": 3,
+  "min_score": 30,
+  "list_min_score": 10,
+  "ongoing_max": 12,
+  "calendar_days_ahead": 30,
+  "ongoing_recent_days": 3,
   "results_per_query": 100,
   "request_pause_seconds": 0.2,
   "retention_days": 90,
-  "best_per_day": 3,
-  "min_score": 50,
-  "calendar_days_ahead": 30,
-  "ongoing_recent_days": 3,
   "cluster_gap_days": 7,
   "hidden_events": [],
   "brands": [
@@ -790,6 +820,27 @@
     "major_launch": {
       "label": "대형 발표회",
       "points": 15
+    },
+    "collab": {
+      "label": "콜라보",
+      "points": 15,
+      "words": [
+        "콜라보",
+        "협업",
+        "컬래버"
+      ]
+    },
+    "interest": {
+      "categories": [
+        "뷰티",
+        "테크",
+        "캐릭터"
+      ],
+      "points": 10
+    },
+    "dated": {
+      "label": "일정 확정",
+      "points": 10
     }
   },
   "trend": {

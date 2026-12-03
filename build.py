@@ -321,6 +321,7 @@ def build_event(key, items, cfg):
     starts = [t["start"] for t in core if t["start"]]
     ends = [t["end"] for t in core if t["end"]]
     first_pub = core[0]["pub"].date()
+    has_date = bool(starts)
     start = most_common(starts) or first_pub
     end = most_common(ends)
 
@@ -362,6 +363,7 @@ def build_event(key, items, cfg):
         "first_seen": first_pub.isoformat(),
         "last_seen": items[-1]["pub"].date().isoformat(),
         "limited": limited,
+        "has_date": has_date,
         "article_count": len({t["article"]["link"] for t in items}),
         "link": rep["article"]["link"],
         "articles": [
@@ -379,9 +381,9 @@ def base_score(event, cfg):
     joined = event["_joined"]
     reasons = []
     score = 0
-    for name in ("spread", "event", "limited"):
-        rule = s[name]
-        if contains_any(joined, rule["words"]):
+    for name in ("spread", "event", "collab", "limited"):
+        rule = s.get(name)
+        if rule and contains_any(joined, rule["words"]):
             score += rule["points"]
             reasons.append(rule["label"])
     is_major = event["brand"] in s["major"]["names"] or event["ip"] in s["major"]["names"]
@@ -392,6 +394,14 @@ def base_score(event, cfg):
     if keynote and is_major and event["group"] == "발표":
         score += keynote["points"]
         reasons.append(keynote["label"])
+    interest = s.get("interest")
+    if interest and event.get("category") in interest["categories"]:
+        score += interest["points"]
+        reasons.append(f"{event['category']}")
+    dated = s.get("dated")
+    if dated and event.get("has_date"):
+        score += dated["points"]
+        reasons.append(dated["label"])
     art = min(event["article_count"] * s["articles"]["per_article"], s["articles"]["max"])
     if art:
         score += art
@@ -555,10 +565,16 @@ def pick_best(events, cfg, now):
     per_day = cfg.get("best_per_day", 3)
     recent = today - timedelta(days=cfg.get("ongoing_recent_days", 3))
 
-    def ok(e):
-        return e["id"] not in hidden and e["score"] >= min_score
+    list_min = cfg.get("list_min_score", 10)
 
-    def ranked(items):
+    def ok(e):
+        """기준 점수 이상이면 '중요'(🔥), 기준 미만이어도 행사·이벤트가 확인되면 일반 일정으로 올린다."""
+        if e["id"] in hidden:
+            return False
+        e["important"] = e["score"] >= min_score
+        return e["important"] or (e["group"] != "기타" and e["score"] >= list_min)
+
+    def ranked(items, limit):
         items = sorted(items, key=lambda e: (e["score"], e["article_count"]), reverse=True)
         out, seen = [], set()
         for e in items:
@@ -566,7 +582,7 @@ def pick_best(events, cfg, now):
                 continue
             seen.add(e["title"])
             out.append(e)
-            if len(out) >= per_day:
+            if len(out) >= limit:
                 break
         return out
 
@@ -585,8 +601,8 @@ def pick_best(events, cfg, now):
 
     upcoming = []
     for day in sorted(by_day):
-        upcoming.extend(ranked(by_day[day]))
-    return upcoming, ranked(ongoing)
+        upcoming.extend(ranked(by_day[day], per_day))
+    return upcoming, ranked(ongoing, cfg.get("ongoing_max", 12))
 
 
 # ---------------------------------------------------------------- 실행
@@ -631,11 +647,13 @@ def main():
     })
 
     print(f"기사 {len(articles)}개 중 {len(tagged)}개가 브랜드·캐릭터에 걸림 → 행사 {len(events)}개")
+    imp = sum(1 for e in ongoing + upcoming if e.get("important"))
     print(f"지금 진행 중 {len(ongoing)}개 / 앞으로 {cfg.get('calendar_days_ahead', 30)}일 일정 {len(upcoming)}개 "
-          f"(기준 {cfg.get('min_score', 50)}점 이상, 날짜별 최대 {cfg.get('best_per_day', 3)}개)")
+          f"(그중 🔥 중요 {imp}개: {cfg.get('min_score', 50)}점 이상, 날짜별 최대 {cfg.get('best_per_day', 3)}개)")
     for label, items in (("진행 중", ongoing), ("예정", upcoming)):
         for e in items:
-            print(f"  [{label}] {e['date']}  {e['score']:>3}점  {e['title']}  ({', '.join(e['reasons'])})")
+            mark = "🔥" if e.get("important") else "  "
+            print(f"  {mark}[{label}] {e['date']}  {e['score']:>3}점  {e['title']}  ({', '.join(e['reasons'])})")
     return 0
 
 
