@@ -1,60 +1,8 @@
 {
- "updated_at": "2026-12-04T07:46:38+09:00",
+ "updated_at": "2026-12-04T08:57:06+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
-  {
-   "id": "a684531254",
-   "brand": "스타벅스",
-   "ip": "헬로키티",
-   "round": null,
-   "group": "출시",
-   "category": "캐릭터",
-   "title": "[스타벅스×헬로키티] 한정판 출시",
-   "date": "2026-12-01",
-   "end": null,
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-03",
-   "limited": "수량한정",
-   "has_date": false,
-   "article_count": 4,
-   "link": "https://www.viva100.com/article/20261201500454",
-   "articles": [
-    {
-     "title": "스타벅스, '차이 티 라떼' 2주 만에 20만 잔 판매… 헬로키티 협업 행사...",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1197449"
-    },
-    {
-     "title": "“대신 줄 서주세요”…스타벅스 ‘키티컵’에 대리구매 알바 등장",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=04083606645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
-    },
-    {
-     "title": "‘굿즈 천재‘ 스벅, 헬로키티 컵 오픈런…무료로 준다?",
-     "link": "https://biz.sbs.co.kr/article_hub/20000350354?division=NAVER"
-    },
-    {
-     "title": "스타벅스, 헬로키티 한정판 상품 출시 1분만에 품절… 연말 특수 공략 ...",
-     "link": "https://www.viva100.com/article/20261201500454"
-    }
-   ],
-   "spread": true,
-   "score": 127,
-   "reasons": [
-    "확산",
-    "콜라보",
-    "한정",
-    "대형 IP·유통",
-    "캐릭터",
-    "기사 4건",
-    "검색 10.72배"
-   ],
-   "trend": {
-    "latest": 29.59,
-    "baseline": 2.76,
-    "ratio": 10.72
-   },
-   "important": true
-  },
   {
    "id": "6578b774ed",
    "brand": "올리브영",
@@ -93,8 +41,9 @@
      "link": "https://platum.kr/archives/300155"
     }
    ],
+   "signal": 85,
    "spread": true,
-   "score": 125,
+   "score": 135,
    "reasons": [
     "확산",
     "콜라보",
@@ -148,8 +97,9 @@
      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889821"
     }
    ],
+   "signal": 65,
    "spread": true,
-   "score": 95,
+   "score": 105,
    "reasons": [
     "확산",
     "콜라보",
@@ -161,54 +111,6 @@
     "baseline": 48.84,
     "ratio": 1.46
    },
-   "important": true
-  },
-  {
-   "id": "0b6e80dcf5",
-   "brand": "테슬라",
-   "ip": null,
-   "round": null,
-   "group": "기타",
-   "category": "테크",
-   "title": "테슬라 주주총회, 한국시간 4일 오전 6시…머…",
-   "date": "2026-12-01",
-   "end": null,
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-03",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 10,
-   "link": "https://www.edaily.co.kr/News/Read?newsId=01974566645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-   "articles": [
-    {
-     "title": "테슬라 주주총회, 한국시간 4일 오전 6시…머스크 이사 재선임 표결",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849636"
-    },
-    {
-     "title": "“한국 굉장하다”던 일론 머스크 이유 있었네…테슬라, 국내 판매량 10...",
-     "link": "https://www.dailian.co.kr/news/view/1723176/?sc=Naver"
-    },
-    {
-     "title": "테슬라·중국차 거론한 정의선 “우리가 늦었다”⋯ 현대차 자율주행 반...",
-     "link": "https://www.viva100.com/article/20261203501039"
-    },
-    {
-     "title": "테슬라, 수입차 최초 연 10만대 돌파…국산차·수입차 동반 시험대",
-     "link": "https://www.etoday.co.kr/news/view/2656472"
-    },
-    {
-     "title": "킴벌 머스크 \"AI 승자는 소수\"…테슬라·스페이스X 합병에 힘 실어",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720276"
-    }
-   ],
-   "spread": true,
-   "score": 95,
-   "reasons": [
-    "확산",
-    "대형 IP·유통",
-    "테크",
-    "기사 10건"
-   ],
    "important": true
   },
   {
@@ -249,8 +151,9 @@
      "link": "http://www.thevaluenews.co.kr/news/view.php?idx=203965"
     }
    ],
+   "signal": 45,
    "spread": false,
-   "score": 85,
+   "score": 95,
    "reasons": [
     "콜라보",
     "한정",
@@ -298,8 +201,9 @@
      "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612020930259360585"
     }
    ],
+   "signal": 55,
    "spread": true,
-   "score": 79,
+   "score": 87,
    "reasons": [
     "확산",
     "대형 IP·유통",
@@ -310,7 +214,7 @@
     "baseline": 18.5,
     "ratio": 2.03
    },
-   "important": true
+   "important": false
   },
   {
    "id": "f3efd690ed",
@@ -350,8 +254,9 @@
      "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215137"
     }
    ],
+   "signal": 30,
    "spread": false,
-   "score": 70,
+   "score": 80,
    "reasons": [
     "콜라보",
     "대형 IP·유통",
@@ -371,12 +276,16 @@
    "date": "2026-12-01",
    "end": null,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "limited": "상시",
    "has_date": false,
-   "article_count": 20,
+   "article_count": 21,
    "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=716881",
    "articles": [
+    {
+     "title": "\"아이폰20 프로, 티타늄 프레임 채택…3D 프린팅 활용\"",
+     "link": "https://zdnet.co.kr/view/?no=20261204081255"
+    },
     {
      "title": "[단독] 아이폰→갤럭시 갈아탔더니... 모바일 계정 못 쓴다는 '여기어때...",
      "link": "https://www.meconomynews.com/news/articleView.html?idxno=204224"
@@ -392,19 +301,16 @@
     {
      "title": "\"화면 쩍 갈리더니\"···아이폰 듀오, '크랙 게이트'에 수리 부품도 부...",
      "link": "https://www.seoulfn.com/news/articleView.html?idxno=644755"
-    },
-    {
-     "title": "아이폰 광고 내린 애플... 홈페이지 첫 화면에 버핏 띄웠다",
-     "link": "https://www.insight.co.kr/news/584597"
     }
    ],
+   "signal": 30,
    "spread": false,
-   "score": 70,
+   "score": 80,
    "reasons": [
     "한정",
     "대형 IP·유통",
     "테크",
-    "기사 20건"
+    "기사 21건"
    ],
    "important": true
   },
@@ -446,8 +352,9 @@
      "link": "https://www.ekn.kr/web/view.php?key=20261203025158086"
     }
    ],
+   "signal": 40,
    "spread": false,
-   "score": 70,
+   "score": 79,
    "reasons": [
     "이벤트·발표",
     "대형 IP·유통",
@@ -457,100 +364,6 @@
     "latest": 37.57,
     "baseline": 18.5,
     "ratio": 2.03
-   },
-   "important": true
-  },
-  {
-   "id": "abd61b1b52",
-   "brand": "애플",
-   "ip": null,
-   "round": null,
-   "group": "발표",
-   "category": "테크",
-   "title": "[애플] 공개 발표회",
-   "date": "2026-11-26",
-   "end": null,
-   "first_seen": "2026-11-26",
-   "last_seen": "2026-12-01",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 9,
-   "link": "https://www.huffingtonpost.kr/article/262199",
-   "articles": [
-    {
-     "title": "애플, 3년 만에 에이즈 퇴치에 수익 기부 '레드' 신제품 공개",
-     "link": "https://www.yna.co.kr/view/AKR20261201089300091?input=1195m"
-    },
-    {
-     "title": "애플, 시리 AI 답변품질 높이려 언론사들과 제휴 계약",
-     "link": "https://www.yna.co.kr/view/AKR20261201028500009?input=1195m"
-    },
-    {
-     "title": "美 3분기 스마트폰 출하량 9% 감소...애플·삼성 점유율 확대",
-     "link": "https://www.m-economynews.com/news/article.html?no=73658"
-    },
-    {
-     "title": "애플, 2026년 마지막까지 바쁘다…신제품 공개·iOS 업데이트 줄줄이",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=718343"
-    },
-    {
-     "title": "\"애플, 연말까지 신제품 쏟아낸다…'레드 에어팟 맥스2'부터 iOS 27.3까지...",
-     "link": "https://zdnet.co.kr/view/?no=20261126111945"
-    }
-   ],
-   "spread": false,
-   "score": 67,
-   "reasons": [
-    "대형 IP·유통",
-    "대형 발표회",
-    "테크",
-    "기사 9건"
-   ],
-   "important": true
-  },
-  {
-   "id": "3747a495e2",
-   "brand": "스타벅스",
-   "ip": "헬로키티",
-   "round": 1,
-   "group": "증정",
-   "category": "캐릭터",
-   "title": "[스타벅스×헬로키티] 1차 리유저블컵 증정",
-   "date": "2026-12-03",
-   "end": null,
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
-   "limited": "상시",
-   "has_date": true,
-   "article_count": 3,
-   "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196535",
-   "articles": [
-    {
-     "title": "불매 멈췄나... 스타벅스 '헬로키티 리유저블 컵 1차' 오늘까지, 2차 일...",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1197317"
-    },
-    {
-     "title": "SNS에서 난리 난 스타벅스 '헬로키티 컵'…이렇게 해야 받을 수 있다",
-     "link": "https://www.wikitree.co.kr/articles/1179250"
-    },
-    {
-     "title": "스타벅스, 헬로키티 리유저블 컵 2종 출시... 이벤트 기간·대상 음료는...",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196535"
-    }
-   ],
-   "spread": false,
-   "score": 64,
-   "reasons": [
-    "대형 IP·유통",
-    "캐릭터",
-    "일정 확정",
-    "기사 3건",
-    "검색 10.72배"
-   ],
-   "trend": {
-    "latest": 29.59,
-    "baseline": 2.76,
-    "ratio": 10.72
    },
    "important": true
   },
@@ -565,12 +378,16 @@
    "date": "2026-11-30",
    "end": null,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "limited": "상시",
    "has_date": false,
-   "article_count": 27,
+   "article_count": 28,
    "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=370656",
    "articles": [
+    {
+     "title": "청각장애인 대화 돕고 치매 환자 이해…애플, 올해의 앱 선정",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01961446645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+    },
     {
      "title": "시리 AI 확 바꾸고 신제품까지 쏟아낸다…애플 12월 업데이트 총정리",
      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720345"
@@ -586,20 +403,212 @@
     {
      "title": "[금융권 이모저모]토스뱅크, 체크카드 애플페이 결제 지원 外",
      "link": "https://www.businessplus.kr/news/articleView.html?idxno=120916"
-    },
-    {
-     "title": "[비즈톡톡] 워런 버핏 추모 위해 애플 홈페이지 통째로 내줬다… 2016년...",
-     "link": "https://biz.chosun.com/it-science/ict/2026/12/03/7T773UIMYBGKJPUTOKH7K6ITGY/?utm_source=naver&utm_medium=original&utm_campaign=biz"
     }
    ],
+   "signal": 15,
    "spread": false,
-   "score": 55,
+   "score": 65,
    "reasons": [
     "대형 IP·유통",
     "테크",
-    "기사 27건"
+    "기사 28건"
    ],
    "important": true
+  },
+  {
+   "id": "87eae2a72d",
+   "brand": "삼성전자",
+   "ip": "갤럭시",
+   "round": null,
+   "group": "출시",
+   "category": "테크",
+   "title": "[삼성전자 갤럭시] 신상 출시",
+   "date": "2026-12-02",
+   "end": null,
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 6,
+   "link": "https://kbench.com/?q=node/283816",
+   "articles": [
+    {
+     "title": "삼성전자 갤럭시 게이밍 생태계 확장으로 젊은층 수요 겨냥, 넥슨과 '플...",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453631"
+    },
+    {
+     "title": "삼성 '갤럭시 S27' 수익성 승부수…일부 AI 기능 유료 전환한다",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905258"
+    },
+    {
+     "title": "'갤럭시 Z 폴드8' 출시 3주 판매량 '아이폰 듀오'보다 2% 앞서",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454115"
+    },
+    {
+     "title": "\"폴더블폰 흐름, 갤럭시Z폴드8서 아이폰 듀오로\"",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889243"
+    },
+    {
+     "title": "한국 스마트폰 브랜드 신뢰도 조사, 삼성 갤럭시 79%…품질·성능·내구...",
+     "link": "https://biz.chosun.com/industry/business_info/2026/12/02/DTOQFH4L5RGRZMKX6VL7U6RCZI/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+    }
+   ],
+   "signal": 15,
+   "spread": false,
+   "score": 53,
+   "reasons": [
+    "대형 IP·유통",
+    "테크",
+    "기사 6건"
+   ],
+   "important": false
+  },
+  {
+   "id": "eb5ac42f13",
+   "brand": "클리오",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "뷰티",
+   "title": "[클리오] 기획세트",
+   "date": "2026-11-30",
+   "end": null,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-12-03",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 5,
+   "link": "http://www.weeklytoday.com/news/articleView.html?idxno=803217",
+   "articles": [
+    {
+     "title": "[위클리오늘] 현대차, '더 뉴 싼타페' 티저 공개···전·후면 디자인 ...",
+     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804368"
+    },
+    {
+     "title": "[위클리오늘] 마사회, 아모레퍼시픽, 이랜드(12.01)",
+     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804154"
+    },
+    {
+     "title": "[위클리오늘] 산업일반 소식_동아쏘시오그룹, 생활정원(11.30)",
+     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=803996"
+    },
+    {
+     "title": "클리오 페리페라, '2026 올리브영 어워즈' 2관왕 달성... 한정 기획세트...",
+     "link": "https://www.insight.co.kr/news/584187"
+    },
+    {
+     "title": "[위클리오늘] 신한카드, 아디다스 첫 글로벌 제휴카드 '아디다스 신한카...",
+     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=803217"
+    }
+   ],
+   "signal": 15,
+   "spread": false,
+   "score": 51,
+   "reasons": [
+    "한정",
+    "뷰티",
+    "기사 5건"
+   ],
+   "trend": {
+    "latest": 3.0,
+    "baseline": 2.59,
+    "ratio": 1.16
+   },
+   "important": false
+  },
+  {
+   "id": "6c22453a5b",
+   "brand": "현대자동차",
+   "ip": null,
+   "round": null,
+   "group": "발표",
+   "category": "테크",
+   "title": "[현대자동차] 공개 발표회",
+   "date": "2026-12-03",
+   "end": null,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 74,
+   "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82262",
+   "articles": [
+    {
+     "title": "현대차, '더 뉴 싼타페' 티저 이미지 첫 공개",
+     "link": "http://www.breaknews.com/1256668"
+    },
+    {
+     "title": "현대차 '더 뉴 싼타페' 디자인 공개…전·후면 H형 조명 적용",
+     "link": "http://www.kjdaily.com/article.php?aid=1796311345694269276"
+    },
+    {
+     "title": "현대차, 부분변경 '더 뉴 싼타페' 전·후면 티저 이미지 첫 공개",
+     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55510"
+    },
+    {
+     "title": "현대차, 30년 만의 국내 신공장 가동…울산서 연산 20만 대 전기차 시대...",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102578"
+    },
+    {
+     "title": "“논란의 디자인 달라졌다” 현대차, 신형 싼타페 티저 최초 공개",
+     "link": "https://thedrive.co.kr/news/newsview.php?ncode=1065600899467819"
+    }
+   ],
+   "signal": 0,
+   "spread": false,
+   "score": 50,
+   "reasons": [
+    "테크",
+    "기사 74건"
+   ],
+   "important": false
+  },
+  {
+   "id": "23ecef2f03",
+   "brand": "LG전자",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "테크",
+   "title": "[LG전자] 신상 출시",
+   "date": "2026-11-30",
+   "end": null,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-12-04",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 46,
+   "link": "https://www.businesspost.co.kr/BP?command=article_view&num=449716",
+   "articles": [
+    {
+     "title": "LG전자, 고화질 영상전송 사이니지 공개",
+     "link": "https://www.segye.com/newsView/20261203516961?OutUrl=naver"
+    },
+    {
+     "title": "LG전자, 외장 수신장비 없앤 상업용 사이니지 선보여…IPMX 기술 내장",
+     "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=769724"
+    },
+    {
+     "title": "[전자 레이더] LG전자·삼성전자, 새 기술·서비스 공개…IPMX 화면·퍼스...",
+     "link": "http://www.thevaluenews.co.kr/news/view.php?idx=203967"
+    },
+    {
+     "title": "LG전자, 고화질 영상전송 기술 'IPMX' 탑재 상업용 디스플레이 공개",
+     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5063134"
+    },
+    {
+     "title": "[전자는 지금] LG전자, 고화질 영상전송 新기술 적용한 상업용 디스플레...",
+     "link": "https://dealsite.co.kr/articles/174011"
+    }
+   ],
+   "signal": 0,
+   "spread": false,
+   "score": 50,
+   "reasons": [
+    "테크",
+    "기사 46건"
+   ],
+   "important": false
   }
  ],
  "events": [
@@ -641,8 +650,9 @@
      "link": "https://www.bloter.net/news/articleView.html?idxno=679509"
     }
    ],
+   "signal": 40,
    "spread": false,
-   "score": 80,
+   "score": 90,
    "reasons": [
     "콜라보",
     "대형 IP·유통",
