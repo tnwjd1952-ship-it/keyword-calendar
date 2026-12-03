@@ -1,7 +1,16 @@
 {
- "updated_at": "2026-12-04T01:26:10+09:00",
- "count": 3078,
+ "updated_at": "2026-12-04T03:31:19+09:00",
+ "count": 3079,
  "articles": [
+  {
+   "title": "미스트랄 AI, 24시간 걸리던 차량 충돌 해석을 수 초로…신차 개발 3년→...",
+   "link": "https://www.wikitree.co.kr/articles/1180258",
+   "published_at": "2026-12-04T01:38:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-04T03:31:19+09:00"
+  },
   {
    "title": "제미나이 4 음성 모델 공개…구글 번역 앱, 70개 넘는 언어 통역",
    "link": "https://www.jemin.com/news/articleView.html?idxno=849738",
@@ -7385,7 +7394,8 @@
    "link": "http://www.bokuennews.com/news/article.html?no=288014",
    "published_at": "2026-12-01T10:50:00+09:00",
    "queries": [
-    "아모레퍼시픽 출시"
+    "아모레퍼시픽 출시",
+    "화장품 신제품 출시"
    ],
    "collected_at": "2026-12-03T22:22:48+09:00"
   },
