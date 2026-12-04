@@ -143,6 +143,13 @@
   "important_min_articles": 10,
   "list_min_articles": 5,
   "important_min_signal": 10,
+  "issue": {
+    "enabled": true,
+    "min_past_hits": 2,
+    "hit_min_articles": 10,
+    "min_articles": 2,
+    "max": 6
+  },
   "ongoing_max": 12,
   "calendar_days_ahead": 30,
   "ongoing_recent_days": 3,

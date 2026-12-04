@@ -70,6 +70,8 @@
   }
 
   .badge.cat { background: transparent; border: 1px solid var(--line); color: var(--muted); }
+  .why { font-size: 12px; color: var(--muted); margin-top: 6px; padding-top: 6px; border-top: 1px dashed var(--line); }
+  .why b { color: var(--ink); font-weight: 600; }
 
   /* 달력 (넓은 화면) */
   .grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; }
@@ -123,13 +125,18 @@
     <div class="ongoing" id="ongoing"></div>
   </section>
 
+  <section id="watch-section" hidden>
+    <h2>👀 이슈 예감<span class="hint" id="watch-hint"></span></h2>
+    <div class="ongoing" id="watch"></div>
+  </section>
+
   <section>
     <h2 id="range-title">앞으로 한 달</h2>
     <div class="grid-wrap"><div class="grid" id="grid"></div></div>
     <div class="list" id="list"></div>
   </section>
 
-  <footer>제목을 누르면 원문 기사로 이동해요. 🔥와 분홍 바탕은 기준 점수를 넘은 중요한 소식, 바탕 없는 글자는 그 밖의 행사·이벤트 소식이에요. 날짜별로 최대 3개까지 보여줘요.</footer>
+  <footer>제목을 누르면 원문 기사로 이동해요. 🔥와 분홍 바탕은 기준 점수를 넘은 중요한 소식, 바탕 없는 글자는 그 밖의 행사·이벤트 소식이에요. 날짜별로 최대 3개까지 보여줘요. 👀 이슈 예감은 아직 기사는 적지만 같은 브랜드·캐릭터의 지난 행사(최근 90일)가 품절·오픈런 등으로 화제였던 소식이에요.</footer>
 </main>
 
 <script>
@@ -241,6 +248,29 @@
       if (ongoingBox.scrollWidth > ongoingBox.clientWidth + 4) {
         document.getElementById("ongoing-hint").textContent = ongoing.length + "개 · 옆으로 넘겨 보세요";
       }
+    }
+
+    // 이슈 예감: 아직 🔥는 아니지만 같은 브랜드·IP의 지난 행사가 화제였던 것
+    var watch = (data.watch || []).filter(function (e) { return !e.end || e.end >= today; });
+    if (watch.length) {
+      var watchBox = document.getElementById("watch");
+      document.getElementById("watch-section").hidden = false;
+      watch.forEach(function (e) {
+        var c = card(e);
+        var when = c.querySelector(".meta");
+        when.insertBefore(document.createTextNode((e.date > today ? md(e.date) + " 예정 · " : "진행 중 · ")), when.firstChild);
+        var h = e.history || {};
+        var why = el("div", "why");
+        why.appendChild(el("b", null, "지난 화제 " + h.hits + "번"));
+        if (h.spread) why.appendChild(document.createTextNode(" (품절·오픈런 등 " + h.spread + "번)"));
+        (h.examples || []).slice(0, 1).forEach(function (x) {
+          why.appendChild(document.createTextNode(" · 예: " + md(x.date) + " " + x.title + " 기사 " + x.article_count + "건"));
+        });
+        c.appendChild(why);
+        watchBox.appendChild(c);
+      });
+      document.getElementById("watch-hint").textContent = "같은 브랜드·캐릭터의 지난 행사가 화제였어요";
+      enableDragScroll(watchBox);
     }
 
     // 앞으로 한 달: 오늘 ~ ahead일 뒤까지만

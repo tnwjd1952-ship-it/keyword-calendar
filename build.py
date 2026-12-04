@@ -620,6 +620,68 @@ def pick_best(events, cfg, now):
     return upcoming, ranked(ongoing, cfg.get("ongoing_max", 12))
 
 
+# ---------------------------------------------------------------- 이슈 예감
+
+def predict_issues(events, cfg, now):
+    """아직 🔥는 아니지만, 같은 브랜드·IP의 지난 행사가 화제(확산 신호 또는 기사 많음)였던
+    진행 중·예정 행사를 고른다. 지난 이력이 많을수록 앞에 둔다."""
+    icfg = cfg.get("issue", {})
+    if not icfg.get("enabled", True):
+        return []
+    today = now.date()
+    hi = today + timedelta(days=cfg.get("calendar_days_ahead", 30))
+    recent = today - timedelta(days=cfg.get("ongoing_recent_days", 3))
+    hidden = set(cfg.get("hidden_events", []))
+    hit_articles = icfg.get("hit_min_articles", 10)
+    min_hits = icfg.get("min_past_hits", 2)
+    min_articles = icfg.get("min_articles", 2)
+
+    def is_hit(p):
+        return p["spread"] or p["article_count"] >= hit_articles
+
+    def names(e):
+        return {e["brand"], e["ip"]} - {None}
+
+    hits = [p for p in events if is_hit(p)]
+    picked = []
+    for e in events:
+        if e.get("important") or e["id"] in hidden or e["group"] == "기타":
+            continue
+        if e["article_count"] < min_articles:
+            continue
+        d = date.fromisoformat(e["date"])
+        end = date.fromisoformat(e["end"]) if e["end"] else None
+        live = (today <= d <= hi) or (d < today and ((end and end >= today) or
+                                                     (not end and date.fromisoformat(e["last_seen"]) >= recent)))
+        if not live:
+            continue
+        # 이 행사가 시작되기 전에 끝난, 같은 브랜드·IP의 화제 행사
+        past = [p for p in hits if p is not e and p["last_seen"] < e["first_seen"] and names(p) & names(e)]
+        if len(past) < min_hits:
+            continue
+        # 예시는 브랜드·IP가 똑같은 행사 → 확산 신호 → 기사 수 순서로 고른다
+        past.sort(key=lambda p: (names(p) == names(e), p["spread"], p["article_count"]), reverse=True)
+        e["history"] = {
+            "hits": len(past),
+            "spread": sum(1 for p in past if p["spread"]),
+            "examples": [{"title": p["title"], "date": p["first_seen"], "article_count": p["article_count"],
+                          "spread": p["spread"], "link": p["link"]} for p in past[:2]],
+        }
+        picked.append(e)
+
+    picked.sort(key=lambda e: (e["history"]["hits"], e["history"]["spread"], e["score"]), reverse=True)
+    out, seen = [], set()
+    for e in picked:  # 같은 브랜드·IP 조합은 하나만
+        name = event_name(e["brand"], e["ip"], cfg)
+        if name in seen:
+            continue
+        seen.add(name)
+        out.append(e)
+        if len(out) >= icfg.get("max", 6):
+            break
+    return out
+
+
 # ---------------------------------------------------------------- 실행
 
 def main():
@@ -650,6 +712,7 @@ def main():
     apply_trends(events, cache, cfg, now)
 
     upcoming, ongoing = pick_best(events, cfg, now)
+    watch = predict_issues(events, cfg, now)
     for e in events:
         e.pop("_joined", None)
 
@@ -658,6 +721,7 @@ def main():
         "days_ahead": cfg.get("calendar_days_ahead", 30),
         "min_score": cfg.get("min_score", 50),
         "ongoing": ongoing,
+        "watch": watch,
         "events": upcoming,
     })
 
@@ -669,6 +733,12 @@ def main():
         for e in items:
             mark = "🔥" if e.get("important") else "  "
             print(f"  {mark}[{label}] {e['date']}  {e['score']:>3}점  {e['title']}  ({', '.join(e['reasons'])})")
+    print(f"이슈 예감 {len(watch)}개 (같은 브랜드·IP의 지난 화제 행사 {cfg.get('issue', {}).get('min_past_hits', 2)}번 이상)")
+    for e in watch:
+        h = e["history"]
+        ex = h["examples"][0]
+        print(f"  👀 {e['date']}  기사 {e['article_count']:>2}건  {e['title']}  "
+              f"(지난 화제 {h['hits']}번, 품절·오픈런 등 {h['spread']}번 / 예: {ex['title']} 기사 {ex['article_count']}건)")
     return 0
 
 
