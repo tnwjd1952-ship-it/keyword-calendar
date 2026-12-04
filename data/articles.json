@@ -1,7 +1,97 @@
 {
- "updated_at": "2026-12-04T08:55:59+09:00",
- "count": 3105,
+ "updated_at": "2026-12-04T09:23:44+09:00",
+ "count": 3116,
  "articles": [
+  {
+   "title": "[오늘의식탁] 풀무원ㆍ동원홈푸드ㆍ오뚜기ㆍ식봄ㆍ롯데웰푸드ㆍ더본코...",
+   "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612040914335580965",
+   "published_at": "2026-12-04T09:22:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-04T09:23:44+09:00"
+  },
+  {
+   "title": "LG생건 '닥터노비드', 출시 7개월 만에 20만개 판매",
+   "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=722835",
+   "published_at": "2026-12-04T09:22:00+09:00",
+   "queries": [
+    "LG생활건강 출시"
+   ],
+   "collected_at": "2026-12-04T09:23:44+09:00"
+  },
+  {
+   "title": "LG전자, 상업용 디스플레이 공개…차세대 영상전송 기술 'IPMX' 내장",
+   "link": "https://www.thepublic.kr/news/articleView.html?idxno=329782",
+   "published_at": "2026-12-04T09:20:00+09:00",
+   "queries": [
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-04T09:23:44+09:00"
+  },
+  {
+   "title": "시몬스, 신세계百 강남점에 '뷰티레스트 팝업스토어' 오픈",
+   "link": "http://www.ikld.kr/news/articleView.html?idxno=345422",
+   "published_at": "2026-12-04T09:18:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-04T09:23:44+09:00"
+  },
+  {
+   "title": "[유통딜리버리] 신세계百ㆍ이마트ㆍ무신사ㆍGS25ㆍ이마트24ㆍG마켓ㆍ홈...",
+   "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612040849142010961",
+   "published_at": "2026-12-04T09:02:00+09:00",
+   "queries": [
+    "뷰티 한정판 출시"
+   ],
+   "collected_at": "2026-12-04T09:23:44+09:00"
+  },
+  {
+   "title": "[부산ㆍ경남 대학 브리핑 모음(12월4일)] 인제대, 지속가능발전 목표 17...",
+   "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612031905396810943",
+   "published_at": "2026-12-04T09:02:00+09:00",
+   "queries": [
+    "신제품 발표회"
+   ],
+   "collected_at": "2026-12-04T09:23:44+09:00"
+  },
+  {
+   "title": "메디트리, '몰티즈 앤 리트리버' 협업 '텐션업 에너지 트위스트샷' 선보...",
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3770867",
+   "published_at": "2026-12-04T09:00:00+09:00",
+   "queries": [
+    "올리브영 한정판"
+   ],
+   "collected_at": "2026-12-04T09:23:44+09:00"
+  },
+  {
+   "title": "中 소비자 사로잡은 던스트, 온라인 넘어 핵심 상권으로",
+   "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2500664",
+   "published_at": "2026-12-04T09:00:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-04T09:23:44+09:00"
+  },
+  {
+   "title": "[세 번째 엔진, 정의선] DDP선언, 제네시스의 출발",
+   "link": "https://www.globale.co.kr/news/articleView.html?idxno=40917",
+   "published_at": "2026-12-04T09:00:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-04T09:23:44+09:00"
+  },
+  {
+   "title": "하이퍼코퍼레이션, 글로벌 K-뷰티 호황에 CODEV '급성장'…HIFU·RF 리프팅...",
+   "link": "http://www.newsprime.co.kr/news/article.html?no=757794",
+   "published_at": "2026-12-04T09:00:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-04T09:23:44+09:00"
+  },
   {
    "title": "던스트, 中 광저우 이어 항저우서 팝업…오프라인 영토 확장 속도",
    "link": "https://www.news1.kr/industry/distribution/6375828",
@@ -16719,6 +16809,15 @@
     "닌텐도 신작 공개"
    ],
    "collected_at": "2026-12-04T07:45:33+09:00"
+  },
+  {
+   "title": "[지스타 2026] 크래프톤, 글로벌 정조준 신작 '타래·에이지 트위스터' ...",
+   "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=89793",
+   "published_at": "2026-11-19T13:00:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-04T09:23:44+09:00"
   },
   {
    "title": "\"연필 대란에 급 추위까지\"…수능 앞두고 수험생들 '막바지 수요' 몰려",

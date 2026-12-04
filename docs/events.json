@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T08:57:06+09:00",
+ "updated_at": "2026-12-04T09:24:49+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -53,9 +53,9 @@
     "기사 54건"
    ],
    "trend": {
-    "latest": 70.52,
-    "baseline": 41.07,
-    "ratio": 1.72
+    "latest": 12.47,
+    "baseline": 7.37,
+    "ratio": 1.69
    },
    "important": true
   },
@@ -70,12 +70,16 @@
    "date": "2026-12-03",
    "end": null,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "limited": "상시",
    "has_date": true,
-   "article_count": 16,
+   "article_count": 17,
    "link": "https://www.kukinews.com/article/view/kuk202611300054",
    "articles": [
+    {
+     "title": "[유통딜리버리] 신세계百ㆍ이마트ㆍ무신사ㆍGS25ㆍ이마트24ㆍG마켓ㆍ홈...",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612040849142010961"
+    },
     {
      "title": "“하객룩 골라줘” 한마디에…챗GPT 닷츠, 무신사·올리브영 연동",
      "link": "https://www.sentv.co.kr/article/view/sentv202612030185"
@@ -91,10 +95,6 @@
     {
      "title": "무신사, 강남권 첫 신발 편집숍 '킥스 파르나스몰점' 오픈",
      "link": "https://www.etnews.com/20261203000259"
-    },
-    {
-     "title": "오픈AI, 무신사·올리브영 쇼핑도 챗GPT로…AI 커머스 확대",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889821"
     }
    ],
    "signal": 65,
@@ -104,12 +104,12 @@
     "확산",
     "콜라보",
     "일정 확정",
-    "기사 16건"
+    "기사 17건"
    ],
    "trend": {
-    "latest": 71.16,
-    "baseline": 48.84,
-    "ratio": 1.46
+    "latest": 12.73,
+    "baseline": 8.87,
+    "ratio": 1.44
    },
    "important": true
   },
@@ -161,6 +161,11 @@
     "뷰티",
     "기사 34건"
    ],
+   "trend": {
+    "latest": 15.86,
+    "baseline": 12.75,
+    "ratio": 1.24
+   },
    "important": true
   },
   {
@@ -210,11 +215,31 @@
     "기사 8건"
    ],
    "trend": {
-    "latest": 37.57,
-    "baseline": 18.5,
-    "ratio": 2.03
+    "latest": 6.72,
+    "baseline": 3.41,
+    "ratio": 1.97
    },
-   "important": false
+   "important": false,
+   "history": {
+    "hits": 5,
+    "spread": 3,
+    "examples": [
+     {
+      "title": "[스타벅스] MD 출시",
+      "date": "2026-11-15",
+      "article_count": 73,
+      "spread": true,
+      "link": "http://www.srtimes.kr/news/articleView.html?idxno=218713"
+     },
+     {
+      "title": "[스타벅스] MD 출시",
+      "date": "2026-10-15",
+      "article_count": 1,
+      "spread": true,
+      "link": "https://www.newsis.com/view/NISX20261015_0003827164"
+     }
+    ]
+   }
   },
   {
    "id": "f3efd690ed",
@@ -227,12 +252,16 @@
    "date": "2026-11-23",
    "end": null,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-04",
    "limited": "상시",
    "has_date": false,
-   "article_count": 47,
+   "article_count": 48,
    "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=50773",
    "articles": [
+    {
+     "title": "LG생건 '닥터노비드', 출시 7개월 만에 20만개 판매",
+     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=722835"
+    },
     {
      "title": "[더벨][뷰티 디바이스 2라운드] LG생활건강, 프라엘 주력 ‘써마샷’ 내...",
      "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611301538433560108161"
@@ -248,10 +277,6 @@
     {
      "title": "LG생활건강 생활정원, '플라셀 나이트 콜라겐' 출시…콜라겐 3000mg 함유",
      "link": "https://www.job-post.co.kr/news/articleView.html?idxno=241963"
-    },
-    {
-     "title": "LG생활건강 생활정원, 저분자 콜라겐 3000㎎ 담은 '플라셀 나이트 콜라겐...",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215137"
     }
    ],
    "signal": 30,
@@ -261,8 +286,13 @@
     "콜라보",
     "대형 IP·유통",
     "뷰티",
-    "기사 47건"
+    "기사 48건"
    ],
+   "trend": {
+    "latest": 4.7,
+    "baseline": 4.7,
+    "ratio": 1.0
+   },
    "important": true
   },
   {
@@ -312,6 +342,11 @@
     "테크",
     "기사 21건"
    ],
+   "trend": {
+    "latest": 42.23,
+    "baseline": 26.2,
+    "ratio": 1.61
+   },
    "important": true
   },
   {
@@ -361,9 +396,9 @@
     "기사 14건"
    ],
    "trend": {
-    "latest": 37.57,
-    "baseline": 18.5,
-    "ratio": 2.03
+    "latest": 6.72,
+    "baseline": 3.41,
+    "ratio": 1.97
    },
    "important": true
   },
@@ -413,6 +448,11 @@
     "테크",
     "기사 28건"
    ],
+   "trend": {
+    "latest": 86.81,
+    "baseline": 81.37,
+    "ratio": 1.07
+   },
    "important": true
   },
   {
@@ -461,7 +501,32 @@
     "테크",
     "기사 6건"
    ],
-   "important": false
+   "trend": {
+    "latest": 13.02,
+    "baseline": 6.67,
+    "ratio": 1.95
+   },
+   "important": false,
+   "history": {
+    "hits": 3,
+    "spread": 0,
+    "examples": [
+     {
+      "title": "[삼성전자 갤럭시] 공개 발표회",
+      "date": "2026-11-24",
+      "article_count": 20,
+      "spread": false,
+      "link": "https://www.startuptoday.co.kr/news/articleView.html?idxno=818986"
+     },
+     {
+      "title": "[삼성전자] 신상 출시",
+      "date": "2026-11-13",
+      "article_count": 90,
+      "spread": false,
+      "link": "https://www.news2day.co.kr/article/20261111500255"
+     }
+    ]
+   }
   },
   {
    "id": "eb5ac42f13",
@@ -510,9 +575,9 @@
     "기사 5건"
    ],
    "trend": {
-    "latest": 3.0,
-    "baseline": 2.59,
-    "ratio": 1.16
+    "latest": 1.69,
+    "baseline": 1.46,
+    "ratio": 1.15
    },
    "important": false
   },
@@ -561,6 +626,11 @@
     "테크",
     "기사 74건"
    ],
+   "trend": {
+    "latest": 81.19,
+    "baseline": 65.64,
+    "ratio": 1.24
+   },
    "important": false
   },
   {
@@ -577,9 +647,13 @@
    "last_seen": "2026-12-04",
    "limited": "상시",
    "has_date": false,
-   "article_count": 46,
+   "article_count": 47,
    "link": "https://www.businesspost.co.kr/BP?command=article_view&num=449716",
    "articles": [
+    {
+     "title": "LG전자, 상업용 디스플레이 공개…차세대 영상전송 기술 'IPMX' 내장",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=329782"
+    },
     {
      "title": "LG전자, 고화질 영상전송 사이니지 공개",
      "link": "https://www.segye.com/newsView/20261203516961?OutUrl=naver"
@@ -595,10 +669,6 @@
     {
      "title": "LG전자, 고화질 영상전송 기술 'IPMX' 탑재 상업용 디스플레이 공개",
      "link": "https://www.newsinside.kr/news/articleView.html?idxno=5063134"
-    },
-    {
-     "title": "[전자는 지금] LG전자, 고화질 영상전송 新기술 적용한 상업용 디스플레...",
-     "link": "https://dealsite.co.kr/articles/174011"
     }
    ],
    "signal": 0,
@@ -606,9 +676,356 @@
    "score": 50,
    "reasons": [
     "테크",
-    "기사 46건"
+    "기사 47건"
    ],
+   "trend": {
+    "latest": 88.87,
+    "baseline": 40.46,
+    "ratio": 2.2
+   },
    "important": false
+  }
+ ],
+ "watch": [
+  {
+   "id": "3747a495e2",
+   "brand": "스타벅스",
+   "ip": "헬로키티",
+   "round": 1,
+   "group": "증정",
+   "category": "캐릭터",
+   "title": "[스타벅스×헬로키티] 1차 리유저블컵 증정",
+   "date": "2026-12-03",
+   "end": null,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 3,
+   "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196535",
+   "articles": [
+    {
+     "title": "불매 멈췄나... 스타벅스 '헬로키티 리유저블 컵 1차' 오늘까지, 2차 일...",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1197317"
+    },
+    {
+     "title": "SNS에서 난리 난 스타벅스 '헬로키티 컵'…이렇게 해야 받을 수 있다",
+     "link": "https://www.wikitree.co.kr/articles/1179250"
+    },
+    {
+     "title": "스타벅스, 헬로키티 리유저블 컵 2종 출시... 이벤트 기간·대상 음료는...",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196535"
+    }
+   ],
+   "signal": 25,
+   "spread": false,
+   "score": 75,
+   "reasons": [
+    "대형 IP·유통",
+    "캐릭터",
+    "일정 확정",
+    "기사 3건",
+    "검색 8.1배"
+   ],
+   "trend": {
+    "latest": 5.29,
+    "baseline": 0.65,
+    "ratio": 8.1
+   },
+   "history": {
+    "hits": 8,
+    "spread": 4,
+    "examples": [
+     {
+      "title": "[스타벅스×헬로키티] MD 출시",
+      "date": "2026-11-16",
+      "article_count": 26,
+      "spread": true,
+      "link": "https://www.insight.co.kr/news/582211"
+     },
+     {
+      "title": "[스타벅스] MD 출시",
+      "date": "2026-11-15",
+      "article_count": 73,
+      "spread": true,
+      "link": "http://www.srtimes.kr/news/articleView.html?idxno=218713"
+     }
+    ]
+   }
+  },
+  {
+   "id": "63b0b408c7",
+   "brand": "스타벅스",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "유통·식음료",
+   "title": "[스타벅스] MD 출시",
+   "date": "2026-12-02",
+   "end": null,
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "limited": "시즌반복",
+   "has_date": false,
+   "article_count": 8,
+   "link": "https://zdnet.co.kr/view/?no=20261202084831",
+   "articles": [
+    {
+     "title": "스타벅스, 바다 안전 지키는 해양경찰 '마이 스타 커피'로 응원해요",
+     "link": "https://www.mk.co.kr/article/12224049"
+    },
+    {
+     "title": "[ESG전략] 온기 담은 캠페인 전개한 스타벅스, 환아 응원 지속하는 매일...",
+     "link": "https://kpenews.com/View.aspx?No=4340208"
+    },
+    {
+     "title": "정가 4배에 리셀…돌아온 스타벅스 곰돌이 컵",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=03404646645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+    },
+    {
+     "title": "[똑똑한나눔] 스타벅스, 매일유업, 빙그레, 쿠팡, CJ프레시웨이, 오비맥...",
+     "link": "https://www.ekn.kr/web/view.php?key=20261202025067631"
+    },
+    {
+     "title": "[오늘의식탁] CJ제일제당ㆍ오뚜기ㆍCJ프레시웨이ㆍ삼립ㆍ스타벅스ㆍ빙...",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612020930259360585"
+    }
+   ],
+   "signal": 55,
+   "spread": true,
+   "score": 87,
+   "reasons": [
+    "확산",
+    "대형 IP·유통",
+    "기사 8건"
+   ],
+   "trend": {
+    "latest": 6.72,
+    "baseline": 3.41,
+    "ratio": 1.97
+   },
+   "important": false,
+   "history": {
+    "hits": 5,
+    "spread": 3,
+    "examples": [
+     {
+      "title": "[스타벅스] MD 출시",
+      "date": "2026-11-15",
+      "article_count": 73,
+      "spread": true,
+      "link": "http://www.srtimes.kr/news/articleView.html?idxno=218713"
+     },
+     {
+      "title": "[스타벅스] MD 출시",
+      "date": "2026-10-15",
+      "article_count": 1,
+      "spread": true,
+      "link": "https://www.newsis.com/view/NISX20261015_0003827164"
+     }
+    ]
+   }
+  },
+  {
+   "id": "f5ef09f6c2",
+   "brand": null,
+   "ip": "헬로키티",
+   "round": null,
+   "group": "출시",
+   "category": "캐릭터",
+   "title": "[헬로키티] MD 출시",
+   "date": "2026-12-01",
+   "end": null,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 2,
+   "link": "https://www.newsen.com/news_view.php?uid=202611271800582610",
+   "articles": [
+    {
+     "title": "\"키티 뚜껑이 키링으로\" 편의점, 꾸미고 수집하는 재미 노린다",
+     "link": "https://www.newsis.com/view/NISX20261201_0003890777"
+    },
+    {
+     "title": "헬로키티도 손절…시청률 21% 찍은 日 국민드라마, 中 압력에 결말까지...",
+     "link": "https://www.newsen.com/news_view.php?uid=202611271800582610"
+    }
+   ],
+   "signal": 15,
+   "spread": false,
+   "score": 41,
+   "reasons": [
+    "대형 IP·유통",
+    "캐릭터",
+    "기사 2건"
+   ],
+   "trend": {
+    "latest": 16.78,
+    "baseline": 9.18,
+    "ratio": 1.83
+   },
+   "history": {
+    "hits": 3,
+    "spread": 1,
+    "examples": [
+     {
+      "title": "[헬로키티] 한정판 출시",
+      "date": "2026-09-11",
+      "article_count": 10,
+      "spread": false,
+      "link": "https://www.greened.kr/news/articleView.html?idxno=349517"
+     },
+     {
+      "title": "[스타벅스×헬로키티] MD 출시",
+      "date": "2026-11-16",
+      "article_count": 26,
+      "spread": true,
+      "link": "https://www.insight.co.kr/news/582211"
+     }
+    ]
+   }
+  },
+  {
+   "id": "87eae2a72d",
+   "brand": "삼성전자",
+   "ip": "갤럭시",
+   "round": null,
+   "group": "출시",
+   "category": "테크",
+   "title": "[삼성전자 갤럭시] 신상 출시",
+   "date": "2026-12-02",
+   "end": null,
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 6,
+   "link": "https://kbench.com/?q=node/283816",
+   "articles": [
+    {
+     "title": "삼성전자 갤럭시 게이밍 생태계 확장으로 젊은층 수요 겨냥, 넥슨과 '플...",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453631"
+    },
+    {
+     "title": "삼성 '갤럭시 S27' 수익성 승부수…일부 AI 기능 유료 전환한다",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905258"
+    },
+    {
+     "title": "'갤럭시 Z 폴드8' 출시 3주 판매량 '아이폰 듀오'보다 2% 앞서",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454115"
+    },
+    {
+     "title": "\"폴더블폰 흐름, 갤럭시Z폴드8서 아이폰 듀오로\"",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889243"
+    },
+    {
+     "title": "한국 스마트폰 브랜드 신뢰도 조사, 삼성 갤럭시 79%…품질·성능·내구...",
+     "link": "https://biz.chosun.com/industry/business_info/2026/12/02/DTOQFH4L5RGRZMKX6VL7U6RCZI/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+    }
+   ],
+   "signal": 15,
+   "spread": false,
+   "score": 53,
+   "reasons": [
+    "대형 IP·유통",
+    "테크",
+    "기사 6건"
+   ],
+   "trend": {
+    "latest": 13.02,
+    "baseline": 6.67,
+    "ratio": 1.95
+   },
+   "important": false,
+   "history": {
+    "hits": 3,
+    "spread": 0,
+    "examples": [
+     {
+      "title": "[삼성전자 갤럭시] 공개 발표회",
+      "date": "2026-11-24",
+      "article_count": 20,
+      "spread": false,
+      "link": "https://www.startuptoday.co.kr/news/articleView.html?idxno=818986"
+     },
+     {
+      "title": "[삼성전자] 신상 출시",
+      "date": "2026-11-13",
+      "article_count": 90,
+      "spread": false,
+      "link": "https://www.news2day.co.kr/article/20261111500255"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a17ad81944",
+   "brand": "삼성전자",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "테크",
+   "title": "[삼성전자] 신상 출시",
+   "date": "2026-12-03",
+   "end": null,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 4,
+   "link": "http://www.breaknews.com/1256361",
+   "articles": [
+    {
+     "title": "삼성 AI 안경 인텔리전트, 美 출시 초읽기…메타·레이밴 연합 깰까",
+     "link": "http://www.srtimes.kr/news/articleView.html?idxno=219424"
+    },
+    {
+     "title": "삼성전자, 동남아 '빨래방 제국' 만든다…태국·베트남 찍고 인도차이나...",
+     "link": "https://www.theguru.co.kr/news/article.html?no=110597"
+    },
+    {
+     "title": "[CES 2027] ‘대화형’ 이어 ‘초연결 허브’…삼성 TV 또 진화한다",
+     "link": "https://www.newstopkorea.com/ko-kr/articles/49510"
+    },
+    {
+     "title": "삼성전자 '더 퍼스트 룩 2027' 신제품 대거 선보인다",
+     "link": "http://www.breaknews.com/1256361"
+    }
+   ],
+   "signal": 15,
+   "spread": false,
+   "score": 48,
+   "reasons": [
+    "대형 IP·유통",
+    "테크",
+    "기사 4건"
+   ],
+   "trend": {
+    "latest": 58.28,
+    "baseline": 49.61,
+    "ratio": 1.17
+   },
+   "history": {
+    "hits": 3,
+    "spread": 0,
+    "examples": [
+     {
+      "title": "[삼성전자] 신상 출시",
+      "date": "2026-11-13",
+      "article_count": 90,
+      "spread": false,
+      "link": "https://www.news2day.co.kr/article/20261111500255"
+     },
+     {
+      "title": "[삼성전자] 신상 출시",
+      "date": "2026-11-02",
+      "article_count": 12,
+      "spread": false,
+      "link": "https://game.donga.com/124855/"
+     }
+    ]
+   }
   }
  ],
  "events": [
