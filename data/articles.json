@@ -1,7 +1,243 @@
 {
- "updated_at": "2026-12-04T16:18:01+09:00",
- "count": 3280,
+ "updated_at": "2026-12-04T17:49:12+09:00",
+ "count": 3306,
  "articles": [
+  {
+   "title": "소원을 말해봐…AI지니 '피클' 돌풍",
+   "link": "https://www.hankyung.com/article/2026120406361",
+   "published_at": "2026-12-04T17:48:00+09:00",
+   "queries": [
+    "올리브영 한정판"
+   ],
+   "collected_at": "2026-12-04T17:49:12+09:00"
+  },
+  {
+   "title": "삼성전자 첫 ‘2000불 탑’ AI 메모리로 새 역사",
+   "link": "https://www.sedaily.com/article/20122995?ref=naver",
+   "published_at": "2026-12-04T17:46:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-04T17:49:12+09:00"
+  },
+  {
+   "title": "[현장] 경계 허문 'AGF 2026', 애니·게임 넘어 웹툰·글로벌 OTT까지 품었...",
+   "link": "https://www.wikitree.co.kr/articles/1180469",
+   "published_at": "2026-12-04T17:40:00+09:00",
+   "queries": [
+    "굿즈 오픈런"
+   ],
+   "collected_at": "2026-12-04T17:49:12+09:00"
+  },
+  {
+   "title": "에어서울, 괌 가족 여행 프로모션…3박 요금으로 4박",
+   "link": "https://www.news2day.co.kr/article/20261204500304",
+   "published_at": "2026-12-04T17:36:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-04T17:49:12+09:00"
+  },
+  {
+   "title": "LG생활건강 닥터노비드, 출시 7개월 만에 20만개 판매",
+   "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305117",
+   "published_at": "2026-12-04T17:32:00+09:00",
+   "queries": [
+    "LG생활건강 출시"
+   ],
+   "collected_at": "2026-12-04T17:49:12+09:00"
+  },
+  {
+   "title": "던스트, 중국 단기 팝업 넘어 장기 거점 확보…글로벌 사업 확장 속도",
+   "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215655",
+   "published_at": "2026-12-04T17:24:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-04T17:49:12+09:00"
+  },
+  {
+   "title": "[화성 골드러시] ⑤ 화성에 세워질 제국이 지구의 산업 지도를 다시 그...",
+   "link": "https://it.donga.com/110068/",
+   "published_at": "2026-12-04T17:24:00+09:00",
+   "queries": [
+    "테슬라 로드스터"
+   ],
+   "collected_at": "2026-12-04T17:49:12+09:00"
+  },
+  {
+   "title": "메서디컬 게임즈, 출시작 한 편 없이 액티비전 전담팀으로 차기 할로 개...",
+   "link": "https://www.wikitree.co.kr/articles/1180481",
+   "published_at": "2026-12-04T17:24:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-04T17:49:12+09:00"
+  },
+  {
+   "title": "넷마블 外(게임 ON)",
+   "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085618",
+   "published_at": "2026-12-04T17:20:00+09:00",
+   "queries": [
+    "한정판 콜라보"
+   ],
+   "collected_at": "2026-12-04T17:49:12+09:00"
+  },
+  {
+   "title": "크리스마스 케이크 전쟁 시작… 제과 카페업계, 연말 한정판 총 출동",
+   "link": "https://www.mediawatch.kr/news/article.html?no=262020",
+   "published_at": "2026-12-04T16:56:00+09:00",
+   "queries": [
+    "헬로키티 한정",
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-04T17:49:12+09:00"
+  },
+  {
+   "title": "[산업 뉴스브리핑] LS일렉트릭, 수출 10억 달러 돌파…무역의 날 수출탑",
+   "link": "https://www.asiatime.co.kr/article/20261204500362",
+   "published_at": "2026-12-04T16:56:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-04T17:49:12+09:00"
+  },
+  {
+   "title": "[AGF 2026] 스마일게이트, 기대작 '미래시'로 화제 몰이…\"최애 캐릭터,...",
+   "link": "https://www.apnews.kr/news/articleView.html?idxno=3053827",
+   "published_at": "2026-12-04T16:56:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-04T17:49:12+09:00"
+  },
+  {
+   "title": "던스트, 광저우 이어 항저우까지… 중국 두번째 장기 팝업 오픈",
+   "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363777",
+   "published_at": "2026-12-04T16:52:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-04T17:49:12+09:00"
+  },
+  {
+   "title": "[유통 브리핑] 시몬스, 하이트진로, 아영FBC",
+   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091526",
+   "published_at": "2026-12-04T16:52:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-04T17:49:12+09:00"
+  },
+  {
+   "title": "[똑똑한유통] 롯데칠성음료 광고대상 커머스 대상, 마켓보로 저당 식자...",
+   "link": "https://www.ekn.kr/web/view.php?key=20261204023469081",
+   "published_at": "2026-12-04T16:52:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-04T17:49:12+09:00"
+  },
+  {
+   "title": "LG생활건강 '닥터노비드' 7개월 만에 20만개 판매 돌파",
+   "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363778",
+   "published_at": "2026-12-04T16:52:00+09:00",
+   "queries": [
+    "LG생활건강 출시"
+   ],
+   "collected_at": "2026-12-04T17:49:12+09:00"
+  },
+  {
+   "title": "서경배 아모레 회장, 라네즈 中 유통 재편…백화점 접고 편집숍 간다",
+   "link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=260608",
+   "published_at": "2026-12-04T16:44:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-04T17:49:12+09:00"
+  },
+  {
+   "title": "LG생활건강 '닥터노비드', 출시 7개월 만에 20만개 판매",
+   "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126269",
+   "published_at": "2026-12-04T16:40:00+09:00",
+   "queries": [
+    "LG생활건강 출시"
+   ],
+   "collected_at": "2026-12-04T17:49:12+09:00"
+  },
+  {
+   "title": "[유통소식] 풀무원, 업계 첫 AI 경영시스템 국제표준 인증",
+   "link": "http://www.4th.kr/news/articleView.html?idxno=2123446",
+   "published_at": "2026-12-04T16:36:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-04T17:49:12+09:00"
+  },
+  {
+   "title": "\"후륜 조향·에어 서스펜션 기본\"...BMW '더 뉴 X5' 韓 출시. 본고장 독일...",
+   "link": "https://www.g-enews.com/view.php?ud=20261204151505174831a5c2dd38_1",
+   "published_at": "2026-12-04T16:36:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-04T17:49:12+09:00"
+  },
+  {
+   "title": "다이소, 5000원 조끼 6일 만에 완판…신상품 '팬덤 마케팅' 커진다",
+   "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905671",
+   "published_at": "2026-12-04T16:36:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시",
+    "LG생활건강 출시"
+   ],
+   "collected_at": "2026-12-04T17:49:12+09:00"
+  },
+  {
+   "title": "에몬스, 공간·취향·수면 습관까지 맞춘 2027 S/S 신제품 80여 종 전격 ...",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=03791686645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "published_at": "2026-12-04T16:34:00+09:00",
+   "queries": [
+    "신제품 발표회"
+   ],
+   "collected_at": "2026-12-04T17:49:12+09:00"
+  },
+  {
+   "title": "배터리 3사, 전기차 라인 전환해 올해 美 ESS 수조원 계약…전력망 환경...",
+   "link": "http://www.fieldnews.kr/news/articleView.html?idxno=33673",
+   "published_at": "2026-12-04T16:32:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-04T17:49:12+09:00"
+  },
+  {
+   "title": "케이블 줄이고 AI 더했다…LG전자, 사이니지 넘어 솔루션 승부",
+   "link": "https://www.asiatime.co.kr/article/20261204500337",
+   "published_at": "2026-12-04T16:32:00+09:00",
+   "queries": [
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-04T17:49:12+09:00"
+  },
+  {
+   "title": "[항공 레이더] 에어부산·이스타항공·에어서울, 여행 수요 공략…입국...",
+   "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204048",
+   "published_at": "2026-12-04T16:24:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-04T17:49:12+09:00"
+  },
+  {
+   "title": "제네시스, GV90 미국 출시 앞두고 뉴욕 공략⋯한국적 럭셔리 전면에",
+   "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602750",
+   "published_at": "2026-12-04T16:20:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-04T17:49:12+09:00"
+  },
   {
    "title": "아우디 콰트로의 계절이 왔다…A6·Q3·Q5로 이어진 46년의 진화",
    "link": "https://www.asiatime.co.kr/article/20261204500335",

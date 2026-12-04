@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T16:19:05+09:00",
+ "updated_at": "2026-12-04T17:50:24+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -313,9 +313,13 @@
    "last_seen": "2026-12-04",
    "limited": "상시",
    "has_date": false,
-   "article_count": 35,
+   "article_count": 36,
    "link": "https://www.mk.co.kr/article/12212543",
    "articles": [
+    {
+     "title": "서경배 아모레 회장, 라네즈 中 유통 재편…백화점 접고 편집숍 간다",
+     "link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=260608"
+    },
     {
      "title": "[오늘의 유통가] 아모레퍼시픽, ‘미리 크리스마스 시즌9’로 연말 나눔...",
      "link": "https://dealsite.co.kr/articles/174120"
@@ -331,10 +335,6 @@
     {
      "title": "서경배 회장, 차녀 지분 확대 가속…아모레퍼시픽 후계 구도 재편되나",
      "link": "https://www.1conomynews.co.kr/news/articleView.html?idxno=51824"
-    },
-    {
-     "title": "[뷰티브리핑] 아모레퍼시픽, 한국기계전기전자시험연구원과 업무협약 체...",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=644782"
     }
    ],
    "signal": 45,
@@ -345,7 +345,7 @@
     "한정",
     "대형 IP·유통",
     "뷰티",
-    "기사 35건"
+    "기사 36건"
    ],
    "trend": {
     "latest": 15.86,
@@ -421,9 +421,21 @@
    "last_seen": "2026-12-04",
    "limited": "상시",
    "has_date": false,
-   "article_count": 60,
+   "article_count": 63,
    "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=50773",
    "articles": [
+    {
+     "title": "LG생활건강 닥터노비드, 출시 7개월 만에 20만개 판매",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305117"
+    },
+    {
+     "title": "LG생활건강 '닥터노비드' 7개월 만에 20만개 판매 돌파",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363778"
+    },
+    {
+     "title": "LG생활건강 '닥터노비드', 출시 7개월 만에 20만개 판매",
+     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126269"
+    },
     {
      "title": "100초에 1개 팔린 닥터노비드…LG생활건강, 두피·탈모케어 확장",
      "link": "http://www.financialreview.co.kr/news/articleView.html?idxno=46871"
@@ -431,18 +443,6 @@
     {
      "title": "LG생활건강 '닥터노비드' 7개월 만에 20만개 팔려…비듬 샴푸서 트리트...",
      "link": "https://www.newsinside.kr/news/articleView.html?idxno=5063825"
-    },
-    {
-     "title": "[유통가 오늘] LG생활건강ㆍ쿠팡이츠ㆍ이마트ㆍ코웨이",
-     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1026702"
-    },
-    {
-     "title": "LG생활건강 닥터노비드, 출시 7개월 만에 누적 판매 20만개 돌파",
-     "link": "https://www.ezyeconomy.com/news/articleView.html?idxno=242512"
-    },
-    {
-     "title": "LG생활건강, '닥터노비드' 20만개 돌파",
-     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282943"
     }
    ],
    "signal": 30,
@@ -452,7 +452,7 @@
     "콜라보",
     "대형 IP·유통",
     "뷰티",
-    "기사 60건"
+    "기사 63건"
    ],
    "trend": {
     "latest": 4.7,
