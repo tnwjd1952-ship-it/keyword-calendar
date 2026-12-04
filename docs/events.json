@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T14:58:50+09:00",
+ "updated_at": "2026-12-04T16:19:05+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -368,9 +368,17 @@
    "last_seen": "2026-12-04",
    "limited": "시즌반복",
    "has_date": false,
-   "article_count": 9,
+   "article_count": 11,
    "link": "https://zdnet.co.kr/view/?no=20261202084831",
    "articles": [
+    {
+     "title": "남산에 한옥 품은 스타벅스…‘더남산서울타워점’ 열고 신뢰 회복·질...",
+     "link": "https://www.sportsseoul.com/news/read/1654384?ref=naver"
+    },
+    {
+     "title": "'불매' 반년 만에 다시 줄 선 스타벅스…떠난 이용자 절반 넘게 돌아왔...",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890537"
+    },
     {
      "title": "“오히려 스타벅스 더 간다” 월간 결제액 올해 최대…굿즈는 8분 만에...",
      "link": "https://biz.heraldcorp.com/article/10959123?ref=naver"
@@ -382,50 +390,22 @@
     {
      "title": "[ESG전략] 온기 담은 캠페인 전개한 스타벅스, 환아 응원 지속하는 매일...",
      "link": "https://kpenews.com/View.aspx?No=4340208"
-    },
-    {
-     "title": "정가 4배에 리셀…돌아온 스타벅스 곰돌이 컵",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=03404646645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
-    },
-    {
-     "title": "[똑똑한나눔] 스타벅스, 매일유업, 빙그레, 쿠팡, CJ프레시웨이, 오비맥...",
-     "link": "https://www.ekn.kr/web/view.php?key=20261202025067631"
     }
    ],
    "signal": 55,
    "spread": true,
-   "score": 88,
+   "score": 91,
    "reasons": [
     "확산",
     "대형 IP·유통",
-    "기사 9건"
+    "기사 11건"
    ],
    "trend": {
     "latest": 6.72,
     "baseline": 3.41,
     "ratio": 1.97
    },
-   "important": false,
-   "history": {
-    "hits": 5,
-    "spread": 3,
-    "examples": [
-     {
-      "title": "[스타벅스] MD 출시",
-      "date": "2026-11-15",
-      "article_count": 73,
-      "spread": true,
-      "link": "http://www.srtimes.kr/news/articleView.html?idxno=218713"
-     },
-     {
-      "title": "[스타벅스] MD 출시",
-      "date": "2026-10-15",
-      "article_count": 1,
-      "spread": true,
-      "link": "https://www.newsis.com/view/NISX20261015_0003827164"
-     }
-    ]
-   }
+   "important": true
   },
   {
    "id": "f3efd690ed",
@@ -441,9 +421,21 @@
    "last_seen": "2026-12-04",
    "limited": "상시",
    "has_date": false,
-   "article_count": 57,
+   "article_count": 60,
    "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=50773",
    "articles": [
+    {
+     "title": "100초에 1개 팔린 닥터노비드…LG생활건강, 두피·탈모케어 확장",
+     "link": "http://www.financialreview.co.kr/news/articleView.html?idxno=46871"
+    },
+    {
+     "title": "LG생활건강 '닥터노비드' 7개월 만에 20만개 팔려…비듬 샴푸서 트리트...",
+     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5063825"
+    },
+    {
+     "title": "[유통가 오늘] LG생활건강ㆍ쿠팡이츠ㆍ이마트ㆍ코웨이",
+     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1026702"
+    },
     {
      "title": "LG생활건강 닥터노비드, 출시 7개월 만에 누적 판매 20만개 돌파",
      "link": "https://www.ezyeconomy.com/news/articleView.html?idxno=242512"
@@ -451,18 +443,6 @@
     {
      "title": "LG생활건강, '닥터노비드' 20만개 돌파",
      "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282943"
-    },
-    {
-     "title": "LG생활건강 ‘닥터노비드’, 출시 7개월 만에 누적 판매량 20만 개 돌파",
-     "link": "https://www.fntimes.com/html/view.php?ud=20261204112206515b5b890e35c_18"
-    },
-    {
-     "title": "LG생활건강 두피케어 브랜드 '닥터노비드', 7달 동안 누적 판매 20만 개...",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453707"
-    },
-    {
-     "title": "'닥터그루트 이어 닥터노비드'…LG생활건강, 두피케어 라인업 강화",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=581099&class=17&grp="
     }
    ],
    "signal": 30,
@@ -472,7 +452,7 @@
     "콜라보",
     "대형 IP·유통",
     "뷰티",
-    "기사 57건"
+    "기사 60건"
    ],
    "trend": {
     "latest": 4.7,
@@ -548,9 +528,13 @@
    "last_seen": "2026-12-04",
    "limited": "상시",
    "has_date": false,
-   "article_count": 30,
+   "article_count": 31,
    "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=370656",
    "articles": [
+    {
+     "title": "현대카드, 애플페이 경쟁 본격화…점유율 하락과 수익성은 별개",
+     "link": "http://www.lkp.news/news/articleView.html?idxno=86819"
+    },
     {
      "title": "애플, 올해의 앱·게임 17개 선정…카메라부터 디자인까지 '시리 AI' 눈길",
      "link": "https://www.itdaily.kr/news/articleView.html?idxno=243466"
@@ -566,10 +550,6 @@
     {
      "title": "시리 AI 확 바꾸고 신제품까지 쏟아낸다…애플 12월 업데이트 총정리",
      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720345"
-    },
-    {
-     "title": "애플이 그린 장애 부모의 하루…세계 장애인의 날 캠페인 'All Day Long'",
-     "link": "https://www.the-pr.co.kr/news/articleView.html?idxno=63622"
     }
    ],
    "signal": 15,
@@ -578,7 +558,7 @@
    "reasons": [
     "대형 IP·유통",
     "테크",
-    "기사 30건"
+    "기사 31건"
    ],
    "trend": {
     "latest": 86.81,
@@ -661,77 +641,57 @@
    }
   },
   {
-   "id": "a17ad81944",
-   "brand": "삼성전자",
+   "id": "eb5ac42f13",
+   "brand": "클리오",
    "ip": null,
    "round": null,
    "group": "출시",
-   "category": "테크",
-   "title": "[삼성전자] 신상 출시",
-   "date": "2026-12-03",
+   "category": "뷰티",
+   "title": "[클리오] 기획세트",
+   "date": "2026-11-30",
    "end": null,
-   "first_seen": "2026-12-03",
+   "first_seen": "2026-11-30",
    "last_seen": "2026-12-04",
    "limited": "상시",
    "has_date": false,
-   "article_count": 6,
-   "link": "http://www.breaknews.com/1256361",
+   "article_count": 7,
+   "link": "http://www.weeklytoday.com/news/articleView.html?idxno=803217",
    "articles": [
     {
-     "title": "반도체 호황의 역설…삼성전자, 메모리 웃고 스마트폰 원가 부담 내년 ...",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568930"
+     "title": "[위클리오늘] 어그(UGG), 어뮤즈(AMUSE)(12.4)",
+     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804524"
     },
     {
-     "title": "삼성전자, CES 2027서 TV·가전·모바일 잇는 AI 통합 경험 공개",
-     "link": "http://www.dailypop.kr/news/articleView.html?idxno=105355"
+     "title": "[위클리오늘] 코웨이, 아모레퍼시픽, 이랜드이츠(12.04)",
+     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804605"
     },
     {
-     "title": "삼성 AI 안경 인텔리전트, 美 출시 초읽기…메타·레이밴 연합 깰까",
-     "link": "http://www.srtimes.kr/news/articleView.html?idxno=219424"
+     "title": "[위클리오늘] 현대차, '더 뉴 싼타페' 티저 공개···전·후면 디자인 ...",
+     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804368"
     },
     {
-     "title": "삼성전자, 동남아 '빨래방 제국' 만든다…태국·베트남 찍고 인도차이나...",
-     "link": "https://www.theguru.co.kr/news/article.html?no=110597"
+     "title": "[위클리오늘] 마사회, 아모레퍼시픽, 이랜드(12.01)",
+     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804154"
     },
     {
-     "title": "[CES 2027] ‘대화형’ 이어 ‘초연결 허브’…삼성 TV 또 진화한다",
-     "link": "https://www.newstopkorea.com/ko-kr/articles/49510"
+     "title": "[위클리오늘] 산업일반 소식_동아쏘시오그룹, 생활정원(11.30)",
+     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=803996"
     }
    ],
    "signal": 15,
    "spread": false,
-   "score": 53,
+   "score": 55,
    "reasons": [
-    "대형 IP·유통",
-    "테크",
-    "기사 6건"
+    "한정",
+    "뷰티",
+    "기사 7건"
    ],
    "trend": {
-    "latest": 58.28,
-    "baseline": 49.61,
-    "ratio": 1.17
+    "latest": 1.69,
+    "baseline": 1.46,
+    "ratio": 1.15
    },
-   "important": false,
-   "history": {
-    "hits": 3,
-    "spread": 0,
-    "examples": [
-     {
-      "title": "[삼성전자] 신상 출시",
-      "date": "2026-11-13",
-      "article_count": 90,
-      "spread": false,
-      "link": "https://www.news2day.co.kr/article/20261111500255"
-     },
-     {
-      "title": "[삼성전자] 신상 출시",
-      "date": "2026-11-02",
-      "article_count": 12,
-      "spread": false,
-      "link": "https://game.donga.com/124855/"
-     }
-    ]
-   }
+   "important": false
   }
  ],
  "watch": [
@@ -808,79 +768,6 @@
       "article_count": 73,
       "spread": true,
       "link": "http://www.srtimes.kr/news/articleView.html?idxno=218713"
-     }
-    ]
-   }
-  },
-  {
-   "id": "63b0b408c7",
-   "brand": "스타벅스",
-   "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "유통·식음료",
-   "title": "[스타벅스] MD 출시",
-   "date": "2026-12-02",
-   "end": null,
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-04",
-   "limited": "시즌반복",
-   "has_date": false,
-   "article_count": 9,
-   "link": "https://zdnet.co.kr/view/?no=20261202084831",
-   "articles": [
-    {
-     "title": "“오히려 스타벅스 더 간다” 월간 결제액 올해 최대…굿즈는 8분 만에...",
-     "link": "https://biz.heraldcorp.com/article/10959123?ref=naver"
-    },
-    {
-     "title": "스타벅스, 바다 안전 지키는 해양경찰 '마이 스타 커피'로 응원해요",
-     "link": "https://www.mk.co.kr/article/12224049"
-    },
-    {
-     "title": "[ESG전략] 온기 담은 캠페인 전개한 스타벅스, 환아 응원 지속하는 매일...",
-     "link": "https://kpenews.com/View.aspx?No=4340208"
-    },
-    {
-     "title": "정가 4배에 리셀…돌아온 스타벅스 곰돌이 컵",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=03404646645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
-    },
-    {
-     "title": "[똑똑한나눔] 스타벅스, 매일유업, 빙그레, 쿠팡, CJ프레시웨이, 오비맥...",
-     "link": "https://www.ekn.kr/web/view.php?key=20261202025067631"
-    }
-   ],
-   "signal": 55,
-   "spread": true,
-   "score": 88,
-   "reasons": [
-    "확산",
-    "대형 IP·유통",
-    "기사 9건"
-   ],
-   "trend": {
-    "latest": 6.72,
-    "baseline": 3.41,
-    "ratio": 1.97
-   },
-   "important": false,
-   "history": {
-    "hits": 5,
-    "spread": 3,
-    "examples": [
-     {
-      "title": "[스타벅스] MD 출시",
-      "date": "2026-11-15",
-      "article_count": 73,
-      "spread": true,
-      "link": "http://www.srtimes.kr/news/articleView.html?idxno=218713"
-     },
-     {
-      "title": "[스타벅스] MD 출시",
-      "date": "2026-10-15",
-      "article_count": 1,
-      "spread": true,
-      "link": "https://www.newsis.com/view/NISX20261015_0003827164"
      }
     ]
    }
@@ -1032,13 +919,9 @@
    "last_seen": "2026-12-04",
    "limited": "상시",
    "has_date": false,
-   "article_count": 6,
+   "article_count": 5,
    "link": "http://www.breaknews.com/1256361",
    "articles": [
-    {
-     "title": "반도체 호황의 역설…삼성전자, 메모리 웃고 스마트폰 원가 부담 내년 ...",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568930"
-    },
     {
      "title": "삼성전자, CES 2027서 TV·가전·모바일 잇는 AI 통합 경험 공개",
      "link": "http://www.dailypop.kr/news/articleView.html?idxno=105355"
@@ -1054,15 +937,19 @@
     {
      "title": "[CES 2027] ‘대화형’ 이어 ‘초연결 허브’…삼성 TV 또 진화한다",
      "link": "https://www.newstopkorea.com/ko-kr/articles/49510"
+    },
+    {
+     "title": "삼성전자 '더 퍼스트 룩 2027' 신제품 대거 선보인다",
+     "link": "http://www.breaknews.com/1256361"
     }
    ],
    "signal": 15,
    "spread": false,
-   "score": 53,
+   "score": 51,
    "reasons": [
     "대형 IP·유통",
     "테크",
-    "기사 6건"
+    "기사 5건"
    ],
    "trend": {
     "latest": 58.28,
