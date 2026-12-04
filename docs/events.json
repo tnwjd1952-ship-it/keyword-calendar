@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T21:40:54+09:00",
+ "updated_at": "2026-12-04T23:15:38+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -150,9 +150,13 @@
    "last_seen": "2026-12-04",
    "limited": "상시",
    "has_date": false,
-   "article_count": 24,
+   "article_count": 25,
    "link": "https://www.g-enews.com/view.php?ud=202612041429278782fbbec65dfb_1",
    "articles": [
+    {
+     "title": "아이폰18 양산, 10월 말서 2027년 1월로 밀렸다는 주장…메모리 가격 상...",
+     "link": "https://www.wikitree.co.kr/articles/1180527"
+    },
     {
      "title": "아이폰 듀오 최적화 앱 40만개 돌파…3주 만에 4배 늘었다",
      "link": "https://www.edaily.co.kr/News/Read?newsId=04185286645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
@@ -168,10 +172,6 @@
     {
      "title": "\"아이폰20 프로, 티타늄 프레임 채택…3D 프린팅 활용\"",
      "link": "https://zdnet.co.kr/view/?no=20261204081255"
-    },
-    {
-     "title": "[단독] 아이폰→갤럭시 갈아탔더니... 모바일 계정 못 쓴다는 '여기어때...",
-     "link": "https://www.meconomynews.com/news/articleView.html?idxno=204224"
     }
    ],
    "signal": 70,
@@ -182,7 +182,7 @@
     "한정",
     "대형 IP·유통",
     "테크",
-    "기사 24건"
+    "기사 25건"
    ],
    "trend": {
     "latest": 42.23,
