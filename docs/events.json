@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T01:58:02+09:00",
+ "updated_at": "2026-12-05T03:00:24+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -578,12 +578,16 @@
    "date": "2026-12-02",
    "end": null,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "limited": "상시",
    "has_date": false,
-   "article_count": 7,
+   "article_count": 8,
    "link": "https://kbench.com/?q=node/283816",
    "articles": [
+    {
+     "title": "갤럭시 S27 울트라 배터리 5,700mAh로 커진다는 유출…충전은 60W 그대로",
+     "link": "https://www.wikitree.co.kr/articles/1180546"
+    },
     {
      "title": "갤럭시S27 프로·울트라, 카메라 어떻게 나올까",
      "link": "https://zdnet.co.kr/view/?no=20261204101055"
@@ -599,19 +603,15 @@
     {
      "title": "'갤럭시 Z 폴드8' 출시 3주 판매량 '아이폰 듀오'보다 2% 앞서",
      "link": "https://www.newscj.com/news/articleView.html?idxno=3454115"
-    },
-    {
-     "title": "\"폴더블폰 흐름, 갤럭시Z폴드8서 아이폰 듀오로\"",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889243"
     }
    ],
    "signal": 15,
    "spread": false,
-   "score": 55,
+   "score": 57,
    "reasons": [
     "대형 IP·유통",
     "테크",
-    "기사 7건"
+    "기사 8건"
    ],
    "trend": {
     "latest": 13.02,
@@ -783,12 +783,16 @@
    "date": "2026-12-02",
    "end": null,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "limited": "상시",
    "has_date": false,
-   "article_count": 7,
+   "article_count": 8,
    "link": "https://kbench.com/?q=node/283816",
    "articles": [
+    {
+     "title": "갤럭시 S27 울트라 배터리 5,700mAh로 커진다는 유출…충전은 60W 그대로",
+     "link": "https://www.wikitree.co.kr/articles/1180546"
+    },
     {
      "title": "갤럭시S27 프로·울트라, 카메라 어떻게 나올까",
      "link": "https://zdnet.co.kr/view/?no=20261204101055"
@@ -804,19 +808,15 @@
     {
      "title": "'갤럭시 Z 폴드8' 출시 3주 판매량 '아이폰 듀오'보다 2% 앞서",
      "link": "https://www.newscj.com/news/articleView.html?idxno=3454115"
-    },
-    {
-     "title": "\"폴더블폰 흐름, 갤럭시Z폴드8서 아이폰 듀오로\"",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889243"
     }
    ],
    "signal": 15,
    "spread": false,
-   "score": 55,
+   "score": 57,
    "reasons": [
     "대형 IP·유통",
     "테크",
-    "기사 7건"
+    "기사 8건"
    ],
    "trend": {
     "latest": 13.02,
