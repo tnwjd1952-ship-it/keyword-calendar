@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T17:50:24+09:00",
+ "updated_at": "2026-12-04T19:05:29+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -150,9 +150,13 @@
    "last_seen": "2026-12-04",
    "limited": "상시",
    "has_date": false,
-   "article_count": 23,
+   "article_count": 24,
    "link": "https://www.g-enews.com/view.php?ud=202612041429278782fbbec65dfb_1",
    "articles": [
+    {
+     "title": "아이폰 듀오 최적화 앱 40만개 돌파…3주 만에 4배 늘었다",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=04185286645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+    },
     {
      "title": "애플 아이폰 듀오, 3주 차 판매 37% 우위에도 132만 원대 수리 부품 품귀...",
      "link": "https://www.g-enews.com/view.php?ud=202612041429278782fbbec65dfb_1"
@@ -168,10 +172,6 @@
     {
      "title": "[단독] 아이폰→갤럭시 갈아탔더니... 모바일 계정 못 쓴다는 '여기어때...",
      "link": "https://www.meconomynews.com/news/articleView.html?idxno=204224"
-    },
-    {
-     "title": "애플 홈페이지 첫 화면에 아이폰 내리고 '흑백 추모사진' 한 장, 왜?",
-     "link": "https://www.wikitree.co.kr/articles/1180045"
     }
    ],
    "signal": 70,
@@ -182,7 +182,7 @@
     "한정",
     "대형 IP·유통",
     "테크",
-    "기사 23건"
+    "기사 24건"
    ],
    "trend": {
     "latest": 42.23,
@@ -205,9 +205,13 @@
    "last_seen": "2026-12-04",
    "limited": "상시",
    "has_date": true,
-   "article_count": 18,
+   "article_count": 19,
    "link": "https://www.kukinews.com/article/view/kuk202611300054",
    "articles": [
+    {
+     "title": "[유프로의 AI 픽] \"무신사 블프 4132억원 신화, 올영세일 막차!\" 패션·뷰...",
+     "link": "https://www.mediapen.com/news/view/1142580"
+    },
     {
      "title": "K패션 해외 진출 공식…무신사·W컨셉의 실전 노하우",
      "link": "https://www.newstopkorea.com/ko-kr/articles/49497"
@@ -223,10 +227,6 @@
     {
      "title": "\"10만원으로 결혼식 하객룩 골라줘\"…챗GPT가 무신사서 옷 찾아준다",
      "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/03/2026120390158.html"
-    },
-    {
-     "title": "무신사, 강남에 '무신사 킥스 파르나스몰점' 4일 개점…오픈AI '닷츠' 협...",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363683"
     }
    ],
    "signal": 65,
@@ -236,7 +236,7 @@
     "확산",
     "콜라보",
     "일정 확정",
-    "기사 18건"
+    "기사 19건"
    ],
    "trend": {
     "latest": 12.73,
@@ -368,9 +368,13 @@
    "last_seen": "2026-12-04",
    "limited": "시즌반복",
    "has_date": false,
-   "article_count": 11,
+   "article_count": 12,
    "link": "https://zdnet.co.kr/view/?no=20261202084831",
    "articles": [
+    {
+     "title": "\"스타벅스 절대 안 간다\"더니…월간 결제액, 논란 전 수준 넘었다",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=04132806645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+    },
     {
      "title": "남산에 한옥 품은 스타벅스…‘더남산서울타워점’ 열고 신뢰 회복·질...",
      "link": "https://www.sportsseoul.com/news/read/1654384?ref=naver"
@@ -386,19 +390,15 @@
     {
      "title": "스타벅스, 바다 안전 지키는 해양경찰 '마이 스타 커피'로 응원해요",
      "link": "https://www.mk.co.kr/article/12224049"
-    },
-    {
-     "title": "[ESG전략] 온기 담은 캠페인 전개한 스타벅스, 환아 응원 지속하는 매일...",
-     "link": "https://kpenews.com/View.aspx?No=4340208"
     }
    ],
    "signal": 55,
    "spread": true,
-   "score": 91,
+   "score": 92,
    "reasons": [
     "확산",
     "대형 IP·유통",
-    "기사 11건"
+    "기사 12건"
    ],
    "trend": {
     "latest": 6.72,
@@ -421,9 +421,13 @@
    "last_seen": "2026-12-04",
    "limited": "상시",
    "has_date": false,
-   "article_count": 63,
+   "article_count": 64,
    "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=50773",
    "articles": [
+    {
+     "title": "LG생활건강, '닥터노비드' 출시 7개월 만에 20만 개 판매",
+     "link": "https://www.kpinews.kr/newsView/1065605325931450"
+    },
     {
      "title": "LG생활건강 닥터노비드, 출시 7개월 만에 20만개 판매",
      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305117"
@@ -439,10 +443,6 @@
     {
      "title": "100초에 1개 팔린 닥터노비드…LG생활건강, 두피·탈모케어 확장",
      "link": "http://www.financialreview.co.kr/news/articleView.html?idxno=46871"
-    },
-    {
-     "title": "LG생활건강 '닥터노비드' 7개월 만에 20만개 팔려…비듬 샴푸서 트리트...",
-     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5063825"
     }
    ],
    "signal": 30,
@@ -452,7 +452,7 @@
     "콜라보",
     "대형 IP·유통",
     "뷰티",
-    "기사 63건"
+    "기사 64건"
    ],
    "trend": {
     "latest": 4.7,
