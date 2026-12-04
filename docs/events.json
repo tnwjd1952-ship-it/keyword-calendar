@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T13:49:13+09:00",
+ "updated_at": "2026-12-04T14:58:50+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -94,9 +94,17 @@
    "last_seen": "2026-12-04",
    "limited": "수량한정",
    "has_date": false,
-   "article_count": 56,
+   "article_count": 58,
    "link": "https://www.news1.kr/industry/distribution/6360814",
    "articles": [
+    {
+     "title": "[유통레이더] CJ올리브영, G마켓, 홈플러스 익스프레스, 아모레퍼시픽,...",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1432263"
+    },
+    {
+     "title": "[유통家 단신] 삼양식품·CJ ENM·CJ올리브영·시몬스 등",
+     "link": "https://www.ezyeconomy.com/news/articleView.html?idxno=242510"
+    },
     {
      "title": "[똑똑한소비] CJ올리브영, 이미인, 미샤, 닥터노비드, 아모레퍼시픽, 더...",
      "link": "https://www.ekn.kr/web/view.php?key=20261204021078777"
@@ -108,14 +116,6 @@
     {
      "title": "오픈AI '닷츠', 한국 쇼핑 시장 진출…올리브영·무신사 상품 찾는다",
      "link": "https://zdnet.co.kr/view/?no=20261203153925"
-    },
-    {
-     "title": "챗GPT로 올리브영·무신사 장보기…오픈AI '닷츠' 플러스로 확대",
-     "link": "https://www.betanews.net/article/view/beta202612030017"
-    },
-    {
-     "title": "챗GPT ‘닷츠’, 올리브영·무신사 등과 AI 쇼핑 협력",
-     "link": "https://www.munhwa.com/article/11636061?ref=naver"
     }
    ],
    "signal": 85,
@@ -127,12 +127,67 @@
     "한정",
     "대형 IP·유통",
     "뷰티",
-    "기사 56건"
+    "기사 58건"
    ],
    "trend": {
     "latest": 12.47,
     "baseline": 7.37,
     "ratio": 1.69
+   },
+   "important": true
+  },
+  {
+   "id": "a47bacb05d",
+   "brand": "애플",
+   "ip": "아이폰",
+   "round": null,
+   "group": "출시",
+   "category": "테크",
+   "title": "[애플 아이폰] 신상 출시",
+   "date": "2026-12-01",
+   "end": null,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 23,
+   "link": "https://www.g-enews.com/view.php?ud=202612041429278782fbbec65dfb_1",
+   "articles": [
+    {
+     "title": "애플 아이폰 듀오, 3주 차 판매 37% 우위에도 132만 원대 수리 부품 품귀...",
+     "link": "https://www.g-enews.com/view.php?ud=202612041429278782fbbec65dfb_1"
+    },
+    {
+     "title": "아이폰18 일반형, 프로 못지않게 달라지나…새 업그레이드 3가지",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720592"
+    },
+    {
+     "title": "\"아이폰20 프로, 티타늄 프레임 채택…3D 프린팅 활용\"",
+     "link": "https://zdnet.co.kr/view/?no=20261204081255"
+    },
+    {
+     "title": "[단독] 아이폰→갤럭시 갈아탔더니... 모바일 계정 못 쓴다는 '여기어때...",
+     "link": "https://www.meconomynews.com/news/articleView.html?idxno=204224"
+    },
+    {
+     "title": "애플 홈페이지 첫 화면에 아이폰 내리고 '흑백 추모사진' 한 장, 왜?",
+     "link": "https://www.wikitree.co.kr/articles/1180045"
+    }
+   ],
+   "signal": 70,
+   "spread": true,
+   "score": 120,
+   "reasons": [
+    "확산",
+    "한정",
+    "대형 IP·유통",
+    "테크",
+    "기사 23건"
+   ],
+   "trend": {
+    "latest": 42.23,
+    "baseline": 26.2,
+    "ratio": 1.61
    },
    "important": true
   },
@@ -197,16 +252,20 @@
    "round": null,
    "group": "기타",
    "category": "테크",
-   "title": "테슬라, HW3 고객에 FSD 이관·할인 검토…",
+   "title": "완전자율주행 약속 못 지킨 테슬라…\"신차 구매…",
    "date": "2026-12-01",
    "end": null,
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-04",
    "limited": "상시",
    "has_date": false,
-   "article_count": 10,
+   "article_count": 11,
    "link": "https://www.edaily.co.kr/News/Read?newsId=01974566645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
    "articles": [
+    {
+     "title": "완전자율주행 약속 못 지킨 테슬라…\"신차 구매 할인해 줄 것\"",
+     "link": "https://zdnet.co.kr/view/?no=20261204135932"
+    },
     {
      "title": "테슬라, HW3 고객에 FSD 이관·할인 검토…구체적 조건은 '미정'",
      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720585"
@@ -222,20 +281,16 @@
     {
      "title": "테슬라, 수입차 최초 연 10만대 돌파…국산차·수입차 동반 시험대",
      "link": "https://www.etoday.co.kr/news/view/2656472"
-    },
-    {
-     "title": "킴벌 머스크 \"AI 승자는 소수\"…테슬라·스페이스X 합병에 힘 실어",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720276"
     }
    ],
    "signal": 55,
    "spread": true,
-   "score": 100,
+   "score": 101,
    "reasons": [
     "확산",
     "대형 IP·유통",
     "테크",
-    "기사 10건"
+    "기사 11건"
    ],
    "trend": {
     "latest": 93.13,
@@ -386,9 +441,13 @@
    "last_seen": "2026-12-04",
    "limited": "상시",
    "has_date": false,
-   "article_count": 56,
+   "article_count": 57,
    "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=50773",
    "articles": [
+    {
+     "title": "LG생활건강 닥터노비드, 출시 7개월 만에 누적 판매 20만개 돌파",
+     "link": "https://www.ezyeconomy.com/news/articleView.html?idxno=242512"
+    },
     {
      "title": "LG생활건강, '닥터노비드' 20만개 돌파",
      "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282943"
@@ -404,10 +463,6 @@
     {
      "title": "'닥터그루트 이어 닥터노비드'…LG생활건강, 두피케어 라인업 강화",
      "link": "http://www.joseilbo.com/news/news_read.php?uid=581099&class=17&grp="
-    },
-    {
-     "title": "LG생건, 두피 솔루션 ‘닥터노비드' 출시 7개월만 20만개 판매",
-     "link": "https://www.smarttoday.co.kr/ko-kr/articles/114329"
     }
    ],
    "signal": 30,
@@ -417,66 +472,12 @@
     "콜라보",
     "대형 IP·유통",
     "뷰티",
-    "기사 56건"
+    "기사 57건"
    ],
    "trend": {
     "latest": 4.7,
     "baseline": 4.7,
     "ratio": 1.0
-   },
-   "important": true
-  },
-  {
-   "id": "a47bacb05d",
-   "brand": "애플",
-   "ip": "아이폰",
-   "round": null,
-   "group": "출시",
-   "category": "테크",
-   "title": "[애플 아이폰] 신상 출시",
-   "date": "2026-12-01",
-   "end": null,
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-04",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 22,
-   "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=716881",
-   "articles": [
-    {
-     "title": "아이폰18 일반형, 프로 못지않게 달라지나…새 업그레이드 3가지",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720592"
-    },
-    {
-     "title": "\"아이폰20 프로, 티타늄 프레임 채택…3D 프린팅 활용\"",
-     "link": "https://zdnet.co.kr/view/?no=20261204081255"
-    },
-    {
-     "title": "[단독] 아이폰→갤럭시 갈아탔더니... 모바일 계정 못 쓴다는 '여기어때...",
-     "link": "https://www.meconomynews.com/news/articleView.html?idxno=204224"
-    },
-    {
-     "title": "애플 홈페이지 첫 화면에 아이폰 내리고 '흑백 추모사진' 한 장, 왜?",
-     "link": "https://www.wikitree.co.kr/articles/1180045"
-    },
-    {
-     "title": "애플 '아이폰 20 프로', 베젤 더 얇아진다⋯완전 무베젤은 난항",
-     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602698"
-    }
-   ],
-   "signal": 30,
-   "spread": false,
-   "score": 80,
-   "reasons": [
-    "한정",
-    "대형 IP·유통",
-    "테크",
-    "기사 22건"
-   ],
-   "trend": {
-    "latest": 42.23,
-    "baseline": 26.2,
-    "ratio": 1.61
    },
    "important": true
   },
@@ -673,9 +674,13 @@
    "last_seen": "2026-12-04",
    "limited": "상시",
    "has_date": false,
-   "article_count": 5,
+   "article_count": 6,
    "link": "http://www.breaknews.com/1256361",
    "articles": [
+    {
+     "title": "반도체 호황의 역설…삼성전자, 메모리 웃고 스마트폰 원가 부담 내년 ...",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568930"
+    },
     {
      "title": "삼성전자, CES 2027서 TV·가전·모바일 잇는 AI 통합 경험 공개",
      "link": "http://www.dailypop.kr/news/articleView.html?idxno=105355"
@@ -691,19 +696,15 @@
     {
      "title": "[CES 2027] ‘대화형’ 이어 ‘초연결 허브’…삼성 TV 또 진화한다",
      "link": "https://www.newstopkorea.com/ko-kr/articles/49510"
-    },
-    {
-     "title": "삼성전자 '더 퍼스트 룩 2027' 신제품 대거 선보인다",
-     "link": "http://www.breaknews.com/1256361"
     }
    ],
    "signal": 15,
    "spread": false,
-   "score": 51,
+   "score": 53,
    "reasons": [
     "대형 IP·유통",
     "테크",
-    "기사 5건"
+    "기사 6건"
    ],
    "trend": {
     "latest": 58.28,
@@ -1031,9 +1032,13 @@
    "last_seen": "2026-12-04",
    "limited": "상시",
    "has_date": false,
-   "article_count": 5,
+   "article_count": 6,
    "link": "http://www.breaknews.com/1256361",
    "articles": [
+    {
+     "title": "반도체 호황의 역설…삼성전자, 메모리 웃고 스마트폰 원가 부담 내년 ...",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568930"
+    },
     {
      "title": "삼성전자, CES 2027서 TV·가전·모바일 잇는 AI 통합 경험 공개",
      "link": "http://www.dailypop.kr/news/articleView.html?idxno=105355"
@@ -1049,19 +1054,15 @@
     {
      "title": "[CES 2027] ‘대화형’ 이어 ‘초연결 허브’…삼성 TV 또 진화한다",
      "link": "https://www.newstopkorea.com/ko-kr/articles/49510"
-    },
-    {
-     "title": "삼성전자 '더 퍼스트 룩 2027' 신제품 대거 선보인다",
-     "link": "http://www.breaknews.com/1256361"
     }
    ],
    "signal": 15,
    "spread": false,
-   "score": 51,
+   "score": 53,
    "reasons": [
     "대형 IP·유통",
     "테크",
-    "기사 5건"
+    "기사 6건"
    ],
    "trend": {
     "latest": 58.28,

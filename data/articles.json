@@ -1,7 +1,246 @@
 {
- "updated_at": "2026-12-04T13:48:02+09:00",
- "count": 3208,
+ "updated_at": "2026-12-04T14:57:38+09:00",
+ "count": 3235,
  "articles": [
+  {
+   "title": "아웃도어 보이스, 잠실 팝업 오픈",
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890524",
+   "published_at": "2026-12-04T14:54:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-04T14:57:38+09:00"
+  },
+  {
+   "title": "NCT DREAM 캐릭터 '드리미즈', 팝업스토어 운영...겨울 아지트 오픈",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=787224",
+   "published_at": "2026-12-04T14:52:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-04T14:57:38+09:00"
+  },
+  {
+   "title": "삼양식품·에이피알·더파운더즈, 글로벌 돌풍...나란히 '수출 금자탑'",
+   "link": "https://www.newspim.com/news/view/20261204000775",
+   "published_at": "2026-12-04T14:51:00+09:00",
+   "queries": [
+    "신제품 발표회",
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-04T14:57:38+09:00"
+  },
+  {
+   "title": "4050 고객 데이터로 화장품 기획…퀸잇, 에이지투웨니스와 협업 확대",
+   "link": "https://www.ddaily.co.kr/page/view/2026120414483691318",
+   "published_at": "2026-12-04T14:51:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-04T14:57:38+09:00"
+  },
+  {
+   "title": "[유통레이더] CJ올리브영, G마켓, 홈플러스 익스프레스, 아모레퍼시픽,...",
+   "link": "https://daily.hankooki.com/news/articleView.html?idxno=1432263",
+   "published_at": "2026-12-04T14:50:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-04T14:57:38+09:00"
+  },
+  {
+   "title": "에몬스, 2027 S/S 디자인 트렌드 발표 '신제품 80여 종' 공개",
+   "link": "http://www.beyondpost.co.kr/view.php?ud=20261204144704956746a9e4dd7f_30",
+   "published_at": "2026-12-04T14:50:00+09:00",
+   "queries": [
+    "신제품 발표회"
+   ],
+   "collected_at": "2026-12-04T14:57:38+09:00"
+  },
+  {
+   "title": "넥센타이어, 스텔란티스 伊 정비 네트워크 뚫었다…교체용 타이어 유통...",
+   "link": "https://www.theguru.co.kr/news/article.html?no=110609",
+   "published_at": "2026-12-04T14:46:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-04T14:57:38+09:00"
+  },
+  {
+   "title": "립틴트 전문 제조기업 코스랩코리아, 전자동화 생산 기반 OEM·ODM 사업 확...",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=03132406645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "published_at": "2026-12-04T14:42:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-04T14:57:38+09:00"
+  },
+  {
+   "title": "반도체 호황의 역설…삼성전자, 메모리 웃고 스마트폰 원가 부담 내년 ...",
+   "link": "https://www.joongangenews.com/news/articleView.html?idxno=568930",
+   "published_at": "2026-12-04T14:34:00+09:00",
+   "queries": [
+    "갤럭시 언팩"
+   ],
+   "collected_at": "2026-12-04T14:57:38+09:00"
+  },
+  {
+   "title": "애플 아이폰 듀오, 3주 차 판매 37% 우위에도 132만 원대 수리 부품 품귀...",
+   "link": "https://www.g-enews.com/view.php?ud=202612041429278782fbbec65dfb_1",
+   "published_at": "2026-12-04T14:34:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "애플 신제품 발표",
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-04T14:57:38+09:00"
+  },
+  {
+   "title": "미러로이드, 현대백화점 AI 스마트미러 팝업 운영… 추천 제품 구매 전...",
+   "link": "https://www.seoul.co.kr/news/economy/2026/12/04/20261204500158?wlog_tag3=naver",
+   "published_at": "2026-12-04T14:31:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-04T14:57:38+09:00"
+  },
+  {
+   "title": "완전자율주행 약속 못 지킨 테슬라…\"신차 구매 할인해 줄 것\"",
+   "link": "https://zdnet.co.kr/view/?no=20261204135932",
+   "published_at": "2026-12-04T14:30:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-04T14:57:38+09:00"
+  },
+  {
+   "title": "[유통24시] 신세계百 강남점, '뿔바투' 팝업 운영 外",
+   "link": "https://news.dealsitetv.com/articles/179643",
+   "published_at": "2026-12-04T14:28:00+09:00",
+   "queries": [
+    "LG생활건강 출시"
+   ],
+   "collected_at": "2026-12-04T14:57:38+09:00"
+  },
+  {
+   "title": "'즐기는 공간'으로 변모하는 편의점...이마트24, 닌텐도 피크민 팝업존...",
+   "link": "https://www.greened.kr/news/articleView.html?idxno=356473",
+   "published_at": "2026-12-04T14:26:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-04T14:57:38+09:00"
+  },
+  {
+   "title": "에몬스, '디자인 트렌드 발표회' 개최…신제품 80여 종 공개",
+   "link": "https://daily.hankooki.com/news/articleView.html?idxno=1432327",
+   "published_at": "2026-12-04T14:26:00+09:00",
+   "queries": [
+    "신제품 발표회"
+   ],
+   "collected_at": "2026-12-04T14:57:38+09:00"
+  },
+  {
+   "title": "LG생활건강 닥터노비드, 출시 7개월 만에 누적 판매 20만개 돌파",
+   "link": "https://www.ezyeconomy.com/news/articleView.html?idxno=242512",
+   "published_at": "2026-12-04T14:26:00+09:00",
+   "queries": [
+    "LG생활건강 출시"
+   ],
+   "collected_at": "2026-12-04T14:57:38+09:00"
+  },
+  {
+   "title": "에몬스, 새해 봄·여름 디자인 트렌드, ‘사람과 취향’에 집중한 맞춤...",
+   "link": "https://www.dt.co.kr/article/12098920?ref=naver",
+   "published_at": "2026-12-04T14:23:00+09:00",
+   "queries": [
+    "신제품 발표회"
+   ],
+   "collected_at": "2026-12-04T14:57:38+09:00"
+  },
+  {
+   "title": "투바투, '뿔바투' 변신…신세계百 강남점 베이킹 하우스 오픈",
+   "link": "https://www.maxmovie.com/news/articleView.html?idxno=503310",
+   "published_at": "2026-12-04T14:22:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-04T14:57:38+09:00"
+  },
+  {
+   "title": "[유통家 단신] 삼양식품·CJ ENM·CJ올리브영·시몬스 등",
+   "link": "https://www.ezyeconomy.com/news/articleView.html?idxno=242510",
+   "published_at": "2026-12-04T14:20:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-04T14:57:38+09:00"
+  },
+  {
+   "title": "에몬스, '2027 S/S 디자인 트렌드 발표회' 개최...공간 맞춤형 가구 공략",
+   "link": "https://www.ajunews.com/view/20261204141359642",
+   "published_at": "2026-12-04T14:20:00+09:00",
+   "queries": [
+    "신제품 발표회"
+   ],
+   "collected_at": "2026-12-04T14:57:38+09:00"
+  },
+  {
+   "title": "에몬스, 맞춤형 가구 확대…2027년 봄·여름 신제품 80여 종 공개",
+   "link": "http://www.newslock.co.kr/news/articleView.html?idxno=141800",
+   "published_at": "2026-12-04T14:20:00+09:00",
+   "queries": [
+    "신제품 발표회"
+   ],
+   "collected_at": "2026-12-04T14:57:38+09:00"
+  },
+  {
+   "title": "아이돌 '1시간 샤워법' 화제…앙방, 리추얼 퍼퓸 바디워시·바디로션 출...",
+   "link": "https://www.thebilliards.kr/news/articleView.html?idxno=32683",
+   "published_at": "2026-12-04T14:10:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-04T14:57:38+09:00"
+  },
+  {
+   "title": "르무통, 부산서 김장 봉사 및 후원금 1천만 원 전달",
+   "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229435",
+   "published_at": "2026-12-04T14:06:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-04T14:57:38+09:00"
+  },
+  {
+   "title": "[신상브리핑] 이마트, 바디프랜드, 시몬스, 하이브, 삼립, 버거킹, 롯데...",
+   "link": "https://daily.hankooki.com/news/articleView.html?idxno=1432247",
+   "published_at": "2026-12-04T14:02:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-04T14:57:38+09:00"
+  },
+  {
+   "title": "광저우 찍고 항저우로…LF 던스트, 중국 거점 확대",
+   "link": "https://www.mt.co.kr/living/2026/12/04/2026120413435621008",
+   "published_at": "2026-12-04T13:53:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-04T14:57:38+09:00"
+  },
+  {
+   "title": "시몬스, 신세계백화점 강남점에 뷰티레스트 팝업스토어 오픈",
+   "link": "https://www.ngonews.kr/news/articleView.html?idxno=245149",
+   "published_at": "2026-12-04T13:48:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-04T14:57:38+09:00"
+  },
   {
    "title": "[車업계 이모저모] 연말 마케팅 '시동'… 프로모션·전시로 고객 잡기 총...",
    "link": "http://www.bizwnews.com/news/articleView.html?idxno=154169",
@@ -339,6 +578,15 @@
     "신차 공개"
    ],
    "collected_at": "2026-12-04T12:17:59+09:00"
+  },
+  {
+   "title": "[게임스테이션] '러브 딜리버리' 사전판매·'언크라운드' 글로벌 테스트...",
+   "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905631",
+   "published_at": "2026-12-04T11:14:00+09:00",
+   "queries": [
+    "한정판 콜라보"
+   ],
+   "collected_at": "2026-12-04T14:57:38+09:00"
   },
   {
    "title": "시몬스, 신세계백화점 강남점에 ‘뷰티레스트 팝업스토어’ 오픈…17일...",
