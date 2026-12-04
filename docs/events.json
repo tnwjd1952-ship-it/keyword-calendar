@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T23:15:38+09:00",
+ "updated_at": "2026-12-05T00:37:07+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -768,66 +768,6 @@
       "article_count": 73,
       "spread": true,
       "link": "http://www.srtimes.kr/news/articleView.html?idxno=218713"
-     }
-    ]
-   }
-  },
-  {
-   "id": "f5ef09f6c2",
-   "brand": null,
-   "ip": "헬로키티",
-   "round": null,
-   "group": "출시",
-   "category": "캐릭터",
-   "title": "[헬로키티] MD 출시",
-   "date": "2026-12-01",
-   "end": null,
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 2,
-   "link": "https://www.newsen.com/news_view.php?uid=202611271800582610",
-   "articles": [
-    {
-     "title": "\"키티 뚜껑이 키링으로\" 편의점, 꾸미고 수집하는 재미 노린다",
-     "link": "https://www.newsis.com/view/NISX20261201_0003890777"
-    },
-    {
-     "title": "헬로키티도 손절…시청률 21% 찍은 日 국민드라마, 中 압력에 결말까지...",
-     "link": "https://www.newsen.com/news_view.php?uid=202611271800582610"
-    }
-   ],
-   "signal": 15,
-   "spread": false,
-   "score": 41,
-   "reasons": [
-    "대형 IP·유통",
-    "캐릭터",
-    "기사 2건"
-   ],
-   "trend": {
-    "latest": 16.78,
-    "baseline": 9.18,
-    "ratio": 1.83
-   },
-   "history": {
-    "hits": 3,
-    "spread": 1,
-    "examples": [
-     {
-      "title": "[헬로키티] 한정판 출시",
-      "date": "2026-09-11",
-      "article_count": 10,
-      "spread": false,
-      "link": "https://www.greened.kr/news/articleView.html?idxno=349517"
-     },
-     {
-      "title": "[스타벅스×헬로키티] MD 출시",
-      "date": "2026-11-16",
-      "article_count": 26,
-      "spread": true,
-      "link": "https://www.insight.co.kr/news/582211"
      }
     ]
    }
