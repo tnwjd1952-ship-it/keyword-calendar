@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T12:19:11+09:00",
+ "updated_at": "2026-12-04T13:49:13+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -17,9 +17,13 @@
    "last_seen": "2026-12-04",
    "limited": "수량한정",
    "has_date": false,
-   "article_count": 5,
+   "article_count": 6,
    "link": "https://www.viva100.com/article/20261201500454",
    "articles": [
+    {
+     "title": "공짜 '키티컵'에 오픈런까지…30분 먼저 갔더니｜적자 스벅의 반격?[씬...",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261204133545vkB"
+    },
     {
      "title": "헬로키티·겨울 굿즈 통했다···스타벅스 11월 결제액 38% 반등",
      "link": "https://www.seoulfn.com/news/articleView.html?idxno=644937"
@@ -35,22 +39,18 @@
     {
      "title": "‘굿즈 천재‘ 스벅, 헬로키티 컵 오픈런…무료로 준다?",
      "link": "https://biz.sbs.co.kr/article_hub/20000350354?division=NAVER"
-    },
-    {
-     "title": "스타벅스, 헬로키티 한정판 상품 출시 1분만에 품절… 연말 특수 공략 ...",
-     "link": "https://www.viva100.com/article/20261201500454"
     }
    ],
    "signal": 85,
    "spread": true,
-   "score": 141,
+   "score": 143,
    "reasons": [
     "확산",
     "콜라보",
     "한정",
     "대형 IP·유통",
     "캐릭터",
-    "기사 5건",
+    "기사 6건",
     "검색 8.1배"
    ],
    "trend": {
@@ -310,12 +310,16 @@
    "date": "2026-12-02",
    "end": null,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-04",
    "limited": "시즌반복",
    "has_date": false,
-   "article_count": 8,
+   "article_count": 9,
    "link": "https://zdnet.co.kr/view/?no=20261202084831",
    "articles": [
+    {
+     "title": "“오히려 스타벅스 더 간다” 월간 결제액 올해 최대…굿즈는 8분 만에...",
+     "link": "https://biz.heraldcorp.com/article/10959123?ref=naver"
+    },
     {
      "title": "스타벅스, 바다 안전 지키는 해양경찰 '마이 스타 커피'로 응원해요",
      "link": "https://www.mk.co.kr/article/12224049"
@@ -331,19 +335,15 @@
     {
      "title": "[똑똑한나눔] 스타벅스, 매일유업, 빙그레, 쿠팡, CJ프레시웨이, 오비맥...",
      "link": "https://www.ekn.kr/web/view.php?key=20261202025067631"
-    },
-    {
-     "title": "[오늘의식탁] CJ제일제당ㆍ오뚜기ㆍCJ프레시웨이ㆍ삼립ㆍ스타벅스ㆍ빙...",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612020930259360585"
     }
    ],
    "signal": 55,
    "spread": true,
-   "score": 87,
+   "score": 88,
    "reasons": [
     "확산",
     "대형 IP·유통",
-    "기사 8건"
+    "기사 9건"
    ],
    "trend": {
     "latest": 6.72,
@@ -386,9 +386,13 @@
    "last_seen": "2026-12-04",
    "limited": "상시",
    "has_date": false,
-   "article_count": 55,
+   "article_count": 56,
    "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=50773",
    "articles": [
+    {
+     "title": "LG생활건강, '닥터노비드' 20만개 돌파",
+     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282943"
+    },
     {
      "title": "LG생활건강 ‘닥터노비드’, 출시 7개월 만에 누적 판매량 20만 개 돌파",
      "link": "https://www.fntimes.com/html/view.php?ud=20261204112206515b5b890e35c_18"
@@ -404,10 +408,6 @@
     {
      "title": "LG생건, 두피 솔루션 ‘닥터노비드' 출시 7개월만 20만개 판매",
      "link": "https://www.smarttoday.co.kr/ko-kr/articles/114329"
-    },
-    {
-     "title": "LG생건 '닥터노비드', 두피·탈모케어 시장 존재감 확대",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=759600"
     }
    ],
    "signal": 30,
@@ -417,7 +417,7 @@
     "콜라보",
     "대형 IP·유통",
     "뷰티",
-    "기사 55건"
+    "기사 56건"
    ],
    "trend": {
     "latest": 4.7,
@@ -735,43 +735,53 @@
  ],
  "watch": [
   {
-   "id": "3747a495e2",
+   "id": "a684531254",
    "brand": "스타벅스",
    "ip": "헬로키티",
-   "round": 1,
-   "group": "증정",
+   "round": null,
+   "group": "출시",
    "category": "캐릭터",
-   "title": "[스타벅스×헬로키티] 1차 리유저블컵 증정",
-   "date": "2026-12-03",
+   "title": "[스타벅스×헬로키티] MD 출시",
+   "date": "2026-12-01",
    "end": null,
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
-   "limited": "상시",
-   "has_date": true,
-   "article_count": 3,
-   "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196535",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
+   "limited": "수량한정",
+   "has_date": false,
+   "article_count": 6,
+   "link": "https://www.viva100.com/article/20261201500454",
    "articles": [
     {
-     "title": "불매 멈췄나... 스타벅스 '헬로키티 리유저블 컵 1차' 오늘까지, 2차 일...",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1197317"
+     "title": "공짜 '키티컵'에 오픈런까지…30분 먼저 갔더니｜적자 스벅의 반격?[씬...",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261204133545vkB"
     },
     {
-     "title": "SNS에서 난리 난 스타벅스 '헬로키티 컵'…이렇게 해야 받을 수 있다",
-     "link": "https://www.wikitree.co.kr/articles/1179250"
+     "title": "헬로키티·겨울 굿즈 통했다···스타벅스 11월 결제액 38% 반등",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=644937"
     },
     {
-     "title": "스타벅스, 헬로키티 리유저블 컵 2종 출시... 이벤트 기간·대상 음료는...",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196535"
+     "title": "스타벅스, '차이 티 라떼' 2주 만에 20만 잔 판매… 헬로키티 협업 행사...",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1197449"
+    },
+    {
+     "title": "“대신 줄 서주세요”…스타벅스 ‘키티컵’에 대리구매 알바 등장",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=04083606645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+    },
+    {
+     "title": "‘굿즈 천재‘ 스벅, 헬로키티 컵 오픈런…무료로 준다?",
+     "link": "https://biz.sbs.co.kr/article_hub/20000350354?division=NAVER"
     }
    ],
-   "signal": 25,
-   "spread": false,
-   "score": 75,
+   "signal": 85,
+   "spread": true,
+   "score": 143,
    "reasons": [
+    "확산",
+    "콜라보",
+    "한정",
     "대형 IP·유통",
     "캐릭터",
-    "일정 확정",
-    "기사 3건",
+    "기사 6건",
     "검색 8.1배"
    ],
    "trend": {
@@ -779,9 +789,10 @@
     "baseline": 0.65,
     "ratio": 8.1
    },
+   "important": false,
    "history": {
-    "hits": 8,
-    "spread": 4,
+    "hits": 7,
+    "spread": 3,
     "examples": [
      {
       "title": "[스타벅스×헬로키티] MD 출시",
@@ -811,12 +822,16 @@
    "date": "2026-12-02",
    "end": null,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-04",
    "limited": "시즌반복",
    "has_date": false,
-   "article_count": 8,
+   "article_count": 9,
    "link": "https://zdnet.co.kr/view/?no=20261202084831",
    "articles": [
+    {
+     "title": "“오히려 스타벅스 더 간다” 월간 결제액 올해 최대…굿즈는 8분 만에...",
+     "link": "https://biz.heraldcorp.com/article/10959123?ref=naver"
+    },
     {
      "title": "스타벅스, 바다 안전 지키는 해양경찰 '마이 스타 커피'로 응원해요",
      "link": "https://www.mk.co.kr/article/12224049"
@@ -832,19 +847,15 @@
     {
      "title": "[똑똑한나눔] 스타벅스, 매일유업, 빙그레, 쿠팡, CJ프레시웨이, 오비맥...",
      "link": "https://www.ekn.kr/web/view.php?key=20261202025067631"
-    },
-    {
-     "title": "[오늘의식탁] CJ제일제당ㆍ오뚜기ㆍCJ프레시웨이ㆍ삼립ㆍ스타벅스ㆍ빙...",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612020930259360585"
     }
    ],
    "signal": 55,
    "spread": true,
-   "score": 87,
+   "score": 88,
    "reasons": [
     "확산",
     "대형 IP·유통",
-    "기사 8건"
+    "기사 9건"
    ],
    "trend": {
     "latest": 6.72,
