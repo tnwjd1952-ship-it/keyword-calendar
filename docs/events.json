@@ -1,8 +1,85 @@
 {
- "updated_at": "2026-12-04T10:14:02+09:00",
+ "updated_at": "2026-12-04T12:19:11+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
+  {
+   "id": "a684531254",
+   "brand": "스타벅스",
+   "ip": "헬로키티",
+   "round": null,
+   "group": "출시",
+   "category": "캐릭터",
+   "title": "[스타벅스×헬로키티] MD 출시",
+   "date": "2026-12-01",
+   "end": null,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
+   "limited": "수량한정",
+   "has_date": false,
+   "article_count": 5,
+   "link": "https://www.viva100.com/article/20261201500454",
+   "articles": [
+    {
+     "title": "헬로키티·겨울 굿즈 통했다···스타벅스 11월 결제액 38% 반등",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=644937"
+    },
+    {
+     "title": "스타벅스, '차이 티 라떼' 2주 만에 20만 잔 판매… 헬로키티 협업 행사...",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1197449"
+    },
+    {
+     "title": "“대신 줄 서주세요”…스타벅스 ‘키티컵’에 대리구매 알바 등장",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=04083606645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+    },
+    {
+     "title": "‘굿즈 천재‘ 스벅, 헬로키티 컵 오픈런…무료로 준다?",
+     "link": "https://biz.sbs.co.kr/article_hub/20000350354?division=NAVER"
+    },
+    {
+     "title": "스타벅스, 헬로키티 한정판 상품 출시 1분만에 품절… 연말 특수 공략 ...",
+     "link": "https://www.viva100.com/article/20261201500454"
+    }
+   ],
+   "signal": 85,
+   "spread": true,
+   "score": 141,
+   "reasons": [
+    "확산",
+    "콜라보",
+    "한정",
+    "대형 IP·유통",
+    "캐릭터",
+    "기사 5건",
+    "검색 8.1배"
+   ],
+   "trend": {
+    "latest": 5.29,
+    "baseline": 0.65,
+    "ratio": 8.1
+   },
+   "important": false,
+   "history": {
+    "hits": 7,
+    "spread": 3,
+    "examples": [
+     {
+      "title": "[스타벅스×헬로키티] MD 출시",
+      "date": "2026-11-16",
+      "article_count": 26,
+      "spread": true,
+      "link": "https://www.insight.co.kr/news/582211"
+     },
+     {
+      "title": "[스타벅스] MD 출시",
+      "date": "2026-11-15",
+      "article_count": 73,
+      "spread": true,
+      "link": "http://www.srtimes.kr/news/articleView.html?idxno=218713"
+     }
+    ]
+   }
+  },
   {
    "id": "6578b774ed",
    "brand": "올리브영",
@@ -14,12 +91,20 @@
    "date": "2026-11-23",
    "end": null,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "limited": "수량한정",
    "has_date": false,
-   "article_count": 54,
+   "article_count": 56,
    "link": "https://www.news1.kr/industry/distribution/6360814",
    "articles": [
+    {
+     "title": "[똑똑한소비] CJ올리브영, 이미인, 미샤, 닥터노비드, 아모레퍼시픽, 더...",
+     "link": "https://www.ekn.kr/web/view.php?key=20261204021078777"
+    },
+    {
+     "title": "[민주 유통가] CJ올리브영·아모레퍼시픽·LG생활건강",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=173603"
+    },
     {
      "title": "오픈AI '닷츠', 한국 쇼핑 시장 진출…올리브영·무신사 상품 찾는다",
      "link": "https://zdnet.co.kr/view/?no=20261203153925"
@@ -31,14 +116,6 @@
     {
      "title": "챗GPT ‘닷츠’, 올리브영·무신사 등과 AI 쇼핑 협력",
      "link": "https://www.munhwa.com/article/11636061?ref=naver"
-    },
-    {
-     "title": "오픈AI, 올리브영·무신사와 맞손…'닷츠' 韓 서비스 확대",
-     "link": "https://www.fnnews.com/news/202612031141305725"
-    },
-    {
-     "title": "챗GPT 에이전트 '닷츠', 올리브영·무신사·요기요 등 국내 8개 서비스와...",
-     "link": "https://platum.kr/archives/300155"
     }
    ],
    "signal": 85,
@@ -50,7 +127,7 @@
     "한정",
     "대형 IP·유통",
     "뷰티",
-    "기사 54건"
+    "기사 56건"
    ],
    "trend": {
     "latest": 12.47,
@@ -73,9 +150,13 @@
    "last_seen": "2026-12-04",
    "limited": "상시",
    "has_date": true,
-   "article_count": 17,
+   "article_count": 18,
    "link": "https://www.kukinews.com/article/view/kuk202611300054",
    "articles": [
+    {
+     "title": "K패션 해외 진출 공식…무신사·W컨셉의 실전 노하우",
+     "link": "https://www.newstopkorea.com/ko-kr/articles/49497"
+    },
     {
      "title": "[유통딜리버리] 신세계百ㆍ이마트ㆍ무신사ㆍGS25ㆍ이마트24ㆍG마켓ㆍ홈...",
      "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612040849142010961"
@@ -91,10 +172,6 @@
     {
      "title": "무신사, 강남에 '무신사 킥스 파르나스몰점' 4일 개점…오픈AI '닷츠' 협...",
      "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363683"
-    },
-    {
-     "title": "무신사, 강남권 첫 신발 편집숍 '킥스 파르나스몰점' 오픈",
-     "link": "https://www.etnews.com/20261203000259"
     }
    ],
    "signal": 65,
@@ -104,12 +181,66 @@
     "확산",
     "콜라보",
     "일정 확정",
-    "기사 17건"
+    "기사 18건"
    ],
    "trend": {
     "latest": 12.73,
     "baseline": 8.87,
     "ratio": 1.44
+   },
+   "important": true
+  },
+  {
+   "id": "0b6e80dcf5",
+   "brand": "테슬라",
+   "ip": null,
+   "round": null,
+   "group": "기타",
+   "category": "테크",
+   "title": "테슬라, HW3 고객에 FSD 이관·할인 검토…",
+   "date": "2026-12-01",
+   "end": null,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 10,
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01974566645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "articles": [
+    {
+     "title": "테슬라, HW3 고객에 FSD 이관·할인 검토…구체적 조건은 '미정'",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720585"
+    },
+    {
+     "title": "“한국 굉장하다”던 일론 머스크 이유 있었네…테슬라, 국내 판매량 10...",
+     "link": "https://www.dailian.co.kr/news/view/1723176/?sc=Naver"
+    },
+    {
+     "title": "테슬라·중국차 거론한 정의선 “우리가 늦었다”⋯ 현대차 자율주행 반...",
+     "link": "https://www.viva100.com/article/20261203501039"
+    },
+    {
+     "title": "테슬라, 수입차 최초 연 10만대 돌파…국산차·수입차 동반 시험대",
+     "link": "https://www.etoday.co.kr/news/view/2656472"
+    },
+    {
+     "title": "킴벌 머스크 \"AI 승자는 소수\"…테슬라·스페이스X 합병에 힘 실어",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720276"
+    }
+   ],
+   "signal": 55,
+   "spread": true,
+   "score": 100,
+   "reasons": [
+    "확산",
+    "대형 IP·유통",
+    "테크",
+    "기사 10건"
+   ],
+   "trend": {
+    "latest": 93.13,
+    "baseline": 72.06,
+    "ratio": 1.29
    },
    "important": true
   },
@@ -127,9 +258,13 @@
    "last_seen": "2026-12-04",
    "limited": "상시",
    "has_date": false,
-   "article_count": 34,
+   "article_count": 35,
    "link": "https://www.mk.co.kr/article/12212543",
    "articles": [
+    {
+     "title": "[오늘의 유통가] 아모레퍼시픽, ‘미리 크리스마스 시즌9’로 연말 나눔...",
+     "link": "https://dealsite.co.kr/articles/174120"
+    },
     {
      "title": "‘노화 지우기’에서 ‘건강한 피부 수명 연장’으로… 아모레퍼시픽, ...",
      "link": "https://www.geconomy.co.kr/news/article.html?no=326503"
@@ -145,10 +280,6 @@
     {
      "title": "[뷰티브리핑] 아모레퍼시픽, 한국기계전기전자시험연구원과 업무협약 체...",
      "link": "https://www.seoulfn.com/news/articleView.html?idxno=644782"
-    },
-    {
-     "title": "[유통 레이더] 우아한형제들·아모레퍼시픽·무신사, 상생·AI 행보…AI ...",
-     "link": "http://www.thevaluenews.co.kr/news/view.php?idx=203965"
     }
    ],
    "signal": 45,
@@ -159,7 +290,7 @@
     "한정",
     "대형 IP·유통",
     "뷰티",
-    "기사 34건"
+    "기사 35건"
    ],
    "trend": {
     "latest": 15.86,
@@ -255,28 +386,28 @@
    "last_seen": "2026-12-04",
    "limited": "상시",
    "has_date": false,
-   "article_count": 51,
+   "article_count": 55,
    "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=50773",
    "articles": [
     {
+     "title": "LG생활건강 ‘닥터노비드’, 출시 7개월 만에 누적 판매량 20만 개 돌파",
+     "link": "https://www.fntimes.com/html/view.php?ud=20261204112206515b5b890e35c_18"
+    },
+    {
+     "title": "LG생활건강 두피케어 브랜드 '닥터노비드', 7달 동안 누적 판매 20만 개...",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453707"
+    },
+    {
+     "title": "'닥터그루트 이어 닥터노비드'…LG생활건강, 두피케어 라인업 강화",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=581099&class=17&grp="
+    },
+    {
+     "title": "LG생건, 두피 솔루션 ‘닥터노비드' 출시 7개월만 20만개 판매",
+     "link": "https://www.smarttoday.co.kr/ko-kr/articles/114329"
+    },
+    {
      "title": "LG생건 '닥터노비드', 두피·탈모케어 시장 존재감 확대",
      "link": "https://www.econovill.com/news/articleView.html?idxno=759600"
-    },
-    {
-     "title": "[뷰티톡톡] LG생활건강ㆍ아모레퍼시픽ㆍ올리브영ㆍ퀸잇ㆍ애경산업ㆍ궁...",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612040953290590974"
-    },
-    {
-     "title": "LG생활건강 '닥터노비드', 7개월 만에 누적 판매 20만개 돌파",
-     "link": "http://www.newsdream.kr/news/articleView.html?idxno=123661"
-    },
-    {
-     "title": "LG생건 '닥터노비드', 출시 7개월 만에 20만개 판매",
-     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=722835"
-    },
-    {
-     "title": "[더벨][뷰티 디바이스 2라운드] LG생활건강, 프라엘 주력 ‘써마샷’ 내...",
-     "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611301538433560108161"
     }
    ],
    "signal": 30,
@@ -286,7 +417,7 @@
     "콜라보",
     "대형 IP·유통",
     "뷰티",
-    "기사 51건"
+    "기사 55건"
    ],
    "trend": {
     "latest": 4.7,
@@ -309,9 +440,13 @@
    "last_seen": "2026-12-04",
    "limited": "상시",
    "has_date": false,
-   "article_count": 21,
+   "article_count": 22,
    "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=716881",
    "articles": [
+    {
+     "title": "아이폰18 일반형, 프로 못지않게 달라지나…새 업그레이드 3가지",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720592"
+    },
     {
      "title": "\"아이폰20 프로, 티타늄 프레임 채택…3D 프린팅 활용\"",
      "link": "https://zdnet.co.kr/view/?no=20261204081255"
@@ -327,10 +462,6 @@
     {
      "title": "애플 '아이폰 20 프로', 베젤 더 얇아진다⋯완전 무베젤은 난항",
      "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602698"
-    },
-    {
-     "title": "\"화면 쩍 갈리더니\"···아이폰 듀오, '크랙 게이트'에 수리 부품도 부...",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=644755"
     }
    ],
    "signal": 30,
@@ -340,7 +471,7 @@
     "한정",
     "대형 IP·유통",
     "테크",
-    "기사 21건"
+    "기사 22건"
    ],
    "trend": {
     "latest": 42.23,
@@ -416,9 +547,17 @@
    "last_seen": "2026-12-04",
    "limited": "상시",
    "has_date": false,
-   "article_count": 28,
+   "article_count": 30,
    "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=370656",
    "articles": [
+    {
+     "title": "애플, 올해의 앱·게임 17개 선정…카메라부터 디자인까지 '시리 AI' 눈길",
+     "link": "https://www.itdaily.kr/news/articleView.html?idxno=243466"
+    },
+    {
+     "title": "애플, '2026 앱스토어 어워드' 발표⋯앱·게임 17종 선정",
+     "link": "http://www.inews24.com/view/2033808"
+    },
     {
      "title": "청각장애인 대화 돕고 치매 환자 이해…애플, 올해의 앱 선정",
      "link": "https://www.edaily.co.kr/News/Read?newsId=01961446645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
@@ -430,14 +569,6 @@
     {
      "title": "애플이 그린 장애 부모의 하루…세계 장애인의 날 캠페인 'All Day Long'",
      "link": "https://www.the-pr.co.kr/news/articleView.html?idxno=63622"
-    },
-    {
-     "title": "카뱅 이어 토뱅도 애플페이 합류…인뱅 간 간편결제 경쟁 '본격화'",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102574"
-    },
-    {
-     "title": "[금융권 이모저모]토스뱅크, 체크카드 애플페이 결제 지원 外",
-     "link": "https://www.businessplus.kr/news/articleView.html?idxno=120916"
     }
    ],
    "signal": 15,
@@ -446,7 +577,7 @@
    "reasons": [
     "대형 IP·유통",
     "테크",
-    "기사 28건"
+    "기사 30건"
    ],
    "trend": {
     "latest": 86.81,
@@ -466,12 +597,16 @@
    "date": "2026-12-02",
    "end": null,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "limited": "상시",
    "has_date": false,
-   "article_count": 6,
+   "article_count": 7,
    "link": "https://kbench.com/?q=node/283816",
    "articles": [
+    {
+     "title": "갤럭시S27 프로·울트라, 카메라 어떻게 나올까",
+     "link": "https://zdnet.co.kr/view/?no=20261204101055"
+    },
     {
      "title": "삼성전자 갤럭시 게이밍 생태계 확장으로 젊은층 수요 겨냥, 넥슨과 '플...",
      "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453631"
@@ -487,19 +622,15 @@
     {
      "title": "\"폴더블폰 흐름, 갤럭시Z폴드8서 아이폰 듀오로\"",
      "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889243"
-    },
-    {
-     "title": "한국 스마트폰 브랜드 신뢰도 조사, 삼성 갤럭시 79%…품질·성능·내구...",
-     "link": "https://biz.chosun.com/industry/business_info/2026/12/02/DTOQFH4L5RGRZMKX6VL7U6RCZI/?utm_source=naver&utm_medium=original&utm_campaign=biz"
     }
    ],
    "signal": 15,
    "spread": false,
-   "score": 53,
+   "score": 55,
    "reasons": [
     "대형 IP·유통",
     "테크",
-    "기사 6건"
+    "기사 7건"
    ],
    "trend": {
     "latest": 13.02,
@@ -600,111 +731,6 @@
      }
     ]
    }
-  },
-  {
-   "id": "eb5ac42f13",
-   "brand": "클리오",
-   "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "뷰티",
-   "title": "[클리오] 기획세트",
-   "date": "2026-11-30",
-   "end": null,
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-12-03",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 5,
-   "link": "http://www.weeklytoday.com/news/articleView.html?idxno=803217",
-   "articles": [
-    {
-     "title": "[위클리오늘] 현대차, '더 뉴 싼타페' 티저 공개···전·후면 디자인 ...",
-     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804368"
-    },
-    {
-     "title": "[위클리오늘] 마사회, 아모레퍼시픽, 이랜드(12.01)",
-     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804154"
-    },
-    {
-     "title": "[위클리오늘] 산업일반 소식_동아쏘시오그룹, 생활정원(11.30)",
-     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=803996"
-    },
-    {
-     "title": "클리오 페리페라, '2026 올리브영 어워즈' 2관왕 달성... 한정 기획세트...",
-     "link": "https://www.insight.co.kr/news/584187"
-    },
-    {
-     "title": "[위클리오늘] 신한카드, 아디다스 첫 글로벌 제휴카드 '아디다스 신한카...",
-     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=803217"
-    }
-   ],
-   "signal": 15,
-   "spread": false,
-   "score": 51,
-   "reasons": [
-    "한정",
-    "뷰티",
-    "기사 5건"
-   ],
-   "trend": {
-    "latest": 1.69,
-    "baseline": 1.46,
-    "ratio": 1.15
-   },
-   "important": false
-  },
-  {
-   "id": "6c22453a5b",
-   "brand": "현대자동차",
-   "ip": null,
-   "round": null,
-   "group": "발표",
-   "category": "테크",
-   "title": "[현대자동차] 공개 발표회",
-   "date": "2026-12-03",
-   "end": null,
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-04",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 74,
-   "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82262",
-   "articles": [
-    {
-     "title": "현대차, '더 뉴 싼타페' 티저 이미지 첫 공개",
-     "link": "http://www.breaknews.com/1256668"
-    },
-    {
-     "title": "현대차 '더 뉴 싼타페' 디자인 공개…전·후면 H형 조명 적용",
-     "link": "http://www.kjdaily.com/article.php?aid=1796311345694269276"
-    },
-    {
-     "title": "현대차, 부분변경 '더 뉴 싼타페' 전·후면 티저 이미지 첫 공개",
-     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55510"
-    },
-    {
-     "title": "현대차, 30년 만의 국내 신공장 가동…울산서 연산 20만 대 전기차 시대...",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102578"
-    },
-    {
-     "title": "“논란의 디자인 달라졌다” 현대차, 신형 싼타페 티저 최초 공개",
-     "link": "https://thedrive.co.kr/news/newsview.php?ncode=1065600899467819"
-    }
-   ],
-   "signal": 0,
-   "spread": false,
-   "score": 50,
-   "reasons": [
-    "테크",
-    "기사 74건"
-   ],
-   "trend": {
-    "latest": 81.19,
-    "baseline": 65.64,
-    "ratio": 1.24
-   },
-   "important": false
   }
  ],
  "watch": [
@@ -918,12 +944,16 @@
    "date": "2026-12-02",
    "end": null,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "limited": "상시",
    "has_date": false,
-   "article_count": 6,
+   "article_count": 7,
    "link": "https://kbench.com/?q=node/283816",
    "articles": [
+    {
+     "title": "갤럭시S27 프로·울트라, 카메라 어떻게 나올까",
+     "link": "https://zdnet.co.kr/view/?no=20261204101055"
+    },
     {
      "title": "삼성전자 갤럭시 게이밍 생태계 확장으로 젊은층 수요 겨냥, 넥슨과 '플...",
      "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453631"
@@ -939,19 +969,15 @@
     {
      "title": "\"폴더블폰 흐름, 갤럭시Z폴드8서 아이폰 듀오로\"",
      "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889243"
-    },
-    {
-     "title": "한국 스마트폰 브랜드 신뢰도 조사, 삼성 갤럭시 79%…품질·성능·내구...",
-     "link": "https://biz.chosun.com/industry/business_info/2026/12/02/DTOQFH4L5RGRZMKX6VL7U6RCZI/?utm_source=naver&utm_medium=original&utm_campaign=biz"
     }
    ],
    "signal": 15,
    "spread": false,
-   "score": 53,
+   "score": 55,
    "reasons": [
     "대형 IP·유통",
     "테크",
-    "기사 6건"
+    "기사 7건"
    ],
    "trend": {
     "latest": 13.02,
