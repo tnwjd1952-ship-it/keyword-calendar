@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T09:24:49+09:00",
+ "updated_at": "2026-12-04T10:14:02+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -255,9 +255,21 @@
    "last_seen": "2026-12-04",
    "limited": "상시",
    "has_date": false,
-   "article_count": 48,
+   "article_count": 51,
    "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=50773",
    "articles": [
+    {
+     "title": "LG생건 '닥터노비드', 두피·탈모케어 시장 존재감 확대",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=759600"
+    },
+    {
+     "title": "[뷰티톡톡] LG생활건강ㆍ아모레퍼시픽ㆍ올리브영ㆍ퀸잇ㆍ애경산업ㆍ궁...",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612040953290590974"
+    },
+    {
+     "title": "LG생활건강 '닥터노비드', 7개월 만에 누적 판매 20만개 돌파",
+     "link": "http://www.newsdream.kr/news/articleView.html?idxno=123661"
+    },
     {
      "title": "LG생건 '닥터노비드', 출시 7개월 만에 20만개 판매",
      "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=722835"
@@ -265,18 +277,6 @@
     {
      "title": "[더벨][뷰티 디바이스 2라운드] LG생활건강, 프라엘 주력 ‘써마샷’ 내...",
      "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611301538433560108161"
-    },
-    {
-     "title": "건조기 돌려도 향기가 30일간?… LG생활건강 신제품의 비밀",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1195946"
-    },
-    {
-     "title": "[Weekly 뷰티] 에이피알·콜마그룹 ·LG생활건강·오설록",
-     "link": "https://www.startuptoday.co.kr/news/articleView.html?idxno=820604"
-    },
-    {
-     "title": "LG생활건강 생활정원, '플라셀 나이트 콜라겐' 출시…콜라겐 3000mg 함유",
-     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=241963"
     }
    ],
    "signal": 30,
@@ -286,7 +286,7 @@
     "콜라보",
     "대형 IP·유통",
     "뷰티",
-    "기사 48건"
+    "기사 51건"
    ],
    "trend": {
     "latest": 4.7,
@@ -529,6 +529,79 @@
    }
   },
   {
+   "id": "a17ad81944",
+   "brand": "삼성전자",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "테크",
+   "title": "[삼성전자] 신상 출시",
+   "date": "2026-12-03",
+   "end": null,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 5,
+   "link": "http://www.breaknews.com/1256361",
+   "articles": [
+    {
+     "title": "삼성전자, CES 2027서 TV·가전·모바일 잇는 AI 통합 경험 공개",
+     "link": "http://www.dailypop.kr/news/articleView.html?idxno=105355"
+    },
+    {
+     "title": "삼성 AI 안경 인텔리전트, 美 출시 초읽기…메타·레이밴 연합 깰까",
+     "link": "http://www.srtimes.kr/news/articleView.html?idxno=219424"
+    },
+    {
+     "title": "삼성전자, 동남아 '빨래방 제국' 만든다…태국·베트남 찍고 인도차이나...",
+     "link": "https://www.theguru.co.kr/news/article.html?no=110597"
+    },
+    {
+     "title": "[CES 2027] ‘대화형’ 이어 ‘초연결 허브’…삼성 TV 또 진화한다",
+     "link": "https://www.newstopkorea.com/ko-kr/articles/49510"
+    },
+    {
+     "title": "삼성전자 '더 퍼스트 룩 2027' 신제품 대거 선보인다",
+     "link": "http://www.breaknews.com/1256361"
+    }
+   ],
+   "signal": 15,
+   "spread": false,
+   "score": 51,
+   "reasons": [
+    "대형 IP·유통",
+    "테크",
+    "기사 5건"
+   ],
+   "trend": {
+    "latest": 58.28,
+    "baseline": 49.61,
+    "ratio": 1.17
+   },
+   "important": false,
+   "history": {
+    "hits": 3,
+    "spread": 0,
+    "examples": [
+     {
+      "title": "[삼성전자] 신상 출시",
+      "date": "2026-11-13",
+      "article_count": 90,
+      "spread": false,
+      "link": "https://www.news2day.co.kr/article/20261111500255"
+     },
+     {
+      "title": "[삼성전자] 신상 출시",
+      "date": "2026-11-02",
+      "article_count": 12,
+      "spread": false,
+      "link": "https://game.donga.com/124855/"
+     }
+    ]
+   }
+  },
+  {
    "id": "eb5ac42f13",
    "brand": "클리오",
    "ip": null,
@@ -630,58 +703,6 @@
     "latest": 81.19,
     "baseline": 65.64,
     "ratio": 1.24
-   },
-   "important": false
-  },
-  {
-   "id": "23ecef2f03",
-   "brand": "LG전자",
-   "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "테크",
-   "title": "[LG전자] 신상 출시",
-   "date": "2026-11-30",
-   "end": null,
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-12-04",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 47,
-   "link": "https://www.businesspost.co.kr/BP?command=article_view&num=449716",
-   "articles": [
-    {
-     "title": "LG전자, 상업용 디스플레이 공개…차세대 영상전송 기술 'IPMX' 내장",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=329782"
-    },
-    {
-     "title": "LG전자, 고화질 영상전송 사이니지 공개",
-     "link": "https://www.segye.com/newsView/20261203516961?OutUrl=naver"
-    },
-    {
-     "title": "LG전자, 외장 수신장비 없앤 상업용 사이니지 선보여…IPMX 기술 내장",
-     "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=769724"
-    },
-    {
-     "title": "[전자 레이더] LG전자·삼성전자, 새 기술·서비스 공개…IPMX 화면·퍼스...",
-     "link": "http://www.thevaluenews.co.kr/news/view.php?idx=203967"
-    },
-    {
-     "title": "LG전자, 고화질 영상전송 기술 'IPMX' 탑재 상업용 디스플레이 공개",
-     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5063134"
-    }
-   ],
-   "signal": 0,
-   "spread": false,
-   "score": 50,
-   "reasons": [
-    "테크",
-    "기사 47건"
-   ],
-   "trend": {
-    "latest": 88.87,
-    "baseline": 40.46,
-    "ratio": 2.2
    },
    "important": false
   }
@@ -973,9 +994,13 @@
    "last_seen": "2026-12-04",
    "limited": "상시",
    "has_date": false,
-   "article_count": 4,
+   "article_count": 5,
    "link": "http://www.breaknews.com/1256361",
    "articles": [
+    {
+     "title": "삼성전자, CES 2027서 TV·가전·모바일 잇는 AI 통합 경험 공개",
+     "link": "http://www.dailypop.kr/news/articleView.html?idxno=105355"
+    },
     {
      "title": "삼성 AI 안경 인텔리전트, 美 출시 초읽기…메타·레이밴 연합 깰까",
      "link": "http://www.srtimes.kr/news/articleView.html?idxno=219424"
@@ -995,17 +1020,18 @@
    ],
    "signal": 15,
    "spread": false,
-   "score": 48,
+   "score": 51,
    "reasons": [
     "대형 IP·유통",
     "테크",
-    "기사 4건"
+    "기사 5건"
    ],
    "trend": {
     "latest": 58.28,
     "baseline": 49.61,
     "ratio": 1.17
    },
+   "important": false,
    "history": {
     "hits": 3,
     "spread": 0,
