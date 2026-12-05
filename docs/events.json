@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T05:24:06+09:00",
+ "updated_at": "2026-12-06T06:19:06+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -344,12 +344,16 @@
    "date": "2026-12-02",
    "end": null,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "limited": "시즌반복",
    "has_date": false,
-   "article_count": 15,
+   "article_count": 16,
    "link": "https://zdnet.co.kr/view/?no=20261202084831",
    "articles": [
+    {
+     "title": "폴바셋 '이찬혁 러그'부터 스타벅스 '렉슨 스피커'까지, 커피전문점 연...",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453644"
+    },
     {
      "title": "공짜로 받은 컵을 2만원에?…줄서기 알바 등장한 스타벅스",
      "link": "https://www.hankyung.com/article/2026120513217"
@@ -365,10 +369,6 @@
     {
      "title": "\"스타벅스 절대 안 간다\"더니…월간 결제액, 논란 전 수준 넘었다",
      "link": "https://www.edaily.co.kr/News/Read?newsId=04132806645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
-    },
-    {
-     "title": "남산에 한옥 품은 스타벅스…‘더남산서울타워점’ 열고 신뢰 회복·질...",
-     "link": "https://www.sportsseoul.com/news/read/1654384?ref=naver"
     }
    ],
    "signal": 55,
@@ -377,7 +377,7 @@
    "reasons": [
     "확산",
     "대형 IP·유통",
-    "기사 15건"
+    "기사 16건"
    ],
    "trend": {
     "latest": 4.33,
