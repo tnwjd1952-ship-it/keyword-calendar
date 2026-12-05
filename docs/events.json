@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T18:51:49+09:00",
+ "updated_at": "2026-12-05T19:52:33+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -73,9 +73,13 @@
    "last_seen": "2026-12-05",
    "limited": "수량한정",
    "has_date": false,
-   "article_count": 11,
+   "article_count": 12,
    "link": "https://www.viva100.com/article/20261201500454",
    "articles": [
+    {
+     "title": "“스타벅스 안 간다더니” 키티 굿즈는 8분 만에 품절…결제액도 올해 ...",
+     "link": "https://www.sedaily.com/article/20123159?ref=naver"
+    },
     {
      "title": "“이 컵 뭐길래, 공짜로 주던 컵이 4만원”…스타벅스 헬로키티 컵 ‘웃...",
      "link": "https://www.mk.co.kr/article/12226912"
@@ -91,22 +95,18 @@
     {
      "title": "커피 사면 주는 '공짜컵' 2만원에 되팔이?…스벅, 헬로키티컵 줄서기 알...",
      "link": "https://www.mt.co.kr/living/2026/12/05/2026120513034626421"
-    },
-    {
-     "title": "8분 만에 품절, 중고시장선 두 배…스타벅스 다시 줄 세운 ‘헬로키티’...",
-     "link": "https://biz.heraldcorp.com/article/10960021?ref=naver"
     }
    ],
    "signal": 85,
    "spread": true,
-   "score": 131,
+   "score": 132,
    "reasons": [
     "확산",
     "콜라보",
     "한정",
     "대형 IP·유통",
     "캐릭터",
-    "기사 11건"
+    "기사 12건"
    ],
    "trend": {
     "latest": 3.08,
