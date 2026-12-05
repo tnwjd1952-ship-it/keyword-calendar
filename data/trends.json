@@ -1,134 +1,134 @@
 {
- "checked_on": "2026-12-04",
+ "checked_on": "2026-12-05",
  "period": [
-  "2026-11-04",
-  "2026-12-03"
+  "2026-11-05",
+  "2026-12-04"
  ],
  "results": {
   "올리브영": {
-   "latest": 12.47,
-   "baseline": 7.37,
-   "ratio": 1.69
+   "latest": 11.07,
+   "baseline": 7.4,
+   "ratio": 1.49
   },
   "스타벅스×헬로키티": {
-   "latest": 5.29,
-   "baseline": 0.65,
-   "ratio": 8.1
+   "latest": 3.08,
+   "baseline": 0.84,
+   "ratio": 3.66
+  },
+  "애플 아이폰": {
+   "latest": 0.52,
+   "baseline": 0.52,
+   "ratio": 1.0
   },
   "스타벅스": {
-   "latest": 6.72,
-   "baseline": 3.41,
-   "ratio": 1.97
+   "latest": 4.33,
+   "baseline": 3.56,
+   "ratio": 1.21
   },
   "삼성전자": {
-   "latest": 58.28,
-   "baseline": 49.61,
-   "ratio": 1.17
+   "latest": 61.17,
+   "baseline": 49.59,
+   "ratio": 1.23
   },
   "무신사": {
-   "latest": 12.73,
-   "baseline": 8.87,
-   "ratio": 1.44
+   "latest": 43.49,
+   "baseline": 50.61,
+   "ratio": 0.86
   },
   "삼성전자 갤럭시": {
-   "latest": 13.02,
-   "baseline": 6.67,
-   "ratio": 1.95
+   "latest": 1.62,
+   "baseline": 1.72,
+   "ratio": 0.94
   },
   "테슬라": {
-   "latest": 93.13,
-   "baseline": 72.06,
+   "latest": 23.2,
+   "baseline": 17.99,
    "ratio": 1.29
   },
   "포켓몬": {
-   "latest": 8.04,
-   "baseline": 6.48,
-   "ratio": 1.24
-  },
-  "아모레퍼시픽": {
-   "latest": 15.86,
-   "baseline": 12.75,
-   "ratio": 1.24
-  },
-  "LG생활건강": {
-   "latest": 4.7,
-   "baseline": 4.7,
+   "latest": 1.63,
+   "baseline": 1.63,
    "ratio": 1.0
   },
-  "애플 아이폰": {
-   "latest": 42.23,
-   "baseline": 26.2,
-   "ratio": 1.61
+  "아모레퍼시픽": {
+   "latest": 3.95,
+   "baseline": 3.21,
+   "ratio": 1.23
+  },
+  "LG생활건강": {
+   "latest": 1.74,
+   "baseline": 1.71,
+   "ratio": 1.01
   },
   "디올 뷰티": {
-   "latest": 4.18,
-   "baseline": 5.05,
-   "ratio": 0.83
+   "latest": 0.71,
+   "baseline": 0.83,
+   "ratio": 0.85
   },
-  "산리오": {
-   "latest": 8.13,
-   "baseline": 5.91,
-   "ratio": 1.38
+  "다이소": {
+   "latest": 75.16,
+   "baseline": 81.05,
+   "ratio": 0.93
   },
   "애플": {
-   "latest": 86.81,
-   "baseline": 81.37,
+   "latest": 14.75,
+   "baseline": 13.76,
    "ratio": 1.07
   },
-  "세븐일레븐": {
-   "latest": 41.56,
-   "baseline": 30.86,
-   "ratio": 1.35
-  },
   "클리오": {
-   "latest": 1.69,
-   "baseline": 1.46,
-   "ratio": 1.15
+   "latest": 1.05,
+   "baseline": 1.02,
+   "ratio": 1.03
+  },
+  "세븐일레븐": {
+   "latest": 8.01,
+   "baseline": 7.56,
+   "ratio": 1.06
   },
   "치이카와": {
-   "latest": 27.19,
-   "baseline": 38.88,
-   "ratio": 0.7
+   "latest": 29.16,
+   "baseline": 38.17,
+   "ratio": 0.76
   },
   "현대자동차": {
    "latest": 81.19,
-   "baseline": 65.64,
-   "ratio": 1.24
+   "baseline": 65.09,
+   "ratio": 1.25
   },
   "LG전자": {
    "latest": 88.87,
-   "baseline": 40.46,
+   "baseline": 40.42,
    "ratio": 2.2
   },
   "미샤": {
-   "latest": 2.27,
-   "baseline": 2.22,
-   "ratio": 1.02
+   "latest": 2.2,
+   "baseline": 2.19,
+   "ratio": 1.0
   },
   "롯데리아": {
-   "latest": 78.06,
-   "baseline": 82.25,
-   "ratio": 0.95
+   "latest": 2.28,
+   "baseline": 2.18,
+   "ratio": 1.05
   },
   "헤라": {
-   "latest": 16.75,
-   "baseline": 13.79,
-   "ratio": 1.22
+   "latest": 0.44,
+   "baseline": 0.37,
+   "ratio": 0.89
+  },
+  "구글": {
+   "latest": 94.52,
+   "baseline": 95.03,
+   "ratio": 0.99
   },
   "파리바게뜨": {
-   "latest": 7.02,
-   "baseline": 7.42,
-   "ratio": 0.95
+   "latest": 0.19,
+   "baseline": 0.2,
+   "ratio": 0.37
   },
-  "헬로키티": {
-   "latest": 16.78,
-   "baseline": 9.18,
-   "ratio": 1.83
-  },
-  "CU": {
-   "latest": 35.76,
-   "baseline": 39.83,
-   "ratio": 0.9
+  "이마트24": {
+   "latest": 0.42,
+   "baseline": 0.43,
+   "ratio": 0.84
   }
  }
 }
