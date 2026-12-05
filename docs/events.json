@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T23:04:44+09:00",
+ "updated_at": "2026-12-06T00:14:50+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -935,6 +935,62 @@
     "일정 확정",
     "기사 90건"
    ],
+   "important": true
+  },
+  {
+   "id": "ce851143a2",
+   "brand": "삼성전자",
+   "ip": null,
+   "round": null,
+   "group": "발표",
+   "category": "테크",
+   "title": "[삼성전자] 공개 발표회",
+   "date": "2027-01-05",
+   "end": null,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
+   "limited": "시즌반복",
+   "has_date": true,
+   "article_count": 118,
+   "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065574082317420",
+   "articles": [
+    {
+     "title": "삼성전자 첫 ‘2000불 탑’ AI 메모리로 새 역사",
+     "link": "https://www.sedaily.com/article/20122995?ref=naver"
+    },
+    {
+     "title": "삼성디스플레이, 대형개발실장에 안기완 부사장 선임",
+     "link": "https://zdnet.co.kr/view/?no=20261204153853"
+    },
+    {
+     "title": "삼성전자, 내년 1월 4일 '더 퍼스트 룩 2027' 개최… AI 신제품 공개",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363814"
+    },
+    {
+     "title": "반도체 호황의 역설…삼성전자, 메모리 웃고 스마트폰 원가 부담 내년 ...",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568930"
+    },
+    {
+     "title": "삼성전자, CES 2027서 AI 신제품 공개…노태문 사장 비전 발표",
+     "link": "http://www.kjdaily.com/article.php?aid=1796311727694259276"
+    }
+   ],
+   "signal": 55,
+   "spread": false,
+   "score": 105,
+   "reasons": [
+    "한정",
+    "대형 IP·유통",
+    "대형 발표회",
+    "테크",
+    "일정 확정",
+    "기사 118건"
+   ],
+   "trend": {
+    "latest": 61.17,
+    "baseline": 49.59,
+    "ratio": 1.23
+   },
    "important": true
   }
  ]
