@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T07:17:49+09:00",
+ "updated_at": "2026-12-06T08:14:38+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -387,6 +387,134 @@
    "important": true
   },
   {
+   "id": "3747a495e2",
+   "brand": "스타벅스",
+   "ip": "헬로키티",
+   "round": 1,
+   "group": "증정",
+   "category": "캐릭터",
+   "title": "[스타벅스×헬로키티] 1차 리유저블컵 증정",
+   "date": "2026-12-03",
+   "end": null,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-06",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 5,
+   "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196535",
+   "articles": [
+    {
+     "title": "프리퀀시·헬로키티에 다시 줄 섰다…스타벅스 결제액 연중 최대",
+     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261204235404vj1"
+    },
+    {
+     "title": "키티 컵에 다시 줄 선 고객들…스타벅스, 적자 벗어날까 [D테일]",
+     "link": "https://www.ddaily.co.kr/page/view/2026120514290036895"
+    },
+    {
+     "title": "불매 멈췄나... 스타벅스 '헬로키티 리유저블 컵 1차' 오늘까지, 2차 일...",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1197317"
+    },
+    {
+     "title": "SNS에서 난리 난 스타벅스 '헬로키티 컵'…이렇게 해야 받을 수 있다",
+     "link": "https://www.wikitree.co.kr/articles/1179250"
+    },
+    {
+     "title": "스타벅스, 헬로키티 리유저블 컵 2종 출시... 이벤트 기간·대상 음료는...",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196535"
+    }
+   ],
+   "signal": 50,
+   "spread": false,
+   "score": 86,
+   "reasons": [
+    "이벤트·발표",
+    "대형 IP·유통",
+    "캐릭터",
+    "일정 확정",
+    "기사 5건"
+   ],
+   "trend": {
+    "latest": 3.08,
+    "baseline": 0.84,
+    "ratio": 3.66
+   },
+   "important": false,
+   "history": {
+    "hits": 7,
+    "spread": 3,
+    "examples": [
+     {
+      "title": "[스타벅스×헬로키티] MD 출시",
+      "date": "2026-11-16",
+      "article_count": 26,
+      "spread": true,
+      "link": "https://www.insight.co.kr/news/582211"
+     },
+     {
+      "title": "[스타벅스] MD 출시",
+      "date": "2026-11-15",
+      "article_count": 73,
+      "spread": true,
+      "link": "http://www.srtimes.kr/news/articleView.html?idxno=218713"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b7a0f7bea1",
+   "brand": "현대자동차",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "테크",
+   "title": "[현대자동차] 신상 출시",
+   "date": "2026-12-03",
+   "end": null,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-06",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 9,
+   "link": "https://www.viva100.com/article/20261206500025",
+   "articles": [
+    {
+     "title": "부분변경 앞두고도 미국서 신기록, 현대차 싼타페 하이브리드 7배 뛴 배...",
+     "link": "https://www.viva100.com/article/20261206500025"
+    },
+    {
+     "title": "미국선 현대차가 무인택시 굴리는데 한국은 아직 운전자 보조…‘제2의...",
+     "link": "https://weekly.khan.co.kr/article/202612051717001"
+    },
+    {
+     "title": "[정의선의 새로운 도전①] 현대차, 58년 울산 생산기지 재편…세계 제조...",
+     "link": "https://www.g-enews.com/view.php?ud=202612041625204359112616b072_1"
+    },
+    {
+     "title": "현대차·GM 공동개발 신차, 2028년 출시 차질 빚나",
+     "link": "https://www.kpinews.kr/newsView/1065562142715231"
+    },
+    {
+     "title": "현대차, 부분변경 '더 뉴 싼타페' 티저 공개…이달 전체 디자인 선보인...",
+     "link": "https://www.fetv.co.kr/news/articleView.html?idxno=314702"
+    }
+   ],
+   "signal": 40,
+   "spread": true,
+   "score": 83,
+   "reasons": [
+    "확산",
+    "테크",
+    "기사 9건"
+   ],
+   "trend": {
+    "latest": 81.19,
+    "baseline": 65.09,
+    "ratio": 1.25
+   },
+   "important": false
+  },
+  {
    "id": "f3efd690ed",
    "brand": "LG생활건강",
    "ip": null,
@@ -545,132 +673,6 @@
     "ratio": 1.07
    },
    "important": true
-  },
-  {
-   "id": "87eae2a72d",
-   "brand": "삼성전자",
-   "ip": "갤럭시",
-   "round": null,
-   "group": "출시",
-   "category": "테크",
-   "title": "[삼성전자 갤럭시] 신상 출시",
-   "date": "2026-12-02",
-   "end": null,
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-05",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 8,
-   "link": "https://kbench.com/?q=node/283816",
-   "articles": [
-    {
-     "title": "갤럭시 S27 울트라 배터리 5,700mAh로 커진다는 유출…충전은 60W 그대로",
-     "link": "https://www.wikitree.co.kr/articles/1180546"
-    },
-    {
-     "title": "갤럭시S27 프로·울트라, 카메라 어떻게 나올까",
-     "link": "https://zdnet.co.kr/view/?no=20261204101055"
-    },
-    {
-     "title": "삼성전자 갤럭시 게이밍 생태계 확장으로 젊은층 수요 겨냥, 넥슨과 '플...",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453631"
-    },
-    {
-     "title": "삼성 '갤럭시 S27' 수익성 승부수…일부 AI 기능 유료 전환한다",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905258"
-    },
-    {
-     "title": "'갤럭시 Z 폴드8' 출시 3주 판매량 '아이폰 듀오'보다 2% 앞서",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3454115"
-    }
-   ],
-   "signal": 15,
-   "spread": false,
-   "score": 57,
-   "reasons": [
-    "대형 IP·유통",
-    "테크",
-    "기사 8건"
-   ],
-   "trend": {
-    "latest": 1.62,
-    "baseline": 1.72,
-    "ratio": 0.94
-   },
-   "important": false,
-   "history": {
-    "hits": 3,
-    "spread": 0,
-    "examples": [
-     {
-      "title": "[삼성전자 갤럭시] 공개 발표회",
-      "date": "2026-11-24",
-      "article_count": 20,
-      "spread": false,
-      "link": "https://www.startuptoday.co.kr/news/articleView.html?idxno=818986"
-     },
-     {
-      "title": "[삼성전자] 신상 출시",
-      "date": "2026-11-13",
-      "article_count": 90,
-      "spread": false,
-      "link": "https://www.news2day.co.kr/article/20261111500255"
-     }
-    ]
-   }
-  },
-  {
-   "id": "eb5ac42f13",
-   "brand": "클리오",
-   "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "뷰티",
-   "title": "[클리오] 기획세트",
-   "date": "2026-11-30",
-   "end": null,
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-12-04",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 7,
-   "link": "http://www.weeklytoday.com/news/articleView.html?idxno=803217",
-   "articles": [
-    {
-     "title": "[위클리오늘] 어그(UGG), 어뮤즈(AMUSE)(12.4)",
-     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804524"
-    },
-    {
-     "title": "[위클리오늘] 코웨이, 아모레퍼시픽, 이랜드이츠(12.04)",
-     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804605"
-    },
-    {
-     "title": "[위클리오늘] 현대차, '더 뉴 싼타페' 티저 공개···전·후면 디자인 ...",
-     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804368"
-    },
-    {
-     "title": "[위클리오늘] 마사회, 아모레퍼시픽, 이랜드(12.01)",
-     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804154"
-    },
-    {
-     "title": "[위클리오늘] 산업일반 소식_동아쏘시오그룹, 생활정원(11.30)",
-     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=803996"
-    }
-   ],
-   "signal": 15,
-   "spread": false,
-   "score": 55,
-   "reasons": [
-    "한정",
-    "뷰티",
-    "기사 7건"
-   ],
-   "trend": {
-    "latest": 1.05,
-    "baseline": 1.02,
-    "ratio": 1.03
-   },
-   "important": false
   }
  ],
  "watch": [
@@ -685,12 +687,20 @@
    "date": "2026-12-03",
    "end": null,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-06",
    "limited": "상시",
    "has_date": true,
-   "article_count": 3,
+   "article_count": 5,
    "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196535",
    "articles": [
+    {
+     "title": "프리퀀시·헬로키티에 다시 줄 섰다…스타벅스 결제액 연중 최대",
+     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261204235404vj1"
+    },
+    {
+     "title": "키티 컵에 다시 줄 선 고객들…스타벅스, 적자 벗어날까 [D테일]",
+     "link": "https://www.ddaily.co.kr/page/view/2026120514290036895"
+    },
     {
      "title": "불매 멈췄나... 스타벅스 '헬로키티 리유저블 컵 1차' 오늘까지, 2차 일...",
      "link": "https://www.ggilbo.com/news/articleView.html?idxno=1197317"
@@ -704,20 +714,22 @@
      "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196535"
     }
    ],
-   "signal": 25,
+   "signal": 50,
    "spread": false,
-   "score": 55,
+   "score": 86,
    "reasons": [
+    "이벤트·발표",
     "대형 IP·유통",
     "캐릭터",
     "일정 확정",
-    "기사 3건"
+    "기사 5건"
    ],
    "trend": {
     "latest": 3.08,
     "baseline": 0.84,
     "ratio": 3.66
    },
+   "important": false,
    "history": {
     "hits": 7,
     "spread": 3,
