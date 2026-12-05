@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T14:59:20+09:00",
+ "updated_at": "2026-12-05T16:10:53+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -73,9 +73,13 @@
    "last_seen": "2026-12-05",
    "limited": "수량한정",
    "has_date": false,
-   "article_count": 8,
+   "article_count": 9,
    "link": "https://www.viva100.com/article/20261201500454",
    "articles": [
+    {
+     "title": "\"너무 예뻐, 대신 사다 주세요 제발\"…스벅 헬로키티 굿즈 인기 '대폭발...",
+     "link": "https://view.asiae.co.kr/article/2026120515061802678"
+    },
     {
      "title": "커피 사면 주는 '공짜컵' 2만원에 되팔이?…스벅, 헬로키티컵 줄서기 알...",
      "link": "https://www.mt.co.kr/living/2026/12/05/2026120513034626421"
@@ -91,22 +95,18 @@
     {
      "title": "헬로키티·겨울 굿즈 통했다···스타벅스 11월 결제액 38% 반등",
      "link": "https://www.seoulfn.com/news/articleView.html?idxno=644937"
-    },
-    {
-     "title": "스타벅스, '차이 티 라떼' 2주 만에 20만 잔 판매… 헬로키티 협업 행사...",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1197449"
     }
    ],
    "signal": 85,
    "spread": true,
-   "score": 127,
+   "score": 128,
    "reasons": [
     "확산",
     "콜라보",
     "한정",
     "대형 IP·유통",
     "캐릭터",
-    "기사 8건"
+    "기사 9건"
    ],
    "trend": {
     "latest": 3.08,
@@ -367,9 +367,13 @@
    "last_seen": "2026-12-05",
    "limited": "시즌반복",
    "has_date": false,
-   "article_count": 14,
+   "article_count": 15,
    "link": "https://zdnet.co.kr/view/?no=20261202084831",
    "articles": [
+    {
+     "title": "공짜로 받은 컵을 2만원에?…줄서기 알바 등장한 스타벅스",
+     "link": "https://www.hankyung.com/article/2026120513217"
+    },
     {
      "title": "“스타벅스 다신 안간다더니, 더 갔다”…한달 결제액, 논란 전 수준 넘...",
      "link": "https://www.etnews.com/20261205000055"
@@ -385,19 +389,15 @@
     {
      "title": "남산에 한옥 품은 스타벅스…‘더남산서울타워점’ 열고 신뢰 회복·질...",
      "link": "https://www.sportsseoul.com/news/read/1654384?ref=naver"
-    },
-    {
-     "title": "'불매' 반년 만에 다시 줄 선 스타벅스…떠난 이용자 절반 넘게 돌아왔...",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890537"
     }
    ],
    "signal": 55,
    "spread": true,
-   "score": 94,
+   "score": 95,
    "reasons": [
     "확산",
     "대형 IP·유통",
-    "기사 14건"
+    "기사 15건"
    ],
    "trend": {
     "latest": 4.33,
@@ -708,9 +708,13 @@
    "last_seen": "2026-12-05",
    "limited": "수량한정",
    "has_date": false,
-   "article_count": 8,
+   "article_count": 9,
    "link": "https://www.viva100.com/article/20261201500454",
    "articles": [
+    {
+     "title": "\"너무 예뻐, 대신 사다 주세요 제발\"…스벅 헬로키티 굿즈 인기 '대폭발...",
+     "link": "https://view.asiae.co.kr/article/2026120515061802678"
+    },
     {
      "title": "커피 사면 주는 '공짜컵' 2만원에 되팔이?…스벅, 헬로키티컵 줄서기 알...",
      "link": "https://www.mt.co.kr/living/2026/12/05/2026120513034626421"
@@ -726,22 +730,18 @@
     {
      "title": "헬로키티·겨울 굿즈 통했다···스타벅스 11월 결제액 38% 반등",
      "link": "https://www.seoulfn.com/news/articleView.html?idxno=644937"
-    },
-    {
-     "title": "스타벅스, '차이 티 라떼' 2주 만에 20만 잔 판매… 헬로키티 협업 행사...",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1197449"
     }
    ],
    "signal": 85,
    "spread": true,
-   "score": 127,
+   "score": 128,
    "reasons": [
     "확산",
     "콜라보",
     "한정",
     "대형 IP·유통",
     "캐릭터",
-    "기사 8건"
+    "기사 9건"
    ],
    "trend": {
     "latest": 3.08,
