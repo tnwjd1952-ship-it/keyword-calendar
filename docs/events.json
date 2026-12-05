@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T11:03:06+09:00",
+ "updated_at": "2026-12-05T12:37:37+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -14,12 +14,16 @@
    "date": "2026-11-23",
    "end": null,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "limited": "수량한정",
    "has_date": false,
-   "article_count": 58,
+   "article_count": 59,
    "link": "https://www.news1.kr/industry/distribution/6360814",
    "articles": [
+    {
+     "title": "올리브영서 포착된 K뷰티 변화, 헤어케어 시장 부상 [뉴스Q]",
+     "link": "https://www.newsq.co.kr/news/articleView.html?idxno=501195"
+    },
     {
      "title": "[유통레이더] CJ올리브영, G마켓, 홈플러스 익스프레스, 아모레퍼시픽,...",
      "link": "https://daily.hankooki.com/news/articleView.html?idxno=1432263"
@@ -35,10 +39,6 @@
     {
      "title": "[민주 유통가] CJ올리브영·아모레퍼시픽·LG생활건강",
      "link": "http://www.iminju.net/news/articleView.html?idxno=173603"
-    },
-    {
-     "title": "오픈AI '닷츠', 한국 쇼핑 시장 진출…올리브영·무신사 상품 찾는다",
-     "link": "https://zdnet.co.kr/view/?no=20261203153925"
     }
    ],
    "signal": 85,
@@ -50,7 +50,7 @@
     "한정",
     "대형 IP·유통",
     "뷰티",
-    "기사 58건"
+    "기사 59건"
    ],
    "trend": {
     "latest": 11.07,
@@ -70,12 +70,16 @@
    "date": "2026-12-01",
    "end": null,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "limited": "수량한정",
    "has_date": false,
-   "article_count": 6,
+   "article_count": 7,
    "link": "https://www.viva100.com/article/20261201500454",
    "articles": [
+    {
+     "title": "8분 만에 품절, 중고시장선 두 배…스타벅스 다시 줄 세운 ‘헬로키티’...",
+     "link": "https://biz.heraldcorp.com/article/10960021?ref=naver"
+    },
     {
      "title": "공짜 '키티컵'에 오픈런까지…30분 먼저 갔더니｜적자 스벅의 반격?[씬...",
      "link": "http://www.yonhapnewstv.co.kr/news/MYH20261204133545vkB"
@@ -91,22 +95,18 @@
     {
      "title": "“대신 줄 서주세요”…스타벅스 ‘키티컵’에 대리구매 알바 등장",
      "link": "https://www.edaily.co.kr/News/Read?newsId=04083606645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
-    },
-    {
-     "title": "‘굿즈 천재‘ 스벅, 헬로키티 컵 오픈런…무료로 준다?",
-     "link": "https://biz.sbs.co.kr/article_hub/20000350354?division=NAVER"
     }
    ],
    "signal": 85,
    "spread": true,
-   "score": 123,
+   "score": 125,
    "reasons": [
     "확산",
     "콜라보",
     "한정",
     "대형 IP·유통",
     "캐릭터",
-    "기사 6건"
+    "기사 7건"
    ],
    "trend": {
     "latest": 3.08,
@@ -367,9 +367,13 @@
    "last_seen": "2026-12-05",
    "limited": "시즌반복",
    "has_date": false,
-   "article_count": 13,
+   "article_count": 14,
    "link": "https://zdnet.co.kr/view/?no=20261202084831",
    "articles": [
+    {
+     "title": "“스타벅스 다신 안간다더니, 더 갔다”…한달 결제액, 논란 전 수준 넘...",
+     "link": "https://www.etnews.com/20261205000055"
+    },
     {
      "title": "2만3000원짜리 컵이 5만원대…불매·적자에 흔들린 스타벅스 다시 붐빈...",
      "link": "https://www.segye.com/newsView/20261205501125?OutUrl=naver"
@@ -385,19 +389,15 @@
     {
      "title": "'불매' 반년 만에 다시 줄 선 스타벅스…떠난 이용자 절반 넘게 돌아왔...",
      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890537"
-    },
-    {
-     "title": "“오히려 스타벅스 더 간다” 월간 결제액 올해 최대…굿즈는 8분 만에...",
-     "link": "https://biz.heraldcorp.com/article/10959123?ref=naver"
     }
    ],
    "signal": 55,
    "spread": true,
-   "score": 93,
+   "score": 94,
    "reasons": [
     "확산",
     "대형 IP·유통",
-    "기사 13건"
+    "기사 14건"
    ],
    "trend": {
     "latest": 4.33,
@@ -705,12 +705,16 @@
    "date": "2026-12-01",
    "end": null,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "limited": "수량한정",
    "has_date": false,
-   "article_count": 6,
+   "article_count": 7,
    "link": "https://www.viva100.com/article/20261201500454",
    "articles": [
+    {
+     "title": "8분 만에 품절, 중고시장선 두 배…스타벅스 다시 줄 세운 ‘헬로키티’...",
+     "link": "https://biz.heraldcorp.com/article/10960021?ref=naver"
+    },
     {
      "title": "공짜 '키티컵'에 오픈런까지…30분 먼저 갔더니｜적자 스벅의 반격?[씬...",
      "link": "http://www.yonhapnewstv.co.kr/news/MYH20261204133545vkB"
@@ -726,22 +730,18 @@
     {
      "title": "“대신 줄 서주세요”…스타벅스 ‘키티컵’에 대리구매 알바 등장",
      "link": "https://www.edaily.co.kr/News/Read?newsId=04083606645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
-    },
-    {
-     "title": "‘굿즈 천재‘ 스벅, 헬로키티 컵 오픈런…무료로 준다?",
-     "link": "https://biz.sbs.co.kr/article_hub/20000350354?division=NAVER"
     }
    ],
    "signal": 85,
    "spread": true,
-   "score": 123,
+   "score": 125,
    "reasons": [
     "확산",
     "콜라보",
     "한정",
     "대형 IP·유통",
     "캐릭터",
-    "기사 6건"
+    "기사 7건"
    ],
    "trend": {
     "latest": 3.08,
