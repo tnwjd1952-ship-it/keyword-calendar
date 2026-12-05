@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T16:10:53+09:00",
+ "updated_at": "2026-12-05T17:32:02+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -73,9 +73,13 @@
    "last_seen": "2026-12-05",
    "limited": "수량한정",
    "has_date": false,
-   "article_count": 9,
+   "article_count": 10,
    "link": "https://www.viva100.com/article/20261201500454",
    "articles": [
+    {
+     "title": "\"음료 사면 주던 컵이 4만원\"…스타벅스 헬로키티컵, 중고장터서 웃돈",
+     "link": "https://www.newsis.com/view/NISX20261205_0003897028"
+    },
     {
      "title": "\"너무 예뻐, 대신 사다 주세요 제발\"…스벅 헬로키티 굿즈 인기 '대폭발...",
      "link": "https://view.asiae.co.kr/article/2026120515061802678"
@@ -91,49 +95,25 @@
     {
      "title": "공짜 '키티컵'에 오픈런까지…30분 먼저 갔더니｜적자 스벅의 반격?[씬...",
      "link": "http://www.yonhapnewstv.co.kr/news/MYH20261204133545vkB"
-    },
-    {
-     "title": "헬로키티·겨울 굿즈 통했다···스타벅스 11월 결제액 38% 반등",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=644937"
     }
    ],
    "signal": 85,
    "spread": true,
-   "score": 128,
+   "score": 130,
    "reasons": [
     "확산",
     "콜라보",
     "한정",
     "대형 IP·유통",
     "캐릭터",
-    "기사 9건"
+    "기사 10건"
    ],
    "trend": {
     "latest": 3.08,
     "baseline": 0.84,
     "ratio": 3.66
    },
-   "important": false,
-   "history": {
-    "hits": 7,
-    "spread": 3,
-    "examples": [
-     {
-      "title": "[스타벅스×헬로키티] MD 출시",
-      "date": "2026-11-16",
-      "article_count": 26,
-      "spread": true,
-      "link": "https://www.insight.co.kr/news/582211"
-     },
-     {
-      "title": "[스타벅스] MD 출시",
-      "date": "2026-11-15",
-      "article_count": 73,
-      "spread": true,
-      "link": "http://www.srtimes.kr/news/articleView.html?idxno=218713"
-     }
-    ]
-   }
+   "important": true
   },
   {
    "id": "a47bacb05d",
@@ -695,60 +675,49 @@
  ],
  "watch": [
   {
-   "id": "a684531254",
+   "id": "3747a495e2",
    "brand": "스타벅스",
    "ip": "헬로키티",
-   "round": null,
-   "group": "출시",
+   "round": 1,
+   "group": "증정",
    "category": "캐릭터",
-   "title": "[스타벅스×헬로키티] MD 출시",
-   "date": "2026-12-01",
+   "title": "[스타벅스×헬로키티] 1차 리유저블컵 증정",
+   "date": "2026-12-03",
    "end": null,
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-05",
-   "limited": "수량한정",
-   "has_date": false,
-   "article_count": 9,
-   "link": "https://www.viva100.com/article/20261201500454",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 3,
+   "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196535",
    "articles": [
     {
-     "title": "\"너무 예뻐, 대신 사다 주세요 제발\"…스벅 헬로키티 굿즈 인기 '대폭발...",
-     "link": "https://view.asiae.co.kr/article/2026120515061802678"
+     "title": "불매 멈췄나... 스타벅스 '헬로키티 리유저블 컵 1차' 오늘까지, 2차 일...",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1197317"
     },
     {
-     "title": "커피 사면 주는 '공짜컵' 2만원에 되팔이?…스벅, 헬로키티컵 줄서기 알...",
-     "link": "https://www.mt.co.kr/living/2026/12/05/2026120513034626421"
+     "title": "SNS에서 난리 난 스타벅스 '헬로키티 컵'…이렇게 해야 받을 수 있다",
+     "link": "https://www.wikitree.co.kr/articles/1179250"
     },
     {
-     "title": "8분 만에 품절, 중고시장선 두 배…스타벅스 다시 줄 세운 ‘헬로키티’...",
-     "link": "https://biz.heraldcorp.com/article/10960021?ref=naver"
-    },
-    {
-     "title": "공짜 '키티컵'에 오픈런까지…30분 먼저 갔더니｜적자 스벅의 반격?[씬...",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261204133545vkB"
-    },
-    {
-     "title": "헬로키티·겨울 굿즈 통했다···스타벅스 11월 결제액 38% 반등",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=644937"
+     "title": "스타벅스, 헬로키티 리유저블 컵 2종 출시... 이벤트 기간·대상 음료는...",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196535"
     }
    ],
-   "signal": 85,
-   "spread": true,
-   "score": 128,
+   "signal": 25,
+   "spread": false,
+   "score": 55,
    "reasons": [
-    "확산",
-    "콜라보",
-    "한정",
     "대형 IP·유통",
     "캐릭터",
-    "기사 9건"
+    "일정 확정",
+    "기사 3건"
    ],
    "trend": {
     "latest": 3.08,
     "baseline": 0.84,
     "ratio": 3.66
    },
-   "important": false,
    "history": {
     "hits": 7,
     "spread": 3,
