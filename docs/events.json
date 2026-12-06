@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T08:14:38+09:00",
+ "updated_at": "2026-12-06T09:15:34+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -53,9 +53,9 @@
     "기사 59건"
    ],
    "trend": {
-    "latest": 11.07,
-    "baseline": 7.4,
-    "ratio": 1.49
+    "latest": 11.78,
+    "baseline": 7.43,
+    "ratio": 1.59
    },
    "important": true
   },
@@ -109,9 +109,9 @@
     "기사 12건"
    ],
    "trend": {
-    "latest": 3.08,
-    "baseline": 0.84,
-    "ratio": 3.66
+    "latest": 1.45,
+    "baseline": 0.95,
+    "ratio": 1.52
    },
    "important": true
   },
@@ -164,9 +164,9 @@
     "기사 25건"
    ],
    "trend": {
-    "latest": 0.52,
+    "latest": 0.51,
     "baseline": 0.52,
-    "ratio": 1.0
+    "ratio": 0.98
    },
    "important": true
   },
@@ -218,9 +218,9 @@
     "기사 19건"
    ],
    "trend": {
-    "latest": 43.49,
-    "baseline": 50.61,
-    "ratio": 0.86
+    "latest": 6.14,
+    "baseline": 9.08,
+    "ratio": 0.68
    },
    "important": true
   },
@@ -272,9 +272,9 @@
     "기사 11건"
    ],
    "trend": {
-    "latest": 23.2,
-    "baseline": 17.99,
-    "ratio": 1.29
+    "latest": 53.65,
+    "baseline": 44.02,
+    "ratio": 1.22
    },
    "important": true
   },
@@ -327,9 +327,9 @@
     "기사 36건"
    ],
    "trend": {
-    "latest": 3.95,
-    "baseline": 3.21,
-    "ratio": 1.23
+    "latest": 8.09,
+    "baseline": 7.87,
+    "ratio": 1.03
    },
    "important": true
   },
@@ -380,9 +380,9 @@
     "기사 16건"
    ],
    "trend": {
-    "latest": 4.33,
-    "baseline": 3.56,
-    "ratio": 1.21
+    "latest": 54.88,
+    "baseline": 49.61,
+    "ratio": 1.11
    },
    "important": true
   },
@@ -435,9 +435,9 @@
     "기사 5건"
    ],
    "trend": {
-    "latest": 3.08,
-    "baseline": 0.84,
-    "ratio": 3.66
+    "latest": 1.45,
+    "baseline": 0.95,
+    "ratio": 1.52
    },
    "important": false,
    "history": {
@@ -508,9 +508,9 @@
     "기사 9건"
    ],
    "trend": {
-    "latest": 81.19,
-    "baseline": 65.09,
-    "ratio": 1.25
+    "latest": 82.19,
+    "baseline": 69.46,
+    "ratio": 1.18
    },
    "important": false
   },
@@ -562,9 +562,9 @@
     "기사 64건"
    ],
    "trend": {
-    "latest": 1.74,
-    "baseline": 1.71,
-    "ratio": 1.01
+    "latest": 1.54,
+    "baseline": 1.69,
+    "ratio": 0.91
    },
    "important": true
   },
@@ -615,9 +615,9 @@
     "기사 14건"
    ],
    "trend": {
-    "latest": 4.33,
-    "baseline": 3.56,
-    "ratio": 1.21
+    "latest": 54.88,
+    "baseline": 49.61,
+    "ratio": 1.11
    },
    "important": true
   },
@@ -668,9 +668,9 @@
     "기사 31건"
    ],
    "trend": {
-    "latest": 14.75,
-    "baseline": 13.76,
-    "ratio": 1.07
+    "latest": 12.64,
+    "baseline": 13.68,
+    "ratio": 0.92
    },
    "important": true
   }
@@ -725,9 +725,9 @@
     "기사 5건"
    ],
    "trend": {
-    "latest": 3.08,
-    "baseline": 0.84,
-    "ratio": 3.66
+    "latest": 1.45,
+    "baseline": 0.95,
+    "ratio": 1.52
    },
    "important": false,
    "history": {
@@ -747,6 +747,70 @@
       "article_count": 73,
       "spread": true,
       "link": "http://www.srtimes.kr/news/articleView.html?idxno=218713"
+     }
+    ]
+   }
+  },
+  {
+   "id": "f5ef09f6c2",
+   "brand": null,
+   "ip": "헬로키티",
+   "round": null,
+   "group": "출시",
+   "category": "캐릭터",
+   "title": "[헬로키티] MD 출시",
+   "date": "2026-12-01",
+   "end": null,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-06",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 3,
+   "link": "https://www.newsen.com/news_view.php?uid=202611271800582610",
+   "articles": [
+    {
+     "title": "스누피 모자에 헬로키티 텀블러까지…크리스마스 앞두고 캐릭터 굿즈 경...",
+     "link": "https://www.segye.com/newsView/20261206502498?OutUrl=naver"
+    },
+    {
+     "title": "\"키티 뚜껑이 키링으로\" 편의점, 꾸미고 수집하는 재미 노린다",
+     "link": "https://www.newsis.com/view/NISX20261201_0003890777"
+    },
+    {
+     "title": "헬로키티도 손절…시청률 21% 찍은 日 국민드라마, 中 압력에 결말까지...",
+     "link": "https://www.newsen.com/news_view.php?uid=202611271800582610"
+    }
+   ],
+   "signal": 15,
+   "spread": false,
+   "score": 45,
+   "reasons": [
+    "대형 IP·유통",
+    "캐릭터",
+    "기사 3건"
+   ],
+   "trend": {
+    "latest": 3.27,
+    "baseline": 3.36,
+    "ratio": 0.97
+   },
+   "history": {
+    "hits": 3,
+    "spread": 1,
+    "examples": [
+     {
+      "title": "[헬로키티] 한정판 출시",
+      "date": "2026-09-11",
+      "article_count": 10,
+      "spread": false,
+      "link": "https://www.greened.kr/news/articleView.html?idxno=349517"
+     },
+     {
+      "title": "[스타벅스×헬로키티] MD 출시",
+      "date": "2026-11-16",
+      "article_count": 26,
+      "spread": true,
+      "link": "https://www.insight.co.kr/news/582211"
      }
     ]
    }
@@ -798,8 +862,8 @@
     "기사 8건"
    ],
    "trend": {
-    "latest": 1.62,
-    "baseline": 1.72,
+    "latest": 3.95,
+    "baseline": 4.2,
     "ratio": 0.94
    },
    "important": false,
@@ -872,8 +936,8 @@
    ],
    "trend": {
     "latest": 61.17,
-    "baseline": 49.59,
-    "ratio": 1.23
+    "baseline": 49.15,
+    "ratio": 1.24
    },
    "important": false,
    "history": {
@@ -1000,8 +1064,8 @@
    ],
    "trend": {
     "latest": 61.17,
-    "baseline": 49.59,
-    "ratio": 1.23
+    "baseline": 49.15,
+    "ratio": 1.24
    },
    "important": true
   }
