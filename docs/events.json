@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T16:10:27+09:00",
+ "updated_at": "2026-12-06T17:29:36+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -347,9 +347,13 @@
    "last_seen": "2026-12-06",
    "limited": "시즌반복",
    "has_date": false,
-   "article_count": 16,
+   "article_count": 17,
    "link": "https://zdnet.co.kr/view/?no=20261202084831",
    "articles": [
+    {
+     "title": "\"다신 안간다더니 반전\" 대박…오픈런 난리더니 스타벅스 되살린 '이것...",
+     "link": "https://view.asiae.co.kr/article/2026120616351684709"
+    },
     {
      "title": "폴바셋 '이찬혁 러그'부터 스타벅스 '렉슨 스피커'까지, 커피전문점 연...",
      "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453644"
@@ -365,10 +369,6 @@
     {
      "title": "2만3000원짜리 컵이 5만원대…불매·적자에 흔들린 스타벅스 다시 붐빈...",
      "link": "https://www.segye.com/newsView/20261205501125?OutUrl=naver"
-    },
-    {
-     "title": "\"스타벅스 절대 안 간다\"더니…월간 결제액, 논란 전 수준 넘었다",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=04132806645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
     }
    ],
    "signal": 55,
@@ -377,7 +377,7 @@
    "reasons": [
     "확산",
     "대형 IP·유통",
-    "기사 16건"
+    "기사 17건"
    ],
    "trend": {
     "latest": 54.88,
@@ -475,9 +475,13 @@
    "last_seen": "2026-12-06",
    "limited": "상시",
    "has_date": false,
-   "article_count": 10,
+   "article_count": 11,
    "link": "https://www.viva100.com/article/20261206500025",
    "articles": [
+    {
+     "title": "현대차 63세 임금 오를 때 한국지엠 90명 무엇이 갈랐나",
+     "link": "https://www.viva100.com/article/20261206500648"
+    },
     {
      "title": "100만원 꿈꾸던 현대차, 26만원대 '털썩'…로봇랠리 다시 올까[급등주 지...",
      "link": "https://www.newsis.com/view/NISX20261204_0003895844"
@@ -493,19 +497,15 @@
     {
      "title": "[정의선의 새로운 도전①] 현대차, 58년 울산 생산기지 재편…세계 제조...",
      "link": "https://www.g-enews.com/view.php?ud=202612041625204359112616b072_1"
-    },
-    {
-     "title": "현대차·GM 공동개발 신차, 2028년 출시 차질 빚나",
-     "link": "https://www.kpinews.kr/newsView/1065562142715231"
     }
    ],
    "signal": 40,
    "spread": true,
-   "score": 85,
+   "score": 86,
    "reasons": [
     "확산",
     "테크",
-    "기사 10건"
+    "기사 11건"
    ],
    "trend": {
     "latest": 82.19,
