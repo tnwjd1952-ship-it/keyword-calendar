@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T10:49:56+09:00",
+ "updated_at": "2026-12-06T11:51:26+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -475,9 +475,13 @@
    "last_seen": "2026-12-06",
    "limited": "상시",
    "has_date": false,
-   "article_count": 9,
+   "article_count": 10,
    "link": "https://www.viva100.com/article/20261206500025",
    "articles": [
+    {
+     "title": "100만원 꿈꾸던 현대차, 26만원대 '털썩'…로봇랠리 다시 올까[급등주 지...",
+     "link": "https://www.newsis.com/view/NISX20261204_0003895844"
+    },
     {
      "title": "부분변경 앞두고도 미국서 신기록, 현대차 싼타페 하이브리드 7배 뛴 배...",
      "link": "https://www.viva100.com/article/20261206500025"
@@ -493,26 +497,22 @@
     {
      "title": "현대차·GM 공동개발 신차, 2028년 출시 차질 빚나",
      "link": "https://www.kpinews.kr/newsView/1065562142715231"
-    },
-    {
-     "title": "현대차, 부분변경 '더 뉴 싼타페' 티저 공개…이달 전체 디자인 선보인...",
-     "link": "https://www.fetv.co.kr/news/articleView.html?idxno=314702"
     }
    ],
    "signal": 40,
    "spread": true,
-   "score": 83,
+   "score": 85,
    "reasons": [
     "확산",
     "테크",
-    "기사 9건"
+    "기사 10건"
    ],
    "trend": {
     "latest": 82.19,
     "baseline": 69.46,
     "ratio": 1.18
    },
-   "important": false
+   "important": true
   },
   {
    "id": "f3efd690ed",

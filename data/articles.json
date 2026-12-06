@@ -1,13 +1,71 @@
 {
- "updated_at": "2026-12-06T10:48:48+09:00",
- "count": 3522,
+ "updated_at": "2026-12-06T11:50:13+09:00",
+ "count": 3526,
  "articles": [
+  {
+   "title": "[주간AI노트] 오픈AI ‘닷츠’, 국내 8개사와 연동…가격 비교부터 제품...",
+   "link": "https://www.inthenews.co.kr/news/article.html?no=95479",
+   "published_at": "2026-12-06T11:16:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-06T11:50:13+09:00"
+  },
+  {
+   "title": "실시간 3대3 젤리 대전 '터져라! 젤리팡팡', 출시 후 첫 대규모 '크리스...",
+   "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=228630",
+   "published_at": "2026-12-06T11:10:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-06T11:50:13+09:00"
+  },
+  {
+   "title": "[뉴겜 브리프] 스마일게이트, 신작 RPG '미래시' 1차 CBT 참가자 모집 外",
+   "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93290",
+   "published_at": "2026-12-06T11:08:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-06T11:50:13+09:00"
+  },
+  {
+   "title": "[리테일 위클리] 겨울철 피부 관리부터 연말 홈파티까지…유통업계 신상...",
+   "link": "https://www.seoultimes.news/news/article.html?no=2000103139",
+   "published_at": "2026-12-06T11:00:00+09:00",
+   "queries": [
+    "뷰티 한정판 출시",
+    "아모레퍼시픽 출시",
+    "LG생활건강 출시",
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-06T11:50:13+09:00"
+  },
+  {
+   "title": "[현장] LG유플러스, '5G SA 슬라이싱' 국내 첫 스포츠 생중계 실증 성공...",
+   "link": "https://www.meconomynews.com/news/articleView.html?idxno=204541",
+   "published_at": "2026-12-06T11:00:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-06T11:50:13+09:00"
+  },
+  {
+   "title": "100만원 꿈꾸던 현대차, 26만원대 '털썩'…로봇랠리 다시 올까[급등주 지...",
+   "link": "https://www.newsis.com/view/NISX20261204_0003895844",
+   "published_at": "2026-12-06T11:00:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-06T11:50:13+09:00"
+  },
   {
    "title": "스타벅스, 다시 대기줄 세운 프리퀀시·헬로키티 덕에 결제액 연중 최대",
    "link": "https://www.etoday.co.kr/news/view/2657305",
    "published_at": "2026-12-06T10:46:00+09:00",
    "queries": [
-    "스타벅스 굿즈"
+    "스타벅스 굿즈",
+    "굿즈 오픈런"
    ],
    "collected_at": "2026-12-06T10:48:48+09:00"
   },
@@ -32497,25 +32555,6 @@
    "published_at": "2026-09-07T13:04:00+09:00",
    "queries": [
     "투썸플레이스 콜라보"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00"
-  },
-  {
-   "title": "[똑똑한신상] 웅진식품, 샘표, 아워홈, 투썸플레이스, 오뚜기, 동서식품",
-   "link": "https://www.ekn.kr/web/view.php?key=20260907027191390",
-   "published_at": "2026-09-07T11:30:00+09:00",
-   "queries": [
-    "투썸플레이스 콜라보"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00"
-  },
-  {
-   "title": "롯데GRS 11번가 스타벅스 外(유통家 이모저모)",
-   "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3074493",
-   "published_at": "2026-09-07T11:06:00+09:00",
-   "queries": [
-    "스타벅스 콜라보",
-    "편의점 콜라보 한정"
    ],
    "collected_at": "2026-12-03T21:51:14+09:00"
   }
