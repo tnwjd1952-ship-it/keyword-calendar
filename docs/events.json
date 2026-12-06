@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T17:29:36+09:00",
+ "updated_at": "2026-12-06T18:27:38+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -475,9 +475,13 @@
    "last_seen": "2026-12-06",
    "limited": "상시",
    "has_date": false,
-   "article_count": 11,
+   "article_count": 12,
    "link": "https://www.viva100.com/article/20261206500025",
    "articles": [
+    {
+     "title": "현대차, 부분변경 '더 뉴 싼타페' 디자인 티저 공개",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2501207"
+    },
     {
      "title": "현대차 63세 임금 오를 때 한국지엠 90명 무엇이 갈랐나",
      "link": "https://www.viva100.com/article/20261206500648"
@@ -493,19 +497,15 @@
     {
      "title": "미국선 현대차가 무인택시 굴리는데 한국은 아직 운전자 보조…‘제2의...",
      "link": "https://weekly.khan.co.kr/article/202612051717001"
-    },
-    {
-     "title": "[정의선의 새로운 도전①] 현대차, 58년 울산 생산기지 재편…세계 제조...",
-     "link": "https://www.g-enews.com/view.php?ud=202612041625204359112616b072_1"
     }
    ],
    "signal": 40,
    "spread": true,
-   "score": 86,
+   "score": 87,
    "reasons": [
     "확산",
     "테크",
-    "기사 11건"
+    "기사 12건"
    ],
    "trend": {
     "latest": 82.19,
