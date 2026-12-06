@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T06:44:33+09:00",
+ "updated_at": "2026-12-07T07:43:27+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -1047,9 +1047,13 @@
    "last_seen": "2026-12-07",
    "limited": "시즌반복",
    "has_date": true,
-   "article_count": 121,
-   "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065574082317420",
+   "article_count": 122,
+   "link": "https://www.ceoscoredaily.com/page/view/2026120412380411909",
    "articles": [
+    {
+     "title": "[2027 전망] ① 삼성·SK, 차세대 HBM4도 이미 ‘완판’…“K-반도체, ‘...",
+     "link": "https://www.ceoscoredaily.com/page/view/2026120412380411909"
+    },
     {
      "title": "삼성·구글 안드로이드 XR 안경, 12월 10일 395달러부터…호환 스마트폰...",
      "link": "https://www.wikitree.co.kr/articles/1180862"
@@ -1065,22 +1069,19 @@
     {
      "title": "삼성전자 첫 ‘2000불 탑’ AI 메모리로 새 역사",
      "link": "https://www.sedaily.com/article/20122995?ref=naver"
-    },
-    {
-     "title": "삼성디스플레이, 대형개발실장에 안기완 부사장 선임",
-     "link": "https://zdnet.co.kr/view/?no=20261204153853"
     }
    ],
-   "signal": 55,
-   "spread": false,
-   "score": 105,
+   "signal": 95,
+   "spread": true,
+   "score": 145,
    "reasons": [
+    "확산",
     "한정",
     "대형 IP·유통",
     "대형 발표회",
     "테크",
     "일정 확정",
-    "기사 121건"
+    "기사 122건"
    ],
    "trend": {
     "latest": 61.17,
