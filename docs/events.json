@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T18:27:38+09:00",
+ "updated_at": "2026-12-06T19:29:07+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -826,12 +826,16 @@
    "date": "2026-12-02",
    "end": null,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "limited": "상시",
    "has_date": false,
-   "article_count": 8,
+   "article_count": 9,
    "link": "https://kbench.com/?q=node/283816",
    "articles": [
+    {
+     "title": "삼성 갤럭시 S26 2033년까지 쓴다…영국선 갤럭시 구매 시 최대 60만 원 ...",
+     "link": "https://www.g-enews.com/view.php?ud=202612061918112142fbbec65dfb_1"
+    },
     {
      "title": "갤럭시 S27 울트라 배터리 5,700mAh로 커진다는 유출…충전은 60W 그대로",
      "link": "https://www.wikitree.co.kr/articles/1180546"
@@ -847,19 +851,15 @@
     {
      "title": "삼성 '갤럭시 S27' 수익성 승부수…일부 AI 기능 유료 전환한다",
      "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905258"
-    },
-    {
-     "title": "'갤럭시 Z 폴드8' 출시 3주 판매량 '아이폰 듀오'보다 2% 앞서",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3454115"
     }
    ],
    "signal": 15,
    "spread": false,
-   "score": 57,
+   "score": 58,
    "reasons": [
     "대형 IP·유통",
     "테크",
-    "기사 8건"
+    "기사 9건"
    ],
    "trend": {
     "latest": 3.95,
