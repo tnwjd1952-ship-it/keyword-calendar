@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T13:59:46+09:00",
+ "updated_at": "2026-12-06T14:59:26+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -231,16 +231,20 @@
    "round": null,
    "group": "기타",
    "category": "테크",
-   "title": "완전자율주행 약속 못 지킨 테슬라…\"신차 구매…",
+   "title": "정의선 \"자율주행 늦은 것 사실\"…테슬라·中 …",
    "date": "2026-12-01",
    "end": null,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-06",
    "limited": "상시",
    "has_date": false,
-   "article_count": 11,
+   "article_count": 12,
    "link": "https://www.edaily.co.kr/News/Read?newsId=01974566645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
    "articles": [
+    {
+     "title": "정의선 \"자율주행 늦은 것 사실\"…테슬라·中 사이에 낀 현대차, 혁신으...",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=133627"
+    },
     {
      "title": "완전자율주행 약속 못 지킨 테슬라…\"신차 구매 할인해 줄 것\"",
      "link": "https://zdnet.co.kr/view/?no=20261204135932"
@@ -256,20 +260,16 @@
     {
      "title": "테슬라·중국차 거론한 정의선 “우리가 늦었다”⋯ 현대차 자율주행 반...",
      "link": "https://www.viva100.com/article/20261203501039"
-    },
-    {
-     "title": "테슬라, 수입차 최초 연 10만대 돌파…국산차·수입차 동반 시험대",
-     "link": "https://www.etoday.co.kr/news/view/2656472"
     }
    ],
    "signal": 55,
    "spread": true,
-   "score": 101,
+   "score": 102,
    "reasons": [
     "확산",
     "대형 IP·유통",
     "테크",
-    "기사 11건"
+    "기사 12건"
    ],
    "trend": {
     "latest": 53.65,
@@ -1027,9 +1027,13 @@
    "last_seen": "2026-12-06",
    "limited": "시즌반복",
    "has_date": true,
-   "article_count": 119,
+   "article_count": 120,
    "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065574082317420",
    "articles": [
+    {
+     "title": "창신메모리 HBM3E 초기 수율 40%…삼성과 한 세대 격차 못 좁힌 속사정",
+     "link": "https://www.g-enews.com/view.php?ud=202612061438095871fbbec65dfb_1"
+    },
     {
      "title": "'CES 2027' 한 달 앞으로…삼성·LG, '휴머노이드 로봇' 경쟁 본격화",
      "link": "https://www.newsway.co.kr/news/view?ud=2026120410333202508"
@@ -1045,10 +1049,6 @@
     {
      "title": "삼성전자, 내년 1월 4일 '더 퍼스트 룩 2027' 개최… AI 신제품 공개",
      "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363814"
-    },
-    {
-     "title": "반도체 호황의 역설…삼성전자, 메모리 웃고 스마트폰 원가 부담 내년 ...",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568930"
     }
    ],
    "signal": 55,
@@ -1060,7 +1060,7 @@
     "대형 발표회",
     "테크",
     "일정 확정",
-    "기사 119건"
+    "기사 120건"
    ],
    "trend": {
     "latest": 61.17,
