@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T23:44:11+09:00",
+ "updated_at": "2026-12-08T01:01:44+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -285,16 +285,20 @@
    "round": null,
    "group": "기타",
    "category": "테크",
-   "title": "테슬라·스페이스X 합병 결렬…3.4조 달러 ‘…",
+   "title": "테슬라·스페이스X, 기업가치 이견에 합병협상 …",
    "date": "2026-12-01",
    "end": null,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "limited": "상시",
    "has_date": false,
-   "article_count": 14,
+   "article_count": 15,
    "link": "https://www.edaily.co.kr/News/Read?newsId=01974566645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
    "articles": [
+    {
+     "title": "테슬라·스페이스X, 기업가치 이견에 합병협상 전격 중단",
+     "link": "https://www.bloter.net/news/articleView.html?idxno=680663"
+    },
     {
      "title": "테슬라·스페이스X 합병 결렬…3.4조 달러 ‘머스크 제국’ 제동",
      "link": "https://www.sedaily.com/article/20123876?ref=naver"
@@ -310,20 +314,16 @@
     {
      "title": "완전자율주행 약속 못 지킨 테슬라…\"신차 구매 할인해 줄 것\"",
      "link": "https://zdnet.co.kr/view/?no=20261204135932"
-    },
-    {
-     "title": "테슬라, HW3 고객에 FSD 이관·할인 검토…구체적 조건은 '미정'",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720585"
     }
    ],
    "signal": 55,
    "spread": true,
-   "score": 104,
+   "score": 105,
    "reasons": [
     "확산",
     "대형 IP·유통",
     "테크",
-    "기사 14건"
+    "기사 15건"
    ],
    "trend": {
     "latest": 50.02,
@@ -569,60 +569,6 @@
    }
   },
   {
-   "id": "f3efd690ed",
-   "brand": "LG생활건강",
-   "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "뷰티",
-   "title": "[LG생활건강] 신상 출시",
-   "date": "2026-11-23",
-   "end": null,
-   "first_seen": "2026-11-23",
-   "last_seen": "2026-12-04",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 64,
-   "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=50773",
-   "articles": [
-    {
-     "title": "LG생활건강, '닥터노비드' 출시 7개월 만에 20만 개 판매",
-     "link": "https://www.kpinews.kr/newsView/1065605325931450"
-    },
-    {
-     "title": "LG생활건강 닥터노비드, 출시 7개월 만에 20만개 판매",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305117"
-    },
-    {
-     "title": "LG생활건강 '닥터노비드' 7개월 만에 20만개 판매 돌파",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363778"
-    },
-    {
-     "title": "LG생활건강 '닥터노비드', 출시 7개월 만에 20만개 판매",
-     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126269"
-    },
-    {
-     "title": "100초에 1개 팔린 닥터노비드…LG생활건강, 두피·탈모케어 확장",
-     "link": "http://www.financialreview.co.kr/news/articleView.html?idxno=46871"
-    }
-   ],
-   "signal": 30,
-   "spread": false,
-   "score": 80,
-   "reasons": [
-    "콜라보",
-    "대형 IP·유통",
-    "뷰티",
-    "기사 64건"
-   ],
-   "trend": {
-    "latest": 0.67,
-    "baseline": 1.67,
-    "ratio": 0.4
-   },
-   "important": true
-  },
-  {
    "id": "3102b4495f",
    "brand": "LG전자",
    "ip": null,
@@ -672,6 +618,59 @@
     "latest": 19.63,
     "baseline": 47.12,
     "ratio": 0.42
+   },
+   "important": true
+  },
+  {
+   "id": "e050b3cd0d",
+   "brand": "애플",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "테크",
+   "title": "[애플] 신상 출시",
+   "date": "2026-11-30",
+   "end": null,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-12-08",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 37,
+   "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=370656",
+   "articles": [
+    {
+     "title": "애플, AI 에이전트용 앱스토어 구축 논의",
+     "link": "https://www.chosun.com/economy/tech_it/2026/12/08/LFMYVSJAG5DPZEAPYWL2SVN5MI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news"
+    },
+    {
+     "title": "AI에이전트 유통경쟁 본격화… 애플도 참전",
+     "link": "https://www.fnnews.com/news/202612071830261261"
+    },
+    {
+     "title": "애플, AI 에이전트용 앱스토어 검토…수수료 수익 지킬까",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218181"
+    },
+    {
+     "title": "[미국 특징주] 애플, '프로덕트 레드' 재가동에 소비자 반응 엇갈려",
+     "link": "https://www.newspim.com/news/view/20261207000748"
+    },
+    {
+     "title": "AI 뒤처졌던 애플의 반격…‘시리’를 AI 에이전트 관문으로 만들까",
+     "link": "https://www.chosun.com/economy/tech_it/2026/12/07/I5FT5HFNDFENBNDEGUAZBA6ZSU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news"
+    }
+   ],
+   "signal": 15,
+   "spread": false,
+   "score": 65,
+   "reasons": [
+    "대형 IP·유통",
+    "테크",
+    "기사 37건"
+   ],
+   "trend": {
+    "latest": 11.87,
+    "baseline": 13.53,
+    "ratio": 0.88
    },
    "important": true
   }
@@ -753,79 +752,6 @@
    }
   },
   {
-   "id": "a17ad81944",
-   "brand": "삼성전자",
-   "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "테크",
-   "title": "[삼성전자] 신상 출시",
-   "date": "2026-12-03",
-   "end": null,
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-04",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 5,
-   "link": "http://www.breaknews.com/1256361",
-   "articles": [
-    {
-     "title": "삼성전자, CES 2027서 TV·가전·모바일 잇는 AI 통합 경험 공개",
-     "link": "http://www.dailypop.kr/news/articleView.html?idxno=105355"
-    },
-    {
-     "title": "삼성 AI 안경 인텔리전트, 美 출시 초읽기…메타·레이밴 연합 깰까",
-     "link": "http://www.srtimes.kr/news/articleView.html?idxno=219424"
-    },
-    {
-     "title": "삼성전자, 동남아 '빨래방 제국' 만든다…태국·베트남 찍고 인도차이나...",
-     "link": "https://www.theguru.co.kr/news/article.html?no=110597"
-    },
-    {
-     "title": "[CES 2027] ‘대화형’ 이어 ‘초연결 허브’…삼성 TV 또 진화한다",
-     "link": "https://www.newstopkorea.com/ko-kr/articles/49510"
-    },
-    {
-     "title": "삼성전자 '더 퍼스트 룩 2027' 신제품 대거 선보인다",
-     "link": "http://www.breaknews.com/1256361"
-    }
-   ],
-   "signal": 15,
-   "spread": false,
-   "score": 51,
-   "reasons": [
-    "대형 IP·유통",
-    "테크",
-    "기사 5건"
-   ],
-   "trend": {
-    "latest": 11.56,
-    "baseline": 60.91,
-    "ratio": 0.19
-   },
-   "important": false,
-   "history": {
-    "hits": 3,
-    "spread": 0,
-    "examples": [
-     {
-      "title": "[삼성전자] 신상 출시",
-      "date": "2026-11-13",
-      "article_count": 90,
-      "spread": false,
-      "link": "https://www.news2day.co.kr/article/20261111500255"
-     },
-     {
-      "title": "[삼성전자] 신상 출시",
-      "date": "2026-11-02",
-      "article_count": 12,
-      "spread": false,
-      "link": "https://game.donga.com/124855/"
-     }
-    ]
-   }
-  },
-  {
    "id": "c0a54a27c0",
    "brand": null,
    "ip": "치이카와",
@@ -836,12 +762,16 @@
    "date": "2026-12-07",
    "end": null,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "limited": "상시",
    "has_date": true,
-   "article_count": 3,
-   "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089208",
+   "article_count": 4,
+   "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321727",
    "articles": [
+    {
+     "title": "일본서 품절 대란 일으킨 '치이카와' 해피밀...10일 한국 상륙",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321727"
+    },
     {
      "title": "\"2차 예약창 어디에?\" 치이카와 클리닉 팝업 예약 혼선... 취소표·현장...",
      "link": "https://www.ggilbo.com/news/articleView.html?idxno=1197965"
@@ -855,14 +785,15 @@
      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089208"
     }
    ],
-   "signal": 35,
-   "spread": false,
-   "score": 85,
+   "signal": 75,
+   "spread": true,
+   "score": 128,
    "reasons": [
+    "확산",
     "이벤트·발표",
     "캐릭터",
     "일정 확정",
-    "기사 3건",
+    "기사 4건",
     "후속 차수"
    ],
    "trend": {
