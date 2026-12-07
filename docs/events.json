@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T08:41:20+09:00",
+ "updated_at": "2026-12-07T10:00:24+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -53,9 +53,9 @@
     "기사 59건"
    ],
    "trend": {
-    "latest": 11.78,
-    "baseline": 7.43,
-    "ratio": 1.59
+    "latest": 15.02,
+    "baseline": 9.52,
+    "ratio": 1.58
    },
    "important": true
   },
@@ -109,9 +109,9 @@
     "기사 12건"
    ],
    "trend": {
-    "latest": 1.45,
-    "baseline": 0.95,
-    "ratio": 1.52
+    "latest": 1.2,
+    "baseline": 1.28,
+    "ratio": 0.94
    },
    "important": true
   },
@@ -126,12 +126,20 @@
    "date": "2026-12-01",
    "end": null,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "limited": "상시",
    "has_date": false,
-   "article_count": 25,
+   "article_count": 27,
    "link": "https://www.g-enews.com/view.php?ud=202612041429278782fbbec65dfb_1",
    "articles": [
+    {
+     "title": "애플 2027년 초 신제품 라인업 윤곽…아이폰18부터 OLED 아이패드까지",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720963"
+    },
+    {
+     "title": "아이폰 앱스토어 대변화 오나…\"애플, AI 에이전트 전용 스토어 구상\"",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720958"
+    },
     {
      "title": "아이폰18 양산, 10월 말서 2027년 1월로 밀렸다는 주장…메모리 가격 상...",
      "link": "https://www.wikitree.co.kr/articles/1180527"
@@ -143,14 +151,6 @@
     {
      "title": "애플 아이폰 듀오, 3주 차 판매 37% 우위에도 132만 원대 수리 부품 품귀...",
      "link": "https://www.g-enews.com/view.php?ud=202612041429278782fbbec65dfb_1"
-    },
-    {
-     "title": "아이폰18 일반형, 프로 못지않게 달라지나…새 업그레이드 3가지",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720592"
-    },
-    {
-     "title": "\"아이폰20 프로, 티타늄 프레임 채택…3D 프린팅 활용\"",
-     "link": "https://zdnet.co.kr/view/?no=20261204081255"
     }
    ],
    "signal": 70,
@@ -161,12 +161,12 @@
     "한정",
     "대형 IP·유통",
     "테크",
-    "기사 25건"
+    "기사 27건"
    ],
    "trend": {
-    "latest": 0.51,
-    "baseline": 0.52,
-    "ratio": 0.98
+    "latest": 0.66,
+    "baseline": 0.66,
+    "ratio": 1.0
    },
    "important": true
   },
@@ -184,9 +184,13 @@
    "last_seen": "2026-12-07",
    "limited": "상시",
    "has_date": true,
-   "article_count": 20,
+   "article_count": 21,
    "link": "https://www.kukinews.com/article/view/kuk202611300054",
    "articles": [
+    {
+     "title": "무신사, 보이그룹 '롱샷'과 '한국의 겨울' 화보 공개",
+     "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229442"
+    },
     {
      "title": "11일 만에 10억 팔았다…무신사·유니클로가 제주로 몰리는 이유",
      "link": "https://www.segye.com/newsView/20261207502582?OutUrl=naver"
@@ -202,10 +206,6 @@
     {
      "title": "[유통딜리버리] 신세계百ㆍ이마트ㆍ무신사ㆍGS25ㆍ이마트24ㆍG마켓ㆍ홈...",
      "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612040849142010961"
-    },
-    {
-     "title": "“하객룩 골라줘” 한마디에…챗GPT 닷츠, 무신사·올리브영 연동",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612030185"
     }
    ],
    "signal": 65,
@@ -215,12 +215,12 @@
     "확산",
     "콜라보",
     "일정 확정",
-    "기사 20건"
+    "기사 21건"
    ],
    "trend": {
-    "latest": 6.14,
-    "baseline": 9.08,
-    "ratio": 0.68
+    "latest": 6.45,
+    "baseline": 11.56,
+    "ratio": 0.56
    },
    "important": true
   },
@@ -272,9 +272,9 @@
     "기사 12건"
    ],
    "trend": {
-    "latest": 53.65,
-    "baseline": 44.02,
-    "ratio": 1.22
+    "latest": 50.02,
+    "baseline": 47.63,
+    "ratio": 1.05
    },
    "important": true
   },
@@ -287,33 +287,33 @@
    "category": "뷰티",
    "title": "[아모레퍼시픽] 신상 출시",
    "date": "2026-11-30",
-   "end": null,
+   "end": "2026-12-22",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-04",
-   "limited": "상시",
+   "last_seen": "2026-12-07",
+   "limited": "기간한정",
    "has_date": false,
-   "article_count": 36,
+   "article_count": 43,
    "link": "https://www.mk.co.kr/article/12212543",
    "articles": [
     {
-     "title": "서경배 아모레 회장, 라네즈 中 유통 재편…백화점 접고 편집숍 간다",
-     "link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=260608"
+     "title": "아모레몰, 12월 7~22일 '2026 Winter 아모레 세일 페스타' 개최…헌터 협...",
+     "link": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255729"
     },
     {
-     "title": "[오늘의 유통가] 아모레퍼시픽, ‘미리 크리스마스 시즌9’로 연말 나눔...",
-     "link": "https://dealsite.co.kr/articles/174120"
+     "title": "아모레몰, 겨울 세일 페스타 개최…22일까지",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96729"
     },
     {
-     "title": "‘노화 지우기’에서 ‘건강한 피부 수명 연장’으로… 아모레퍼시픽, ...",
-     "link": "https://www.geconomy.co.kr/news/article.html?no=326503"
+     "title": "아모레몰, 22일까지 겨울 할인…영국 '헌터' 협업 상품 출시",
+     "link": "https://www.yna.co.kr/view/AKR20261207038900030?input=1195m"
     },
     {
-     "title": "[뷰티 트렌드] 아모레퍼시픽, KTC와 피부 장수 연구 협력 강화… 안전성...",
-     "link": "https://www.ibabynews.com/news/articleView.html?idxno=157573"
+     "title": "아모레몰, 헌터 협업 굿즈·단독 상품 84종 선보인다…연말 할인 행사",
+     "link": "https://thetracker.co.kr/View.aspx?No=4346008"
     },
     {
-     "title": "서경배 회장, 차녀 지분 확대 가속…아모레퍼시픽 후계 구도 재편되나",
-     "link": "https://www.1conomynews.co.kr/news/articleView.html?idxno=51824"
+     "title": "아모레퍼시픽, 22일까지 '2026 Winter 아모레 세일 페스타'",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511538"
     }
    ],
    "signal": 45,
@@ -324,12 +324,12 @@
     "한정",
     "대형 IP·유통",
     "뷰티",
-    "기사 36건"
+    "기사 43건"
    ],
    "trend": {
-    "latest": 8.09,
-    "baseline": 7.87,
-    "ratio": 1.03
+    "latest": 4.42,
+    "baseline": 8.57,
+    "ratio": 0.52
    },
    "important": true
   },
@@ -380,9 +380,62 @@
     "기사 17건"
    ],
    "trend": {
-    "latest": 54.88,
-    "baseline": 49.61,
-    "ratio": 1.11
+    "latest": 59.73,
+    "baseline": 54.2,
+    "ratio": 1.1
+   },
+   "important": true
+  },
+  {
+   "id": "6c22453a5b",
+   "brand": "현대자동차",
+   "ip": null,
+   "round": null,
+   "group": "발표",
+   "category": "테크",
+   "title": "[현대자동차] 공개 발표회",
+   "date": "2026-12-03",
+   "end": null,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-07",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 81,
+   "link": "https://www.viva100.com/article/20261206500025",
+   "articles": [
+    {
+     "title": "중형 SUV 새 얼굴 예고… 현대차, '더 뉴 싼타페' 티저 첫 공개",
+     "link": "https://kr.aving.net/news/articleView.html?idxno=1817874"
+    },
+    {
+     "title": "BYD 독주 견제나선 현대차, 캄보디아서 신차 3종 공개… 프리미엄 승부...",
+     "link": "https://www.dongponews.net/news/articleView.html?idxno=62122"
+    },
+    {
+     "title": "넥센타이어, AI 활용 타이어 소음 예측 기술 공개…현대차 연구진과 공...",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=730857"
+    },
+    {
+     "title": "현대차, 부분변경 '더 뉴 싼타페' 디자인 티저 공개",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2501207"
+    },
+    {
+     "title": "현대차 63세 임금 오를 때 한국지엠 90명 무엇이 갈랐나",
+     "link": "https://www.viva100.com/article/20261206500648"
+    }
+   ],
+   "signal": 40,
+   "spread": true,
+   "score": 90,
+   "reasons": [
+    "확산",
+    "테크",
+    "기사 81건"
+   ],
+   "trend": {
+    "latest": 44.88,
+    "baseline": 74.91,
+    "ratio": 0.6
    },
    "important": true
   },
@@ -435,9 +488,9 @@
     "기사 6건"
    ],
    "trend": {
-    "latest": 1.45,
-    "baseline": 0.95,
-    "ratio": 1.52
+    "latest": 1.2,
+    "baseline": 1.28,
+    "ratio": 0.94
    },
    "important": false,
    "history": {
@@ -460,59 +513,6 @@
      }
     ]
    }
-  },
-  {
-   "id": "b7a0f7bea1",
-   "brand": "현대자동차",
-   "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "테크",
-   "title": "[현대자동차] 신상 출시",
-   "date": "2026-12-03",
-   "end": null,
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-06",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 12,
-   "link": "https://www.viva100.com/article/20261206500025",
-   "articles": [
-    {
-     "title": "현대차, 부분변경 '더 뉴 싼타페' 디자인 티저 공개",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2501207"
-    },
-    {
-     "title": "현대차 63세 임금 오를 때 한국지엠 90명 무엇이 갈랐나",
-     "link": "https://www.viva100.com/article/20261206500648"
-    },
-    {
-     "title": "100만원 꿈꾸던 현대차, 26만원대 '털썩'…로봇랠리 다시 올까[급등주 지...",
-     "link": "https://www.newsis.com/view/NISX20261204_0003895844"
-    },
-    {
-     "title": "부분변경 앞두고도 미국서 신기록, 현대차 싼타페 하이브리드 7배 뛴 배...",
-     "link": "https://www.viva100.com/article/20261206500025"
-    },
-    {
-     "title": "미국선 현대차가 무인택시 굴리는데 한국은 아직 운전자 보조…‘제2의...",
-     "link": "https://weekly.khan.co.kr/article/202612051717001"
-    }
-   ],
-   "signal": 40,
-   "spread": true,
-   "score": 87,
-   "reasons": [
-    "확산",
-    "테크",
-    "기사 12건"
-   ],
-   "trend": {
-    "latest": 82.19,
-    "baseline": 69.46,
-    "ratio": 1.18
-   },
-   "important": true
   },
   {
    "id": "f3efd690ed",
@@ -562,9 +562,9 @@
     "기사 64건"
    ],
    "trend": {
-    "latest": 1.54,
-    "baseline": 1.69,
-    "ratio": 0.91
+    "latest": 0.67,
+    "baseline": 1.67,
+    "ratio": 0.4
    },
    "important": true
   },
@@ -615,9 +615,9 @@
     "기사 32건"
    ],
    "trend": {
-    "latest": 12.64,
-    "baseline": 13.68,
-    "ratio": 0.92
+    "latest": 11.87,
+    "baseline": 13.53,
+    "ratio": 0.88
    },
    "important": true
   },
@@ -668,9 +668,9 @@
     "기사 9건"
    ],
    "trend": {
-    "latest": 3.95,
-    "baseline": 4.2,
-    "ratio": 0.94
+    "latest": 4.1,
+    "baseline": 4.58,
+    "ratio": 0.9
    },
    "important": false,
    "history": {
@@ -745,9 +745,9 @@
     "기사 6건"
    ],
    "trend": {
-    "latest": 1.45,
-    "baseline": 0.95,
-    "ratio": 1.52
+    "latest": 1.2,
+    "baseline": 1.28,
+    "ratio": 0.94
    },
    "important": false,
    "history": {
@@ -782,12 +782,16 @@
    "date": "2026-12-01",
    "end": null,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "limited": "상시",
    "has_date": false,
-   "article_count": 3,
+   "article_count": 4,
    "link": "https://www.newsen.com/news_view.php?uid=202611271800582610",
    "articles": [
+    {
+     "title": "티머니, 헬로키티·한교동 담은 ‘쉐이커키링 티머니’ 출시",
+     "link": "https://www.munhwa.com/article/11636715?ref=naver"
+    },
     {
      "title": "스누피 모자에 헬로키티 텀블러까지…크리스마스 앞두고 캐릭터 굿즈 경...",
      "link": "https://www.segye.com/newsView/20261206502498?OutUrl=naver"
@@ -803,16 +807,16 @@
    ],
    "signal": 15,
    "spread": false,
-   "score": 45,
+   "score": 48,
    "reasons": [
     "대형 IP·유통",
     "캐릭터",
-    "기사 3건"
+    "기사 4건"
    ],
    "trend": {
-    "latest": 3.27,
-    "baseline": 3.36,
-    "ratio": 0.97
+    "latest": 2.04,
+    "baseline": 2.14,
+    "ratio": 0.95
    },
    "history": {
     "hits": 3,
@@ -882,9 +886,9 @@
     "기사 9건"
    ],
    "trend": {
-    "latest": 3.95,
-    "baseline": 4.2,
-    "ratio": 0.94
+    "latest": 4.1,
+    "baseline": 4.58,
+    "ratio": 0.9
    },
    "important": false,
    "history": {
@@ -955,9 +959,9 @@
     "기사 5건"
    ],
    "trend": {
-    "latest": 61.17,
-    "baseline": 49.15,
-    "ratio": 1.24
+    "latest": 11.56,
+    "baseline": 60.91,
+    "ratio": 0.19
    },
    "important": false,
    "history": {
@@ -977,6 +981,68 @@
       "article_count": 12,
       "spread": false,
       "link": "https://game.donga.com/124855/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "c0a54a27c0",
+   "brand": null,
+   "ip": "치이카와",
+   "round": 2,
+   "group": "팝업",
+   "category": "캐릭터",
+   "title": "[치이카와] 2차 팝업스토어",
+   "date": "2026-12-07",
+   "end": null,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 2,
+   "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089208",
+   "articles": [
+    {
+     "title": "치이카와 클리닉 팝업, 오늘(7일) 2차 예약 오픈",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16295144"
+    },
+    {
+     "title": "\"치이카와부터 헬로키티·호빵맨까지…연말 전국 캐릭터 팝업 열풍\"",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089208"
+    }
+   ],
+   "signal": 35,
+   "spread": false,
+   "score": 81,
+   "reasons": [
+    "이벤트·발표",
+    "캐릭터",
+    "일정 확정",
+    "기사 2건",
+    "후속 차수"
+   ],
+   "trend": {
+    "latest": 22.02,
+    "baseline": 25.35,
+    "ratio": 0.87
+   },
+   "history": {
+    "hits": 2,
+    "spread": 2,
+    "examples": [
+     {
+      "title": "[치이카와] MD 출시",
+      "date": "2026-10-12",
+      "article_count": 8,
+      "spread": true,
+      "link": "https://www.donga.com/news/Economy/article/all/20261012/134826920/2"
+     },
+     {
+      "title": "[치이카와] 증정 이벤트",
+      "date": "2026-11-03",
+      "article_count": 2,
+      "spread": true,
+      "link": "https://www.greened.kr/news/articleView.html?idxno=353754"
      }
     ]
    }
@@ -1084,9 +1150,9 @@
     "기사 122건"
    ],
    "trend": {
-    "latest": 61.17,
-    "baseline": 49.15,
-    "ratio": 1.24
+    "latest": 11.56,
+    "baseline": 60.91,
+    "ratio": 0.19
    },
    "important": true
   }

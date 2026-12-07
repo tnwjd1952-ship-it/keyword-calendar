@@ -1,7 +1,572 @@
 {
- "updated_at": "2026-12-07T08:40:08+09:00",
- "count": 3596,
+ "updated_at": "2026-12-07T09:59:11+09:00",
+ "count": 3657,
  "articles": [
+  {
+   "title": "아모레몰, 12월 7~22일 '2026 Winter 아모레 세일 페스타' 개최…헌터 협...",
+   "link": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255729",
+   "published_at": "2026-12-07T09:58:00+09:00",
+   "queries": [
+    "프리퀀시 증정"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "[종목뷰]피엔케이피부임상연구센타, 최대 수주잔고에 수익성 개선 기대",
+   "link": "http://www.finomy.com/news/articleView.html?idxno=269077",
+   "published_at": "2026-12-07T09:58:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "랄프 로렌, 홀리데이 팝업 오픈",
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890999",
+   "published_at": "2026-12-07T09:56:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "애플 2027년 초 신제품 라인업 윤곽…아이폰18부터 OLED 아이패드까지",
+   "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720963",
+   "published_at": "2026-12-07T09:56:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "아이폰 앱스토어 대변화 오나…\"애플, AI 에이전트 전용 스토어 구상\"",
+   "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720958",
+   "published_at": "2026-12-07T09:56:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "양자컴퓨터 시대… 지금 쓰는 스마트폰 바꿔야 할까?",
+   "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=732881",
+   "published_at": "2026-12-07T09:56:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "LG전자, CES 2027 앞서 '더 프리뷰' 개최…차세대 AI TV 공개",
+   "link": "https://www.businessplus.kr/news/articleView.html?idxno=121023",
+   "published_at": "2026-12-07T09:56:00+09:00",
+   "queries": [
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "타이어 3사, 방산·AI·튜닝 등 미래 모빌리티 기술 영토 확장 속도",
+   "link": "http://www.popcornnews.net/news/articleView.html?idxno=143004",
+   "published_at": "2026-12-07T09:54:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "‘김유정의 겨울 애슬레저룩’ 아웃도어보이스, 잠실 롯데월드몰 팝업...",
+   "link": "https://www.fashionbiz.co.kr/article/231638",
+   "published_at": "2026-12-07T09:50:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "수면·휴식 취향까지 맞춤형…에몬스, 2027 S/S 신제품 80여종 공개",
+   "link": "https://www.segye.com/newsView/20261207504406?OutUrl=naver",
+   "published_at": "2026-12-07T09:50:00+09:00",
+   "queries": [
+    "신제품 발표회"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "오픈AI, 성수동서 '닷츠' 체험 팝업 연다",
+   "link": "https://ditoday.com/%ec%98%a4%ed%94%88ai-%ec%84%b1%ec%88%98%eb%8f%99%ec%84%9c-%eb%8b%b7%ec%b8%a0-%ec%b2%b4%ed%97%98-%ed%8c%9d%ec%97%85-%ec%97%b0%eb%8b%a4/",
+   "published_at": "2026-12-07T09:48:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "오픈AI, 성수동에 AI 에이전트 ‘닷츠’ 체험 공간 운영",
+   "link": "https://biz.chosun.com/it-science/ict/2026/12/07/AJ6RW6N2TFD5BAPQBUHQ5SGI2U/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "published_at": "2026-12-07T09:46:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "이론에 머문 AI의 격자 암호 공략, 양자 내성 보안에 남긴 숙제",
+   "link": "https://www.itworld.co.kr/article/4257147/이론에-머문-ai의-격자-암호-공략-양자-내성-보안에-남.html",
+   "published_at": "2026-12-07T09:46:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "\"침대부터 소파까지 내 취향대로\"…에몬스, 신제품 80여종 공개",
+   "link": "https://www.mt.co.kr/living/2026/12/07/2026120709335088527",
+   "published_at": "2026-12-07T09:44:00+09:00",
+   "queries": [
+    "신제품 발표회"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "중형 SUV 새 얼굴 예고… 현대차, '더 뉴 싼타페' 티저 첫 공개",
+   "link": "https://kr.aving.net/news/articleView.html?idxno=1817874",
+   "published_at": "2026-12-07T09:44:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "일리윤, 초고보습 '울트라 리페어 우레아 멜팅 밤' 출시…하이드라-우레...",
+   "link": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255722",
+   "published_at": "2026-12-07T09:42:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "아모레몰, 겨울 세일 페스타 개최…22일까지",
+   "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96729",
+   "published_at": "2026-12-07T09:40:00+09:00",
+   "queries": [
+    "설화수 한정판",
+    "뷰티 한정판 출시",
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "오픈AI, 성수동에 국내 첫 챗GPT 팝업스토어…AI 에이전트 '닷츠' 체험",
+   "link": "https://www.tjb.co.kr/news05/bodo/view/id/106973",
+   "published_at": "2026-12-07T09:38:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "오픈AI, 성수동에 국내 첫 챗GPT 팝업스토어 17일 오픈",
+   "link": "http://www.yonhapnewstv.co.kr/news/AKR20261207093735R8w",
+   "published_at": "2026-12-07T09:38:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "아모레몰, 22일까지 겨울 할인…영국 '헌터' 협업 상품 출시",
+   "link": "https://www.yna.co.kr/view/AKR20261207038900030?input=1195m",
+   "published_at": "2026-12-07T09:37:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "치이카와 클리닉 팝업, 오늘(7일) 2차 예약 오픈",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16295144",
+   "published_at": "2026-12-07T09:36:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "아모레몰, 헌터 협업 굿즈·단독 상품 84종 선보인다…연말 할인 행사",
+   "link": "https://thetracker.co.kr/View.aspx?No=4346008",
+   "published_at": "2026-12-07T09:35:00+09:00",
+   "queries": [
+    "설화수 한정판",
+    "프리퀀시 증정"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "잉크, 한국백화점협회장상 수상... 롯데 잠실 오픈 성장세 이어가",
+   "link": "https://www.fashionbiz.co.kr/article/231629",
+   "published_at": "2026-12-07T09:32:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "'10kg 감량' 황혜영, 뱃살 잡히던 허리 어디로…청바지까지 헐렁 \"미스코...",
+   "link": "https://www.xportsnews.com/article/2226683",
+   "published_at": "2026-12-07T09:32:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "BYD 독주 견제나선 현대차, 캄보디아서 신차 3종 공개… 프리미엄 승부...",
+   "link": "https://www.dongponews.net/news/articleView.html?idxno=62122",
+   "published_at": "2026-12-07T09:32:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "오픈AI, 성수동에 국내 첫 챗GPT 팝업스토어...'닷츠' 체험",
+   "link": "https://www.ppss.kr/news/articleView.html?idxno=325124",
+   "published_at": "2026-12-07T09:30:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "건조한 겨울 피부…일리윤, 집중 보습 솔루션 선봬",
+   "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96724",
+   "published_at": "2026-12-07T09:30:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시",
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "티머니, 헬로키티·한교동 담은 ‘쉐이커키링 티머니’ 출시",
+   "link": "https://www.munhwa.com/article/11636715?ref=naver",
+   "published_at": "2026-12-07T09:29:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "[월요기획] “올 한 해 어떤 일들이?” 패션마켓 핫 이슈 10",
+   "link": "https://www.fashionbiz.co.kr/article/231581",
+   "published_at": "2026-12-07T09:28:00+09:00",
+   "queries": [
+    "헬로키티 한정",
+    "다이소 뷰티 한정",
+    "팝업스토어 오픈",
+    "올리브영 단독 출시"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "오픈AI, 성수서 ‘갓생’ 돕는 닷츠 팝업",
+   "link": "https://www.ddaily.co.kr/page/view/2026120709220556852",
+   "published_at": "2026-12-07T09:28:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "오픈AI, 성수동에 국내 첫 챗GPT 팝업스토어 ‘닷생본부’ 개설",
+   "link": "https://www.sentv.co.kr/article/view/sentv202612070045",
+   "published_at": "2026-12-07T09:28:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "에몬스, 공간·취향·수면 습관까지 맞춘다",
+   "link": "https://www.naeil.com/news/read/611365?ref=naver",
+   "published_at": "2026-12-07T09:28:00+09:00",
+   "queries": [
+    "신제품 발표회"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "무신사, 보이그룹 '롱샷'과 '한국의 겨울' 화보 공개",
+   "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229442",
+   "published_at": "2026-12-07T09:26:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "오픈AI, 성수동에 국내 첫 챗GPT 팝업…AI 에이전트 '닷츠' 앞세운다",
+   "link": "https://www.joongangenews.com/news/articleView.html?idxno=569255",
+   "published_at": "2026-12-07T09:24:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "LG전자, 에이전틱AI 입힌 2027년형 올레드·마이크로 RGB TV로 프리미엄...",
+   "link": "https://www.catchnews.kr/news/articleView.html?idxno=131271",
+   "published_at": "2026-12-07T09:24:00+09:00",
+   "queries": [
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "[유통딜리버리] 신세계百ㆍ롯데마트ㆍGS25ㆍCUㆍG마켓ㆍ무신사 스탠다드...",
+   "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612070911260680167",
+   "published_at": "2026-12-07T09:22:00+09:00",
+   "queries": [
+    "다이소 뷰티 한정",
+    "뷰티 한정판 출시",
+    "팝업스토어 오픈",
+    "굿즈 오픈런",
+    "화장품 신제품 출시",
+    "명품 뷰티 한정판"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "오픈AI, 성수동에 국내 첫 챗GPT 팝업스토어 오픈",
+   "link": "https://www.livebiz.today/news/articleView.html?idxno=207301",
+   "published_at": "2026-12-07T09:22:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "[유통갤러리] 신세계百 센텀시티, 부산지역 첫 '무한도전' 팝업 선봬 外",
+   "link": "https://theviewers.co.kr/View.aspx?No=4345940",
+   "published_at": "2026-12-07T09:18:00+09:00",
+   "queries": [
+    "설화수 한정판",
+    "뷰티 한정판 출시",
+    "팝업스토어 오픈",
+    "프리퀀시 증정",
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "\"연말 대목 잡아라\" … 유통업계, 인기 상품에 배송 경쟁력까지",
+   "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/07/2026120750046.html",
+   "published_at": "2026-12-07T09:14:00+09:00",
+   "queries": [
+    "다이소 뷰티 한정"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "명품 뷰티에 패션·리빙까지… 신세계몰, 예산별 연말 선물 제안",
+   "link": "https://www.viva100.com/article/20261207500130",
+   "published_at": "2026-12-07T09:14:00+09:00",
+   "queries": [
+    "명품 뷰티 한정판"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "53세 황혜영, 10㎏ 감량하더니 \"미스코리아냐고\"…자신감 폭발",
+   "link": "https://www.newsis.com/view/NISX20261207_0003897950",
+   "published_at": "2026-12-07T09:12:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "아모레퍼시픽, 22일까지 '2026 Winter 아모레 세일 페스타'",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511538",
+   "published_at": "2026-12-07T09:10:00+09:00",
+   "queries": [
+    "프리퀀시 증정"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "오픈AI, 성수동에 국내 첫 챗GPT 팝업스토어 연다",
+   "link": "https://www.yna.co.kr/view/AKR20261207025900017?input=1195m",
+   "published_at": "2026-12-07T09:09:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "아모레몰, 22일까지 겨울 세일…헌터 협업 굿즈 출시",
+   "link": "https://view.asiae.co.kr/article/2026120709092957014",
+   "published_at": "2026-12-07T09:09:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "쿠팡, 대만 이커머스 공략 가속화…현지 3대 플랫폼 추격",
+   "link": "https://www.ajunews.com/view/20261207085430367",
+   "published_at": "2026-12-07T09:08:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "오픈AI, 성수에 첫 챗GPT 팝업…'닷츠' 체험 공간 마련",
+   "link": "https://www.news1.kr/it-science/internet-platform/6377855",
+   "published_at": "2026-12-07T09:06:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "\"연말 선물 절반은 명품 화장품\"…신세계몰, 연말 선물 기획전",
+   "link": "https://www.news1.kr/industry/distribution/6377879",
+   "published_at": "2026-12-07T09:04:00+09:00",
+   "queries": [
+    "명품 뷰티 한정판"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "넥센타이어, AI 활용 타이어 소음 예측 기술 공개…현대차 연구진과 공...",
+   "link": "https://www.cstimes.com/news/articleView.html?idxno=730857",
+   "published_at": "2026-12-07T09:02:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "자빈드서울, 뷰티 크리에이터 ‘인씨’ 협업 프라이머 신규 컬러 2종 출...",
+   "link": "https://www.sentv.co.kr/article/view/sentv202612040208",
+   "published_at": "2026-12-07T09:02:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "뮤즈엠, 리사 ‘PRESS PLAY’ 국내 피지컬 판매 전개…한정 포토카드·프...",
+   "link": "https://view.asiae.co.kr/article/2026120410093250273",
+   "published_at": "2026-12-07T09:00:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "한국준법진흥원, 내년 1월 14일 '2027 준법·지속가능경영 ISO·ESG·CP 워크...",
+   "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251094",
+   "published_at": "2026-12-07T09:00:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "[유통갤러리] 풀무원, tvN과 손잡고 ‘바른먹거리’ 가치 전파 外",
+   "link": "https://theviewers.co.kr/View.aspx?No=4345895",
+   "published_at": "2026-12-07T08:58:00+09:00",
+   "queries": [
+    "애플 신제품 발표"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "아모레퍼시픽 일리윤, '울트라 리페어 우레아 멜팅 밤' 출시",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511512",
+   "published_at": "2026-12-07T08:56:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "신세계몰, '윈터 위시리스트' 개막…뷰티·패션·리빙 상품 \"최대 70% 할...",
+   "link": "http://www.newsdream.kr/news/articleView.html?idxno=123750",
+   "published_at": "2026-12-07T08:56:00+09:00",
+   "queries": [
+    "명품 뷰티 한정판"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "에몬스, 2027년 봄·여름 신제품 80여 종 공개",
+   "link": "https://www.imwood.co.kr/news/articleView.html?idxno=42594",
+   "published_at": "2026-12-07T08:54:00+09:00",
+   "queries": [
+    "신제품 발표회"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "오픈AI, 성수에 닷츠 체험 팝업 '닷생본부' 연다",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=787682",
+   "published_at": "2026-12-07T08:52:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "iM증권 \"테슬라 FSD V15 공개에 긴장한 현대차그룹…현대오토에버 반등...",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511518",
+   "published_at": "2026-12-07T08:48:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "브랜드보다 상품 경쟁력…테무 '발견형 쇼핑', 중소 셀러에 새 기회",
+   "link": "https://www.klnews.co.kr/news/articleView.html?idxno=323908",
+   "published_at": "2026-12-07T08:48:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "신세계몰, 연말 선물 수요 공략…'윈터 위시리스트' 진행",
+   "link": "https://www.m-i.kr/news/articleView.html?idxno=2027600",
+   "published_at": "2026-12-07T08:42:00+09:00",
+   "queries": [
+    "명품 뷰티 한정판"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "오픈AI, 성수동에 국내 첫 챗GPT 팝업 '닷생본부' 연다",
+   "link": "https://www.econovill.com/news/articleView.html?idxno=759780",
+   "published_at": "2026-12-07T08:40:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
+  {
+   "title": "신세계몰, 연말 선물 수요 공략…명품 뷰티 중심 기획전",
+   "link": "https://thetracker.co.kr/View.aspx?No=4345876",
+   "published_at": "2026-12-07T08:39:00+09:00",
+   "queries": [
+    "명품 뷰티 한정판"
+   ],
+   "collected_at": "2026-12-07T09:59:11+09:00"
+  },
   {
    "title": "'44.9kg' 황혜영, 10kg 감량 후 무보정 밀착 운동복 자태 \"미스코리아냐...",
    "link": "http://www.osen.co.kr/article/G1112920126",
