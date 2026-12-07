@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T12:37:08+09:00",
+ "updated_at": "2026-12-07T14:16:55+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -285,35 +285,35 @@
    "round": null,
    "group": "출시",
    "category": "뷰티",
-   "title": "[아모레퍼시픽] 신상 출시",
+   "title": "[아모레퍼시픽] 콜라보",
    "date": "2026-11-30",
    "end": "2026-12-22",
    "first_seen": "2026-11-30",
    "last_seen": "2026-12-07",
    "limited": "기간한정",
    "has_date": false,
-   "article_count": 59,
+   "article_count": 67,
    "link": "https://www.mk.co.kr/article/12212543",
    "articles": [
     {
-     "title": "아모레몰, 헌터 협업 상품 출시하고 주 7일 배송 확대",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612071229232583204ead0791_12"
+     "title": "아모레퍼시픽 일리윤, ‘울트라 리페어 우레아 멜팅 밤’ 출시…초고보...",
+     "link": "https://www.socialvalue.kr/news/view/1065589990429965"
     },
     {
-     "title": "[똑똑한소비] 코스맥스, 로레알, 일리윤, 아모레몰, 세포랩, 유씨엘, KT&...",
-     "link": "https://www.ekn.kr/web/view.php?key=20261207029179624"
+     "title": "[유통레이더] 쿠팡, 아모레몰, 다이소, 에이블리, 코웨이, SK매직, 에이스...",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1432737"
     },
     {
-     "title": "아모레퍼시픽, 겨울 아세페 개막…헌터 협업부터 주 7일 배송까지",
-     "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=133696"
+     "title": "아모레몰, '2026 Winter 아모레 세일 페스타' 개최... 헌터 협업 컬렉션...",
+     "link": "https://www.insight.co.kr/news/585138"
     },
     {
-     "title": "아모레몰, '아모레 세일 페스타' 진행…헌터 협업·단독 상품 84종 공개",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=569277"
+     "title": "아모레퍼시픽, '2026 Winter 아모레 세일 페스타' 개최",
+     "link": "http://www.newsdream.kr/news/articleView.html?idxno=123817"
     },
     {
-     "title": "아모레퍼시픽 '일리윤', 국소 보습 강화···더마 제품군 확대",
-     "link": "http://www.finomy.com/news/articleView.html?idxno=269064"
+     "title": "아모레몰, 22일까지 '아세페'…헌터 협업 상품·단독 기획 84종",
+     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=141930"
     }
    ],
    "signal": 45,
@@ -324,7 +324,7 @@
     "한정",
     "대형 IP·유통",
     "뷰티",
-    "기사 59건"
+    "기사 67건"
    ],
    "trend": {
     "latest": 4.42,
@@ -400,9 +400,13 @@
    "last_seen": "2026-12-07",
    "limited": "상시",
    "has_date": false,
-   "article_count": 81,
+   "article_count": 82,
    "link": "https://www.viva100.com/article/20261206500025",
    "articles": [
+    {
+     "title": "[더파워 ISSUE] 현대차 정의선 회장의 전동화 전략…美 하이브리드 판매...",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=202612071337492867de3f0aa1be_7"
+    },
     {
      "title": "중형 SUV 새 얼굴 예고… 현대차, '더 뉴 싼타페' 티저 첫 공개",
      "link": "https://kr.aving.net/news/articleView.html?idxno=1817874"
@@ -418,10 +422,6 @@
     {
      "title": "현대차, 부분변경 '더 뉴 싼타페' 디자인 티저 공개",
      "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2501207"
-    },
-    {
-     "title": "현대차 63세 임금 오를 때 한국지엠 90명 무엇이 갈랐나",
-     "link": "https://www.viva100.com/article/20261206500648"
     }
    ],
    "signal": 40,
@@ -430,7 +430,7 @@
    "reasons": [
     "확산",
     "테크",
-    "기사 81건"
+    "기사 82건"
    ],
    "trend": {
     "latest": 44.88,
@@ -494,7 +494,7 @@
    },
    "important": false,
    "history": {
-    "hits": 7,
+    "hits": 6,
     "spread": 3,
     "examples": [
      {
@@ -582,28 +582,28 @@
    "last_seen": "2026-12-07",
    "limited": "상시",
    "has_date": false,
-   "article_count": 89,
+   "article_count": 95,
    "link": "https://www.businesspost.co.kr/BP?command=article_view&num=449716",
    "articles": [
     {
-     "title": "LG전자, CES 개막 앞서 단독 전시 '더 프리뷰' 개최…에이전틱 AI TV 첫선",
-     "link": "http://www.bizwnews.com/news/articleView.html?idxno=154327"
+     "title": "LG전자, CES 2027서 에이전틱AI TV 공개",
+     "link": "https://www.fntimes.com/html/view.php?ud=202612071413513397de3572ddd_18"
     },
     {
-     "title": "LG전자, CES서 AI 개인화 TV 선공개..미디어 엔터 신기술 프리뷰",
-     "link": "https://www.fnnews.com/news/202612071156423831"
+     "title": "LG전자, 화질 경쟁 넘어 '에이전틱 AI'로… CES서 차세대 TV 공개",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363864"
     },
     {
-     "title": "LG전자, 내년 1월 미국서 2027년형 올레드·마이크로 RGB TV 공개",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453837"
+     "title": "LG전자, CES 개막 앞서 AI TV 공개",
+     "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=669485"
     },
     {
-     "title": "LG전자, 메뉴 찾기 전에 AI가 기능부터 제안…CES 2027 앞서 신형 TV 공개",
-     "link": "https://www.kizmom.com/news/articleView.html?idxno=114462"
+     "title": "LG전자, CES 2027서 '에이전틱 AI' TV 공개···맞춤형 기능 강화",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2501280"
     },
     {
-     "title": "LG전자, CES 2027 앞서 '더 프리뷰' 개최·스페인서 지역 밀착형 사회공...",
-     "link": "https://www.wsobi.com/news/articleView.html?idxno=400206"
+     "title": "LG전자, 먼저 말 거는 AI TV 내놓는다···CES 앞서 라스베이거스서 공...",
+     "link": "http://www.paxetv.com/news/articleView.html?idxno=288801"
     }
    ],
    "signal": 15,
@@ -612,7 +612,7 @@
    "reasons": [
     "한정",
     "테크",
-    "기사 89건"
+    "기사 95건"
    ],
    "trend": {
     "latest": 19.63,
@@ -731,7 +731,7 @@
    },
    "important": false,
    "history": {
-    "hits": 7,
+    "hits": 6,
     "spread": 3,
     "examples": [
      {
@@ -747,79 +747,6 @@
       "article_count": 73,
       "spread": true,
       "link": "http://www.srtimes.kr/news/articleView.html?idxno=218713"
-     }
-    ]
-   }
-  },
-  {
-   "id": "f5ef09f6c2",
-   "brand": null,
-   "ip": "헬로키티",
-   "round": null,
-   "group": "출시",
-   "category": "캐릭터",
-   "title": "[헬로키티] MD 출시",
-   "date": "2026-12-01",
-   "end": null,
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-07",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 5,
-   "link": "https://www.newsen.com/news_view.php?uid=202611271800582610",
-   "articles": [
-    {
-     "title": "티머니, 헬로키티·한교동 쉐이커키링 교통카드 출시",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=787753"
-    },
-    {
-     "title": "티머니, 헬로키티·한교동 담은 ‘쉐이커키링 티머니’ 출시",
-     "link": "https://www.munhwa.com/article/11636715?ref=naver"
-    },
-    {
-     "title": "스누피 모자에 헬로키티 텀블러까지…크리스마스 앞두고 캐릭터 굿즈 경...",
-     "link": "https://www.segye.com/newsView/20261206502498?OutUrl=naver"
-    },
-    {
-     "title": "\"키티 뚜껑이 키링으로\" 편의점, 꾸미고 수집하는 재미 노린다",
-     "link": "https://www.newsis.com/view/NISX20261201_0003890777"
-    },
-    {
-     "title": "헬로키티도 손절…시청률 21% 찍은 日 국민드라마, 中 압력에 결말까지...",
-     "link": "https://www.newsen.com/news_view.php?uid=202611271800582610"
-    }
-   ],
-   "signal": 15,
-   "spread": false,
-   "score": 51,
-   "reasons": [
-    "대형 IP·유통",
-    "캐릭터",
-    "기사 5건"
-   ],
-   "trend": {
-    "latest": 2.04,
-    "baseline": 2.14,
-    "ratio": 0.95
-   },
-   "important": false,
-   "history": {
-    "hits": 3,
-    "spread": 1,
-    "examples": [
-     {
-      "title": "[헬로키티] 한정판 출시",
-      "date": "2026-09-11",
-      "article_count": 10,
-      "spread": false,
-      "link": "https://www.greened.kr/news/articleView.html?idxno=349517"
-     },
-     {
-      "title": "[스타벅스×헬로키티] MD 출시",
-      "date": "2026-11-16",
-      "article_count": 26,
-      "spread": true,
-      "link": "https://www.insight.co.kr/news/582211"
      }
     ]
    }
@@ -955,6 +882,79 @@
       "article_count": 2,
       "spread": true,
       "link": "https://www.greened.kr/news/articleView.html?idxno=353754"
+     }
+    ]
+   }
+  },
+  {
+   "id": "f5ef09f6c2",
+   "brand": null,
+   "ip": "헬로키티",
+   "round": null,
+   "group": "출시",
+   "category": "캐릭터",
+   "title": "[헬로키티] MD 출시",
+   "date": "2026-12-01",
+   "end": null,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 5,
+   "link": "https://www.newsen.com/news_view.php?uid=202611271800582610",
+   "articles": [
+    {
+     "title": "티머니, 헬로키티·한교동 쉐이커키링 교통카드 출시",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=787753"
+    },
+    {
+     "title": "티머니, 헬로키티·한교동 담은 ‘쉐이커키링 티머니’ 출시",
+     "link": "https://www.munhwa.com/article/11636715?ref=naver"
+    },
+    {
+     "title": "스누피 모자에 헬로키티 텀블러까지…크리스마스 앞두고 캐릭터 굿즈 경...",
+     "link": "https://www.segye.com/newsView/20261206502498?OutUrl=naver"
+    },
+    {
+     "title": "\"키티 뚜껑이 키링으로\" 편의점, 꾸미고 수집하는 재미 노린다",
+     "link": "https://www.newsis.com/view/NISX20261201_0003890777"
+    },
+    {
+     "title": "헬로키티도 손절…시청률 21% 찍은 日 국민드라마, 中 압력에 결말까지...",
+     "link": "https://www.newsen.com/news_view.php?uid=202611271800582610"
+    }
+   ],
+   "signal": 15,
+   "spread": false,
+   "score": 51,
+   "reasons": [
+    "대형 IP·유통",
+    "캐릭터",
+    "기사 5건"
+   ],
+   "trend": {
+    "latest": 2.04,
+    "baseline": 2.14,
+    "ratio": 0.95
+   },
+   "important": false,
+   "history": {
+    "hits": 2,
+    "spread": 1,
+    "examples": [
+     {
+      "title": "[스타벅스×헬로키티] MD 출시",
+      "date": "2026-11-16",
+      "article_count": 26,
+      "spread": true,
+      "link": "https://www.insight.co.kr/news/582211"
+     },
+     {
+      "title": "[세븐일레븐×헬로키티] 콜라보",
+      "date": "2026-11-23",
+      "article_count": 10,
+      "spread": false,
+      "link": "https://www.slist.kr/news/articleView.html?idxno=783845"
      }
     ]
    }
