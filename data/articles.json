@@ -1,7 +1,181 @@
 {
- "updated_at": "2026-12-07T17:40:29+09:00",
- "count": 3991,
+ "updated_at": "2026-12-07T19:13:18+09:00",
+ "count": 4009,
  "articles": [
+  {
+   "title": "LG전자, CES2027 앞서 '더 프리뷰' 개최…차세대 AI TV 기술력 선봬",
+   "link": "http://www.segyebiz.com/newsView/20261207517003?OutUrl=naver",
+   "published_at": "2026-12-07T18:38:00+09:00",
+   "queries": [
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-07T19:13:18+09:00"
+  },
+  {
+   "title": "페라리, 신형 하이퍼카 ‘499 P2’ 공개 예고",
+   "link": "https://thedrive.co.kr/news/newsview.php?ncode=1065605612375021",
+   "published_at": "2026-12-07T18:34:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-07T19:13:18+09:00"
+  },
+  {
+   "title": "AI에이전트 유통경쟁 본격화… 애플도 참전",
+   "link": "https://www.fnnews.com/news/202612071830261261",
+   "published_at": "2026-12-07T18:32:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-07T19:13:18+09:00"
+  },
+  {
+   "title": "LG전자 'AI 개인화 TV' 선공개",
+   "link": "https://www.fnnews.com/news/202612071826275488",
+   "published_at": "2026-12-07T18:27:00+09:00",
+   "queries": [
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-07T19:13:18+09:00"
+  },
+  {
+   "title": "[오늘의 신상품] 오뚜기, '스낵면 누룽지' 출시 外 이디야커피·해태제...",
+   "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889860",
+   "published_at": "2026-12-07T18:26:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-07T19:13:18+09:00"
+  },
+  {
+   "title": "[게임뉴스] 레벨 인피니트 및 카카오게임즈 소식 외",
+   "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=62939",
+   "published_at": "2026-12-07T18:22:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-07T19:13:18+09:00"
+  },
+  {
+   "title": "[주간 서브컬처] 12월 2주, 코믹월드 윈터와 메이플 셀렉션이 킨텍스에...",
+   "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=228678",
+   "published_at": "2026-12-07T18:20:00+09:00",
+   "queries": [
+    "산리오 콜라보",
+    "디즈니 콜라보 한정"
+   ],
+   "collected_at": "2026-12-07T19:13:18+09:00"
+  },
+  {
+   "title": "티머니, 키티·한교동 키링 교통카드 2종 출시...세븐일레븐 단독 판매",
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=891326",
+   "published_at": "2026-12-07T18:10:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-07T19:13:18+09:00"
+  },
+  {
+   "title": "[유통 레이더] KT&G·코웨이·SSG닷컴, 연말 성과·혜택 확대… 수출의 ...",
+   "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204104",
+   "published_at": "2026-12-07T18:10:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-07T19:13:18+09:00"
+  },
+  {
+   "title": "충돌 예방부터 사고 후 구조까지⋯BMW X5, 강화된 유로 NCAP 별 5개",
+   "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602818",
+   "published_at": "2026-12-07T18:10:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-07T19:13:18+09:00"
+  },
+  {
+   "title": "車보다 돈 잘 버는 中 배터리···'탈CATL'에 치고 들어오는 틈새 전쟁",
+   "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262045",
+   "published_at": "2026-12-07T18:04:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-07T19:13:18+09:00"
+  },
+  {
+   "title": "\"2차 예약창 어디에?\" 치이카와 클리닉 팝업 예약 혼선... 취소표·현장...",
+   "link": "https://www.ggilbo.com/news/articleView.html?idxno=1197965",
+   "published_at": "2026-12-07T18:02:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-07T19:13:18+09:00"
+  },
+  {
+   "title": "오픈AI, 성수동에 챗GPT 팝업 연다…AI 에이전트 '닷츠' 접점 확대",
+   "link": "https://www.etnews.com/20261207000434",
+   "published_at": "2026-12-07T18:02:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-07T19:13:18+09:00"
+  },
+  {
+   "title": "국내외 AI 비서 각축전 예고... 'AI 출입금지' 곳곳 빗장에 혼란도",
+   "link": "https://www.hankookilbo.com/news/article/A2026120714420003506?did=NA",
+   "published_at": "2026-12-07T17:55:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-07T19:13:18+09:00"
+  },
+  {
+   "title": "COP31 공약 지지했지만…전기화 예산은 전기차 편중, 산업·건물 전환은...",
+   "link": "https://www.ajunews.com/view/20261207171126571",
+   "published_at": "2026-12-07T17:54:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-07T19:13:18+09:00"
+  },
+  {
+   "title": "반년여 불매운동 종료?…광주지역 스타벅스에 긴 줄, 무슨 일?",
+   "link": "https://www.news1.kr/local/gwangju-jeonnam/6378853",
+   "published_at": "2026-12-07T17:52:00+09:00",
+   "queries": [
+    "스타벅스 굿즈",
+    "스타벅스 증정",
+    "리유저블컵 증정"
+   ],
+   "collected_at": "2026-12-07T19:13:18+09:00"
+  },
+  {
+   "title": "코나·스포티지 세대교체… 내년 신차 쏟아내는 현대차·기아",
+   "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261208010002805",
+   "published_at": "2026-12-07T17:48:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-07T19:13:18+09:00"
+  },
+  {
+   "title": "“작은 싼타페 나오나?” 현대차 의문의 오프로드 스타일 SUV 포착",
+   "link": "https://thedrive.co.kr/news/newsview.php?ncode=1065602305115122",
+   "published_at": "2026-12-07T17:42:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-07T19:13:18+09:00"
+  },
+  {
+   "title": "LG전자, 내년 1월 라스베이거스서 '더 프리뷰' 연다...'에이전틱 AI' 탑재...",
+   "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=769947",
+   "published_at": "2026-12-07T17:42:00+09:00",
+   "queries": [
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-07T19:13:18+09:00"
+  },
   {
    "title": "갤럭시S27 가격 윤곽... 울트라 약 2,35만원, 프로 약 220만원 전망",
    "link": "https://www.betanews.net/article/view/beta202612070134",
@@ -95,7 +269,8 @@
    "queries": [
     "아모레퍼시픽 출시",
     "LG생활건강 출시",
-    "올리브영 단독 출시"
+    "올리브영 단독 출시",
+    "화장품 신제품 출시"
    ],
    "collected_at": "2026-12-07T17:40:29+09:00"
   },
@@ -36857,15 +37032,6 @@
    "queries": [
     "클리오 콜라보",
     "화장품 콜라보 출시"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00"
-  },
-  {
-   "title": "\"브랜드 인지도 높이고 구매까지\"…식품업계, IP 협업 열풍",
-   "link": "https://www.goodkyung.com/news/articleView.html?idxno=291155",
-   "published_at": "2026-09-08T17:48:00+09:00",
-   "queries": [
-    "포켓몬 콜라보"
    ],
    "collected_at": "2026-12-03T21:51:14+09:00"
   }

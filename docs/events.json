@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T17:41:38+09:00",
+ "updated_at": "2026-12-07T19:14:28+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -184,9 +184,13 @@
    "last_seen": "2026-12-07",
    "limited": "상시",
    "has_date": false,
-   "article_count": 22,
+   "article_count": 23,
    "link": "https://view.asiae.co.kr/article/2026120616351684709",
    "articles": [
+    {
+     "title": "반년여 불매운동 종료?…광주지역 스타벅스에 긴 줄, 무슨 일?",
+     "link": "https://www.news1.kr/local/gwangju-jeonnam/6378853"
+    },
     {
      "title": "“스벅 안 간다”던 발길 돌렸다…유통가 흔든 ‘귀여워야 팔린다’ 공...",
      "link": "https://www.kyeonggi.com/article/20261207580379"
@@ -202,10 +206,6 @@
     {
      "title": "\"다신 안간다더니 반전\" 대박…오픈런 난리더니 스타벅스 되살린 '이것...",
      "link": "https://view.asiae.co.kr/article/2026120616351684709"
-    },
-    {
-     "title": "폴바셋 '이찬혁 러그'부터 스타벅스 '렉슨 스피커'까지, 커피전문점 연...",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453644"
     }
    ],
    "signal": 80,
@@ -215,7 +215,7 @@
     "확산",
     "이벤트·발표",
     "대형 IP·유통",
-    "기사 22건"
+    "기사 23건"
    ],
    "trend": {
     "latest": 59.73,
@@ -636,9 +636,21 @@
    "last_seen": "2026-12-07",
    "limited": "상시",
    "has_date": false,
-   "article_count": 88,
+   "article_count": 91,
    "link": "https://biz.chosun.com/it-science/ict/2026/12/01/SWXAZGNINBBH3AUNZBOTQJJREQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
    "articles": [
+    {
+     "title": "LG전자, CES2027 앞서 '더 프리뷰' 개최…차세대 AI TV 기술력 선봬",
+     "link": "http://www.segyebiz.com/newsView/20261207517003?OutUrl=naver"
+    },
+    {
+     "title": "LG전자 'AI 개인화 TV' 선공개",
+     "link": "https://www.fnnews.com/news/202612071826275488"
+    },
+    {
+     "title": "LG전자, 내년 1월 라스베이거스서 '더 프리뷰' 연다...'에이전틱 AI' 탑재...",
+     "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=769947"
+    },
     {
      "title": "LG전자, CES 2027 앞두고 '더 프리뷰' 개최…AI 미디어 경험 공개",
      "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51261"
@@ -646,18 +658,6 @@
     {
      "title": "LG전자, CES 2027 개막 전 차세대 미디어·IT 신기술 공개",
      "link": "https://www.consumuch.com/news/articleView.html?idxno=79769"
-    },
-    {
-     "title": "LG전자, 'CES'서 AI로 더 똑똑해진 TV 공개…내달 4일 '프리뷰'",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=787862"
-    },
-    {
-     "title": "LG전자, 에이전틱 AI로 TV의 진화…CES 2027서 신제품 공개",
-     "link": "https://www.thedailypost.kr/news/articleView.html?idxno=117705"
-    },
-    {
-     "title": "[산업 뉴스브리핑] LG전자, CES 2027서 '더 프리뷰'로 미디어 경험 확장",
-     "link": "https://www.asiatime.co.kr/article/20261207500326"
     }
    ],
    "signal": 15,
@@ -666,7 +666,7 @@
    "reasons": [
     "한정",
     "테크",
-    "기사 88건"
+    "기사 91건"
    ],
    "trend": {
     "latest": 19.63,
@@ -839,9 +839,13 @@
    "last_seen": "2026-12-07",
    "limited": "상시",
    "has_date": true,
-   "article_count": 2,
+   "article_count": 3,
    "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089208",
    "articles": [
+    {
+     "title": "\"2차 예약창 어디에?\" 치이카와 클리닉 팝업 예약 혼선... 취소표·현장...",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1197965"
+    },
     {
      "title": "치이카와 클리닉 팝업, 오늘(7일) 2차 예약 오픈",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16295144"
@@ -853,12 +857,12 @@
    ],
    "signal": 35,
    "spread": false,
-   "score": 81,
+   "score": 85,
    "reasons": [
     "이벤트·발표",
     "캐릭터",
     "일정 확정",
-    "기사 2건",
+    "기사 3건",
     "후속 차수"
    ],
    "trend": {
