@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T19:14:28+09:00",
+ "updated_at": "2026-12-07T20:36:16+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -238,9 +238,13 @@
    "last_seen": "2026-12-07",
    "limited": "상시",
    "has_date": true,
-   "article_count": 22,
+   "article_count": 23,
    "link": "https://www.kukinews.com/article/view/kuk202611300054",
    "articles": [
+    {
+     "title": "[MD라이프] 무신사 스탠다드 제주 도남점, 개장 11일 만에 거래액 10억 돌...",
+     "link": "https://www.mydaily.co.kr/page/view/2026120719574247576"
+    },
     {
      "title": "[유통단신] 무신사 스탠다드 제주 도남점, 11일 만에 거래액 10억 돌파 ...",
      "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889839"
@@ -256,10 +260,6 @@
     {
      "title": "[유프로의 AI 픽] \"무신사 블프 4132억원 신화, 올영세일 막차!\" 패션·뷰...",
      "link": "https://www.mediapen.com/news/view/1142580"
-    },
-    {
-     "title": "K패션 해외 진출 공식…무신사·W컨셉의 실전 노하우",
-     "link": "https://www.newstopkorea.com/ko-kr/articles/49497"
     }
    ],
    "signal": 65,
@@ -269,7 +269,7 @@
     "확산",
     "콜라보",
     "일정 확정",
-    "기사 22건"
+    "기사 23건"
    ],
    "trend": {
     "latest": 6.45,
@@ -636,9 +636,21 @@
    "last_seen": "2026-12-07",
    "limited": "상시",
    "has_date": false,
-   "article_count": 91,
+   "article_count": 94,
    "link": "https://biz.chosun.com/it-science/ict/2026/12/01/SWXAZGNINBBH3AUNZBOTQJJREQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
    "articles": [
+    {
+     "title": "LG전자, CES 2027 개막 전 '더 프리뷰' 개최…에이전틱 AI 적용 TV 등 공개",
+     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448302"
+    },
+    {
+     "title": "LG전자, CES 2027서 AI 입은 TV·오디오 신제품 공개",
+     "link": "https://www.thebigdata.co.kr/view.php?ud=2026120709353159450ecbf9426b_23"
+    },
+    {
+     "title": "LG전자, CES 2027서 차세대 AI TV·오디오·IT 기기 공개",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323315&inflow=N"
+    },
     {
      "title": "LG전자, CES2027 앞서 '더 프리뷰' 개최…차세대 AI TV 기술력 선봬",
      "link": "http://www.segyebiz.com/newsView/20261207517003?OutUrl=naver"
@@ -646,18 +658,6 @@
     {
      "title": "LG전자 'AI 개인화 TV' 선공개",
      "link": "https://www.fnnews.com/news/202612071826275488"
-    },
-    {
-     "title": "LG전자, 내년 1월 라스베이거스서 '더 프리뷰' 연다...'에이전틱 AI' 탑재...",
-     "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=769947"
-    },
-    {
-     "title": "LG전자, CES 2027 앞두고 '더 프리뷰' 개최…AI 미디어 경험 공개",
-     "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51261"
-    },
-    {
-     "title": "LG전자, CES 2027 개막 전 차세대 미디어·IT 신기술 공개",
-     "link": "https://www.consumuch.com/news/articleView.html?idxno=79769"
     }
    ],
    "signal": 15,
@@ -666,7 +666,7 @@
    "reasons": [
     "한정",
     "테크",
-    "기사 91건"
+    "기사 94건"
    ],
    "trend": {
     "latest": 19.63,
