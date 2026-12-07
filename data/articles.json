@@ -1,7 +1,106 @@
 {
- "updated_at": "2026-12-08T07:57:55+09:00",
- "count": 4059,
+ "updated_at": "2026-12-08T08:57:19+09:00",
+ "count": 4068,
  "articles": [
+  {
+   "title": "갤럭시 지휘봉 잡은 최원준, 수익성 회복 시험대",
+   "link": "https://www.sidae.com/article/2026120712062326525",
+   "published_at": "2026-12-08T08:54:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-08T08:57:19+09:00"
+  },
+  {
+   "title": "캐치테이블, 주간 맛집 랭킹 오픈",
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=891457",
+   "published_at": "2026-12-08T08:50:00+09:00",
+   "queries": [
+    "한정판 콜라보"
+   ],
+   "collected_at": "2026-12-08T08:57:19+09:00"
+  },
+  {
+   "title": "동구바이오제약, 성수에 '셀블룸' 팝업스토어 열어",
+   "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81464",
+   "published_at": "2026-12-08T08:42:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-08T08:57:19+09:00"
+  },
+  {
+   "title": "G마켓, 해태제과·참좋은여행과 맞손…'G 막힌 윈터박스' 단독 출시",
+   "link": "https://www.news1.kr/industry/distribution/6379161",
+   "published_at": "2026-12-08T08:36:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-08T08:57:19+09:00"
+  },
+  {
+   "title": "코닥어패럴, 도쿄 시부야 파르코에 日 4번째 정규 매장 오픈",
+   "link": "https://www.news1.kr/industry/distribution/6379156",
+   "published_at": "2026-12-08T08:34:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-08T08:57:19+09:00"
+  },
+  {
+   "title": "4년차 '니케', 서브컬쳐 신작 속 존재감 입증...한·일 앱마켓 상위 재진...",
+   "link": "https://www.pointe.co.kr/news/articleView.html?idxno=88763",
+   "published_at": "2026-12-08T08:30:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-08T08:57:19+09:00"
+  },
+  {
+   "title": "애플, AI 에이전트용 앱스토어 검토…모바일 생태계 선점 나서나",
+   "link": "https://biz.heraldcorp.com/article/10961935?ref=naver",
+   "published_at": "2026-12-08T08:23:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-08T08:57:19+09:00"
+  },
+  {
+   "title": "부커스, 한국북큐레이터협회와 12월 테마 도서 큐레이션 공개",
+   "link": "https://www.gokorea.kr/news/articleView.html?idxno=888444",
+   "published_at": "2026-12-08T08:20:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-08T08:57:19+09:00"
+  },
+  {
+   "title": "하이라이트브랜즈, 코닥어패럴 日 시부야 파르코 정규 매장 오픈",
+   "link": "https://view.asiae.co.kr/article/2026120808180549639",
+   "published_at": "2026-12-08T08:18:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-08T08:57:19+09:00"
+  },
+  {
+   "title": "[기업 리포트] 토요타자동차, '하이브리드 왕좌' 수성했으나 테슬라·BY...",
+   "link": "http://www.bizwnews.com/news/articleView.html?idxno=154364",
+   "published_at": "2026-12-08T08:16:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-08T08:57:19+09:00"
+  },
+  {
+   "title": "하이라이트브랜즈, '코닥어패럴' 日 시부야 파르코 매장 오픈",
+   "link": "https://www.newsis.com/view/NISX20261208_0003899545",
+   "published_at": "2026-12-08T08:14:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-08T08:57:19+09:00"
+  },
   {
    "title": "코닥어패럴, 시부야 파르코 매장 오픈…日시장 진출 가속화",
    "link": "https://www.slist.kr/news/articleView.html?idxno=787946",
@@ -37479,24 +37578,6 @@
    "published_at": "2026-09-09T10:28:00+09:00",
    "queries": [
     "굿즈 품절 대란"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00"
-  },
-  {
-   "title": "[클릭 e종목]\"클리오, 해외 기여도 확대중…목표가↑\"",
-   "link": "https://view.asiae.co.kr/article/2026090908542384692",
-   "published_at": "2026-09-09T08:54:00+09:00",
-   "queries": [
-    "클리오 콜라보"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00"
-  },
-  {
-   "title": "현대차證 \"클리오, 실적 개선세…목표가 1만7000원↑\"",
-   "link": "https://www.etoday.co.kr/news/view/2623355",
-   "published_at": "2026-09-09T08:16:00+09:00",
-   "queries": [
-    "클리오 콜라보"
    ],
    "collected_at": "2026-12-03T21:51:14+09:00"
   }

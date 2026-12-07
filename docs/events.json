@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T07:59:03+09:00",
+ "updated_at": "2026-12-08T08:58:31+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -285,16 +285,20 @@
    "round": null,
    "group": "기타",
    "category": "테크",
-   "title": "美 테슬라·스페이스X 합병 무산…4700조원 …",
+   "title": "[기업 리포트] 토요타자동차, '하이브리드 왕…",
    "date": "2026-12-01",
    "end": null,
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-08",
    "limited": "상시",
    "has_date": false,
-   "article_count": 16,
+   "article_count": 17,
    "link": "https://www.edaily.co.kr/News/Read?newsId=01974566645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
    "articles": [
+    {
+     "title": "[기업 리포트] 토요타자동차, '하이브리드 왕좌' 수성했으나 테슬라·BY...",
+     "link": "http://www.bizwnews.com/news/articleView.html?idxno=154364"
+    },
     {
      "title": "美 테슬라·스페이스X 합병 무산…4700조원 ‘머스크 제국’ 좌절",
      "link": "https://www.dailian.co.kr/news/view/1724300/?sc=Naver"
@@ -310,10 +314,6 @@
     {
      "title": "일론 머스크, 테슬라 차량에 카플레이 닮은 스마트폰 화면 미러링 기능...",
      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721123"
-    },
-    {
-     "title": "정의선 \"자율주행 늦은 것 사실\"…테슬라·中 사이에 낀 현대차, 혁신으...",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=133627"
     }
    ],
    "signal": 55,
@@ -323,7 +323,7 @@
     "확산",
     "대형 IP·유통",
     "테크",
-    "기사 16건"
+    "기사 17건"
    ],
    "trend": {
     "latest": 50.02,
@@ -635,9 +635,13 @@
    "last_seen": "2026-12-08",
    "limited": "상시",
    "has_date": false,
-   "article_count": 37,
+   "article_count": 38,
    "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=370656",
    "articles": [
+    {
+     "title": "애플, AI 에이전트용 앱스토어 검토…모바일 생태계 선점 나서나",
+     "link": "https://biz.heraldcorp.com/article/10961935?ref=naver"
+    },
     {
      "title": "애플, AI 에이전트용 앱스토어 구축 논의",
      "link": "https://www.chosun.com/economy/tech_it/2026/12/08/LFMYVSJAG5DPZEAPYWL2SVN5MI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news"
@@ -653,10 +657,6 @@
     {
      "title": "[미국 특징주] 애플, '프로덕트 레드' 재가동에 소비자 반응 엇갈려",
      "link": "https://www.newspim.com/news/view/20261207000748"
-    },
-    {
-     "title": "AI 뒤처졌던 애플의 반격…‘시리’를 AI 에이전트 관문으로 만들까",
-     "link": "https://www.chosun.com/economy/tech_it/2026/12/07/I5FT5HFNDFENBNDEGUAZBA6ZSU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news"
     }
    ],
    "signal": 15,
@@ -665,7 +665,7 @@
    "reasons": [
     "대형 IP·유통",
     "테크",
-    "기사 37건"
+    "기사 38건"
    ],
    "trend": {
     "latest": 11.87,
