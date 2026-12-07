@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T05:04:30+09:00",
+ "updated_at": "2026-12-08T06:32:27+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -14,12 +14,16 @@
    "date": "2026-11-23",
    "end": null,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-08",
    "limited": "수량한정",
    "has_date": false,
-   "article_count": 59,
+   "article_count": 60,
    "link": "https://www.news1.kr/industry/distribution/6360814",
    "articles": [
+    {
+     "title": "마이쮸가 올리브영에, 스팸이 무신사에…이종 협업에 빠진 유통가 [똑똑...",
+     "link": "https://www.sedaily.com/article/20123828?ref=naver"
+    },
     {
      "title": "올리브영서 포착된 K뷰티 변화, 헤어케어 시장 부상 [뉴스Q]",
      "link": "https://www.newsq.co.kr/news/articleView.html?idxno=501195"
@@ -35,10 +39,6 @@
     {
      "title": "[똑똑한소비] CJ올리브영, 이미인, 미샤, 닥터노비드, 아모레퍼시픽, 더...",
      "link": "https://www.ekn.kr/web/view.php?key=20261204021078777"
-    },
-    {
-     "title": "[민주 유통가] CJ올리브영·아모레퍼시픽·LG생활건강",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=173603"
     }
    ],
    "signal": 85,
@@ -50,7 +50,7 @@
     "한정",
     "대형 IP·유통",
     "뷰티",
-    "기사 59건"
+    "기사 60건"
    ],
    "trend": {
     "latest": 15.02,
@@ -126,12 +126,20 @@
    "date": "2026-12-01",
    "end": null,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "limited": "상시",
    "has_date": false,
-   "article_count": 29,
+   "article_count": 31,
    "link": "https://www.g-enews.com/view.php?ud=202612041429278782fbbec65dfb_1",
    "articles": [
+    {
+     "title": "아이폰 듀오, 지디넷 에디터스 초이스 받았지만 “추천은 어렵다”…앱...",
+     "link": "https://www.wikitree.co.kr/articles/1181207"
+    },
+    {
+     "title": "'환경 보호' 위해 가죽 버린 애플…이젠 버섯으로 아이폰 케이스 만들까",
+     "link": "https://www.newsis.com/view/NISX20261207_0003898202"
+    },
     {
      "title": "화면 주름·힌지 논란에도…아이폰 듀오, 중국 누적 판매량 50만대 눈앞",
      "link": "https://kbench.com/?q=node/283944"
@@ -143,14 +151,6 @@
     {
      "title": "애플 2027년 초 신제품 라인업 윤곽…아이폰18부터 OLED 아이패드까지",
      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720963"
-    },
-    {
-     "title": "아이폰 앱스토어 대변화 오나…\"애플, AI 에이전트 전용 스토어 구상\"",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720958"
-    },
-    {
-     "title": "아이폰18 양산, 10월 말서 2027년 1월로 밀렸다는 주장…메모리 가격 상...",
-     "link": "https://www.wikitree.co.kr/articles/1180527"
     }
    ],
    "signal": 70,
@@ -161,7 +161,7 @@
     "한정",
     "대형 IP·유통",
     "테크",
-    "기사 29건"
+    "기사 31건"
    ],
    "trend": {
     "latest": 0.66,
