@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T15:52:17+09:00",
+ "updated_at": "2026-12-07T17:41:38+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -171,6 +171,60 @@
    "important": true
   },
   {
+   "id": "4201aa7c2c",
+   "brand": "스타벅스",
+   "ip": null,
+   "round": null,
+   "group": "증정",
+   "category": "유통·식음료",
+   "title": "[스타벅스] 프리퀀시",
+   "date": "2026-11-24",
+   "end": null,
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-12-07",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 22,
+   "link": "https://view.asiae.co.kr/article/2026120616351684709",
+   "articles": [
+    {
+     "title": "“스벅 안 간다”던 발길 돌렸다…유통가 흔든 ‘귀여워야 팔린다’ 공...",
+     "link": "https://www.kyeonggi.com/article/20261207580379"
+    },
+    {
+     "title": "\"리유저블컵 받자\" 행사 전부터 대기 행렬…스타벅스·배라, 캐릭터 마...",
+     "link": "https://www.news2day.co.kr/article/20261207500242"
+    },
+    {
+     "title": "돌아온 스타벅스, 월 결제액 올해 ‘최대’",
+     "link": "https://biz.heraldcorp.com/article/10961256?ref=naver"
+    },
+    {
+     "title": "\"다신 안간다더니 반전\" 대박…오픈런 난리더니 스타벅스 되살린 '이것...",
+     "link": "https://view.asiae.co.kr/article/2026120616351684709"
+    },
+    {
+     "title": "폴바셋 '이찬혁 러그'부터 스타벅스 '렉슨 스피커'까지, 커피전문점 연...",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453644"
+    }
+   ],
+   "signal": 80,
+   "spread": true,
+   "score": 120,
+   "reasons": [
+    "확산",
+    "이벤트·발표",
+    "대형 IP·유통",
+    "기사 22건"
+   ],
+   "trend": {
+    "latest": 59.73,
+    "baseline": 54.2,
+    "ratio": 1.1
+   },
+   "important": true
+  },
+  {
    "id": "b34c6abbea",
    "brand": "무신사",
    "ip": null,
@@ -184,9 +238,13 @@
    "last_seen": "2026-12-07",
    "limited": "상시",
    "has_date": true,
-   "article_count": 21,
+   "article_count": 22,
    "link": "https://www.kukinews.com/article/view/kuk202611300054",
    "articles": [
+    {
+     "title": "[유통단신] 무신사 스탠다드 제주 도남점, 11일 만에 거래액 10억 돌파 ...",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889839"
+    },
     {
      "title": "무신사, 보이그룹 '롱샷'과 '한국의 겨울' 화보 공개",
      "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229442"
@@ -202,10 +260,6 @@
     {
      "title": "K패션 해외 진출 공식…무신사·W컨셉의 실전 노하우",
      "link": "https://www.newstopkorea.com/ko-kr/articles/49497"
-    },
-    {
-     "title": "[유통딜리버리] 신세계百ㆍ이마트ㆍ무신사ㆍGS25ㆍ이마트24ㆍG마켓ㆍ홈...",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612040849142010961"
     }
    ],
    "signal": 65,
@@ -215,7 +269,7 @@
     "확산",
     "콜라보",
     "일정 확정",
-    "기사 21건"
+    "기사 22건"
    ],
    "trend": {
     "latest": 6.45,
@@ -231,16 +285,20 @@
    "round": null,
    "group": "기타",
    "category": "테크",
-   "title": "정의선 \"자율주행 늦은 것 사실\"…테슬라·中 …",
+   "title": "일론 머스크, 테슬라 차량에 카플레이 닮은 스…",
    "date": "2026-12-01",
    "end": null,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "limited": "상시",
    "has_date": false,
-   "article_count": 12,
+   "article_count": 13,
    "link": "https://www.edaily.co.kr/News/Read?newsId=01974566645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
    "articles": [
+    {
+     "title": "일론 머스크, 테슬라 차량에 카플레이 닮은 스마트폰 화면 미러링 기능...",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721123"
+    },
     {
      "title": "정의선 \"자율주행 늦은 것 사실\"…테슬라·中 사이에 낀 현대차, 혁신으...",
      "link": "https://www.pennmike.com/news/articleView.html?idxno=133627"
@@ -256,20 +314,16 @@
     {
      "title": "“한국 굉장하다”던 일론 머스크 이유 있었네…테슬라, 국내 판매량 10...",
      "link": "https://www.dailian.co.kr/news/view/1723176/?sc=Naver"
-    },
-    {
-     "title": "테슬라·중국차 거론한 정의선 “우리가 늦었다”⋯ 현대차 자율주행 반...",
-     "link": "https://www.viva100.com/article/20261203501039"
     }
    ],
    "signal": 55,
    "spread": true,
-   "score": 102,
+   "score": 103,
    "reasons": [
     "확산",
     "대형 IP·유통",
     "테크",
-    "기사 12건"
+    "기사 13건"
    ],
    "trend": {
     "latest": 50.02,
@@ -285,35 +339,35 @@
    "round": null,
    "group": "출시",
    "category": "뷰티",
-   "title": "[아모레퍼시픽] 신상 출시",
+   "title": "[아모레퍼시픽] 콜라보",
    "date": "2026-11-30",
    "end": "2026-12-22",
    "first_seen": "2026-11-30",
    "last_seen": "2026-12-07",
    "limited": "수량한정",
    "has_date": false,
-   "article_count": 73,
+   "article_count": 77,
    "link": "https://www.mk.co.kr/article/12212543",
    "articles": [
     {
+     "title": "아모레몰, 헌터 협업 상품부터 주 7일 배송까지…온라인 경쟁력 강화",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215766"
+    },
+    {
+     "title": "아모레몰, 겨울 할인 행사 '아세페' 개최…헌터 협업 굿즈·단독 상품 8...",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141691"
+    },
+    {
+     "title": "아모레몰, '세일 페스타' 개최…SSG닷컴, 멤버십 감사제 진행 [유통 PICK...",
+     "link": "https://www.newspost.kr/news/articleView.html?idxno=228169"
+    },
+    {
+     "title": "아모레몰, 겨울 '아모레 세일 페스타' 개최…헌터 협업·주7일 배송",
+     "link": "https://www.news2day.co.kr/article/20261207500213"
+    },
+    {
      "title": "헌터 한정판부터 단독 상품 84종까지… 아모레몰, 연말 쇼핑 수요 공략",
      "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=6401"
-    },
-    {
-     "title": "아모레퍼시픽 일리윤, '울트라 리페어 우레아 멜팅 밤' 출시",
-     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7197618"
-    },
-    {
-     "title": "아모레퍼시픽, 헌터와 겨울맞이…아모레몰 '아세페' 개최",
-     "link": "https://www.the-pr.co.kr/news/articleView.html?idxno=63642"
-    },
-    {
-     "title": "아모레몰, 겨울 할인 행사 '아세페' 개최…주 7일 배송",
-     "link": "https://www.cnbizm.com/news/articleView.html?idxno=323973"
-    },
-    {
-     "title": "아모레몰, '2026 윈터 아모레 세일 페스타' 개최",
-     "link": "http://www.techholic.co.kr/news/articleView.html?idxno=223968"
     }
    ],
    "signal": 45,
@@ -324,7 +378,7 @@
     "한정",
     "대형 IP·유통",
     "뷰티",
-    "기사 73건"
+    "기사 77건"
    ],
    "trend": {
     "latest": 4.42,
@@ -344,40 +398,40 @@
    "date": "2026-12-02",
    "end": null,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-04",
    "limited": "시즌반복",
    "has_date": false,
-   "article_count": 18,
+   "article_count": 12,
    "link": "https://zdnet.co.kr/view/?no=20261202084831",
    "articles": [
     {
-     "title": "돌아온 스타벅스, 월 결제액 올해 ‘최대’",
-     "link": "https://biz.heraldcorp.com/article/10961256?ref=naver"
+     "title": "\"스타벅스 절대 안 간다\"더니…월간 결제액, 논란 전 수준 넘었다",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=04132806645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
     },
     {
-     "title": "\"다신 안간다더니 반전\" 대박…오픈런 난리더니 스타벅스 되살린 '이것...",
-     "link": "https://view.asiae.co.kr/article/2026120616351684709"
+     "title": "남산에 한옥 품은 스타벅스…‘더남산서울타워점’ 열고 신뢰 회복·질...",
+     "link": "https://www.sportsseoul.com/news/read/1654384?ref=naver"
     },
     {
-     "title": "폴바셋 '이찬혁 러그'부터 스타벅스 '렉슨 스피커'까지, 커피전문점 연...",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453644"
+     "title": "'불매' 반년 만에 다시 줄 선 스타벅스…떠난 이용자 절반 넘게 돌아왔...",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890537"
     },
     {
-     "title": "공짜로 받은 컵을 2만원에?…줄서기 알바 등장한 스타벅스",
-     "link": "https://www.hankyung.com/article/2026120513217"
+     "title": "“오히려 스타벅스 더 간다” 월간 결제액 올해 최대…굿즈는 8분 만에...",
+     "link": "https://biz.heraldcorp.com/article/10959123?ref=naver"
     },
     {
-     "title": "“스타벅스 다신 안간다더니, 더 갔다”…한달 결제액, 논란 전 수준 넘...",
-     "link": "https://www.etnews.com/20261205000055"
+     "title": "스타벅스, 바다 안전 지키는 해양경찰 '마이 스타 커피'로 응원해요",
+     "link": "https://www.mk.co.kr/article/12224049"
     }
    ],
    "signal": 55,
    "spread": true,
-   "score": 95,
+   "score": 92,
    "reasons": [
     "확산",
     "대형 IP·유통",
-    "기사 18건"
+    "기사 12건"
    ],
    "trend": {
     "latest": 59.73,
@@ -400,13 +454,9 @@
    "last_seen": "2026-12-07",
    "limited": "상시",
    "has_date": false,
-   "article_count": 82,
+   "article_count": 79,
    "link": "https://www.viva100.com/article/20261206500025",
    "articles": [
-    {
-     "title": "[더파워 ISSUE] 현대차 정의선 회장의 전동화 전략…美 하이브리드 판매...",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=202612071337492867de3f0aa1be_7"
-    },
     {
      "title": "중형 SUV 새 얼굴 예고… 현대차, '더 뉴 싼타페' 티저 첫 공개",
      "link": "https://kr.aving.net/news/articleView.html?idxno=1817874"
@@ -422,6 +472,10 @@
     {
      "title": "현대차, 부분변경 '더 뉴 싼타페' 디자인 티저 공개",
      "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2501207"
+    },
+    {
+     "title": "현대차 63세 임금 오를 때 한국지엠 90명 무엇이 갈랐나",
+     "link": "https://www.viva100.com/article/20261206500648"
     }
    ],
    "signal": 40,
@@ -430,7 +484,7 @@
    "reasons": [
     "확산",
     "테크",
-    "기사 82건"
+    "기사 79건"
    ],
    "trend": {
     "latest": 44.88,
@@ -569,59 +623,6 @@
    "important": true
   },
   {
-   "id": "23ecef2f03",
-   "brand": "LG전자",
-   "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "테크",
-   "title": "[LG전자] 신상 출시",
-   "date": "2026-11-30",
-   "end": null,
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-12-07",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 101,
-   "link": "https://www.businesspost.co.kr/BP?command=article_view&num=449716",
-   "articles": [
-    {
-     "title": "LG전자, 내달 4일 美 라스베이거스 '더 프리뷰' 개최…'27년형 TV·'에이...",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=330250"
-    },
-    {
-     "title": "[TOP's Pick] [전자·IT] LG전자, AI로 진화한 미디어 엔터테인먼트 경험...",
-     "link": "https://www.topdaily.kr/articles/113350"
-    },
-    {
-     "title": "LG전자 \"차세대 미디어 엔터테인먼트 신제품·기술 공개한다\"",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245333"
-    },
-    {
-     "title": "LG전자, CES 2027 앞서 신형 올레드·마이크로 RGB TV 공개",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=202612071513473422de3f0aa1be_7"
-    },
-    {
-     "title": "“말하기 전에 알아서 척척”… LG전자, 똑똑해진 2027년형 TV",
-     "link": "https://www.mk.co.kr/article/12227799"
-    }
-   ],
-   "signal": 15,
-   "spread": false,
-   "score": 65,
-   "reasons": [
-    "한정",
-    "테크",
-    "기사 101건"
-   ],
-   "trend": {
-    "latest": 19.63,
-    "baseline": 47.12,
-    "ratio": 0.42
-   },
-   "important": true
-  },
-  {
    "id": "3102b4495f",
    "brand": "LG전자",
    "ip": null,
@@ -635,28 +636,28 @@
    "last_seen": "2026-12-07",
    "limited": "상시",
    "has_date": false,
-   "article_count": 38,
+   "article_count": 88,
    "link": "https://biz.chosun.com/it-science/ict/2026/12/01/SWXAZGNINBBH3AUNZBOTQJJREQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
    "articles": [
     {
-     "title": "LG전자, CES 2027서 '에이전틱 AI 적용' TV 첫 공개",
-     "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269507"
+     "title": "LG전자, CES 2027 앞두고 '더 프리뷰' 개최…AI 미디어 경험 공개",
+     "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51261"
     },
     {
-     "title": "LG전자, CES 2027서 ‘에이전틱 AI’ TV 첫선…“맞춤형 기능 제안”",
-     "link": "https://www.mydaily.co.kr/page/view/2026120711015600883"
+     "title": "LG전자, CES 2027 개막 전 차세대 미디어·IT 신기술 공개",
+     "link": "https://www.consumuch.com/news/articleView.html?idxno=79769"
     },
     {
-     "title": "LG전자, CES 2027 앞서 '더 프리뷰' 개최...'에이전틱 AI' TV 공개",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321677"
+     "title": "LG전자, 'CES'서 AI로 더 똑똑해진 TV 공개…내달 4일 '프리뷰'",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=787862"
     },
     {
-     "title": "LG전자, CES 개막 전 '더 프리뷰' 개최…TV에 에이전틱 AI 첫 적용",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=173672"
+     "title": "LG전자, 에이전틱 AI로 TV의 진화…CES 2027서 신제품 공개",
+     "link": "https://www.thedailypost.kr/news/articleView.html?idxno=117705"
     },
     {
-     "title": "LG전자, CES 2027서 '에이전틱 AI TV' 첫선",
-     "link": "https://www.nocutnews.co.kr/news/6617911?utm_source=naver&utm_medium=article&utm_campaign=20261207105635"
+     "title": "[산업 뉴스브리핑] LG전자, CES 2027서 '더 프리뷰'로 미디어 경험 확장",
+     "link": "https://www.asiatime.co.kr/article/20261207500326"
     }
    ],
    "signal": 15,
@@ -665,7 +666,7 @@
    "reasons": [
     "한정",
     "테크",
-    "기사 38건"
+    "기사 88건"
    ],
    "trend": {
     "latest": 19.63,
@@ -900,9 +901,13 @@
    "last_seen": "2026-12-07",
    "limited": "기간한정",
    "has_date": false,
-   "article_count": 7,
+   "article_count": 8,
    "link": "https://www.newsen.com/news_view.php?uid=202611271800582610",
    "articles": [
+    {
+     "title": "가방에 거는 교통카드…티머니, 헬로키티·한교동 키링 출시",
+     "link": "https://www.newsis.com/view/NISX20261207_0003899043"
+    },
     {
      "title": "크리스탈·라인스톤 더한 헬로키티 온다…케이스티파이, 신규 테크 액세...",
      "link": "https://www.cnet.co.kr/view/?no=20261207144848"
@@ -918,19 +923,15 @@
     {
      "title": "티머니, 헬로키티·한교동 담은 ‘쉐이커키링 티머니’ 출시",
      "link": "https://www.munhwa.com/article/11636715?ref=naver"
-    },
-    {
-     "title": "스누피 모자에 헬로키티 텀블러까지…크리스마스 앞두고 캐릭터 굿즈 경...",
-     "link": "https://www.segye.com/newsView/20261206502498?OutUrl=naver"
     }
    ],
    "signal": 15,
    "spread": false,
-   "score": 55,
+   "score": 57,
    "reasons": [
     "대형 IP·유통",
     "캐릭터",
-    "기사 7건"
+    "기사 8건"
    ],
    "trend": {
     "latest": 2.04,
