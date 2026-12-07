@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T14:16:55+09:00",
+ "updated_at": "2026-12-07T15:52:17+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -129,9 +129,13 @@
    "last_seen": "2026-12-07",
    "limited": "상시",
    "has_date": false,
-   "article_count": 28,
+   "article_count": 29,
    "link": "https://www.g-enews.com/view.php?ud=202612041429278782fbbec65dfb_1",
    "articles": [
+    {
+     "title": "화면 주름·힌지 논란에도…아이폰 듀오, 중국 누적 판매량 50만대 눈앞",
+     "link": "https://kbench.com/?q=node/283944"
+    },
     {
      "title": "아이폰 버려야 애플이 산다?…AI 시대에 직면한 '혁신가의 딜레마'",
      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720971"
@@ -147,10 +151,6 @@
     {
      "title": "아이폰18 양산, 10월 말서 2027년 1월로 밀렸다는 주장…메모리 가격 상...",
      "link": "https://www.wikitree.co.kr/articles/1180527"
-    },
-    {
-     "title": "아이폰 듀오 최적화 앱 40만개 돌파…3주 만에 4배 늘었다",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=04185286645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
     }
    ],
    "signal": 70,
@@ -161,7 +161,7 @@
     "한정",
     "대형 IP·유통",
     "테크",
-    "기사 28건"
+    "기사 29건"
    ],
    "trend": {
     "latest": 0.66,
@@ -285,35 +285,35 @@
    "round": null,
    "group": "출시",
    "category": "뷰티",
-   "title": "[아모레퍼시픽] 콜라보",
+   "title": "[아모레퍼시픽] 신상 출시",
    "date": "2026-11-30",
    "end": "2026-12-22",
    "first_seen": "2026-11-30",
    "last_seen": "2026-12-07",
-   "limited": "기간한정",
+   "limited": "수량한정",
    "has_date": false,
-   "article_count": 67,
+   "article_count": 73,
    "link": "https://www.mk.co.kr/article/12212543",
    "articles": [
     {
-     "title": "아모레퍼시픽 일리윤, ‘울트라 리페어 우레아 멜팅 밤’ 출시…초고보...",
-     "link": "https://www.socialvalue.kr/news/view/1065589990429965"
+     "title": "헌터 한정판부터 단독 상품 84종까지… 아모레몰, 연말 쇼핑 수요 공략",
+     "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=6401"
     },
     {
-     "title": "[유통레이더] 쿠팡, 아모레몰, 다이소, 에이블리, 코웨이, SK매직, 에이스...",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1432737"
+     "title": "아모레퍼시픽 일리윤, '울트라 리페어 우레아 멜팅 밤' 출시",
+     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7197618"
     },
     {
-     "title": "아모레몰, '2026 Winter 아모레 세일 페스타' 개최... 헌터 협업 컬렉션...",
-     "link": "https://www.insight.co.kr/news/585138"
+     "title": "아모레퍼시픽, 헌터와 겨울맞이…아모레몰 '아세페' 개최",
+     "link": "https://www.the-pr.co.kr/news/articleView.html?idxno=63642"
     },
     {
-     "title": "아모레퍼시픽, '2026 Winter 아모레 세일 페스타' 개최",
-     "link": "http://www.newsdream.kr/news/articleView.html?idxno=123817"
+     "title": "아모레몰, 겨울 할인 행사 '아세페' 개최…주 7일 배송",
+     "link": "https://www.cnbizm.com/news/articleView.html?idxno=323973"
     },
     {
-     "title": "아모레몰, 22일까지 '아세페'…헌터 협업 상품·단독 기획 84종",
-     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=141930"
+     "title": "아모레몰, '2026 윈터 아모레 세일 페스타' 개최",
+     "link": "http://www.techholic.co.kr/news/articleView.html?idxno=223968"
     }
    ],
    "signal": 45,
@@ -324,7 +324,7 @@
     "한정",
     "대형 IP·유통",
     "뷰티",
-    "기사 67건"
+    "기사 73건"
    ],
    "trend": {
     "latest": 4.42,
@@ -582,28 +582,28 @@
    "last_seen": "2026-12-07",
    "limited": "상시",
    "has_date": false,
-   "article_count": 95,
+   "article_count": 101,
    "link": "https://www.businesspost.co.kr/BP?command=article_view&num=449716",
    "articles": [
     {
-     "title": "LG전자, CES 2027서 에이전틱AI TV 공개",
-     "link": "https://www.fntimes.com/html/view.php?ud=202612071413513397de3572ddd_18"
+     "title": "LG전자, 내달 4일 美 라스베이거스 '더 프리뷰' 개최…'27년형 TV·'에이...",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=330250"
     },
     {
-     "title": "LG전자, 화질 경쟁 넘어 '에이전틱 AI'로… CES서 차세대 TV 공개",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363864"
+     "title": "[TOP's Pick] [전자·IT] LG전자, AI로 진화한 미디어 엔터테인먼트 경험...",
+     "link": "https://www.topdaily.kr/articles/113350"
     },
     {
-     "title": "LG전자, CES 개막 앞서 AI TV 공개",
-     "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=669485"
+     "title": "LG전자 \"차세대 미디어 엔터테인먼트 신제품·기술 공개한다\"",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245333"
     },
     {
-     "title": "LG전자, CES 2027서 '에이전틱 AI' TV 공개···맞춤형 기능 강화",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2501280"
+     "title": "LG전자, CES 2027 앞서 신형 올레드·마이크로 RGB TV 공개",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=202612071513473422de3f0aa1be_7"
     },
     {
-     "title": "LG전자, 먼저 말 거는 AI TV 내놓는다···CES 앞서 라스베이거스서 공...",
-     "link": "http://www.paxetv.com/news/articleView.html?idxno=288801"
+     "title": "“말하기 전에 알아서 척척”… LG전자, 똑똑해진 2027년형 TV",
+     "link": "https://www.mk.co.kr/article/12227799"
     }
    ],
    "signal": 15,
@@ -612,7 +612,7 @@
    "reasons": [
     "한정",
     "테크",
-    "기사 95건"
+    "기사 101건"
    ],
    "trend": {
     "latest": 19.63,
@@ -895,14 +895,22 @@
    "category": "캐릭터",
    "title": "[헬로키티] MD 출시",
    "date": "2026-12-01",
-   "end": null,
+   "end": "2026-12-16",
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-07",
-   "limited": "상시",
+   "limited": "기간한정",
    "has_date": false,
-   "article_count": 5,
+   "article_count": 7,
    "link": "https://www.newsen.com/news_view.php?uid=202611271800582610",
    "articles": [
+    {
+     "title": "크리스탈·라인스톤 더한 헬로키티 온다…케이스티파이, 신규 테크 액세...",
+     "link": "https://www.cnet.co.kr/view/?no=20261207144848"
+    },
+    {
+     "title": "티머니, 헬로키티·한교동 '쉐이커키링' 선봬…16일까지 사전예약",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092076"
+    },
     {
      "title": "티머니, 헬로키티·한교동 쉐이커키링 교통카드 출시",
      "link": "https://www.slist.kr/news/articleView.html?idxno=787753"
@@ -914,23 +922,15 @@
     {
      "title": "스누피 모자에 헬로키티 텀블러까지…크리스마스 앞두고 캐릭터 굿즈 경...",
      "link": "https://www.segye.com/newsView/20261206502498?OutUrl=naver"
-    },
-    {
-     "title": "\"키티 뚜껑이 키링으로\" 편의점, 꾸미고 수집하는 재미 노린다",
-     "link": "https://www.newsis.com/view/NISX20261201_0003890777"
-    },
-    {
-     "title": "헬로키티도 손절…시청률 21% 찍은 日 국민드라마, 中 압력에 결말까지...",
-     "link": "https://www.newsen.com/news_view.php?uid=202611271800582610"
     }
    ],
    "signal": 15,
    "spread": false,
-   "score": 51,
+   "score": 55,
    "reasons": [
     "대형 IP·유통",
     "캐릭터",
-    "기사 5건"
+    "기사 7건"
    ],
    "trend": {
     "latest": 2.04,
@@ -1025,9 +1025,17 @@
    "last_seen": "2026-12-07",
    "limited": "시즌반복",
    "has_date": true,
-   "article_count": 126,
+   "article_count": 128,
    "link": "https://www.ceoscoredaily.com/page/view/2026120412380411909",
    "articles": [
+    {
+     "title": "삼성 스마트폰, 중동·아프리카서 살아남았는데…가격 상승에 프리미엄...",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261207010002648"
+    },
+    {
+     "title": "삼성, CES서 '열 손가락 휴머노이드' 공개…피지컬 AI 승부수",
+     "link": "https://www.g-enews.com/view.php?ud=20261207143042642227fa31d75c_1"
+    },
     {
      "title": "AI 메모리 집중하는 삼성·SK…中 범용 D램 추격 가속",
      "link": "https://news.tf.co.kr/read/economy/2397617.htm"
@@ -1039,14 +1047,6 @@
     {
      "title": "“TV야, 오늘 뭐 볼까?”…삼성·LG, CES서 ‘AI TV’ 맞대결",
      "link": "https://www.mk.co.kr/article/12227512"
-    },
-    {
-     "title": "삼성·구글 ‘AI 글라스’ 출격…메타 천하 흔들까",
-     "link": "https://biz.heraldcorp.com/article/10960951?ref=naver"
-    },
-    {
-     "title": "[2027 전망] ① 삼성·SK, 차세대 HBM4도 이미 ‘완판’…“K-반도체, ‘...",
-     "link": "https://www.ceoscoredaily.com/page/view/2026120412380411909"
     }
    ],
    "signal": 95,
@@ -1059,7 +1059,7 @@
     "대형 발표회",
     "테크",
     "일정 확정",
-    "기사 126건"
+    "기사 128건"
    ],
    "trend": {
     "latest": 11.56,

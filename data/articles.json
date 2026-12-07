@@ -1,7 +1,547 @@
 {
- "updated_at": "2026-12-07T14:15:51+09:00",
- "count": 3864,
+ "updated_at": "2026-12-07T15:51:05+09:00",
+ "count": 3922,
  "articles": [
+  {
+   "title": "EU 자동차 탄소규제 완화·한국산 부품 인정 절충안…9일 협상 분수령",
+   "link": "https://www.impacton.net/news/articleView.html?idxno=31009",
+   "published_at": "2026-12-07T15:50:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "[신작투표소] 100만 동접 가능할까? POE2, ‘곧’ 정식 출시",
+   "link": "https://www.inven.co.kr/webzine/news/?news=324273",
+   "published_at": "2026-12-07T15:48:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "헌터 한정판부터 단독 상품 84종까지… 아모레몰, 연말 쇼핑 수요 공략",
+   "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=6401",
+   "published_at": "2026-12-07T15:46:00+09:00",
+   "queries": [
+    "설화수 한정판",
+    "프리퀀시 증정"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "SSG닷컴, ‘쓱7클럽’ 연말 혜택 강화…고객 감사 프로모션",
+   "link": "https://www.socialvalue.kr/news/view/1065595388622142",
+   "published_at": "2026-12-07T15:44:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "SSG닷컴, 연말 멤버십 행사…티빙형 첫 유료 가입자에 두 달 무료",
+   "link": "https://www.thepublic.kr/news/articleView.html?idxno=330260",
+   "published_at": "2026-12-07T15:44:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "LG전자, 내달 4일 美 라스베이거스 '더 프리뷰' 개최…'27년형 TV·'에이...",
+   "link": "https://www.thepublic.kr/news/articleView.html?idxno=330250",
+   "published_at": "2026-12-07T15:44:00+09:00",
+   "queries": [
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "신세계몰, 연말 선물 기획전 진행…\"소중한 사람을 위해 미리 준비하세...",
+   "link": "https://www.thepublic.kr/news/articleView.html?idxno=330244",
+   "published_at": "2026-12-07T15:44:00+09:00",
+   "queries": [
+    "명품 뷰티 한정판"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "[민주 유통가] CJ온스타일·다이소·SSG닷컴",
+   "link": "http://www.iminju.net/news/articleView.html?idxno=173708",
+   "published_at": "2026-12-07T15:42:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "오픈AI, 성수에 AI 에이전트 체험 공간 연다",
+   "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889825",
+   "published_at": "2026-12-07T15:42:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "\"크리스마스 케이크 어디서 살까\"···투썸, 스타벅스 제치고 압도적 1...",
+   "link": "https://www.smartbizn.com/news/articleView.html?idxno=161681",
+   "published_at": "2026-12-07T15:40:00+09:00",
+   "queries": [
+    "스타벅스 굿즈",
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "[TOP's Pick] [전자·IT] LG전자, AI로 진화한 미디어 엔터테인먼트 경험...",
+   "link": "https://www.topdaily.kr/articles/113350",
+   "published_at": "2026-12-07T15:40:00+09:00",
+   "queries": [
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "웰니스 브랜드 본디, 신제품·온오프라인 유통 확대…해외 시장 공략",
+   "link": "https://www.mk.co.kr/article/12227841",
+   "published_at": "2026-12-07T15:39:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "SSG닷컴, 쓱7클럽 연말 감사제…티빙 2개월 무료·케이크 반값 판매",
+   "link": "https://www.munhwa.com/article/11636888?ref=naver",
+   "published_at": "2026-12-07T15:34:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "티빙 무료에 케이크도 반값 판매…SSG닷컴, 연말 혜택 쏜다",
+   "link": "https://biz.heraldcorp.com/article/10961516?ref=naver",
+   "published_at": "2026-12-07T15:34:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "삼성 스마트폰, 중동·아프리카서 살아남았는데…가격 상승에 프리미엄...",
+   "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261207010002648",
+   "published_at": "2026-12-07T15:34:00+09:00",
+   "queries": [
+    "갤럭시 언팩"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "겨울철 립케어, 헤라는 '케어', 라부르켓은 '멀티'",
+   "link": "https://www.thebk.co.kr/news/articleView.html?idxno=313284",
+   "published_at": "2026-12-07T15:32:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "CJ온스타일, 뷰티 투자 성과 가시화…원료 기술로 K뷰티 육성 나선다",
+   "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065594249714340",
+   "published_at": "2026-12-07T15:28:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "\"피엔케이피부임상, K뷰티 타고 실적 도약…저평가 매력 부각\" - 다올",
+   "link": "https://www.newspim.com/news/view/20261207000910",
+   "published_at": "2026-12-07T15:27:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시",
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "오픈AI, 성수동서 닷츠 활용 한국 첫 챗GPT 팝업스토어 문 활짝",
+   "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=113790",
+   "published_at": "2026-12-07T15:26:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "SSG닷컴, 연말 멤버십 혜택 확대…“티빙 무료에 케이크 반값도”",
+   "link": "https://www.inthenews.co.kr/news/article.html?no=95580",
+   "published_at": "2026-12-07T15:24:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "‘한 건물에 패션부터 카페까지’ 하우스바이하우스, 안국 스토어 연다",
+   "link": "https://www.fashionbiz.co.kr/article/231659",
+   "published_at": "2026-12-07T15:24:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "일리윤, 국소 부위 집중 보습 제품 '울트라 리페어 우레아 멜팅 밤' 출시",
+   "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305431",
+   "published_at": "2026-12-07T15:24:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "일리윤, 집중 보습 '울트라 리페어 우레아 멜팅 밤' 출시",
+   "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363886",
+   "published_at": "2026-12-07T15:20:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "태영코스메틱 ‘보토시카’, 동결건조 콜라겐 적용 신제품 NS홈쇼핑서 ...",
+   "link": "https://www.seoul.co.kr/news/economy/2026/12/07/20261207500184?wlog_tag3=naver",
+   "published_at": "2026-12-07T15:19:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "LG전자 \"차세대 미디어 엔터테인먼트 신제품·기술 공개한다\"",
+   "link": "https://www.ngonews.kr/news/articleView.html?idxno=245333",
+   "published_at": "2026-12-07T15:16:00+09:00",
+   "queries": [
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "LG전자, CES 2027 앞서 신형 올레드·마이크로 RGB TV 공개",
+   "link": "https://www.thepowernews.co.kr/view.php?ud=202612071513473422de3f0aa1be_7",
+   "published_at": "2026-12-07T15:16:00+09:00",
+   "queries": [
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "아모레퍼시픽 일리윤, '울트라 리페어 우레아 멜팅 밤' 출시",
+   "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7197618",
+   "published_at": "2026-12-07T15:16:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "아모레퍼시픽, 헌터와 겨울맞이…아모레몰 '아세페' 개최",
+   "link": "https://www.the-pr.co.kr/news/articleView.html?idxno=63642",
+   "published_at": "2026-12-07T15:14:00+09:00",
+   "queries": [
+    "프리퀀시 증정"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "[뷰티·패션돋보기] 에이피알 수출 7.3배↑…브랜드 협업·성장 전략 다...",
+   "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9286",
+   "published_at": "2026-12-07T15:11:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시",
+    "올리브영 단독 출시"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "신세계몰, 연말 선물 수요 공략…명품 뷰티 전면에",
+   "link": "http://www.inews24.com/view/2034562",
+   "published_at": "2026-12-07T15:11:00+09:00",
+   "queries": [
+    "명품 뷰티 한정판"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "“말하기 전에 알아서 척척”… LG전자, 똑똑해진 2027년형 TV",
+   "link": "https://www.mk.co.kr/article/12227799",
+   "published_at": "2026-12-07T15:09:00+09:00",
+   "queries": [
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "아모레몰, 겨울 할인 행사 '아세페' 개최…주 7일 배송",
+   "link": "https://www.cnbizm.com/news/articleView.html?idxno=323973",
+   "published_at": "2026-12-07T15:06:00+09:00",
+   "queries": [
+    "프리퀀시 증정"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "\"이젠 백화점·면세점 말고도\" 외연확장하는 럭셔리 뷰티...연말·홀리데...",
+   "link": "https://www.greened.kr/news/articleView.html?idxno=356660",
+   "published_at": "2026-12-07T15:03:00+09:00",
+   "queries": [
+    "올리브영 한정판",
+    "설화수 한정판",
+    "뷰티 한정판 출시",
+    "아모레퍼시픽 출시",
+    "화장품 신제품 출시",
+    "명품 뷰티 한정판",
+    "올리브영 단독 출시"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "KT, 자체 AI '믿:음' 쇼핑몰로 들어간다…AI 방탈출 게임 첫선",
+   "link": "https://www.joongangenews.com/news/articleView.html?idxno=569242",
+   "published_at": "2026-12-07T15:00:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "[유통 직썰] 검색 대신 AI가 쇼핑한다…'에이전틱 커머스' 선점 나선다",
+   "link": "https://www.ziksir.com/news/articleView.html?idxno=156012",
+   "published_at": "2026-12-07T15:00:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "[통신업계 소식]KT, LG U+, SKT",
+   "link": "https://www.ngonews.kr/news/articleView.html?idxno=245332",
+   "published_at": "2026-12-07T14:58:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "LG전자, CES 2027서 AI로 진화한 미디어 엔터테인먼트 경험 공개",
+   "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065592602933090",
+   "published_at": "2026-12-07T14:58:00+09:00",
+   "queries": [
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "[타이어업계 이모저모] 군용 무인차량에 펑크 없는 타이어 달고, AI로 설...",
+   "link": "http://www.bizwnews.com/news/articleView.html?idxno=154335",
+   "published_at": "2026-12-07T14:56:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "아모레몰, '2026 윈터 아모레 세일 페스타' 개최",
+   "link": "http://www.techholic.co.kr/news/articleView.html?idxno=223968",
+   "published_at": "2026-12-07T14:52:00+09:00",
+   "queries": [
+    "프리퀀시 증정"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "신세계몰, 명품 화장품 앞세워 연말 선물 수요 잡는다",
+   "link": "http://www.finomy.com/news/articleView.html?idxno=269119",
+   "published_at": "2026-12-07T14:52:00+09:00",
+   "queries": [
+    "명품 뷰티 한정판"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "크리스탈·라인스톤 더한 헬로키티 온다…케이스티파이, 신규 테크 액세...",
+   "link": "https://www.cnet.co.kr/view/?no=20261207144848",
+   "published_at": "2026-12-07T14:50:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "조현민 한진 사장 \"시장마다 성공 전략 달라야, 물류까지 현지화\"",
+   "link": "https://www.mt.co.kr/industry/2026/12/07/2026120714255381712",
+   "published_at": "2026-12-07T14:50:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "조현민 한진 사장 “글로컬 커머스로 K브랜드 현지화 지원”",
+   "link": "https://biz.chosun.com/industry/company/2026/12/07/LDHOCK4THJAZLMJSS7N5KXPFMA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "published_at": "2026-12-07T14:49:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "티머니, 헬로키티·한교동 '쉐이커키링' 선봬…16일까지 사전예약",
+   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092076",
+   "published_at": "2026-12-07T14:46:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "'새해 결심도 AI와 함께'…오픈AI, 성수동에 챗GPT 팝업 연다",
+   "link": "https://zdnet.co.kr/view/?no=20261207144443",
+   "published_at": "2026-12-07T14:46:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "SSG닷컴, 멤버십 연계 연말 고객 감사 프로모션 진행",
+   "link": "https://www.inthenews.co.kr/news/article.html?no=95574",
+   "published_at": "2026-12-07T14:44:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "SSG닷컴, '쓱7클럽' 연말 감사제...크리스마스 케이크 반값 外",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=787827",
+   "published_at": "2026-12-07T14:42:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "선물부터 홈파티 케이크까지…온라인몰, 연말 할인·경품 행사",
+   "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102749",
+   "published_at": "2026-12-07T14:38:00+09:00",
+   "queries": [
+    "뷰티 한정판 출시",
+    "스타벅스 증정",
+    "화장품 신제품 출시",
+    "명품 뷰티 한정판"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "삼성, CES서 '열 손가락 휴머노이드' 공개…피지컬 AI 승부수",
+   "link": "https://www.g-enews.com/view.php?ud=20261207143042642227fa31d75c_1",
+   "published_at": "2026-12-07T14:36:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "피엔케이, K-뷰티 타고 건기식까지…성장 엔진 '풀가동'",
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=891172",
+   "published_at": "2026-12-07T14:34:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시",
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "[뷰티 트렌드] 졸스, 글로벌 유통기업 프라이스스마트 공급 추진…K-뷰...",
+   "link": "https://www.ibabynews.com/news/articleView.html?idxno=157671",
+   "published_at": "2026-12-07T14:32:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시",
+    "LG생활건강 출시",
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "화면 주름·힌지 논란에도…아이폰 듀오, 중국 누적 판매량 50만대 눈앞",
+   "link": "https://kbench.com/?q=node/283944",
+   "published_at": "2026-12-07T14:30:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "분당아람고, ‘2026 경기미래형직업교육모델학교’ 성과 담은 AI+X 캡스톤...",
+   "link": "http://www.segyebiz.com/newsView/20261207510693?OutUrl=naver",
+   "published_at": "2026-12-07T14:30:00+09:00",
+   "queries": [
+    "신제품 발표회"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "오픈AI, 성수동에 국내 첫 챗GPT 팝업…올리브영·무신사 등 협력",
+   "link": "https://biz.sbs.co.kr/article_hub/20000351210?division=NAVER",
+   "published_at": "2026-12-07T14:29:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "[TOP's Pick] [유통] BBQ, 동아프리카 4개국 진출...내년 에티오피아 첫 ...",
+   "link": "https://www.topdaily.kr/articles/113339",
+   "published_at": "2026-12-07T14:27:00+09:00",
+   "queries": [
+    "다이소 뷰티 한정"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "[유통 레이더] 아모레퍼시픽·무신사, 고객 접점 확대…보습 밤 출시·롱...",
+   "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204089",
+   "published_at": "2026-12-07T14:24:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "[유통 레이더] BGF리테일·풀무원·신세계몰, 고객 공략 강화… 가맹점...",
+   "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204084",
+   "published_at": "2026-12-07T14:24:00+09:00",
+   "queries": [
+    "명품 뷰티 한정판"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
+  {
+   "title": "[금주의 게임일정] 카카오게임즈 '패스 오브 엑자일2' 12일 정식 발매",
+   "link": "https://gamefocus.co.kr/detail.php?number=181083",
+   "published_at": "2026-12-07T14:22:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-07T15:51:05+09:00"
+  },
   {
    "title": "LG전자, CES 2027서 에이전틱AI TV 공개",
    "link": "https://www.fntimes.com/html/view.php?ud=202612071413513397de3572ddd_18",
@@ -755,7 +1295,12 @@
     "스타벅스 굿즈",
     "스타벅스 증정",
     "화장품 신제품 출시",
-    "명품 뷰티 한정판"
+    "명품 뷰티 한정판",
+    "설화수 한정판",
+    "프리퀀시 증정",
+    "삼성 신제품 공개",
+    "애플 신제품 발표",
+    "아모레퍼시픽 출시"
    ],
    "collected_at": "2026-12-07T11:22:23+09:00"
   },
