@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T22:09:01+09:00",
+ "updated_at": "2026-12-07T23:44:11+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -285,16 +285,20 @@
    "round": null,
    "group": "기타",
    "category": "테크",
-   "title": "일론 머스크, 테슬라 차량에 카플레이 닮은 스…",
+   "title": "테슬라·스페이스X 합병 결렬…3.4조 달러 ‘…",
    "date": "2026-12-01",
    "end": null,
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-07",
    "limited": "상시",
    "has_date": false,
-   "article_count": 13,
+   "article_count": 14,
    "link": "https://www.edaily.co.kr/News/Read?newsId=01974566645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
    "articles": [
+    {
+     "title": "테슬라·스페이스X 합병 결렬…3.4조 달러 ‘머스크 제국’ 제동",
+     "link": "https://www.sedaily.com/article/20123876?ref=naver"
+    },
     {
      "title": "일론 머스크, 테슬라 차량에 카플레이 닮은 스마트폰 화면 미러링 기능...",
      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721123"
@@ -310,20 +314,16 @@
     {
      "title": "테슬라, HW3 고객에 FSD 이관·할인 검토…구체적 조건은 '미정'",
      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720585"
-    },
-    {
-     "title": "“한국 굉장하다”던 일론 머스크 이유 있었네…테슬라, 국내 판매량 10...",
-     "link": "https://www.dailian.co.kr/news/view/1723176/?sc=Naver"
     }
    ],
    "signal": 55,
    "spread": true,
-   "score": 103,
+   "score": 104,
    "reasons": [
     "확산",
     "대형 IP·유통",
     "테크",
-    "기사 13건"
+    "기사 14건"
    ],
    "trend": {
     "latest": 50.02,
@@ -346,9 +346,17 @@
    "last_seen": "2026-12-07",
    "limited": "수량한정",
    "has_date": false,
-   "article_count": 77,
+   "article_count": 79,
    "link": "https://www.mk.co.kr/article/12212543",
    "articles": [
+    {
+     "title": "아모레퍼시픽, 연말 쇼핑 수요 잡는다…헌터 협업·주 7일 배송",
+     "link": "https://www.thedailypost.kr/news/articleView.html?idxno=117689"
+    },
+    {
+     "title": "‘이커머스 속도전’ 뛰어든 K-뷰티 자사몰… 아모레몰, ‘주 7일 배송·...",
+     "link": "https://www.geconomy.co.kr/news/article.html?no=326662"
+    },
     {
      "title": "아모레몰, 헌터 협업 상품부터 주 7일 배송까지…온라인 경쟁력 강화",
      "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215766"
@@ -360,14 +368,6 @@
     {
      "title": "아모레몰, '세일 페스타' 개최…SSG닷컴, 멤버십 감사제 진행 [유통 PICK...",
      "link": "https://www.newspost.kr/news/articleView.html?idxno=228169"
-    },
-    {
-     "title": "아모레몰, 겨울 '아모레 세일 페스타' 개최…헌터 협업·주7일 배송",
-     "link": "https://www.news2day.co.kr/article/20261207500213"
-    },
-    {
-     "title": "헌터 한정판부터 단독 상품 84종까지… 아모레몰, 연말 쇼핑 수요 공략",
-     "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=6401"
     }
    ],
    "signal": 45,
@@ -378,7 +378,7 @@
     "한정",
     "대형 IP·유통",
     "뷰티",
-    "기사 77건"
+    "기사 79건"
    ],
    "trend": {
     "latest": 4.42,
