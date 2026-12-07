@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T20:36:16+09:00",
+ "updated_at": "2026-12-07T22:09:01+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -184,13 +184,9 @@
    "last_seen": "2026-12-07",
    "limited": "상시",
    "has_date": false,
-   "article_count": 23,
+   "article_count": 22,
    "link": "https://view.asiae.co.kr/article/2026120616351684709",
    "articles": [
-    {
-     "title": "반년여 불매운동 종료?…광주지역 스타벅스에 긴 줄, 무슨 일?",
-     "link": "https://www.news1.kr/local/gwangju-jeonnam/6378853"
-    },
     {
      "title": "“스벅 안 간다”던 발길 돌렸다…유통가 흔든 ‘귀여워야 팔린다’ 공...",
      "link": "https://www.kyeonggi.com/article/20261207580379"
@@ -206,6 +202,10 @@
     {
      "title": "\"다신 안간다더니 반전\" 대박…오픈런 난리더니 스타벅스 되살린 '이것...",
      "link": "https://view.asiae.co.kr/article/2026120616351684709"
+    },
+    {
+     "title": "폴바셋 '이찬혁 러그'부터 스타벅스 '렉슨 스피커'까지, 커피전문점 연...",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453644"
     }
    ],
    "signal": 80,
@@ -215,7 +215,7 @@
     "확산",
     "이벤트·발표",
     "대형 IP·유통",
-    "기사 23건"
+    "기사 22건"
    ],
    "trend": {
     "latest": 59.73,
@@ -398,12 +398,20 @@
    "date": "2026-12-02",
    "end": null,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "limited": "시즌반복",
    "has_date": false,
-   "article_count": 12,
+   "article_count": 14,
    "link": "https://zdnet.co.kr/view/?no=20261202084831",
    "articles": [
+    {
+     "title": "반년여 불매운동 종료?…광주지역 스타벅스에 긴 줄, 무슨 일?",
+     "link": "https://www.news1.kr/local/gwangju-jeonnam/6378853"
+    },
+    {
+     "title": "할리스 전통 갓 무드등부터 스타벅스 키링까지⋯'굿즈 품은' 연말 케이...",
+     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602831"
+    },
     {
      "title": "\"스타벅스 절대 안 간다\"더니…월간 결제액, 논란 전 수준 넘었다",
      "link": "https://www.edaily.co.kr/News/Read?newsId=04132806645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
@@ -415,23 +423,15 @@
     {
      "title": "'불매' 반년 만에 다시 줄 선 스타벅스…떠난 이용자 절반 넘게 돌아왔...",
      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890537"
-    },
-    {
-     "title": "“오히려 스타벅스 더 간다” 월간 결제액 올해 최대…굿즈는 8분 만에...",
-     "link": "https://biz.heraldcorp.com/article/10959123?ref=naver"
-    },
-    {
-     "title": "스타벅스, 바다 안전 지키는 해양경찰 '마이 스타 커피'로 응원해요",
-     "link": "https://www.mk.co.kr/article/12224049"
     }
    ],
    "signal": 55,
    "spread": true,
-   "score": 92,
+   "score": 94,
    "reasons": [
     "확산",
     "대형 IP·유통",
-    "기사 12건"
+    "기사 14건"
    ],
    "trend": {
     "latest": 59.73,
