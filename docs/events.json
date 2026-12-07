@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T10:00:24+09:00",
+ "updated_at": "2026-12-07T11:23:30+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -129,9 +129,13 @@
    "last_seen": "2026-12-07",
    "limited": "상시",
    "has_date": false,
-   "article_count": 27,
+   "article_count": 28,
    "link": "https://www.g-enews.com/view.php?ud=202612041429278782fbbec65dfb_1",
    "articles": [
+    {
+     "title": "아이폰 버려야 애플이 산다?…AI 시대에 직면한 '혁신가의 딜레마'",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720971"
+    },
     {
      "title": "애플 2027년 초 신제품 라인업 윤곽…아이폰18부터 OLED 아이패드까지",
      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720963"
@@ -147,10 +151,6 @@
     {
      "title": "아이폰 듀오 최적화 앱 40만개 돌파…3주 만에 4배 늘었다",
      "link": "https://www.edaily.co.kr/News/Read?newsId=04185286645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
-    },
-    {
-     "title": "애플 아이폰 듀오, 3주 차 판매 37% 우위에도 132만 원대 수리 부품 품귀...",
-     "link": "https://www.g-enews.com/view.php?ud=202612041429278782fbbec65dfb_1"
     }
    ],
    "signal": 70,
@@ -161,7 +161,7 @@
     "한정",
     "대형 IP·유통",
     "테크",
-    "기사 27건"
+    "기사 28건"
    ],
    "trend": {
     "latest": 0.66,
@@ -292,28 +292,28 @@
    "last_seen": "2026-12-07",
    "limited": "기간한정",
    "has_date": false,
-   "article_count": 43,
+   "article_count": 55,
    "link": "https://www.mk.co.kr/article/12212543",
    "articles": [
     {
-     "title": "아모레몰, 12월 7~22일 '2026 Winter 아모레 세일 페스타' 개최…헌터 협...",
-     "link": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255729"
+     "title": "아모레퍼시픽 '일리윤', 국소 보습 강화···더마 제품군 확대",
+     "link": "http://www.finomy.com/news/articleView.html?idxno=269064"
     },
     {
-     "title": "아모레몰, 겨울 세일 페스타 개최…22일까지",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96729"
+     "title": "아모레퍼시픽, 22일까지 '아세페' 개최…헌터 협업·단독 상품 84종 선봬",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=202612071108281723de3f0aa1be_7"
     },
     {
-     "title": "아모레몰, 22일까지 겨울 할인…영국 '헌터' 협업 상품 출시",
-     "link": "https://www.yna.co.kr/view/AKR20261207038900030?input=1195m"
+     "title": "[뷰티톡톡] CJ온스타일ㆍ일리윤ㆍ마크비전ㆍ애경산업ㆍ아모레몰",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612070945017620176"
     },
     {
-     "title": "아모레몰, 헌터 협업 굿즈·단독 상품 84종 선보인다…연말 할인 행사",
-     "link": "https://thetracker.co.kr/View.aspx?No=4346008"
+     "title": "아모레몰, 겨울 '아세페' 개최… 헌터 협업 컬렉션 선봬",
+     "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=732895"
     },
     {
-     "title": "아모레퍼시픽, 22일까지 '2026 Winter 아모레 세일 페스타'",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511538"
+     "title": "아모레퍼시픽 일리윤, 국소 부위 보습제 '울트라 리페어 우레아 멜팅 밤...",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=143029"
     }
    ],
    "signal": 45,
@@ -324,7 +324,7 @@
     "한정",
     "대형 IP·유통",
     "뷰티",
-    "기사 43건"
+    "기사 55건"
    ],
    "trend": {
     "latest": 4.42,
@@ -569,130 +569,110 @@
    "important": true
   },
   {
-   "id": "e050b3cd0d",
-   "brand": "애플",
+   "id": "23ecef2f03",
+   "brand": "LG전자",
    "ip": null,
    "round": null,
    "group": "출시",
    "category": "테크",
-   "title": "[애플] 신상 출시",
+   "title": "[LG전자] 신상 출시",
    "date": "2026-11-30",
    "end": null,
    "first_seen": "2026-11-30",
    "last_seen": "2026-12-07",
    "limited": "상시",
    "has_date": false,
-   "article_count": 32,
-   "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=370656",
+   "article_count": 85,
+   "link": "https://www.businesspost.co.kr/BP?command=article_view&num=449716",
    "articles": [
     {
-     "title": "애플 레드 신제품에 소비자 불만…“정작 빨간색이 없다”",
-     "link": "https://www.g-enews.com/view.php?ud=2026120620541817799a1f309431_1"
+     "title": "LG전자, CES 2027 앞서 '더 프리뷰' 개최·스페인서 지역 밀착형 사회공...",
+     "link": "https://www.wsobi.com/news/articleView.html?idxno=400206"
     },
     {
-     "title": "현대카드, 애플페이 경쟁 본격화…점유율 하락과 수익성은 별개",
-     "link": "http://www.lkp.news/news/articleView.html?idxno=86819"
+     "title": "LG전자, 2027년형 TV에 에이전틱 AI 탑재···CES서 첫선",
+     "link": "http://www.finomy.com/news/articleView.html?idxno=269063"
     },
     {
-     "title": "애플, 올해의 앱·게임 17개 선정…카메라부터 디자인까지 '시리 AI' 눈길",
-     "link": "https://www.itdaily.kr/news/articleView.html?idxno=243466"
+     "title": "[산업계 동향] LG전자ㆍ고려아연ㆍ롯데인프라셀·롯데패키징솔루션즈 (...",
+     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804759"
     },
     {
-     "title": "애플, '2026 앱스토어 어워드' 발표⋯앱·게임 17종 선정",
-     "link": "http://www.inews24.com/view/2033808"
+     "title": "\"고객 의도 먼저 파악\"…LG전자, CES 2027서 에이전틱 AI TV 선보인다",
+     "link": "http://www.metroseoul.co.kr/article/20261207500143"
     },
     {
-     "title": "청각장애인 대화 돕고 치매 환자 이해…애플, 올해의 앱 선정",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01961446645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+     "title": "LG전자, 2027 CES서 AI TV 공개…삼성전자는?",
+     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173831"
     }
    ],
    "signal": 15,
    "spread": false,
    "score": 65,
    "reasons": [
-    "대형 IP·유통",
+    "한정",
     "테크",
-    "기사 32건"
+    "기사 85건"
    ],
    "trend": {
-    "latest": 11.87,
-    "baseline": 13.53,
-    "ratio": 0.88
+    "latest": 19.63,
+    "baseline": 47.12,
+    "ratio": 0.42
    },
    "important": true
   },
   {
-   "id": "87eae2a72d",
-   "brand": "삼성전자",
-   "ip": "갤럭시",
+   "id": "3102b4495f",
+   "brand": "LG전자",
+   "ip": null,
    "round": null,
-   "group": "출시",
+   "group": "발표",
    "category": "테크",
-   "title": "[삼성전자 갤럭시] 신상 출시",
-   "date": "2026-12-02",
+   "title": "[LG전자] 공개 발표회",
+   "date": "2026-12-01",
    "end": null,
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-07",
    "limited": "상시",
    "has_date": false,
-   "article_count": 9,
-   "link": "https://kbench.com/?q=node/283816",
+   "article_count": 38,
+   "link": "https://biz.chosun.com/it-science/ict/2026/12/01/SWXAZGNINBBH3AUNZBOTQJJREQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
    "articles": [
     {
-     "title": "삼성 갤럭시 S26 2033년까지 쓴다…영국선 갤럭시 구매 시 최대 60만 원 ...",
-     "link": "https://www.g-enews.com/view.php?ud=202612061918112142fbbec65dfb_1"
+     "title": "LG전자, CES 2027서 '에이전틱 AI 적용' TV 첫 공개",
+     "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269507"
     },
     {
-     "title": "갤럭시 S27 울트라 배터리 5,700mAh로 커진다는 유출…충전은 60W 그대로",
-     "link": "https://www.wikitree.co.kr/articles/1180546"
+     "title": "LG전자, CES 2027서 ‘에이전틱 AI’ TV 첫선…“맞춤형 기능 제안”",
+     "link": "https://www.mydaily.co.kr/page/view/2026120711015600883"
     },
     {
-     "title": "갤럭시S27 프로·울트라, 카메라 어떻게 나올까",
-     "link": "https://zdnet.co.kr/view/?no=20261204101055"
+     "title": "LG전자, CES 2027 앞서 '더 프리뷰' 개최...'에이전틱 AI' TV 공개",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321677"
     },
     {
-     "title": "삼성전자 갤럭시 게이밍 생태계 확장으로 젊은층 수요 겨냥, 넥슨과 '플...",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453631"
+     "title": "LG전자, CES 개막 전 '더 프리뷰' 개최…TV에 에이전틱 AI 첫 적용",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=173672"
     },
     {
-     "title": "삼성 '갤럭시 S27' 수익성 승부수…일부 AI 기능 유료 전환한다",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905258"
+     "title": "LG전자, CES 2027서 '에이전틱 AI TV' 첫선",
+     "link": "https://www.nocutnews.co.kr/news/6617911?utm_source=naver&utm_medium=article&utm_campaign=20261207105635"
     }
    ],
    "signal": 15,
    "spread": false,
-   "score": 58,
+   "score": 65,
    "reasons": [
-    "대형 IP·유통",
+    "한정",
     "테크",
-    "기사 9건"
+    "기사 38건"
    ],
    "trend": {
-    "latest": 4.1,
-    "baseline": 4.58,
-    "ratio": 0.9
+    "latest": 19.63,
+    "baseline": 47.12,
+    "ratio": 0.42
    },
-   "important": false,
-   "history": {
-    "hits": 3,
-    "spread": 0,
-    "examples": [
-     {
-      "title": "[삼성전자 갤럭시] 공개 발표회",
-      "date": "2026-11-24",
-      "article_count": 20,
-      "spread": false,
-      "link": "https://www.startuptoday.co.kr/news/articleView.html?idxno=818986"
-     },
-     {
-      "title": "[삼성전자] 신상 출시",
-      "date": "2026-11-13",
-      "article_count": 90,
-      "spread": false,
-      "link": "https://www.news2day.co.kr/article/20261111500255"
-     }
-    ]
-   }
+   "important": true
   }
  ],
  "watch": [
@@ -785,9 +765,13 @@
    "last_seen": "2026-12-07",
    "limited": "상시",
    "has_date": false,
-   "article_count": 4,
+   "article_count": 5,
    "link": "https://www.newsen.com/news_view.php?uid=202611271800582610",
    "articles": [
+    {
+     "title": "티머니, 헬로키티·한교동 쉐이커키링 교통카드 출시",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=787753"
+    },
     {
      "title": "티머니, 헬로키티·한교동 담은 ‘쉐이커키링 티머니’ 출시",
      "link": "https://www.munhwa.com/article/11636715?ref=naver"
@@ -807,17 +791,18 @@
    ],
    "signal": 15,
    "spread": false,
-   "score": 48,
+   "score": 51,
    "reasons": [
     "대형 IP·유통",
     "캐릭터",
-    "기사 4건"
+    "기사 5건"
    ],
    "trend": {
     "latest": 2.04,
     "baseline": 2.14,
     "ratio": 0.95
    },
+   "important": false,
    "history": {
     "hits": 3,
     "spread": 1,
@@ -835,79 +820,6 @@
       "article_count": 26,
       "spread": true,
       "link": "https://www.insight.co.kr/news/582211"
-     }
-    ]
-   }
-  },
-  {
-   "id": "87eae2a72d",
-   "brand": "삼성전자",
-   "ip": "갤럭시",
-   "round": null,
-   "group": "출시",
-   "category": "테크",
-   "title": "[삼성전자 갤럭시] 신상 출시",
-   "date": "2026-12-02",
-   "end": null,
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-06",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 9,
-   "link": "https://kbench.com/?q=node/283816",
-   "articles": [
-    {
-     "title": "삼성 갤럭시 S26 2033년까지 쓴다…영국선 갤럭시 구매 시 최대 60만 원 ...",
-     "link": "https://www.g-enews.com/view.php?ud=202612061918112142fbbec65dfb_1"
-    },
-    {
-     "title": "갤럭시 S27 울트라 배터리 5,700mAh로 커진다는 유출…충전은 60W 그대로",
-     "link": "https://www.wikitree.co.kr/articles/1180546"
-    },
-    {
-     "title": "갤럭시S27 프로·울트라, 카메라 어떻게 나올까",
-     "link": "https://zdnet.co.kr/view/?no=20261204101055"
-    },
-    {
-     "title": "삼성전자 갤럭시 게이밍 생태계 확장으로 젊은층 수요 겨냥, 넥슨과 '플...",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453631"
-    },
-    {
-     "title": "삼성 '갤럭시 S27' 수익성 승부수…일부 AI 기능 유료 전환한다",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905258"
-    }
-   ],
-   "signal": 15,
-   "spread": false,
-   "score": 58,
-   "reasons": [
-    "대형 IP·유통",
-    "테크",
-    "기사 9건"
-   ],
-   "trend": {
-    "latest": 4.1,
-    "baseline": 4.58,
-    "ratio": 0.9
-   },
-   "important": false,
-   "history": {
-    "hits": 3,
-    "spread": 0,
-    "examples": [
-     {
-      "title": "[삼성전자 갤럭시] 공개 발표회",
-      "date": "2026-11-24",
-      "article_count": 20,
-      "spread": false,
-      "link": "https://www.startuptoday.co.kr/news/articleView.html?idxno=818986"
-     },
-     {
-      "title": "[삼성전자] 신상 출시",
-      "date": "2026-11-13",
-      "article_count": 90,
-      "spread": false,
-      "link": "https://www.news2day.co.kr/article/20261111500255"
      }
     ]
    }
@@ -1113,9 +1025,17 @@
    "last_seen": "2026-12-07",
    "limited": "시즌반복",
    "has_date": true,
-   "article_count": 122,
+   "article_count": 124,
    "link": "https://www.ceoscoredaily.com/page/view/2026120412380411909",
    "articles": [
+    {
+     "title": "“TV야, 오늘 뭐 볼까?”…삼성·LG, CES서 ‘AI TV’ 맞대결",
+     "link": "https://www.mk.co.kr/article/12227512"
+    },
+    {
+     "title": "삼성·구글 ‘AI 글라스’ 출격…메타 천하 흔들까",
+     "link": "https://biz.heraldcorp.com/article/10960951?ref=naver"
+    },
     {
      "title": "[2027 전망] ① 삼성·SK, 차세대 HBM4도 이미 ‘완판’…“K-반도체, ‘...",
      "link": "https://www.ceoscoredaily.com/page/view/2026120412380411909"
@@ -1127,14 +1047,6 @@
     {
      "title": "창신메모리 HBM3E 초기 수율 40%…삼성과 한 세대 격차 못 좁힌 속사정",
      "link": "https://www.g-enews.com/view.php?ud=202612061438095871fbbec65dfb_1"
-    },
-    {
-     "title": "'CES 2027' 한 달 앞으로…삼성·LG, '휴머노이드 로봇' 경쟁 본격화",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026120410333202508"
-    },
-    {
-     "title": "삼성전자 첫 ‘2000불 탑’ AI 메모리로 새 역사",
-     "link": "https://www.sedaily.com/article/20122995?ref=naver"
     }
    ],
    "signal": 95,
@@ -1147,7 +1059,7 @@
     "대형 발표회",
     "테크",
     "일정 확정",
-    "기사 122건"
+    "기사 124건"
    ],
    "trend": {
     "latest": 11.56,
