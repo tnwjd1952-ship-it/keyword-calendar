@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T23:42:40+09:00",
+ "updated_at": "2026-12-09T00:59:29+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -56,62 +56,6 @@
     "latest": 7.85,
     "baseline": 9.59,
     "ratio": 0.82
-   },
-   "important": true
-  },
-  {
-   "id": "a684531254",
-   "brand": "스타벅스",
-   "ip": "헬로키티",
-   "round": null,
-   "group": "출시",
-   "category": "캐릭터",
-   "title": "[스타벅스×헬로키티] MD 출시",
-   "date": "2026-12-01",
-   "end": null,
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-05",
-   "limited": "수량한정",
-   "has_date": false,
-   "article_count": 12,
-   "link": "https://www.viva100.com/article/20261201500454",
-   "articles": [
-    {
-     "title": "“스타벅스 안 간다더니” 키티 굿즈는 8분 만에 품절…결제액도 올해 ...",
-     "link": "https://www.sedaily.com/article/20123159?ref=naver"
-    },
-    {
-     "title": "“이 컵 뭐길래, 공짜로 주던 컵이 4만원”…스타벅스 헬로키티 컵 ‘웃...",
-     "link": "https://www.mk.co.kr/article/12226912"
-    },
-    {
-     "title": "\"음료 사면 주던 컵이 4만원\"…스타벅스 헬로키티컵, 중고장터서 웃돈",
-     "link": "https://www.newsis.com/view/NISX20261205_0003897028"
-    },
-    {
-     "title": "\"너무 예뻐, 대신 사다 주세요 제발\"…스벅 헬로키티 굿즈 인기 '대폭발...",
-     "link": "https://view.asiae.co.kr/article/2026120515061802678"
-    },
-    {
-     "title": "커피 사면 주는 '공짜컵' 2만원에 되팔이?…스벅, 헬로키티컵 줄서기 알...",
-     "link": "https://www.mt.co.kr/living/2026/12/05/2026120513034626421"
-    }
-   ],
-   "signal": 85,
-   "spread": true,
-   "score": 132,
-   "reasons": [
-    "확산",
-    "콜라보",
-    "한정",
-    "대형 IP·유통",
-    "캐릭터",
-    "기사 12건"
-   ],
-   "trend": {
-    "latest": 2.4,
-    "baseline": 1.32,
-    "ratio": 1.82
    },
    "important": true
   },
@@ -673,6 +617,59 @@
     "ratio": 1.41
    },
    "important": true
+  },
+  {
+   "id": "23ecef2f03",
+   "brand": "LG전자",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "테크",
+   "title": "[LG전자] 신상 출시",
+   "date": "2026-11-30",
+   "end": null,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-12-09",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 100,
+   "link": "https://www.businesspost.co.kr/BP?command=article_view&num=449716",
+   "articles": [
+    {
+     "title": "LG전자 오디오 제품군 확대",
+     "link": "https://www.joongang.co.kr/article/25485810"
+    },
+    {
+     "title": "LG전자, CES서 '사운드 스위트' 콤팩트 첫선…공간 제약 허문다",
+     "link": "https://www.apnews.kr/news/articleView.html?idxno=3053949"
+    },
+    {
+     "title": "LG전자, CES2027서 'AI 미디어 엔터테인먼트' 신상·신기술 공개",
+     "link": "http://www.newsbrite.net/news/articleView.html?idxno=202020"
+    },
+    {
+     "title": "침실·서재에도 입체음향…LG전자, CES서 소형 사운드바·서브우퍼 공개",
+     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5067062"
+    },
+    {
+     "title": "LG전자, 'LG 사운드 스위트' 작은 사운드바 추가…CES 2027서 공개",
+     "link": "http://www.paxetv.com/news/articleView.html?idxno=288950"
+    }
+   ],
+   "signal": 15,
+   "spread": false,
+   "score": 65,
+   "reasons": [
+    "한정",
+    "테크",
+    "기사 100건"
+   ],
+   "trend": {
+    "latest": 40.9,
+    "baseline": 29.02,
+    "ratio": 1.41
+   },
+   "important": true
   }
  ],
  "watch": [
@@ -888,59 +885,6 @@
  ],
  "events": [
   {
-   "id": "eba82bc738",
-   "brand": "파리바게뜨",
-   "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "유통·식음료",
-   "title": "[파리바게뜨] 콜라보",
-   "date": "2026-12-08",
-   "end": null,
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-08",
-   "limited": "상시",
-   "has_date": true,
-   "article_count": 10,
-   "link": "http://www.financialreview.co.kr/news/articleView.html?idxno=46309",
-   "articles": [
-    {
-     "title": "파리바게뜨 한국P&G 동서식품 外(새로나왔어요!)",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085933"
-    },
-    {
-     "title": "[오늘의 신상] 파리바게뜨, 프리미엄 생크림 케이크 ‘생크림샤르르’...",
-     "link": "https://www.viva100.com/article/20261208500362"
-    },
-    {
-     "title": "파리바게뜨·맘스터치, 인기 IP 협업 신메뉴 출시…롯데百, 프리미엄 뷰...",
-     "link": "https://www.news2day.co.kr/article/20261201500057"
-    },
-    {
-     "title": "파리바게뜨·배스킨라빈스, 상생협력 모범사례로 선정돼...'길리안 헤이...",
-     "link": "http://www.wsobi.com/news/articleView.html?idxno=322862"
-    },
-    {
-     "title": "[똑똑한소비] 쿠팡, 롯데마트, 신세계백화점, KT알파 쇼핑, 파리바게뜨...",
-     "link": "https://www.ekn.kr/web/view.php?key=20261130025026595"
-    }
-   ],
-   "signal": 25,
-   "spread": false,
-   "score": 60,
-   "reasons": [
-    "콜라보",
-    "일정 확정",
-    "기사 10건"
-   ],
-   "trend": {
-    "latest": 0.18,
-    "baseline": 0.2,
-    "ratio": 0.36
-   },
-   "important": true
-  },
-  {
    "id": "30c9b0e903",
    "brand": "삼성전자",
    "ip": null,
@@ -1001,31 +945,31 @@
    "date": "2027-01-05",
    "end": null,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "limited": "시즌반복",
    "has_date": true,
-   "article_count": 140,
+   "article_count": 144,
    "link": "https://www.ceoscoredaily.com/page/view/2026120412380411909",
    "articles": [
     {
+     "title": "AI안경의 진화…삼성·구글·젠몬, 패션템 넘어 도슨트·통역까지",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01079126645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+    },
+    {
+     "title": "삼성·구글·젠틀몬스터 'AI 글래스' 써보니...\"메타보다 낫네\"",
+     "link": "https://zdnet.co.kr/view/?no=20261208173108"
+    },
+    {
+     "title": "삼성 첫 ‘AI 글라스’ 10일 출격…메타보다 10g 가볍게",
+     "link": "https://www.ekn.kr/web/view.php?key=20261208026350193"
+    },
+    {
+     "title": "[현장] 영어 원서 펼치자 제미나이가 답했다…삼성 AI 안경 써보니",
+     "link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=260835"
+    },
+    {
      "title": "[재계 투데이] 삼성 월렛, 연간 결제액 첫 100조원 돌파 外",
      "link": "https://news.dealsitetv.com/articles/179812"
-    },
-    {
-     "title": "[2027 전망] ② 삼성, 폴더블폰 자존심 지켰다…‘칩플레이션’ 심화, 프...",
-     "link": "https://www.ceoscoredaily.com/page/view/2026120814053300822"
-    },
-    {
-     "title": "[2026 결산]삼성D는 노트북, LGD는 게이밍 모니터···OLED 판로 넓혔다",
-     "link": "http://www.finomy.com/news/articleView.html?idxno=269233"
-    },
-    {
-     "title": "[TOP's Pick] [전자·IT] '삼성 월렛' 연간 결제 금액 100조 돌파 外",
-     "link": "https://www.topdaily.kr/articles/113367"
-    },
-    {
-     "title": "삼성전자는 '보급형'·LG전자는 '초고가'로 글로벌 프리미엄TV 선도",
-     "link": "https://www.banronbodo.com/news/articleView.html?idxno=33505"
     }
    ],
    "signal": 95,
@@ -1038,7 +982,7 @@
     "대형 발표회",
     "테크",
     "일정 확정",
-    "기사 140건"
+    "기사 144건"
    ],
    "trend": {
     "latest": 67.34,
