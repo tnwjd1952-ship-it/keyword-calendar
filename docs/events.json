@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T19:33:14+09:00",
+ "updated_at": "2026-12-08T21:00:08+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -582,9 +582,13 @@
    "last_seen": "2026-12-08",
    "limited": "상시",
    "has_date": false,
-   "article_count": 5,
+   "article_count": 6,
    "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905671",
    "articles": [
+    {
+     "title": "이걸 다이소에서 판다고?…또 품절 대란 예고된 '다이소 신상품'",
+     "link": "https://www.wikitree.co.kr/articles/1181106"
+    },
     {
      "title": "“1인당 2개 제한” 돈 있어도 못 산다더니...다이소서 올해 가장 많이...",
      "link": "https://www.sedaily.com/article/20124275?ref=naver"
@@ -600,19 +604,15 @@
     {
      "title": "[오늘의 유통가] 다이소, ‘2026 다이소몰 연말결산’ 진행 外",
      "link": "https://dealsite.co.kr/articles/174201"
-    },
-    {
-     "title": "다이소, 5000원 조끼 6일 만에 완판…신상품 '팬덤 마케팅' 커진다",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905671"
     }
    ],
    "signal": 55,
    "spread": true,
-   "score": 81,
+   "score": 83,
    "reasons": [
     "확산",
     "대형 IP·유통",
-    "기사 5건"
+    "기사 6건"
    ],
    "trend": {
     "latest": 82.91,
