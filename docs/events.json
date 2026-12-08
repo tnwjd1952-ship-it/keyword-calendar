@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T14:08:36+09:00",
+ "updated_at": "2026-12-08T15:28:11+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -582,28 +582,28 @@
    "last_seen": "2026-12-08",
    "limited": "상시",
    "has_date": false,
-   "article_count": 174,
+   "article_count": 183,
    "link": "https://biz.chosun.com/it-science/ict/2026/12/01/SWXAZGNINBBH3AUNZBOTQJJREQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
    "articles": [
     {
-     "title": "LG전자, CES 2027서 소형 사운드바 공개…입체음향 강화",
-     "link": "https://www.gpkorea.com/news/articleView.html?idxno=149433"
+     "title": "LG전자, 프리미엄 홈 오디오 CES 2027 출격",
+     "link": "https://biz.heraldcorp.com/article/10962777?ref=naver"
     },
     {
-     "title": "LG전자, CES 2027서 '사운드 스위트' 컴팩트 라인업 공개",
-     "link": "https://www.news1.kr/photos/8252326"
+     "title": "“좁은 거실도 극장처럼”…LG전자, 소형 사운드바 CES서 첫선",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323406&inflow=N"
     },
     {
-     "title": "LG전자, CES 2027서 소형 사운드 스위트 공개…오디오 라인업 확대",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612080144"
+     "title": "LG전자, 홈 오디오 제품군 확대···CES 2027서 소형 사운드바 공개",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2501974"
     },
     {
-     "title": "크기 줄이고 입체 음향 강화…LG전자, CES 2027서 ‘사운드 스위트’ 신...",
-     "link": "https://www.metroseoul.co.kr/article/20261208500388"
+     "title": "LG전자, CES 2027서 소형 '사운드 스위트' 공개…프리미엄 오디오 확대",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363946"
     },
     {
-     "title": "[포토뉴스] LG전자,'사운드 스위트' 컴팩트 라인업 공개",
-     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1027116"
+     "title": "LG전자, CES서 침실·서재용 사운드바 내놓는다…홈 오디오 조합 200가지...",
+     "link": "https://www.fnnews.com/news/202612081421287023"
     }
    ],
    "signal": 15,
@@ -612,7 +612,7 @@
    "reasons": [
     "한정",
     "테크",
-    "기사 174건"
+    "기사 183건"
    ],
    "trend": {
     "latest": 40.9,
@@ -1000,9 +1000,21 @@
    "last_seen": "2026-12-08",
    "limited": "시즌반복",
    "has_date": true,
-   "article_count": 135,
+   "article_count": 138,
    "link": "https://www.ceoscoredaily.com/page/view/2026120412380411909",
    "articles": [
+    {
+     "title": "[2026 결산]삼성D는 노트북, LGD는 게이밍 모니터···OLED 판로 넓혔다",
+     "link": "http://www.finomy.com/news/articleView.html?idxno=269233"
+    },
+    {
+     "title": "[TOP's Pick] [전자·IT] '삼성 월렛' 연간 결제 금액 100조 돌파 外",
+     "link": "https://www.topdaily.kr/articles/113367"
+    },
+    {
+     "title": "삼성전자는 '보급형'·LG전자는 '초고가'로 글로벌 프리미엄TV 선도",
+     "link": "https://www.banronbodo.com/news/articleView.html?idxno=33505"
+    },
     {
      "title": "'최원준호' 삼성 MX, 내년 스마트폰 2.3억대 출하 목표...10월 계획보다...",
      "link": "https://zdnet.co.kr/view/?no=20261208105828"
@@ -1010,18 +1022,6 @@
     {
      "title": "[광고로 본 경영 : 삼성전자 ①] 세계 5위 브랜드로…광고가 증명한 삼...",
      "link": "https://www.news2day.co.kr/article/20261203500161"
-    },
-    {
-     "title": "[산업계 동향] 삼성전자ㆍLG전자ㆍ롯데이노베이트 (12.08)",
-     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804918"
-    },
-    {
-     "title": "삼성전자 방식 채용…화웨이 메이트 XT2, 삼중 폴더블 구조 바꿨다",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721344"
-    },
-    {
-     "title": "\"갤S27 울트라인 줄 알았지?\"…中 팁스터의 삼성 깎아내리기",
-     "link": "https://zdnet.co.kr/view/?no=20261208082817"
     }
    ],
    "signal": 95,
@@ -1034,7 +1034,7 @@
     "대형 발표회",
     "테크",
     "일정 확정",
-    "기사 135건"
+    "기사 138건"
    ],
    "trend": {
     "latest": 67.34,
