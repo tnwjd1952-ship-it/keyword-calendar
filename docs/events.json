@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T18:03:20+09:00",
+ "updated_at": "2026-12-08T19:33:14+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -346,9 +346,13 @@
    "last_seen": "2026-12-08",
    "limited": "수량한정",
    "has_date": false,
-   "article_count": 84,
+   "article_count": 85,
    "link": "https://www.mk.co.kr/article/12212543",
    "articles": [
+    {
+     "title": "[오늘의 특가] 아모레몰, ‘2026 Winter 아모레 세일 페스타’ 개최…헌...",
+     "link": "https://www.ibabynews.com/news/articleView.html?idxno=157744"
+    },
     {
      "title": "[유통 레이더] 아모레퍼시픽·무신사·우아한형제들, 성장 기반 강화…...",
      "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204142"
@@ -364,10 +368,6 @@
     {
      "title": "코웨이 월 1만원 렌탈·SK매직 경품 응모…아모레몰, 다이소몰 연말 쇼...",
      "link": "http://www.dailypop.kr/news/articleView.html?idxno=105471"
-    },
-    {
-     "title": "아모레퍼시픽 일리윤, 발뒤꿈치·큐티클 보습 밤 출시",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=418381"
     }
    ],
    "signal": 45,
@@ -378,7 +378,7 @@
     "한정",
     "대형 IP·유통",
     "뷰티",
-    "기사 84건"
+    "기사 85건"
    ],
    "trend": {
     "latest": 6.31,
@@ -690,9 +690,13 @@
    "last_seen": "2026-12-08",
    "limited": "상시",
    "has_date": false,
-   "article_count": 2,
+   "article_count": 3,
    "link": "https://www.wikitree.co.kr/articles/1180048",
    "articles": [
+    {
+     "title": "'탱크데이' 논란 잊었나?... 스타벅스 '헬로키티 컵 2차' 행사 언제까지...",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1198010"
+    },
     {
      "title": "[위클리비즈] \"헬로키티 컵에 담아드려요\"…스타벅스 연말 승부수",
      "link": "https://www.sentv.co.kr/article/view/sentv202612020221"
@@ -704,11 +708,11 @@
    ],
    "signal": 15,
    "spread": false,
-   "score": 61,
+   "score": 65,
    "reasons": [
     "대형 IP·유통",
     "캐릭터",
-    "기사 2건",
+    "기사 3건",
     "후속 차수"
    ],
    "trend": {
@@ -1000,9 +1004,13 @@
    "last_seen": "2026-12-08",
    "limited": "시즌반복",
    "has_date": true,
-   "article_count": 139,
+   "article_count": 140,
    "link": "https://www.ceoscoredaily.com/page/view/2026120412380411909",
    "articles": [
+    {
+     "title": "[재계 투데이] 삼성 월렛, 연간 결제액 첫 100조원 돌파 外",
+     "link": "https://news.dealsitetv.com/articles/179812"
+    },
     {
      "title": "[2027 전망] ② 삼성, 폴더블폰 자존심 지켰다…‘칩플레이션’ 심화, 프...",
      "link": "https://www.ceoscoredaily.com/page/view/2026120814053300822"
@@ -1018,10 +1026,6 @@
     {
      "title": "삼성전자는 '보급형'·LG전자는 '초고가'로 글로벌 프리미엄TV 선도",
      "link": "https://www.banronbodo.com/news/articleView.html?idxno=33505"
-    },
-    {
-     "title": "'최원준호' 삼성 MX, 내년 스마트폰 2.3억대 출하 목표...10월 계획보다...",
-     "link": "https://zdnet.co.kr/view/?no=20261208105828"
     }
    ],
    "signal": 95,
@@ -1034,7 +1038,7 @@
     "대형 발표회",
     "테크",
     "일정 확정",
-    "기사 139건"
+    "기사 140건"
    ],
    "trend": {
     "latest": 67.34,

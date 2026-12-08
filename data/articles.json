@@ -1,7 +1,147 @@
 {
- "updated_at": "2026-12-08T18:02:08+09:00",
- "count": 4335,
+ "updated_at": "2026-12-08T19:32:03+09:00",
+ "count": 4351,
  "articles": [
+  {
+   "title": "머스크의 뒤늦은 고백…HW3 설계오류 후폭풍. 400만대의 운명은?",
+   "link": "https://www.betanews.net/article/view/beta202612080099",
+   "published_at": "2026-12-08T19:28:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-08T19:32:03+09:00"
+  },
+  {
+   "title": "LG전자, CES 2027서 사운드바 H5·무선 서브우퍼 W5 공개",
+   "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448367",
+   "published_at": "2026-12-08T19:20:00+09:00",
+   "queries": [
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-08T19:32:03+09:00"
+  },
+  {
+   "title": "결제액 100조 넘긴 삼성 월렛, '갤럭시 재구매'까지 겨냥",
+   "link": "https://www.bloter.net/news/articleView.html?idxno=680761",
+   "published_at": "2026-12-08T19:17:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-08T19:32:03+09:00"
+  },
+  {
+   "title": "911 위에 ‘미션 S’… 포르셰, 차세대 스포츠카 아시아 최초 공개",
+   "link": "https://biz.chosun.com/industry/car/2026/12/08/TE5HXS5AMFHL5BADEUWL7ERD7Y/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "published_at": "2026-12-08T19:14:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-08T19:32:03+09:00"
+  },
+  {
+   "title": "고급차 시장까지 중국차 공세… 지커, 내년 신차 3종 투입",
+   "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292621&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+   "published_at": "2026-12-08T19:01:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-08T19:32:03+09:00"
+  },
+  {
+   "title": "'탱크데이' 논란 잊었나?... 스타벅스 '헬로키티 컵 2차' 행사 언제까지...",
+   "link": "https://www.ggilbo.com/news/articleView.html?idxno=1198010",
+   "published_at": "2026-12-08T18:50:00+09:00",
+   "queries": [
+    "스타벅스 굿즈",
+    "스타벅스 증정",
+    "리유저블컵 증정"
+   ],
+   "collected_at": "2026-12-08T19:32:03+09:00"
+  },
+  {
+   "title": "우리는 왜 더 이상 인플루언서를 믿지 않을까?",
+   "link": "https://www.wkorea.com/2026/12/08/%ec%9a%b0%eb%a6%ac%eb%8a%94-%ec%99%9c-%eb%8d%94-%ec%9d%b4%ec%83%81-%ec%9d%b8%ed%94%8c%eb%a3%a8%ec%96%b8%ec%84%9c%eb%a5%bc-%eb%af%bf%ec%a7%80-%ec%95%8a%ec%9d%84%ea%b9%8c/?utm_source=naver&utm_medium=partnership",
+   "published_at": "2026-12-08T18:46:00+09:00",
+   "queries": [
+    "뷰티 한정판 출시",
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-08T19:32:03+09:00"
+  },
+  {
+   "title": "[뷰티 트렌드] 클라랑스, 홀리데이 시즌 맞아 스킨케어 기프트 세트 2종...",
+   "link": "https://www.ibabynews.com/news/articleView.html?idxno=157728",
+   "published_at": "2026-12-08T18:42:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-08T19:32:03+09:00"
+  },
+  {
+   "title": "[현장] 지커 핵심 인사 3인에게 직접 들은 韓 시장 전략",
+   "link": "https://www.news2day.co.kr/article/20261208500353",
+   "published_at": "2026-12-08T18:24:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-08T19:32:03+09:00"
+  },
+  {
+   "title": "현대차,‘더 뉴 싼타페’미디어 시승 코앞 ‘정제된 존재감’ 예고",
+   "link": "https://sports.khan.co.kr/article/202612081822003?pt=nv",
+   "published_at": "2026-12-08T18:23:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-08T19:32:03+09:00"
+  },
+  {
+   "title": "[재계 투데이] 삼성 월렛, 연간 결제액 첫 100조원 돌파 外",
+   "link": "https://news.dealsitetv.com/articles/179812",
+   "published_at": "2026-12-08T18:22:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-08T19:32:03+09:00"
+  },
+  {
+   "title": "임현기 지커코리아 대표, '실행 중심' 승부수...\"고객이 곧 경쟁력, 5년...",
+   "link": "https://www.g-enews.com/view.php?ud=20261208171919317531a5c2dd38_1",
+   "published_at": "2026-12-08T18:22:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-08T19:32:03+09:00"
+  },
+  {
+   "title": "[오늘의 특가] 아모레몰, ‘2026 Winter 아모레 세일 페스타’ 개최…헌...",
+   "link": "https://www.ibabynews.com/news/articleView.html?idxno=157744",
+   "published_at": "2026-12-08T18:20:00+09:00",
+   "queries": [
+    "프리퀀시 증정",
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-08T19:32:03+09:00"
+  },
+  {
+   "title": "베트남 아빠들 홀린 팰리세이드 \"세련된 디자인에 AS 든든\" [르포]",
+   "link": "https://www.fnnews.com/news/202612081811421496",
+   "published_at": "2026-12-08T18:13:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-08T19:32:03+09:00"
+  },
+  {
+   "title": "AI 특수의 확장⋯파운드리 30%↑·배터리 114%↑·AR 안경 80%↑",
+   "link": "http://www.inews24.com/view/2035240",
+   "published_at": "2026-12-08T18:11:00+09:00",
+   "queries": [
+    "애플 신제품 발표"
+   ],
+   "collected_at": "2026-12-08T19:32:03+09:00"
+  },
   {
    "title": "[전자 레이더] LG전자·삼성전자, 고객 편의·혜택 확대…소형 사운드바...",
    "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204143",
@@ -1638,6 +1778,18 @@
     "LG전자 신제품 공개"
    ],
    "collected_at": "2026-12-08T11:38:17+09:00"
+  },
+  {
+   "title": "[유통소식] GS25, 겨울 제철 딸기 디저트 출시",
+   "link": "http://www.4th.kr/news/articleView.html?idxno=2123683",
+   "published_at": "2026-12-08T10:34:00+09:00",
+   "queries": [
+    "뷰티 한정판 출시",
+    "팝업스토어 오픈",
+    "삼성 신제품 공개",
+    "LG생활건강 출시"
+   ],
+   "collected_at": "2026-12-08T19:32:03+09:00"
   },
   {
    "title": "[포토] 최지우, 나 지우히메",
