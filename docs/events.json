@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T07:55:33+09:00",
+ "updated_at": "2026-12-09T08:57:50+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -287,12 +287,16 @@
    "date": "2026-11-30",
    "end": "2026-12-22",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "limited": "수량한정",
    "has_date": false,
-   "article_count": 85,
+   "article_count": 86,
    "link": "https://www.mk.co.kr/article/12212543",
    "articles": [
+    {
+     "title": "[핀포인트 줌인] 서경배의 15조원 비전…달라지는 아모레퍼시픽",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512335"
+    },
     {
      "title": "[오늘의 특가] 아모레몰, ‘2026 Winter 아모레 세일 페스타’ 개최…헌...",
      "link": "https://www.ibabynews.com/news/articleView.html?idxno=157744"
@@ -308,10 +312,6 @@
     {
      "title": "[똑똑한케어] 에이피알 메디큐브, 로레알 프로페셔널, 아모레퍼시픽그...",
      "link": "https://www.ekn.kr/web/view.php?key=20261208028030176"
-    },
-    {
-     "title": "코웨이 월 1만원 렌탈·SK매직 경품 응모…아모레몰, 다이소몰 연말 쇼...",
-     "link": "http://www.dailypop.kr/news/articleView.html?idxno=105471"
     }
    ],
    "signal": 45,
@@ -322,7 +322,7 @@
     "한정",
     "대형 IP·유통",
     "뷰티",
-    "기사 85건"
+    "기사 86건"
    ],
    "trend": {
     "latest": 6.31,
@@ -566,6 +566,80 @@
    "important": false
   },
   {
+   "id": "50722d7f45",
+   "brand": "세븐일레븐",
+   "ip": "헬로키티",
+   "round": null,
+   "group": "출시",
+   "category": "캐릭터",
+   "title": "[세븐일레븐×헬로키티] MD 출시",
+   "date": "2026-12-07",
+   "end": null,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-09",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 5,
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=891326",
+   "articles": [
+    {
+     "title": "[포토] 헬로키티 만난 세븐일레븐, 크리스마스 굿즈 푼다",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=760066"
+    },
+    {
+     "title": "세븐일레븐, 헬로키티 크리스마스 굿즈 4종 출시…캐릭터 상품 매출 350...",
+     "link": "https://www.news1.kr/industry/distribution/6380503"
+    },
+    {
+     "title": "세븐일레븐, 4050 세대까지 사로잡은 '헬로키티'로 연말 굿즈 시장 공략",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=143301"
+    },
+    {
+     "title": "세븐일레븐, '헬로키티 크리스마스 기획굿즈' 4종 출시",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=788244"
+    },
+    {
+     "title": "티머니, 키티·한교동 키링 교통카드 2종 출시...세븐일레븐 단독 판매",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=891326"
+    }
+   ],
+   "signal": 30,
+   "spread": false,
+   "score": 66,
+   "reasons": [
+    "한정",
+    "대형 IP·유통",
+    "캐릭터",
+    "기사 5건"
+   ],
+   "trend": {
+    "latest": 13.62,
+    "baseline": 12.2,
+    "ratio": 1.12
+   },
+   "important": false,
+   "history": {
+    "hits": 4,
+    "spread": 2,
+    "examples": [
+     {
+      "title": "[세븐일레븐×헬로키티] 콜라보",
+      "date": "2026-11-23",
+      "article_count": 10,
+      "spread": false,
+      "link": "https://www.slist.kr/news/articleView.html?idxno=783845"
+     },
+     {
+      "title": "[스타벅스×헬로키티] MD 출시",
+      "date": "2026-11-16",
+      "article_count": 26,
+      "spread": true,
+      "link": "https://www.insight.co.kr/news/582211"
+     }
+    ]
+   }
+  },
+  {
    "id": "3102b4495f",
    "brand": "LG전자",
    "ip": null,
@@ -610,59 +684,6 @@
     "한정",
     "테크",
     "기사 163건"
-   ],
-   "trend": {
-    "latest": 40.9,
-    "baseline": 29.02,
-    "ratio": 1.41
-   },
-   "important": true
-  },
-  {
-   "id": "23ecef2f03",
-   "brand": "LG전자",
-   "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "테크",
-   "title": "[LG전자] 신상 출시",
-   "date": "2026-11-30",
-   "end": null,
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 100,
-   "link": "https://www.businesspost.co.kr/BP?command=article_view&num=449716",
-   "articles": [
-    {
-     "title": "LG전자 오디오 제품군 확대",
-     "link": "https://www.joongang.co.kr/article/25485810"
-    },
-    {
-     "title": "LG전자, CES서 '사운드 스위트' 콤팩트 첫선…공간 제약 허문다",
-     "link": "https://www.apnews.kr/news/articleView.html?idxno=3053949"
-    },
-    {
-     "title": "LG전자, CES2027서 'AI 미디어 엔터테인먼트' 신상·신기술 공개",
-     "link": "http://www.newsbrite.net/news/articleView.html?idxno=202020"
-    },
-    {
-     "title": "침실·서재에도 입체음향…LG전자, CES서 소형 사운드바·서브우퍼 공개",
-     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5067062"
-    },
-    {
-     "title": "LG전자, 'LG 사운드 스위트' 작은 사운드바 추가…CES 2027서 공개",
-     "link": "http://www.paxetv.com/news/articleView.html?idxno=288950"
-    }
-   ],
-   "signal": 15,
-   "spread": false,
-   "score": 65,
-   "reasons": [
-    "한정",
-    "테크",
-    "기사 100건"
    ],
    "trend": {
     "latest": 40.9,
@@ -752,9 +773,17 @@
    "last_seen": "2026-12-09",
    "limited": "상시",
    "has_date": false,
-   "article_count": 3,
+   "article_count": 5,
    "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=891326",
    "articles": [
+    {
+     "title": "[포토] 헬로키티 만난 세븐일레븐, 크리스마스 굿즈 푼다",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=760066"
+    },
+    {
+     "title": "세븐일레븐, 헬로키티 크리스마스 굿즈 4종 출시…캐릭터 상품 매출 350...",
+     "link": "https://www.news1.kr/industry/distribution/6380503"
+    },
     {
      "title": "세븐일레븐, 4050 세대까지 사로잡은 '헬로키티'로 연말 굿즈 시장 공략",
      "link": "http://www.popcornnews.net/news/articleView.html?idxno=143301"
@@ -770,18 +799,19 @@
    ],
    "signal": 30,
    "spread": false,
-   "score": 60,
+   "score": 66,
    "reasons": [
     "한정",
     "대형 IP·유통",
     "캐릭터",
-    "기사 3건"
+    "기사 5건"
    ],
    "trend": {
     "latest": 13.62,
     "baseline": 12.2,
     "ratio": 1.12
    },
+   "important": false,
    "history": {
     "hits": 4,
     "spread": 2,
@@ -943,6 +973,66 @@
       "article_count": 10,
       "spread": false,
       "link": "https://www.slist.kr/news/articleView.html?idxno=783845"
+     }
+    ]
+   }
+  },
+  {
+   "id": "96b55f5fa5",
+   "brand": "LG생활건강",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "뷰티",
+   "title": "[LG생활건강] 신상 출시",
+   "date": "2026-12-09",
+   "end": null,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 2,
+   "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2408502",
+   "articles": [
+    {
+     "title": "LG생활건강 ‘숨37°’, 美 코스트코 뚫었다…북미 유통망 확대",
+     "link": "https://www.theguru.co.kr/news/article.html?no=110811"
+    },
+    {
+     "title": "[LG생활건강] 닥터노비드 20만개 판매 넘어…액상 콜라겐 신제품 출시",
+     "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2408502"
+    }
+   ],
+   "signal": 15,
+   "spread": false,
+   "score": 41,
+   "reasons": [
+    "대형 IP·유통",
+    "뷰티",
+    "기사 2건"
+   ],
+   "trend": {
+    "latest": 1.65,
+    "baseline": 1.67,
+    "ratio": 0.99
+   },
+   "history": {
+    "hits": 2,
+    "spread": 0,
+    "examples": [
+     {
+      "title": "[LG생활건강] 신상 출시",
+      "date": "2026-11-23",
+      "article_count": 64,
+      "spread": false,
+      "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=50773"
+     },
+     {
+      "title": "[LG생활건강] 한정판 출시",
+      "date": "2026-11-05",
+      "article_count": 16,
+      "spread": false,
+      "link": "http://www.apparelnews.co.kr/news/news_view/?idx=228761"
      }
     ]
    }
