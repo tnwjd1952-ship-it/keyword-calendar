@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T02:11:21+09:00",
+ "updated_at": "2026-12-09T03:19:22+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -948,9 +948,13 @@
    "last_seen": "2026-12-09",
    "limited": "시즌반복",
    "has_date": true,
-   "article_count": 145,
+   "article_count": 146,
    "link": "https://www.ceoscoredaily.com/page/view/2026120412380411909",
    "articles": [
+    {
+     "title": "삼성·구글·젠몬 ‘AI 안경’ 후기…실시간 통·번역에 촬영까지",
+     "link": "https://www.kmib.co.kr/article/20261208502085"
+    },
     {
      "title": "[똑똑한패션&케어] 삼성물산 패션 르메르, 알로, 블랙야크 키즈, 세정 웰...",
      "link": "https://www.ekn.kr/web/view.php?key=20261209023500543"
@@ -966,10 +970,6 @@
     {
      "title": "삼성 첫 ‘AI 글라스’ 10일 출격…메타보다 10g 가볍게",
      "link": "https://www.ekn.kr/web/view.php?key=20261208026350193"
-    },
-    {
-     "title": "[현장] 영어 원서 펼치자 제미나이가 답했다…삼성 AI 안경 써보니",
-     "link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=260835"
     }
    ],
    "signal": 95,
@@ -982,7 +982,7 @@
     "대형 발표회",
     "테크",
     "일정 확정",
-    "기사 145건"
+    "기사 146건"
    ],
    "trend": {
     "latest": 67.34,
