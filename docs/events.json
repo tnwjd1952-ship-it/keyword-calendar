@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T05:51:56+09:00",
+ "updated_at": "2026-12-09T06:54:09+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -948,9 +948,17 @@
    "last_seen": "2026-12-09",
    "limited": "시즌반복",
    "has_date": true,
-   "article_count": 146,
+   "article_count": 148,
    "link": "https://www.ceoscoredaily.com/page/view/2026120412380411909",
    "articles": [
+    {
+     "title": "건설기준도 AI가 검토한다…삼성SDS·현대건설 수혜 촉각",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512297"
+    },
+    {
+     "title": "삼성전자·SK하이닉스·마이크론, CES 2027 총출동… “HBM 다음 격전지...",
+     "link": "https://biz.chosun.com/it-science/ict/2026/12/09/HPJRGUYAEZAHXDXM3Y56M5QZIU/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+    },
     {
      "title": "삼성·구글·젠몬 ‘AI 안경’ 후기…실시간 통·번역에 촬영까지",
      "link": "https://www.kmib.co.kr/article/20261208502085"
@@ -962,14 +970,6 @@
     {
      "title": "AI안경의 진화…삼성·구글·젠몬, 패션템 넘어 도슨트·통역까지",
      "link": "https://www.edaily.co.kr/News/Read?newsId=01079126645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
-    },
-    {
-     "title": "삼성·구글·젠틀몬스터 'AI 글래스' 써보니...\"메타보다 낫네\"",
-     "link": "https://zdnet.co.kr/view/?no=20261208173108"
-    },
-    {
-     "title": "삼성 첫 ‘AI 글라스’ 10일 출격…메타보다 10g 가볍게",
-     "link": "https://www.ekn.kr/web/view.php?key=20261208026350193"
     }
    ],
    "signal": 95,
@@ -982,7 +982,7 @@
     "대형 발표회",
     "테크",
     "일정 확정",
-    "기사 146건"
+    "기사 148건"
    ],
    "trend": {
     "latest": 67.34,
