@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T00:59:29+09:00",
+ "updated_at": "2026-12-09T02:11:21+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -229,16 +229,20 @@
    "round": null,
    "group": "기타",
    "category": "테크",
-   "title": "'빅딜' 깨진 테슬라의 민낯…차는 뒷전, 로봇…",
+   "title": "테슬라, 스페이스X 합병 무산에 독자 생존능력…",
    "date": "2026-12-01",
    "end": null,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "limited": "상시",
    "has_date": false,
-   "article_count": 22,
+   "article_count": 23,
    "link": "https://www.edaily.co.kr/News/Read?newsId=01974566645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
    "articles": [
+    {
+     "title": "테슬라, 스페이스X 합병 무산에 독자 생존능력 시험대",
+     "link": "https://www.bloter.net/news/articleView.html?idxno=680777"
+    },
     {
      "title": "'빅딜' 깨진 테슬라의 민낯…차는 뒷전, 로봇은 아직",
      "link": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612080114&t=NNv"
@@ -254,10 +258,6 @@
     {
      "title": "[현장] 테슬라보다 비싼 중국차 통할까…지커, 韓 고급차 시장 넘본다",
      "link": "https://www.ekn.kr/web/view.php?key=20261208022330227"
-    },
-    {
-     "title": "[디지털포스트 모닝픽] 테슬라·스페이스X '세기의 합병' 무산",
-     "link": "https://www.ilovepc.co.kr/news/articleView.html?idxno=61600"
     }
    ],
    "signal": 55,
@@ -267,7 +267,7 @@
     "확산",
     "대형 IP·유통",
     "테크",
-    "기사 22건"
+    "기사 23건"
    ],
    "trend": {
     "latest": 33.02,
@@ -948,9 +948,13 @@
    "last_seen": "2026-12-09",
    "limited": "시즌반복",
    "has_date": true,
-   "article_count": 144,
+   "article_count": 145,
    "link": "https://www.ceoscoredaily.com/page/view/2026120412380411909",
    "articles": [
+    {
+     "title": "[똑똑한패션&케어] 삼성물산 패션 르메르, 알로, 블랙야크 키즈, 세정 웰...",
+     "link": "https://www.ekn.kr/web/view.php?key=20261209023500543"
+    },
     {
      "title": "AI안경의 진화…삼성·구글·젠몬, 패션템 넘어 도슨트·통역까지",
      "link": "https://www.edaily.co.kr/News/Read?newsId=01079126645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
@@ -966,10 +970,6 @@
     {
      "title": "[현장] 영어 원서 펼치자 제미나이가 답했다…삼성 AI 안경 써보니",
      "link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=260835"
-    },
-    {
-     "title": "[재계 투데이] 삼성 월렛, 연간 결제액 첫 100조원 돌파 外",
-     "link": "https://news.dealsitetv.com/articles/179812"
     }
    ],
    "signal": 95,
@@ -982,7 +982,7 @@
     "대형 발표회",
     "테크",
     "일정 확정",
-    "기사 144건"
+    "기사 145건"
    ],
    "trend": {
     "latest": 67.34,
