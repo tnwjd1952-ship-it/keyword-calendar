@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T12:59:01+09:00",
+ "updated_at": "2026-12-08T14:08:36+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -285,16 +285,20 @@
    "round": null,
    "group": "기타",
    "category": "테크",
-   "title": "[디지털포스트 모닝픽] 테슬라·스페이스X '세…",
+   "title": "[현장] 테슬라보다 비싼 중국차 통할까…지커,…",
    "date": "2026-12-01",
    "end": null,
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-08",
    "limited": "상시",
    "has_date": false,
-   "article_count": 18,
+   "article_count": 19,
    "link": "https://www.edaily.co.kr/News/Read?newsId=01974566645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
    "articles": [
+    {
+     "title": "[현장] 테슬라보다 비싼 중국차 통할까…지커, 韓 고급차 시장 넘본다",
+     "link": "https://www.ekn.kr/web/view.php?key=20261208022330227"
+    },
     {
      "title": "[디지털포스트 모닝픽] 테슬라·스페이스X '세기의 합병' 무산",
      "link": "https://www.ilovepc.co.kr/news/articleView.html?idxno=61600"
@@ -310,10 +314,6 @@
     {
      "title": "테슬라·스페이스X, 기업가치 이견에 합병협상 전격 중단",
      "link": "https://www.bloter.net/news/articleView.html?idxno=680663"
-    },
-    {
-     "title": "테슬라·스페이스X 합병 결렬…3.4조 달러 ‘머스크 제국’ 제동",
-     "link": "https://www.sedaily.com/article/20123876?ref=naver"
     }
    ],
    "signal": 55,
@@ -323,7 +323,7 @@
     "확산",
     "대형 IP·유통",
     "테크",
-    "기사 18건"
+    "기사 19건"
    ],
    "trend": {
     "latest": 33.02,
@@ -346,9 +346,17 @@
    "last_seen": "2026-12-08",
    "limited": "수량한정",
    "has_date": false,
-   "article_count": 81,
+   "article_count": 83,
    "link": "https://www.mk.co.kr/article/12212543",
    "articles": [
+    {
+     "title": "[잘먹잘살+]쿠팡·신세계百·롯데관광개발·아모레퍼시픽·현대홈쇼핑·...",
+     "link": "https://www.businessplus.kr/news/articleView.html?idxno=121123"
+    },
+    {
+     "title": "[똑똑한케어] 에이피알 메디큐브, 로레알 프로페셔널, 아모레퍼시픽그...",
+     "link": "https://www.ekn.kr/web/view.php?key=20261208028030176"
+    },
     {
      "title": "코웨이 월 1만원 렌탈·SK매직 경품 응모…아모레몰, 다이소몰 연말 쇼...",
      "link": "http://www.dailypop.kr/news/articleView.html?idxno=105471"
@@ -360,14 +368,6 @@
     {
      "title": "아모레퍼시픽, 연말 쇼핑 수요 잡는다…헌터 협업·주 7일 배송",
      "link": "https://www.thedailypost.kr/news/articleView.html?idxno=117689"
-    },
-    {
-     "title": "‘이커머스 속도전’ 뛰어든 K-뷰티 자사몰… 아모레몰, ‘주 7일 배송·...",
-     "link": "https://www.geconomy.co.kr/news/article.html?no=326662"
-    },
-    {
-     "title": "아모레몰, 헌터 협업 상품부터 주 7일 배송까지…온라인 경쟁력 강화",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215766"
     }
    ],
    "signal": 45,
@@ -378,7 +378,7 @@
     "한정",
     "대형 IP·유통",
     "뷰티",
-    "기사 81건"
+    "기사 83건"
    ],
    "trend": {
     "latest": 6.31,
@@ -582,28 +582,28 @@
    "last_seen": "2026-12-08",
    "limited": "상시",
    "has_date": false,
-   "article_count": 167,
+   "article_count": 174,
    "link": "https://biz.chosun.com/it-science/ict/2026/12/01/SWXAZGNINBBH3AUNZBOTQJJREQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
    "articles": [
     {
-     "title": "LG전자, 프리미엄 홈 오디오 '사운드 스위트' 컴팩트 라인업 CES 2027서 공...",
-     "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108626"
+     "title": "LG전자, CES 2027서 소형 사운드바 공개…입체음향 강화",
+     "link": "https://www.gpkorea.com/news/articleView.html?idxno=149433"
     },
     {
-     "title": "LG전자, 공간 제약 허문 프리미엄 오디오…CES 2027서 신제품 공개",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=569540"
+     "title": "LG전자, CES 2027서 '사운드 스위트' 컴팩트 라인업 공개",
+     "link": "https://www.news1.kr/photos/8252326"
     },
     {
-     "title": "LG전자, 프리미엄 홈 오디오 CES 2027 출격",
-     "link": "https://biz.heraldcorp.com/article/10962501?ref=naver"
+     "title": "LG전자, CES 2027서 소형 사운드 스위트 공개…오디오 라인업 확대",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612080144"
     },
     {
-     "title": "[뉴스워커_LG전자] 크기는 줄이고 오디오 조합은 200가지로…CES 2027서 '...",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=518437"
+     "title": "크기 줄이고 입체 음향 강화…LG전자, CES 2027서 ‘사운드 스위트’ 신...",
+     "link": "https://www.metroseoul.co.kr/article/20261208500388"
     },
     {
-     "title": "LG전자, CES 2027서 '사운드 스위트' 소형 2종 공개",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=788105"
+     "title": "[포토뉴스] LG전자,'사운드 스위트' 컴팩트 라인업 공개",
+     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1027116"
     }
    ],
    "signal": 15,
@@ -612,7 +612,7 @@
    "reasons": [
     "한정",
     "테크",
-    "기사 167건"
+    "기사 174건"
    ],
    "trend": {
     "latest": 40.9,
