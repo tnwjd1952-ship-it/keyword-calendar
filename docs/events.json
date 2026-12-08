@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T06:54:09+09:00",
+ "updated_at": "2026-12-09T07:55:33+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -734,6 +734,71 @@
       "article_count": 12,
       "spread": true,
       "link": "https://www.viva100.com/article/20261201500454"
+     }
+    ]
+   }
+  },
+  {
+   "id": "50722d7f45",
+   "brand": "세븐일레븐",
+   "ip": "헬로키티",
+   "round": null,
+   "group": "출시",
+   "category": "캐릭터",
+   "title": "[세븐일레븐×헬로키티] MD 출시",
+   "date": "2026-12-07",
+   "end": null,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-09",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 3,
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=891326",
+   "articles": [
+    {
+     "title": "세븐일레븐, 4050 세대까지 사로잡은 '헬로키티'로 연말 굿즈 시장 공략",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=143301"
+    },
+    {
+     "title": "세븐일레븐, '헬로키티 크리스마스 기획굿즈' 4종 출시",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=788244"
+    },
+    {
+     "title": "티머니, 키티·한교동 키링 교통카드 2종 출시...세븐일레븐 단독 판매",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=891326"
+    }
+   ],
+   "signal": 30,
+   "spread": false,
+   "score": 60,
+   "reasons": [
+    "한정",
+    "대형 IP·유통",
+    "캐릭터",
+    "기사 3건"
+   ],
+   "trend": {
+    "latest": 13.62,
+    "baseline": 12.2,
+    "ratio": 1.12
+   },
+   "history": {
+    "hits": 4,
+    "spread": 2,
+    "examples": [
+     {
+      "title": "[세븐일레븐×헬로키티] 콜라보",
+      "date": "2026-11-23",
+      "article_count": 10,
+      "spread": false,
+      "link": "https://www.slist.kr/news/articleView.html?idxno=783845"
+     },
+     {
+      "title": "[스타벅스×헬로키티] MD 출시",
+      "date": "2026-11-16",
+      "article_count": 26,
+      "spread": true,
+      "link": "https://www.insight.co.kr/news/582211"
      }
     ]
    }
