@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T15:28:11+09:00",
+ "updated_at": "2026-12-08T16:57:28+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -235,12 +235,16 @@
    "date": "2026-12-03",
    "end": null,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "limited": "상시",
    "has_date": true,
-   "article_count": 23,
+   "article_count": 24,
    "link": "https://www.kukinews.com/article/view/kuk202611300054",
    "articles": [
+    {
+     "title": "패션 플랫폼 넘어 글로벌 유통 거점으로… 무신사, 성장 무대 넓힌다",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3455444"
+    },
     {
      "title": "[MD라이프] 무신사 스탠다드 제주 도남점, 개장 11일 만에 거래액 10억 돌...",
      "link": "https://www.mydaily.co.kr/page/view/2026120719574247576"
@@ -256,10 +260,6 @@
     {
      "title": "11일 만에 10억 팔았다…무신사·유니클로가 제주로 몰리는 이유",
      "link": "https://www.segye.com/newsView/20261207502582?OutUrl=naver"
-    },
-    {
-     "title": "[유프로의 AI 픽] \"무신사 블프 4132억원 신화, 올영세일 막차!\" 패션·뷰...",
-     "link": "https://www.mediapen.com/news/view/1142580"
     }
    ],
    "signal": 65,
@@ -269,7 +269,7 @@
     "확산",
     "콜라보",
     "일정 확정",
-    "기사 23건"
+    "기사 24건"
    ],
    "trend": {
     "latest": 35.77,
@@ -285,16 +285,20 @@
    "round": null,
    "group": "기타",
    "category": "테크",
-   "title": "[현장] 테슬라보다 비싼 중국차 통할까…지커,…",
+   "title": "테슬라·스페이스X 합병 결국 무산…역대 최대 …",
    "date": "2026-12-01",
    "end": null,
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-08",
    "limited": "상시",
    "has_date": false,
-   "article_count": 19,
+   "article_count": 20,
    "link": "https://www.edaily.co.kr/News/Read?newsId=01974566645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
    "articles": [
+    {
+     "title": "테슬라·스페이스X 합병 결국 무산…역대 최대 M&A 불발",
+     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005979589"
+    },
     {
      "title": "[현장] 테슬라보다 비싼 중국차 통할까…지커, 韓 고급차 시장 넘본다",
      "link": "https://www.ekn.kr/web/view.php?key=20261208022330227"
@@ -310,10 +314,6 @@
     {
      "title": "美 테슬라·스페이스X 합병 무산…4700조원 ‘머스크 제국’ 좌절",
      "link": "https://www.dailian.co.kr/news/view/1724300/?sc=Naver"
-    },
-    {
-     "title": "테슬라·스페이스X, 기업가치 이견에 합병협상 전격 중단",
-     "link": "https://www.bloter.net/news/articleView.html?idxno=680663"
     }
    ],
    "signal": 55,
@@ -323,7 +323,7 @@
     "확산",
     "대형 IP·유통",
     "테크",
-    "기사 19건"
+    "기사 20건"
    ],
    "trend": {
     "latest": 33.02,
@@ -401,9 +401,13 @@
    "last_seen": "2026-12-08",
    "limited": "시즌반복",
    "has_date": false,
-   "article_count": 16,
+   "article_count": 17,
    "link": "https://zdnet.co.kr/view/?no=20261202084831",
    "articles": [
+    {
+     "title": "신뢰 회복엔 말 아낀 스타벅스…‘4분기 흑자’ 자신한 이유 있었나",
+     "link": "https://www.g-enews.com/view.php?ud=202612081606322965740eacf404_1"
+    },
     {
      "title": "[트렌드 리뷰] 한옥 품은 남산 스타벅스서 누룽지 라떼 한잔",
      "link": "https://www.cnbizm.com/news/articleView.html?idxno=324092"
@@ -419,10 +423,6 @@
     {
      "title": "할리스 전통 갓 무드등부터 스타벅스 키링까지⋯'굿즈 품은' 연말 케이...",
      "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602831"
-    },
-    {
-     "title": "\"스타벅스 절대 안 간다\"더니…월간 결제액, 논란 전 수준 넘었다",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=04132806645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
     }
    ],
    "signal": 55,
@@ -431,7 +431,7 @@
    "reasons": [
     "확산",
     "대형 IP·유통",
-    "기사 16건"
+    "기사 17건"
    ],
    "trend": {
     "latest": 4.7,
@@ -582,28 +582,28 @@
    "last_seen": "2026-12-08",
    "limited": "상시",
    "has_date": false,
-   "article_count": 183,
+   "article_count": 188,
    "link": "https://biz.chosun.com/it-science/ict/2026/12/01/SWXAZGNINBBH3AUNZBOTQJJREQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
    "articles": [
     {
-     "title": "LG전자, 프리미엄 홈 오디오 CES 2027 출격",
-     "link": "https://biz.heraldcorp.com/article/10962777?ref=naver"
+     "title": "[산업 뉴스브리핑] 크기는 줄이고 입체감은 키웠다…LG전자, CES 2027서 '...",
+     "link": "https://www.asiatime.co.kr/article/20261208500384"
     },
     {
-     "title": "“좁은 거실도 극장처럼”…LG전자, 소형 사운드바 CES서 첫선",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323406&inflow=N"
+     "title": "LG전자, CES 2027서 차세대 홈 오디오 공개···공간 맞춤형 사운드 강화",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=161852"
     },
     {
-     "title": "LG전자, 홈 오디오 제품군 확대···CES 2027서 소형 사운드바 공개",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2501974"
+     "title": "LG전자, CES 2027서 '사운드 스위트' 컴팩트 라인업 공개",
+     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=371545"
     },
     {
-     "title": "LG전자, CES 2027서 소형 '사운드 스위트' 공개…프리미엄 오디오 확대",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363946"
+     "title": "LG전자, CES 2027서 '사운드 스위트' 컴팩트 신제품·업그레이드 '공개'",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=330489"
     },
     {
-     "title": "LG전자, CES서 침실·서재용 사운드바 내놓는다…홈 오디오 조합 200가지...",
-     "link": "https://www.fnnews.com/news/202612081421287023"
+     "title": "LG전자, CES 2027서 ‘사운드 스위트’ 컴팩트 라인업 공개",
+     "link": "https://www.busan.com/view/busan/view.php?code=2026120815392174792"
     }
    ],
    "signal": 15,
@@ -612,7 +612,7 @@
    "reasons": [
     "한정",
     "테크",
-    "기사 183건"
+    "기사 188건"
    ],
    "trend": {
     "latest": 40.9,
