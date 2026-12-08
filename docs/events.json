@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T16:57:28+09:00",
+ "updated_at": "2026-12-08T18:03:20+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -285,16 +285,24 @@
    "round": null,
    "group": "기타",
    "category": "테크",
-   "title": "테슬라·스페이스X 합병 결국 무산…역대 최대 …",
+   "title": "'빅딜' 깨진 테슬라의 민낯…차는 뒷전, 로봇…",
    "date": "2026-12-01",
    "end": null,
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-08",
    "limited": "상시",
    "has_date": false,
-   "article_count": 20,
+   "article_count": 22,
    "link": "https://www.edaily.co.kr/News/Read?newsId=01974566645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
    "articles": [
+    {
+     "title": "'빅딜' 깨진 테슬라의 민낯…차는 뒷전, 로봇은 아직",
+     "link": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612080114&t=NNv"
+    },
+    {
+     "title": "지커, 가성비 깬 고급화·초고속 대응···테슬라에 '도전장'",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2502101"
+    },
     {
      "title": "테슬라·스페이스X 합병 결국 무산…역대 최대 M&A 불발",
      "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005979589"
@@ -306,14 +314,6 @@
     {
      "title": "[디지털포스트 모닝픽] 테슬라·스페이스X '세기의 합병' 무산",
      "link": "https://www.ilovepc.co.kr/news/articleView.html?idxno=61600"
-    },
-    {
-     "title": "[기업 리포트] 토요타자동차, '하이브리드 왕좌' 수성했으나 테슬라·BY...",
-     "link": "http://www.bizwnews.com/news/articleView.html?idxno=154364"
-    },
-    {
-     "title": "美 테슬라·스페이스X 합병 무산…4700조원 ‘머스크 제국’ 좌절",
-     "link": "https://www.dailian.co.kr/news/view/1724300/?sc=Naver"
     }
    ],
    "signal": 55,
@@ -323,7 +323,7 @@
     "확산",
     "대형 IP·유통",
     "테크",
-    "기사 20건"
+    "기사 22건"
    ],
    "trend": {
     "latest": 33.02,
@@ -346,9 +346,13 @@
    "last_seen": "2026-12-08",
    "limited": "수량한정",
    "has_date": false,
-   "article_count": 83,
+   "article_count": 84,
    "link": "https://www.mk.co.kr/article/12212543",
    "articles": [
+    {
+     "title": "[유통 레이더] 아모레퍼시픽·무신사·우아한형제들, 성장 기반 강화…...",
+     "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204142"
+    },
     {
      "title": "[잘먹잘살+]쿠팡·신세계百·롯데관광개발·아모레퍼시픽·현대홈쇼핑·...",
      "link": "https://www.businessplus.kr/news/articleView.html?idxno=121123"
@@ -364,10 +368,6 @@
     {
      "title": "아모레퍼시픽 일리윤, 발뒤꿈치·큐티클 보습 밤 출시",
      "link": "https://www.vegannews.co.kr/news/article.html?no=418381"
-    },
-    {
-     "title": "아모레퍼시픽, 연말 쇼핑 수요 잡는다…헌터 협업·주 7일 배송",
-     "link": "https://www.thedailypost.kr/news/articleView.html?idxno=117689"
     }
    ],
    "signal": 45,
@@ -378,7 +378,7 @@
     "한정",
     "대형 IP·유통",
     "뷰티",
-    "기사 83건"
+    "기사 84건"
    ],
    "trend": {
     "latest": 6.31,
@@ -401,9 +401,13 @@
    "last_seen": "2026-12-08",
    "limited": "시즌반복",
    "has_date": false,
-   "article_count": 17,
+   "article_count": 18,
    "link": "https://zdnet.co.kr/view/?no=20261202084831",
    "articles": [
+    {
+     "title": "스타벅스 문 열자마자 우르르…또 '오픈런' 벌어진 이유",
+     "link": "https://www.hankyung.com/article/2026120873671"
+    },
     {
      "title": "신뢰 회복엔 말 아낀 스타벅스…‘4분기 흑자’ 자신한 이유 있었나",
      "link": "https://www.g-enews.com/view.php?ud=202612081606322965740eacf404_1"
@@ -419,10 +423,6 @@
     {
      "title": "반년여 불매운동 종료?…광주지역 스타벅스에 긴 줄, 무슨 일?",
      "link": "https://www.news1.kr/local/gwangju-jeonnam/6378853"
-    },
-    {
-     "title": "할리스 전통 갓 무드등부터 스타벅스 키링까지⋯'굿즈 품은' 연말 케이...",
-     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602831"
     }
    ],
    "signal": 55,
@@ -431,7 +431,7 @@
    "reasons": [
     "확산",
     "대형 IP·유통",
-    "기사 17건"
+    "기사 18건"
    ],
    "trend": {
     "latest": 4.7,
@@ -569,6 +569,59 @@
    }
   },
   {
+   "id": "2f4e60ec69",
+   "brand": "다이소",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "유통·식음료",
+   "title": "[다이소] 신상 출시",
+   "date": "2026-12-04",
+   "end": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-08",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 5,
+   "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905671",
+   "articles": [
+    {
+     "title": "“1인당 2개 제한” 돈 있어도 못 산다더니...다이소서 올해 가장 많이...",
+     "link": "https://www.sedaily.com/article/20124275?ref=naver"
+    },
+    {
+     "title": "[민주 유통가] CJ온스타일·다이소·SSG닷컴",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=173708"
+    },
+    {
+     "title": "\"연말 막바지 혜택\" 코웨이·SSG닷컴·다이소, 고객 성원 연말 결산 행사",
+     "link": "http://www.srtimes.kr/news/articleView.html?idxno=219620"
+    },
+    {
+     "title": "[오늘의 유통가] 다이소, ‘2026 다이소몰 연말결산’ 진행 外",
+     "link": "https://dealsite.co.kr/articles/174201"
+    },
+    {
+     "title": "다이소, 5000원 조끼 6일 만에 완판…신상품 '팬덤 마케팅' 커진다",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905671"
+    }
+   ],
+   "signal": 55,
+   "spread": true,
+   "score": 81,
+   "reasons": [
+    "확산",
+    "대형 IP·유통",
+    "기사 5건"
+   ],
+   "trend": {
+    "latest": 82.91,
+    "baseline": 80.5,
+    "ratio": 1.03
+   },
+   "important": false
+  },
+  {
    "id": "3102b4495f",
    "brand": "LG전자",
    "ip": null,
@@ -582,28 +635,28 @@
    "last_seen": "2026-12-08",
    "limited": "상시",
    "has_date": false,
-   "article_count": 188,
+   "article_count": 163,
    "link": "https://biz.chosun.com/it-science/ict/2026/12/01/SWXAZGNINBBH3AUNZBOTQJJREQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
    "articles": [
     {
+     "title": "[Tech 뷰] LG전자, CES 2027서 ‘사운드 스위트’ 신제품 공개",
+     "link": "https://theviewers.co.kr/View.aspx?No=4348968"
+    },
+    {
+     "title": "크기 줄여 침실·서재까지 파고든다…LG전자, '사운드 스위트' 컴팩트 모...",
+     "link": "http://www.bizwnews.com/news/articleView.html?idxno=154528"
+    },
+    {
+     "title": "LG전자, CES 2027서 사운드 스위트 신제품 2종 공개",
+     "link": "http://www.financialreview.co.kr/news/articleView.html?idxno=46975"
+    },
+    {
+     "title": "[기업] LG전자, CES서 사운드바 등 음향기기 신제품 공개",
+     "link": "https://www.ytn.co.kr/_ln/0102_202612081711470679"
+    },
+    {
      "title": "[산업 뉴스브리핑] 크기는 줄이고 입체감은 키웠다…LG전자, CES 2027서 '...",
      "link": "https://www.asiatime.co.kr/article/20261208500384"
-    },
-    {
-     "title": "LG전자, CES 2027서 차세대 홈 오디오 공개···공간 맞춤형 사운드 강화",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=161852"
-    },
-    {
-     "title": "LG전자, CES 2027서 '사운드 스위트' 컴팩트 라인업 공개",
-     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=371545"
-    },
-    {
-     "title": "LG전자, CES 2027서 '사운드 스위트' 컴팩트 신제품·업그레이드 '공개'",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=330489"
-    },
-    {
-     "title": "LG전자, CES 2027서 ‘사운드 스위트’ 컴팩트 라인업 공개",
-     "link": "https://www.busan.com/view/busan/view.php?code=2026120815392174792"
     }
    ],
    "signal": 15,
@@ -612,65 +665,12 @@
    "reasons": [
     "한정",
     "테크",
-    "기사 188건"
+    "기사 163건"
    ],
    "trend": {
     "latest": 40.9,
     "baseline": 29.02,
     "ratio": 1.41
-   },
-   "important": true
-  },
-  {
-   "id": "e050b3cd0d",
-   "brand": "애플",
-   "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "테크",
-   "title": "[애플] 신상 출시",
-   "date": "2026-11-30",
-   "end": null,
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-12-08",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 39,
-   "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=370656",
-   "articles": [
-    {
-     "title": "애플, 개발자용 iOS 27.3 RC 공개…정식 버전 출시 임박",
-     "link": "https://kbench.com/?q=node/283973"
-    },
-    {
-     "title": "애플, AI 에이전트용 앱스토어 검토…모바일 생태계 선점 나서나",
-     "link": "https://biz.heraldcorp.com/article/10961935?ref=naver"
-    },
-    {
-     "title": "애플, AI 에이전트용 앱스토어 구축 논의",
-     "link": "https://www.chosun.com/economy/tech_it/2026/12/08/LFMYVSJAG5DPZEAPYWL2SVN5MI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news"
-    },
-    {
-     "title": "AI에이전트 유통경쟁 본격화… 애플도 참전",
-     "link": "https://www.fnnews.com/news/202612071830261261"
-    },
-    {
-     "title": "애플, AI 에이전트용 앱스토어 검토…수수료 수익 지킬까",
-     "link": "https://www.aitimes.com/news/articleView.html?idxno=218181"
-    }
-   ],
-   "signal": 15,
-   "spread": false,
-   "score": 65,
-   "reasons": [
-    "대형 IP·유통",
-    "테크",
-    "기사 39건"
-   ],
-   "trend": {
-    "latest": 12.65,
-    "baseline": 13.49,
-    "ratio": 0.94
    },
    "important": true
   }
@@ -1000,9 +1000,13 @@
    "last_seen": "2026-12-08",
    "limited": "시즌반복",
    "has_date": true,
-   "article_count": 138,
+   "article_count": 139,
    "link": "https://www.ceoscoredaily.com/page/view/2026120412380411909",
    "articles": [
+    {
+     "title": "[2027 전망] ② 삼성, 폴더블폰 자존심 지켰다…‘칩플레이션’ 심화, 프...",
+     "link": "https://www.ceoscoredaily.com/page/view/2026120814053300822"
+    },
     {
      "title": "[2026 결산]삼성D는 노트북, LGD는 게이밍 모니터···OLED 판로 넓혔다",
      "link": "http://www.finomy.com/news/articleView.html?idxno=269233"
@@ -1018,10 +1022,6 @@
     {
      "title": "'최원준호' 삼성 MX, 내년 스마트폰 2.3억대 출하 목표...10월 계획보다...",
      "link": "https://zdnet.co.kr/view/?no=20261208105828"
-    },
-    {
-     "title": "[광고로 본 경영 : 삼성전자 ①] 세계 5위 브랜드로…광고가 증명한 삼...",
-     "link": "https://www.news2day.co.kr/article/20261203500161"
     }
    ],
    "signal": 95,
@@ -1034,7 +1034,7 @@
     "대형 발표회",
     "테크",
     "일정 확정",
-    "기사 138건"
+    "기사 139건"
    ],
    "trend": {
     "latest": 67.34,
