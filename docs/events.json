@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T10:11:23+09:00",
+ "updated_at": "2026-12-08T11:39:28+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -129,9 +129,17 @@
    "last_seen": "2026-12-08",
    "limited": "상시",
    "has_date": false,
-   "article_count": 31,
+   "article_count": 33,
    "link": "https://www.g-enews.com/view.php?ud=202612041429278782fbbec65dfb_1",
    "articles": [
+    {
+     "title": "애플, 2027년 상반기 라인업 윤곽…아이폰·아이패드·맥북 신제품 줄줄...",
+     "link": "https://kbench.com/?q=node/283974"
+    },
+    {
+     "title": "[리뷰] 애플 '아이폰 듀오', 대화면 게임의 가능성과 한계",
+     "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=62961"
+    },
     {
      "title": "아이폰 듀오, 지디넷 에디터스 초이스 받았지만 “추천은 어렵다”…앱...",
      "link": "https://www.wikitree.co.kr/articles/1181207"
@@ -143,14 +151,6 @@
     {
      "title": "화면 주름·힌지 논란에도…아이폰 듀오, 중국 누적 판매량 50만대 눈앞",
      "link": "https://kbench.com/?q=node/283944"
-    },
-    {
-     "title": "아이폰 버려야 애플이 산다?…AI 시대에 직면한 '혁신가의 딜레마'",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720971"
-    },
-    {
-     "title": "애플 2027년 초 신제품 라인업 윤곽…아이폰18부터 OLED 아이패드까지",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720963"
     }
    ],
    "signal": 70,
@@ -161,7 +161,7 @@
     "한정",
     "대형 IP·유통",
     "테크",
-    "기사 31건"
+    "기사 33건"
    ],
    "trend": {
     "latest": 2.91,
@@ -582,28 +582,28 @@
    "last_seen": "2026-12-08",
    "limited": "상시",
    "has_date": false,
-   "article_count": 137,
+   "article_count": 163,
    "link": "https://biz.chosun.com/it-science/ict/2026/12/01/SWXAZGNINBBH3AUNZBOTQJJREQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
    "articles": [
     {
-     "title": "LG전자, CES 2027서 소형 사운드바·서브우퍼 신제품 공개",
-     "link": "https://hbnpress.com/news/view/1065575237581713"
+     "title": "LG전자, CES 2027서 '사운드 스위트' 소형 2종 공개",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=788105"
     },
     {
-     "title": "LG전자, CES에서 ‘사운드 스위트’ 컴팩트 라인업 공개",
-     "link": "https://www.inthenews.co.kr/news/article.html?no=95606"
+     "title": "LG전자, CES 2027서 콤팩트형 홈 오디오 신제품 공개",
+     "link": "https://www.dizzotv.com/site/data/html_dir/2026/12/08/2026120880055.html"
     },
     {
-     "title": "LG전자, ‘CES 2027’서 ‘공간 맞춤형 홈 오디오 시스템’ 신제품 공개",
-     "link": "https://www.viva100.com/article/20261208500063"
+     "title": "LG전자, 더 작아진 '사운드 스위트' 신제품 CES서 공개",
+     "link": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255804"
     },
     {
-     "title": "선 없이 자유로운 배치…LG전자, CES서 컴팩트 홈 오디오 공",
-     "link": "https://www.ajunews.com/view/20261208082607287"
+     "title": "LG전자, CES 2027서 '사운드 스위트' 라인업 공개",
+     "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=669587"
     },
     {
-     "title": "LG전자, CES 2027서 ‘사운드 스위트’ 컴팩트 라인업 공개",
-     "link": "http://www.segyebiz.com/newsView/20261208502916?OutUrl=naver"
+     "title": "LG전자, CES 2027서 '작아진' 사운드 스위트 공개",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=759949"
     }
    ],
    "signal": 15,
@@ -612,7 +612,7 @@
    "reasons": [
     "한정",
     "테크",
-    "기사 137건"
+    "기사 163건"
    ],
    "trend": {
     "latest": 40.9,
@@ -635,9 +635,13 @@
    "last_seen": "2026-12-08",
    "limited": "상시",
    "has_date": false,
-   "article_count": 38,
+   "article_count": 39,
    "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=370656",
    "articles": [
+    {
+     "title": "애플, 개발자용 iOS 27.3 RC 공개…정식 버전 출시 임박",
+     "link": "https://kbench.com/?q=node/283973"
+    },
     {
      "title": "애플, AI 에이전트용 앱스토어 검토…모바일 생태계 선점 나서나",
      "link": "https://biz.heraldcorp.com/article/10961935?ref=naver"
@@ -653,10 +657,6 @@
     {
      "title": "애플, AI 에이전트용 앱스토어 검토…수수료 수익 지킬까",
      "link": "https://www.aitimes.com/news/articleView.html?idxno=218181"
-    },
-    {
-     "title": "[미국 특징주] 애플, '프로덕트 레드' 재가동에 소비자 반응 엇갈려",
-     "link": "https://www.newspim.com/news/view/20261207000748"
     }
    ],
    "signal": 15,
@@ -665,7 +665,7 @@
    "reasons": [
     "대형 IP·유통",
     "테크",
-    "기사 38건"
+    "기사 39건"
    ],
    "trend": {
     "latest": 12.65,
@@ -884,6 +884,59 @@
  ],
  "events": [
   {
+   "id": "eba82bc738",
+   "brand": "파리바게뜨",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "유통·식음료",
+   "title": "[파리바게뜨] 콜라보",
+   "date": "2026-12-08",
+   "end": null,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-08",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 10,
+   "link": "http://www.financialreview.co.kr/news/articleView.html?idxno=46309",
+   "articles": [
+    {
+     "title": "파리바게뜨 한국P&G 동서식품 外(새로나왔어요!)",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085933"
+    },
+    {
+     "title": "[오늘의 신상] 파리바게뜨, 프리미엄 생크림 케이크 ‘생크림샤르르’...",
+     "link": "https://www.viva100.com/article/20261208500362"
+    },
+    {
+     "title": "파리바게뜨·맘스터치, 인기 IP 협업 신메뉴 출시…롯데百, 프리미엄 뷰...",
+     "link": "https://www.news2day.co.kr/article/20261201500057"
+    },
+    {
+     "title": "파리바게뜨·배스킨라빈스, 상생협력 모범사례로 선정돼...'길리안 헤이...",
+     "link": "http://www.wsobi.com/news/articleView.html?idxno=322862"
+    },
+    {
+     "title": "[똑똑한소비] 쿠팡, 롯데마트, 신세계백화점, KT알파 쇼핑, 파리바게뜨...",
+     "link": "https://www.ekn.kr/web/view.php?key=20261130025026595"
+    }
+   ],
+   "signal": 25,
+   "spread": false,
+   "score": 60,
+   "reasons": [
+    "콜라보",
+    "일정 확정",
+    "기사 10건"
+   ],
+   "trend": {
+    "latest": 0.18,
+    "baseline": 0.2,
+    "ratio": 0.36
+   },
+   "important": true
+  },
+  {
    "id": "30c9b0e903",
    "brand": "삼성전자",
    "ip": null,
@@ -947,9 +1000,21 @@
    "last_seen": "2026-12-08",
    "limited": "시즌반복",
    "has_date": true,
-   "article_count": 131,
+   "article_count": 134,
    "link": "https://www.ceoscoredaily.com/page/view/2026120412380411909",
    "articles": [
+    {
+     "title": "[광고로 본 경영 : 삼성전자 ①] 세계 5위 브랜드로…광고가 증명한 삼...",
+     "link": "https://www.news2day.co.kr/article/20261203500161"
+    },
+    {
+     "title": "[산업계 동향] 삼성전자ㆍLG전자ㆍ롯데이노베이트 (12.08)",
+     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804918"
+    },
+    {
+     "title": "삼성전자 방식 채용…화웨이 메이트 XT2, 삼중 폴더블 구조 바꿨다",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721344"
+    },
     {
      "title": "\"갤S27 울트라인 줄 알았지?\"…中 팁스터의 삼성 깎아내리기",
      "link": "https://zdnet.co.kr/view/?no=20261208082817"
@@ -957,18 +1022,6 @@
     {
      "title": "삼성이 열고 애플이 가세…폴더블폰 경쟁 7년 만에 새 국면",
      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721297"
-    },
-    {
-     "title": "\"가전 넘어 두 발 로봇으로\" 삼성·LG전자, CES 2027 승부수",
-     "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=274899"
-    },
-    {
-     "title": "삼성 스마트폰, 중동·아프리카서 살아남았는데…가격 상승에 프리미엄...",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261207010002648"
-    },
-    {
-     "title": "삼성, CES서 '열 손가락 휴머노이드' 공개…피지컬 AI 승부수",
-     "link": "https://www.g-enews.com/view.php?ud=20261207143042642227fa31d75c_1"
     }
    ],
    "signal": 95,
@@ -981,7 +1034,7 @@
     "대형 발표회",
     "테크",
     "일정 확정",
-    "기사 131건"
+    "기사 134건"
    ],
    "trend": {
     "latest": 67.34,
