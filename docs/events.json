@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T21:00:08+09:00",
+ "updated_at": "2026-12-08T22:18:56+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -401,9 +401,13 @@
    "last_seen": "2026-12-08",
    "limited": "시즌반복",
    "has_date": false,
-   "article_count": 18,
+   "article_count": 19,
    "link": "https://zdnet.co.kr/view/?no=20261202084831",
    "articles": [
+    {
+     "title": "\"다신 안 간다더니\"…불매운동에 휘청였던 스타벅스 '대반전'",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612080207&t=NN"
+    },
     {
      "title": "스타벅스 문 열자마자 우르르…또 '오픈런' 벌어진 이유",
      "link": "https://www.hankyung.com/article/2026120873671"
@@ -419,10 +423,6 @@
     {
      "title": "\"커피보다 '이거\" 받으러 왔어요\"…스타벅스에 벌어진 일 [강윤지의 유...",
      "link": "https://www.hankyung.com/article/202612074161i"
-    },
-    {
-     "title": "반년여 불매운동 종료?…광주지역 스타벅스에 긴 줄, 무슨 일?",
-     "link": "https://www.news1.kr/local/gwangju-jeonnam/6378853"
     }
    ],
    "signal": 55,
@@ -431,7 +431,7 @@
    "reasons": [
     "확산",
     "대형 IP·유통",
-    "기사 18건"
+    "기사 19건"
    ],
    "trend": {
     "latest": 4.7,
