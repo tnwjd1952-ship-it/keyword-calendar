@@ -1,7 +1,586 @@
 {
- "updated_at": "2026-12-09T08:55:40+09:00",
- "count": 4420,
+ "updated_at": "2026-12-09T10:13:46+09:00",
+ "count": 4482,
  "articles": [
+  {
+   "title": "신형 '싼타페', 얼굴·뒷태 디자인 다듬었다…'H-엣지 라이팅' 품고 출격",
+   "link": "https://www.newsis.com/view/NISX20261209_0003901272",
+   "published_at": "2026-12-09T10:12:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "LG생활건강 VDL·글린트, 일본 큐텐 뷰티 어워즈 수상",
+   "link": "https://hbnpress.com/news/view/1065575327432017",
+   "published_at": "2026-12-09T10:12:00+09:00",
+   "queries": [
+    "LG생활건강 출시"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "에이피 뷰티, '프라임 리저브 리트리니티 오일 인 젤 클렌저' 출시",
+   "link": "http://www.newsdream.kr/news/articleView.html?idxno=123983",
+   "published_at": "2026-12-09T10:08:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "TBH글로벌, '타임아웃' 파일럿 출시 단계 돌입",
+   "link": "https://www.newsis.com/view/NISX20261209_0003901469",
+   "published_at": "2026-12-09T10:06:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "롤스로이스, 초음속 비행 기념한 '스펙터 에어스피드' 공개",
+   "link": "http://autotimes.co.kr/detail.php?number=690317&thread=27",
+   "published_at": "2026-12-09T10:06:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "아모레퍼시픽, 고급 화장품 라인업 확대…에이피 뷰티 클렌징 제품 출시",
+   "link": "http://www.paxetv.com/news/articleView.html?idxno=289001",
+   "published_at": "2026-12-09T10:04:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시",
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "우지커피, 12월 16일 ‘마라고앵이’ 캐릭터 콜라보 공개…시즌 메뉴·굿...",
+   "link": "https://biz.heraldcorp.com/article/10962391?ref=naver",
+   "published_at": "2026-12-09T10:01:00+09:00",
+   "queries": [
+    "한정판 콜라보"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "\"헬로키티 굿즈 사세요\"…세븐일레븐, 크리스마스 한정판 4종 선보여",
+   "link": "https://www.ddaily.co.kr/page/view/2026120909574746881",
+   "published_at": "2026-12-09T10:00:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "[똑똑한쇼핑] 이마트 트레이더스, 롯데마트, 컬리, 이베이재팬, 신세계...",
+   "link": "https://www.ekn.kr/web/view.php?key=20261209026110662",
+   "published_at": "2026-12-09T10:00:00+09:00",
+   "queries": [
+    "뷰티 한정판 출시"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "뷰티업계, 해외 공략부터 신제품 출시·사회공헌까지…연말 마케팅 활발",
+   "link": "https://www.segye.com/newsView/20261209504894?OutUrl=naver",
+   "published_at": "2026-12-09T09:58:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "태영코스메틱, 스킨케어 성분 담은 '보토시카 듀얼 BB' 홈앤쇼핑 론칭",
+   "link": "https://www.hankyung.com/article/202612098317O",
+   "published_at": "2026-12-09T09:57:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "[디지털포스트 모닝픽] 아이폰 기기값 연체 시 '앱 잠금'... 애플, 새 할...",
+   "link": "https://www.ilovepc.co.kr/news/articleView.html?idxno=61618",
+   "published_at": "2026-12-09T09:56:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "테슬라, 스페이스X 합병 무산 후 '사이버캡·옵티머스' 압박 직면",
+   "link": "https://www.theguru.co.kr/news/article.html?no=110790",
+   "published_at": "2026-12-09T09:56:00+09:00",
+   "queries": [
+    "테슬라 로드스터"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "[특징주] 전기차 세액공제·신차 기대감에 현대차그룹주 강세",
+   "link": "https://www.viva100.com/article/20261209500294",
+   "published_at": "2026-12-09T09:54:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "에이피 뷰티, '오일 인 젤 클렌저' 출시…안티에이징 제품군 확대",
+   "link": "https://thetracker.co.kr/View.aspx?No=4349811",
+   "published_at": "2026-12-09T09:53:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "아모레퍼시픽 에이피 뷰티, 안티에이징 클렌저 출시…프라임 리저브 라...",
+   "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630418",
+   "published_at": "2026-12-09T09:50:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "내년 트렌드는 ‘퍼스널 라이프 핏’...에몬스, 신제품 80여종 공개",
+   "link": "https://www.etoday.co.kr/news/view/2658662",
+   "published_at": "2026-12-09T09:48:00+09:00",
+   "queries": [
+    "신제품 발표회"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "아모레퍼시픽, ‘프라임 리저브 리트리니티 오일 인 젤 클렌저' 출시",
+   "link": "https://hbnpress.com/news/view/1065573795055534",
+   "published_at": "2026-12-09T09:48:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "에이피 뷰티, 오일 인 젤 클렌저 출시…스킨 컨디셔닝 성분 90% 이상",
+   "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=306766",
+   "published_at": "2026-12-09T09:44:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "세븐일레븐, 헬로티티 크리스마스 기획 굿즈 4종 출시",
+   "link": "https://www.etnews.com/20261209000077",
+   "published_at": "2026-12-09T09:42:00+09:00",
+   "queries": [
+    "헬로키티 한정",
+    "뷰티 한정판 출시"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "세븐일레븐, 헬로키티 크리스마스 기획 상품 4종 출시",
+   "link": "https://www.yna.co.kr/view/AKR20261209026900030?input=1195m",
+   "published_at": "2026-12-09T09:42:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "[2026 자동차결산⑤] 중국 브랜드의 한국 공략…BYD가 증명한 가능성",
+   "link": "http://www.newsprime.co.kr/news/article.html?no=758366",
+   "published_at": "2026-12-09T09:42:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "[뷰티톡톡] 에이피 뷰티ㆍLG생활건강ㆍ콜마비앤에이치ㆍ애경산업ㆍ큐텐...",
+   "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612090935134180551",
+   "published_at": "2026-12-09T09:40:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시",
+    "LG생활건강 출시"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "AP 뷰티, 프라임 리저브 라인 신제품 젤 클렌저 출시",
+   "link": "https://www.news1.kr/industry/distribution/6380765",
+   "published_at": "2026-12-09T09:39:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "크리스마스 영원한 고전 ‘러브 액츄얼리’ 삼청동 온다",
+   "link": "https://www.mediapen.com/news/view/1143435",
+   "published_at": "2026-12-09T09:38:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "현대차, 3년 만에 새로워진 싼타페 공개...H-엣지 라이팅·플레오스 커넥...",
+   "link": "https://www.joongangenews.com/news/articleView.html?idxno=569842",
+   "published_at": "2026-12-09T09:38:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "[뷰티]에이피 뷰티, '프라임 리저브 리트리니티 오일 인 젤 클렌저' 출시",
+   "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2408668",
+   "published_at": "2026-12-09T09:38:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "차봇모빌리티, '차봇 3.0' 선포..AI 모빌리티 기업 전환",
+   "link": "http://autotimes.co.kr/detail.php?number=690309&thread=27",
+   "published_at": "2026-12-09T09:36:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "에이피 뷰티, '프라임 리저브 오일 인 젤 클렌저' 출시...3단계 제형으로...",
+   "link": "http://www.popcornnews.net/news/articleView.html?idxno=143366",
+   "published_at": "2026-12-09T09:36:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "토니모리 본셉, ‘2026 다이소몰 뷰티 결산’ 5개 부문 1위",
+   "link": "http://www.beyondpost.co.kr/view.php?ud=20261209093403301646a9e4dd7f_30",
+   "published_at": "2026-12-09T09:36:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "[식음료브리핑] 농심, UAE서 신라면 팝업·분식 체험 공간 확대 외",
+   "link": "https://www.seoulfn.com/news/articleView.html?idxno=645321",
+   "published_at": "2026-12-09T09:35:00+09:00",
+   "queries": [
+    "스타벅스 굿즈",
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "[캐릭터 성지순례] \"귀여움이 세상을 지배한다\"…신세계百 '뿔바투' 팝업...",
+   "link": "https://www.cnbizm.com/news/articleView.html?idxno=324212",
+   "published_at": "2026-12-09T09:34:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "차봇 모빌리티, ‘차봇 3.0’ 선포…AI 기반 모빌리티 기업 도약",
+   "link": "https://www.etoday.co.kr/news/view/2658649",
+   "published_at": "2026-12-09T09:34:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "[유통갤러리] 롯데百, 더콘란샵 본점 리뉴얼…글로벌 프리미엄 가구 라...",
+   "link": "https://theviewers.co.kr/View.aspx?No=4349776",
+   "published_at": "2026-12-09T09:32:00+09:00",
+   "queries": [
+    "헬로키티 콜라보",
+    "헬로키티 한정",
+    "뷰티 한정판 출시",
+    "편의점 콜라보 한정",
+    "한정판 콜라보",
+    "LG생활건강 출시",
+    "뷰티 콜라보"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "[유통갤러리] 신세계百, 본점서 특별전 ‘한지의 능력’ 개최 外",
+   "link": "https://theviewers.co.kr/View.aspx?No=4349757",
+   "published_at": "2026-12-09T09:32:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "세븐일레븐, 헬로키티 굿즈 완판…캐릭터 상품 매출 350%↑",
+   "link": "https://www.newsis.com/view/NISX20261209_0003901182",
+   "published_at": "2026-12-09T09:31:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "세븐일레븐, 헬로키티 크리스마스 굿즈 4종 출시…다이어리 재판매",
+   "link": "https://www.joongangenews.com/news/articleView.html?idxno=569826",
+   "published_at": "2026-12-09T09:30:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "세븐일레븐, '헬로키티 크리스마스 굿즈' 출시···\"완판 기록 이어간다...",
+   "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2502301",
+   "published_at": "2026-12-09T09:30:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "농심, 중동 심장부에 '신라면 미니 바' 오픈",
+   "link": "http://www.amnews.co.kr/news/articleView.html?idxno=76042",
+   "published_at": "2026-12-09T09:30:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "차봇, 견적 비교부터 차량 관리까지 AI 접목…‘차봇 3.0’ 공개",
+   "link": "https://www.sedaily.com/article/20124470?ref=naver",
+   "published_at": "2026-12-09T09:30:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "[곽재선의 원칙 ③] 토레스로 살아난 KGM, 다음 신차가 시험대",
+   "link": "https://www.seoulfn.com/news/articleView.html?idxno=645122",
+   "published_at": "2026-12-09T09:30:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "7년 만에 돌아오는 포켓몬 극장판…'와일드카드' 예고편 공개",
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=891888",
+   "published_at": "2026-12-09T09:30:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "누적 6.5만명 모은 웹툰 릴레이 팝업, 마지막 주자는 1.1억뷰 '포그랜드...",
+   "link": "https://www.mt.co.kr/tech/2026/12/09/2026120909185763126",
+   "published_at": "2026-12-09T09:29:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "무신사, 상하이 팝업 흥행...3만 5천명 몰려",
+   "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229511",
+   "published_at": "2026-12-09T09:28:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "\"기둥 설계, 기준 찾을 필요 없다\" 건설기준 7개 분야 디지털화",
+   "link": "https://www.joongangenews.com/news/articleView.html?idxno=569834",
+   "published_at": "2026-12-09T09:28:00+09:00",
+   "queries": [
+    "삼성전자 발표회"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "에이피 뷰티, 세안부터 시작하는 피부 관리",
+   "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97016",
+   "published_at": "2026-12-09T09:24:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "'헬로키티 다이어리 완판' 세븐일레븐, 이번엔 키티 X-mas 굿즈",
+   "link": "https://www.insight.co.kr/news/585359",
+   "published_at": "2026-12-09T09:22:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "메디톨드 연구소, 두피 케어 신제품 ‘레드카페인 헤어 앰플’ 9일 출시",
+   "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081722188170511",
+   "published_at": "2026-12-09T09:20:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "세븐일레븐, 크리스마스 맞춰 헬로키티 굿즈 4종 출시",
+   "link": "https://www.viva100.com/article/20261209500153",
+   "published_at": "2026-12-09T09:16:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "[현장] 지커, 내년 韓서 전기차·PHEV로 시장 공략…핵심은 '테크 럭셔리...",
+   "link": "http://www.newscape.co.kr/news/articleView.html?idxno=126393",
+   "published_at": "2026-12-09T09:16:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "차봇 모빌리티, 창립 10주년 맞아 AI 모빌리티 사업 확대",
+   "link": "http://www.beyondpost.co.kr/view.php?ud=20261209091318980146a9e4dd7f_30",
+   "published_at": "2026-12-09T09:16:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "앞뒤 H 조명 다듬고 실내 화면 바꿨다…현대차 '더 뉴 싼타페' 첫 공개",
+   "link": "https://www.newsinside.kr/news/articleView.html?idxno=5067385",
+   "published_at": "2026-12-09T09:14:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "‘AI 기반 모빌리티 기업 전환 선언’⋯ 차봇, 창립 10주년 ‘차봇 3.0’...",
+   "link": "https://www.viva100.com/article/20261209500199",
+   "published_at": "2026-12-09T09:14:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "세븐일레븐 헬로키티 다이어리 6만개 완판…23일 재출시, 산타·눈사람 ...",
+   "link": "https://www.kizmom.com/news/articleView.html?idxno=114507",
+   "published_at": "2026-12-09T09:13:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "차봇 “100만 데이터 기반 AI 견적 서비스 제공”…AI 모빌리티 기업 전...",
+   "link": "https://www.mk.co.kr/article/12229563",
+   "published_at": "2026-12-09T09:13:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "세븐일레븐, 헬로키티 크리스마스 한정판 굿즈 4종 출시",
+   "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4123585",
+   "published_at": "2026-12-09T09:12:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "젠틀몬스터 AI 안경 10일 출시…삼성전자·구글 협업, 구매 전 확인할 5...",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16297031",
+   "published_at": "2026-12-09T09:12:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "[유통브리핑] 이마트 트레이더스, 의정부점 개점 외",
+   "link": "https://www.seoulfn.com/news/articleView.html?idxno=645312",
+   "published_at": "2026-12-09T09:11:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "일주일 만에 6만개 완판…세븐일레븐, 헬로키티 굿즈 확대",
+   "link": "https://zdnet.co.kr/view/?no=20261209085157",
+   "published_at": "2026-12-09T09:11:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "[오늘의신상]세븐일레븐에 산타 키티 떴다…크리스마스 굿즈 4종",
+   "link": "https://view.asiae.co.kr/article/2026120909094791466",
+   "published_at": "2026-12-09T09:09:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "LG생활건강 VDL·글린트, 일본 큐텐 뷰티 어워즈 2년 연속 수상",
+   "link": "https://www.fetv.co.kr/news/articleView.html?idxno=315038",
+   "published_at": "2026-12-09T09:08:00+09:00",
+   "queries": [
+    "LG생활건강 출시"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "FC서울 10년 만에 우승 시즌…관중 1위·굿즈 ‘품절 대란’",
+   "link": "https://www.dailian.co.kr/news/view/1724570/?sc=Naver",
+   "published_at": "2026-12-09T09:02:00+09:00",
+   "queries": [
+    "포켓몬 콜라보",
+    "굿즈 품절 대란"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
+  {
+   "title": "헬로키티 손잡은 세븐일레븐, 크리스마스 한정판 굿즈 출시",
+   "link": "https://biz.chosun.com/distribution/channel/2026/12/09/IZGQTYAL3FD7LPF3ES4ITVG5SU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "published_at": "2026-12-09T08:57:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-09T10:13:46+09:00"
+  },
   {
    "title": "美·유럽 아마존 휩쓴 K뷰티 … 기초화장품 넘어 헤어·디바이스까지",
    "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950052.html",
@@ -40801,15 +41380,6 @@
    "published_at": "2026-09-10T14:20:00+09:00",
    "queries": [
     "굿즈 품절 대란"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00"
-  },
-  {
-   "title": "[현장] 성수에 뜬 '올영 시티', 산리오 테마·체험 서비스로 외국인 '북...",
-   "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=365119",
-   "published_at": "2026-09-10T09:04:00+09:00",
-   "queries": [
-    "포켓몬 콜라보"
    ],
    "collected_at": "2026-12-03T21:51:14+09:00"
   }

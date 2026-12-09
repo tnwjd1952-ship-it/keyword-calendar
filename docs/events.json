@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T08:57:50+09:00",
+ "updated_at": "2026-12-09T10:14:51+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -53,9 +53,9 @@
     "기사 61건"
    ],
    "trend": {
-    "latest": 7.85,
-    "baseline": 9.59,
-    "ratio": 0.82
+    "latest": 7.72,
+    "baseline": 9.58,
+    "ratio": 0.81
    },
    "important": true
   },
@@ -108,9 +108,9 @@
     "기사 33건"
    ],
    "trend": {
-    "latest": 2.91,
-    "baseline": 2.9,
-    "ratio": 1.0
+    "latest": 2.89,
+    "baseline": 2.91,
+    "ratio": 0.99
    },
    "important": true
   },
@@ -162,8 +162,8 @@
     "기사 22건"
    ],
    "trend": {
-    "latest": 4.7,
-    "baseline": 4.66,
+    "latest": 20.61,
+    "baseline": 20.5,
     "ratio": 1.01
    },
    "important": true
@@ -179,16 +179,12 @@
    "date": "2026-12-03",
    "end": null,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-07",
    "limited": "상시",
    "has_date": true,
-   "article_count": 24,
+   "article_count": 23,
    "link": "https://www.kukinews.com/article/view/kuk202611300054",
    "articles": [
-    {
-     "title": "패션 플랫폼 넘어 글로벌 유통 거점으로… 무신사, 성장 무대 넓힌다",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3455444"
-    },
     {
      "title": "[MD라이프] 무신사 스탠다드 제주 도남점, 개장 11일 만에 거래액 10억 돌...",
      "link": "https://www.mydaily.co.kr/page/view/2026120719574247576"
@@ -204,6 +200,10 @@
     {
      "title": "11일 만에 10억 팔았다…무신사·유니클로가 제주로 몰리는 이유",
      "link": "https://www.segye.com/newsView/20261207502582?OutUrl=naver"
+    },
+    {
+     "title": "[유프로의 AI 픽] \"무신사 블프 4132억원 신화, 올영세일 막차!\" 패션·뷰...",
+     "link": "https://www.mediapen.com/news/view/1142580"
     }
    ],
    "signal": 65,
@@ -213,12 +213,12 @@
     "확산",
     "콜라보",
     "일정 확정",
-    "기사 24건"
+    "기사 23건"
    ],
    "trend": {
-    "latest": 35.77,
-    "baseline": 50.55,
-    "ratio": 0.71
+    "latest": 36.58,
+    "baseline": 50.28,
+    "ratio": 0.73
    },
    "important": true
   },
@@ -270,9 +270,9 @@
     "기사 23건"
    ],
    "trend": {
-    "latest": 33.02,
-    "baseline": 17.99,
-    "ratio": 1.84
+    "latest": 36.12,
+    "baseline": 18.21,
+    "ratio": 1.98
    },
    "important": true
   },
@@ -283,16 +283,28 @@
    "round": null,
    "group": "출시",
    "category": "뷰티",
-   "title": "[아모레퍼시픽] 콜라보",
+   "title": "[아모레퍼시픽] 신상 출시",
    "date": "2026-11-30",
    "end": "2026-12-22",
    "first_seen": "2026-11-30",
    "last_seen": "2026-12-09",
    "limited": "수량한정",
    "has_date": false,
-   "article_count": 86,
+   "article_count": 89,
    "link": "https://www.mk.co.kr/article/12212543",
    "articles": [
+    {
+     "title": "아모레퍼시픽, 고급 화장품 라인업 확대…에이피 뷰티 클렌징 제품 출시",
+     "link": "http://www.paxetv.com/news/articleView.html?idxno=289001"
+    },
+    {
+     "title": "아모레퍼시픽 에이피 뷰티, 안티에이징 클렌저 출시…프라임 리저브 라...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630418"
+    },
+    {
+     "title": "아모레퍼시픽, ‘프라임 리저브 리트리니티 오일 인 젤 클렌저' 출시",
+     "link": "https://hbnpress.com/news/view/1065573795055534"
+    },
     {
      "title": "[핀포인트 줌인] 서경배의 15조원 비전…달라지는 아모레퍼시픽",
      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512335"
@@ -300,18 +312,6 @@
     {
      "title": "[오늘의 특가] 아모레몰, ‘2026 Winter 아모레 세일 페스타’ 개최…헌...",
      "link": "https://www.ibabynews.com/news/articleView.html?idxno=157744"
-    },
-    {
-     "title": "[유통 레이더] 아모레퍼시픽·무신사·우아한형제들, 성장 기반 강화…...",
-     "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204142"
-    },
-    {
-     "title": "[잘먹잘살+]쿠팡·신세계百·롯데관광개발·아모레퍼시픽·현대홈쇼핑·...",
-     "link": "https://www.businessplus.kr/news/articleView.html?idxno=121123"
-    },
-    {
-     "title": "[똑똑한케어] 에이피알 메디큐브, 로레알 프로페셔널, 아모레퍼시픽그...",
-     "link": "https://www.ekn.kr/web/view.php?key=20261208028030176"
     }
    ],
    "signal": 45,
@@ -322,12 +322,12 @@
     "한정",
     "대형 IP·유통",
     "뷰티",
-    "기사 86건"
+    "기사 89건"
    ],
    "trend": {
     "latest": 6.31,
     "baseline": 3.23,
-    "ratio": 1.96
+    "ratio": 1.95
    },
    "important": true
   },
@@ -378,11 +378,64 @@
     "기사 19건"
    ],
    "trend": {
-    "latest": 4.7,
-    "baseline": 4.66,
+    "latest": 20.61,
+    "baseline": 20.5,
     "ratio": 1.01
    },
    "important": true
+  },
+  {
+   "id": "84b6af0612",
+   "brand": "무신사",
+   "ip": null,
+   "round": null,
+   "group": "팝업",
+   "category": "유통·식음료",
+   "title": "[무신사] 팝업스토어",
+   "date": "2026-12-02",
+   "end": null,
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-09",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 6,
+   "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229511",
+   "articles": [
+    {
+     "title": "무신사, 상하이 팝업 흥행...3만 5천명 몰려",
+     "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229511"
+    },
+    {
+     "title": "패션 플랫폼 넘어 글로벌 유통 거점으로… 무신사, 성장 무대 넓힌다",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3455444"
+    },
+    {
+     "title": "2026년 결산 베스트오브베스트★무신사★",
+     "link": "http://www.ktnews.com/news/articleView.html?idxno=150633"
+    },
+    {
+     "title": "[유통레이더] 쿠팡, 신세계몰, 11번가, 코스맥스, 무신사, 매일유업, 롯...",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1431219"
+    },
+    {
+     "title": "[잘먹잘살+]신세계몰·무신사뷰티·웅진·에듀윌·SK매직·롯데百·아모...",
+     "link": "https://www.businessplus.kr/news/articleView.html?idxno=120812"
+    }
+   ],
+   "signal": 65,
+   "spread": true,
+   "score": 93,
+   "reasons": [
+    "확산",
+    "이벤트·발표",
+    "기사 6건"
+   ],
+   "trend": {
+    "latest": 36.58,
+    "baseline": 50.28,
+    "ratio": 0.73
+   },
+   "important": false
   },
   {
    "id": "6c22453a5b",
@@ -395,31 +448,31 @@
    "date": "2026-12-03",
    "end": null,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-09",
    "limited": "상시",
    "has_date": false,
-   "article_count": 79,
+   "article_count": 91,
    "link": "https://www.viva100.com/article/20261206500025",
    "articles": [
     {
-     "title": "중형 SUV 새 얼굴 예고… 현대차, '더 뉴 싼타페' 티저 첫 공개",
-     "link": "https://kr.aving.net/news/articleView.html?idxno=1817874"
+     "title": "[특징주] 전기차 세액공제·신차 기대감에 현대차그룹주 강세",
+     "link": "https://www.viva100.com/article/20261209500294"
     },
     {
-     "title": "BYD 독주 견제나선 현대차, 캄보디아서 신차 3종 공개… 프리미엄 승부...",
-     "link": "https://www.dongponews.net/news/articleView.html?idxno=62122"
+     "title": "현대차, 3년 만에 새로워진 싼타페 공개...H-엣지 라이팅·플레오스 커넥...",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=569842"
     },
     {
-     "title": "넥센타이어, AI 활용 타이어 소음 예측 기술 공개…현대차 연구진과 공...",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=730857"
+     "title": "앞뒤 H 조명 다듬고 실내 화면 바꿨다…현대차 '더 뉴 싼타페' 첫 공개",
+     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5067385"
     },
     {
-     "title": "현대차, 부분변경 '더 뉴 싼타페' 디자인 티저 공개",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2501207"
+     "title": "[2027 EV]① 현대차, 가격인하 여건 속 '신차 부족' 과제 풀까",
+     "link": "https://www.bloter.net/news/articleView.html?idxno=680780"
     },
     {
-     "title": "현대차 63세 임금 오를 때 한국지엠 90명 무엇이 갈랐나",
-     "link": "https://www.viva100.com/article/20261206500648"
+     "title": "현대차,‘더 뉴 싼타페’미디어 시승 코앞 ‘정제된 존재감’ 예고",
+     "link": "https://sports.khan.co.kr/article/202612081822003?pt=nv"
     }
    ],
    "signal": 40,
@@ -428,11 +481,11 @@
    "reasons": [
     "확산",
     "테크",
-    "기사 79건"
+    "기사 91건"
    ],
    "trend": {
-    "latest": 31.32,
-    "baseline": 28.08,
+    "latest": 49.25,
+    "baseline": 44.12,
     "ratio": 1.12
    },
    "important": true
@@ -487,8 +540,8 @@
    ],
    "trend": {
     "latest": 2.4,
-    "baseline": 1.32,
-    "ratio": 1.82
+    "baseline": 1.36,
+    "ratio": 1.76
    },
    "important": false,
    "history": {
@@ -559,85 +612,11 @@
     "기사 6건"
    ],
    "trend": {
-    "latest": 82.91,
-    "baseline": 80.5,
-    "ratio": 1.03
+    "latest": 77.17,
+    "baseline": 80.28,
+    "ratio": 0.96
    },
    "important": false
-  },
-  {
-   "id": "50722d7f45",
-   "brand": "세븐일레븐",
-   "ip": "헬로키티",
-   "round": null,
-   "group": "출시",
-   "category": "캐릭터",
-   "title": "[세븐일레븐×헬로키티] MD 출시",
-   "date": "2026-12-07",
-   "end": null,
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-09",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 5,
-   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=891326",
-   "articles": [
-    {
-     "title": "[포토] 헬로키티 만난 세븐일레븐, 크리스마스 굿즈 푼다",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=760066"
-    },
-    {
-     "title": "세븐일레븐, 헬로키티 크리스마스 굿즈 4종 출시…캐릭터 상품 매출 350...",
-     "link": "https://www.news1.kr/industry/distribution/6380503"
-    },
-    {
-     "title": "세븐일레븐, 4050 세대까지 사로잡은 '헬로키티'로 연말 굿즈 시장 공략",
-     "link": "http://www.popcornnews.net/news/articleView.html?idxno=143301"
-    },
-    {
-     "title": "세븐일레븐, '헬로키티 크리스마스 기획굿즈' 4종 출시",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=788244"
-    },
-    {
-     "title": "티머니, 키티·한교동 키링 교통카드 2종 출시...세븐일레븐 단독 판매",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=891326"
-    }
-   ],
-   "signal": 30,
-   "spread": false,
-   "score": 66,
-   "reasons": [
-    "한정",
-    "대형 IP·유통",
-    "캐릭터",
-    "기사 5건"
-   ],
-   "trend": {
-    "latest": 13.62,
-    "baseline": 12.2,
-    "ratio": 1.12
-   },
-   "important": false,
-   "history": {
-    "hits": 4,
-    "spread": 2,
-    "examples": [
-     {
-      "title": "[세븐일레븐×헬로키티] 콜라보",
-      "date": "2026-11-23",
-      "article_count": 10,
-      "spread": false,
-      "link": "https://www.slist.kr/news/articleView.html?idxno=783845"
-     },
-     {
-      "title": "[스타벅스×헬로키티] MD 출시",
-      "date": "2026-11-16",
-      "article_count": 26,
-      "spread": true,
-      "link": "https://www.insight.co.kr/news/582211"
-     }
-    ]
-   }
   },
   {
    "id": "3102b4495f",
@@ -687,7 +666,7 @@
    ],
    "trend": {
     "latest": 40.9,
-    "baseline": 29.02,
+    "baseline": 28.98,
     "ratio": 1.41
    },
    "important": true
@@ -735,8 +714,8 @@
    ],
    "trend": {
     "latest": 2.4,
-    "baseline": 1.32,
-    "ratio": 1.82
+    "baseline": 1.36,
+    "ratio": 1.76
    },
    "history": {
     "hits": 7,
@@ -755,80 +734,6 @@
       "article_count": 12,
       "spread": true,
       "link": "https://www.viva100.com/article/20261201500454"
-     }
-    ]
-   }
-  },
-  {
-   "id": "50722d7f45",
-   "brand": "세븐일레븐",
-   "ip": "헬로키티",
-   "round": null,
-   "group": "출시",
-   "category": "캐릭터",
-   "title": "[세븐일레븐×헬로키티] MD 출시",
-   "date": "2026-12-07",
-   "end": null,
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-09",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 5,
-   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=891326",
-   "articles": [
-    {
-     "title": "[포토] 헬로키티 만난 세븐일레븐, 크리스마스 굿즈 푼다",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=760066"
-    },
-    {
-     "title": "세븐일레븐, 헬로키티 크리스마스 굿즈 4종 출시…캐릭터 상품 매출 350...",
-     "link": "https://www.news1.kr/industry/distribution/6380503"
-    },
-    {
-     "title": "세븐일레븐, 4050 세대까지 사로잡은 '헬로키티'로 연말 굿즈 시장 공략",
-     "link": "http://www.popcornnews.net/news/articleView.html?idxno=143301"
-    },
-    {
-     "title": "세븐일레븐, '헬로키티 크리스마스 기획굿즈' 4종 출시",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=788244"
-    },
-    {
-     "title": "티머니, 키티·한교동 키링 교통카드 2종 출시...세븐일레븐 단독 판매",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=891326"
-    }
-   ],
-   "signal": 30,
-   "spread": false,
-   "score": 66,
-   "reasons": [
-    "한정",
-    "대형 IP·유통",
-    "캐릭터",
-    "기사 5건"
-   ],
-   "trend": {
-    "latest": 13.62,
-    "baseline": 12.2,
-    "ratio": 1.12
-   },
-   "important": false,
-   "history": {
-    "hits": 4,
-    "spread": 2,
-    "examples": [
-     {
-      "title": "[세븐일레븐×헬로키티] 콜라보",
-      "date": "2026-11-23",
-      "article_count": 10,
-      "spread": false,
-      "link": "https://www.slist.kr/news/articleView.html?idxno=783845"
-     },
-     {
-      "title": "[스타벅스×헬로키티] MD 출시",
-      "date": "2026-11-16",
-      "article_count": 26,
-      "spread": true,
-      "link": "https://www.insight.co.kr/news/582211"
      }
     ]
    }
@@ -880,8 +785,8 @@
    ],
    "trend": {
     "latest": 3.2,
-    "baseline": 3.59,
-    "ratio": 0.89
+    "baseline": 3.52,
+    "ratio": 0.91
    },
    "history": {
     "hits": 2,
@@ -951,9 +856,9 @@
     "기사 8건"
    ],
    "trend": {
-    "latest": 54.1,
-    "baseline": 58.08,
-    "ratio": 0.93
+    "latest": 25.72,
+    "baseline": 25.99,
+    "ratio": 0.99
    },
    "important": false,
    "history": {
@@ -991,9 +896,21 @@
    "last_seen": "2026-12-09",
    "limited": "상시",
    "has_date": false,
-   "article_count": 2,
+   "article_count": 5,
    "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2408502",
    "articles": [
+    {
+     "title": "LG생활건강 VDL·글린트, 일본 큐텐 뷰티 어워즈 수상",
+     "link": "https://hbnpress.com/news/view/1065575327432017"
+    },
+    {
+     "title": "[뷰티톡톡] 에이피 뷰티ㆍLG생활건강ㆍ콜마비앤에이치ㆍ애경산업ㆍ큐텐...",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612090935134180551"
+    },
+    {
+     "title": "LG생활건강 VDL·글린트, 일본 큐텐 뷰티 어워즈 2년 연속 수상",
+     "link": "https://www.fetv.co.kr/news/articleView.html?idxno=315038"
+    },
     {
      "title": "LG생활건강 ‘숨37°’, 美 코스트코 뚫었다…북미 유통망 확대",
      "link": "https://www.theguru.co.kr/news/article.html?no=110811"
@@ -1005,17 +922,18 @@
    ],
    "signal": 15,
    "spread": false,
-   "score": 41,
+   "score": 51,
    "reasons": [
     "대형 IP·유통",
     "뷰티",
-    "기사 2건"
+    "기사 5건"
    ],
    "trend": {
-    "latest": 1.65,
-    "baseline": 1.67,
-    "ratio": 0.99
+    "latest": 1.69,
+    "baseline": 1.66,
+    "ratio": 1.02
    },
+   "important": false,
    "history": {
     "hits": 2,
     "spread": 0,
@@ -1036,11 +954,193 @@
      }
     ]
    }
+  },
+  {
+   "id": "b078f952cc",
+   "brand": "세븐일레븐",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "유통·식음료",
+   "title": "[세븐일레븐] MD 출시",
+   "date": "2026-12-09",
+   "end": null,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 2,
+   "link": "https://www.businessplus.kr/news/articleView.html?idxno=120809",
+   "articles": [
+    {
+     "title": "세븐일레븐, 헬로티티 크리스마스 기획 굿즈 4종 출시",
+     "link": "https://www.etnews.com/20261209000077"
+    },
+    {
+     "title": "[잘먹잘살+]세븐일레븐·이마트24·BBQ·오뚜기·동서식품·롯데칠성·오...",
+     "link": "https://www.businessplus.kr/news/articleView.html?idxno=120809"
+    }
+   ],
+   "signal": 0,
+   "spread": false,
+   "score": 16,
+   "reasons": [
+    "기사 2건"
+   ],
+   "history": {
+    "hits": 2,
+    "spread": 0,
+    "examples": [
+     {
+      "title": "[세븐일레븐] 신상 출시",
+      "date": "2026-11-20",
+      "article_count": 22,
+      "spread": false,
+      "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611150916124370077"
+     },
+     {
+      "title": "[세븐일레븐×헬로키티] 콜라보",
+      "date": "2026-11-23",
+      "article_count": 10,
+      "spread": false,
+      "link": "https://www.slist.kr/news/articleView.html?idxno=783845"
+     }
+    ]
+   }
   }
  ],
  "events": [
   {
-   "id": "30c9b0e903",
+   "id": "50722d7f45",
+   "brand": "세븐일레븐",
+   "ip": "헬로키티",
+   "round": null,
+   "group": "출시",
+   "category": "캐릭터",
+   "title": "[세븐일레븐×헬로키티] MD 출시",
+   "date": "2026-12-09",
+   "end": null,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-09",
+   "limited": "수량한정",
+   "has_date": true,
+   "article_count": 17,
+   "link": "https://zdnet.co.kr/view/?no=20261209085157",
+   "articles": [
+    {
+     "title": "\"헬로키티 굿즈 사세요\"…세븐일레븐, 크리스마스 한정판 4종 선보여",
+     "link": "https://www.ddaily.co.kr/page/view/2026120909574746881"
+    },
+    {
+     "title": "세븐일레븐, 헬로키티 크리스마스 기획 상품 4종 출시",
+     "link": "https://www.yna.co.kr/view/AKR20261209026900030?input=1195m"
+    },
+    {
+     "title": "세븐일레븐, 헬로키티 굿즈 완판…캐릭터 상품 매출 350%↑",
+     "link": "https://www.newsis.com/view/NISX20261209_0003901182"
+    },
+    {
+     "title": "세븐일레븐, 헬로키티 크리스마스 굿즈 4종 출시…다이어리 재판매",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=569826"
+    },
+    {
+     "title": "세븐일레븐, '헬로키티 크리스마스 굿즈' 출시···\"완판 기록 이어간다...",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2502301"
+    }
+   ],
+   "signal": 80,
+   "spread": true,
+   "score": 130,
+   "reasons": [
+    "확산",
+    "한정",
+    "대형 IP·유통",
+    "캐릭터",
+    "일정 확정",
+    "기사 17건"
+   ],
+   "trend": {
+    "latest": 0.06,
+    "baseline": 0.04,
+    "ratio": 0.12
+   },
+   "important": true
+  },
+  {
+   "id": "96b55f5fa5",
+   "brand": "LG생활건강",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "뷰티",
+   "title": "[LG생활건강] 신상 출시",
+   "date": "2026-12-09",
+   "end": null,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 5,
+   "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2408502",
+   "articles": [
+    {
+     "title": "LG생활건강 VDL·글린트, 일본 큐텐 뷰티 어워즈 수상",
+     "link": "https://hbnpress.com/news/view/1065575327432017"
+    },
+    {
+     "title": "[뷰티톡톡] 에이피 뷰티ㆍLG생활건강ㆍ콜마비앤에이치ㆍ애경산업ㆍ큐텐...",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612090935134180551"
+    },
+    {
+     "title": "LG생활건강 VDL·글린트, 일본 큐텐 뷰티 어워즈 2년 연속 수상",
+     "link": "https://www.fetv.co.kr/news/articleView.html?idxno=315038"
+    },
+    {
+     "title": "LG생활건강 ‘숨37°’, 美 코스트코 뚫었다…북미 유통망 확대",
+     "link": "https://www.theguru.co.kr/news/article.html?no=110811"
+    },
+    {
+     "title": "[LG생활건강] 닥터노비드 20만개 판매 넘어…액상 콜라겐 신제품 출시",
+     "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2408502"
+    }
+   ],
+   "signal": 15,
+   "spread": false,
+   "score": 51,
+   "reasons": [
+    "대형 IP·유통",
+    "뷰티",
+    "기사 5건"
+   ],
+   "trend": {
+    "latest": 1.69,
+    "baseline": 1.66,
+    "ratio": 1.02
+   },
+   "important": false,
+   "history": {
+    "hits": 2,
+    "spread": 0,
+    "examples": [
+     {
+      "title": "[LG생활건강] 신상 출시",
+      "date": "2026-11-23",
+      "article_count": 64,
+      "spread": false,
+      "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=50773"
+     },
+     {
+      "title": "[LG생활건강] 한정판 출시",
+      "date": "2026-11-05",
+      "article_count": 16,
+      "spread": false,
+      "link": "http://www.apparelnews.co.kr/news/news_view/?idx=228761"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a17ad81944",
    "brand": "삼성전자",
    "ip": null,
    "round": null,
@@ -1049,63 +1149,17 @@
    "title": "[삼성전자] 신상 출시",
    "date": "2026-12-10",
    "end": null,
-   "first_seen": "2026-11-13",
-   "last_seen": "2026-11-24",
-   "limited": "상시",
-   "has_date": true,
-   "article_count": 90,
-   "link": "https://www.news2day.co.kr/article/20261111500255",
-   "articles": [
-    {
-     "title": "LG이노텍 광학 매출 '맞수' 삼성전기 5.7배... 영업익 차이는 22억원 불과...",
-     "link": "https://www.meconomynews.com/news/articleView.html?idxno=203966"
-    },
-    {
-     "title": "'차량' 이성준 마스터·'모니터' 안기완 상무, 삼성디스플레이 부사장 ...",
-     "link": "https://zdnet.co.kr/view/?no=20261124170917"
-    },
-    {
-     "title": "[재계 인사이드] 인수 10년, 삼성전자 ‘하만(Harman)’에 무슨 일?",
-     "link": "https://www.news2day.co.kr/article/20261124500139"
-    },
-    {
-     "title": "삼성, 중동 스마트폰 시장 점유율 34%→45%…포트폴리오 다변화 적중",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=758353"
-    },
-    {
-     "title": "삼성디스플레이, 애플 첫 폴더블 양산 '일등공신' 승진자 명단에",
-     "link": "https://www.bloter.net/news/articleView.html?idxno=679509"
-    }
-   ],
-   "signal": 40,
-   "spread": false,
-   "score": 90,
-   "reasons": [
-    "콜라보",
-    "대형 IP·유통",
-    "테크",
-    "일정 확정",
-    "기사 90건"
-   ],
-   "important": true
-  },
-  {
-   "id": "ce851143a2",
-   "brand": "삼성전자",
-   "ip": null,
-   "round": null,
-   "group": "발표",
-   "category": "테크",
-   "title": "[삼성전자] 공개 발표회",
-   "date": "2027-01-05",
-   "end": null,
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-09",
-   "limited": "시즌반복",
+   "limited": "상시",
    "has_date": true,
-   "article_count": 148,
+   "article_count": 36,
    "link": "https://www.ceoscoredaily.com/page/view/2026120412380411909",
    "articles": [
+    {
+     "title": "젠틀몬스터 AI 안경 10일 출시…삼성전자·구글 협업, 구매 전 확인할 5...",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16297031"
+    },
     {
      "title": "건설기준도 AI가 검토한다…삼성SDS·현대건설 수혜 촉각",
      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512297"
@@ -1121,27 +1175,78 @@
     {
      "title": "[똑똑한패션&케어] 삼성물산 패션 르메르, 알로, 블랙야크 키즈, 세정 웰...",
      "link": "https://www.ekn.kr/web/view.php?key=20261209023500543"
-    },
-    {
-     "title": "AI안경의 진화…삼성·구글·젠몬, 패션템 넘어 도슨트·통역까지",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01079126645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
     }
    ],
-   "signal": 95,
+   "signal": 80,
    "spread": true,
-   "score": 145,
+   "score": 130,
    "reasons": [
     "확산",
+    "콜라보",
+    "대형 IP·유통",
+    "테크",
+    "일정 확정",
+    "기사 36건"
+   ],
+   "trend": {
+    "latest": 67.34,
+    "baseline": 60.57,
+    "ratio": 1.11
+   },
+   "important": true
+  },
+  {
+   "id": "ce851143a2",
+   "brand": "삼성전자",
+   "ip": null,
+   "round": null,
+   "group": "발표",
+   "category": "테크",
+   "title": "[삼성전자] 공개 발표회",
+   "date": "2027-01-05",
+   "end": null,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
+   "limited": "시즌반복",
+   "has_date": true,
+   "article_count": 118,
+   "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065574082317420",
+   "articles": [
+    {
+     "title": "삼성전자 첫 ‘2000불 탑’ AI 메모리로 새 역사",
+     "link": "https://www.sedaily.com/article/20122995?ref=naver"
+    },
+    {
+     "title": "삼성디스플레이, 대형개발실장에 안기완 부사장 선임",
+     "link": "https://zdnet.co.kr/view/?no=20261204153853"
+    },
+    {
+     "title": "삼성전자, 내년 1월 4일 '더 퍼스트 룩 2027' 개최… AI 신제품 공개",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363814"
+    },
+    {
+     "title": "반도체 호황의 역설…삼성전자, 메모리 웃고 스마트폰 원가 부담 내년 ...",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568930"
+    },
+    {
+     "title": "삼성전자, CES 2027서 AI 신제품 공개…노태문 사장 비전 발표",
+     "link": "http://www.kjdaily.com/article.php?aid=1796311727694259276"
+    }
+   ],
+   "signal": 55,
+   "spread": false,
+   "score": 105,
+   "reasons": [
     "한정",
     "대형 IP·유통",
     "대형 발표회",
     "테크",
     "일정 확정",
-    "기사 148건"
+    "기사 118건"
    ],
    "trend": {
     "latest": 67.34,
-    "baseline": 60.75,
+    "baseline": 60.57,
     "ratio": 1.11
    },
    "important": true
