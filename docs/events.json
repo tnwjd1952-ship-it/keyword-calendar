@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T17:35:26+09:00",
+ "updated_at": "2026-12-09T19:45:11+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -169,22 +169,81 @@
    "important": true
   },
   {
+   "id": "f5ef09f6c2",
+   "brand": null,
+   "ip": "헬로키티",
+   "round": null,
+   "group": "출시",
+   "category": "캐릭터",
+   "title": "[헬로키티] MD 출시",
+   "date": "2026-12-01",
+   "end": "2026-12-16",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-09",
+   "limited": "기간한정",
+   "has_date": false,
+   "article_count": 10,
+   "link": "https://www.ajunews.com/view/20261209160426543",
+   "articles": [
+    {
+     "title": "[캐릭터 협업의 경제학] 키티에 오픈런, 치이카와에 떠들썩.. '영업사원...",
+     "link": "https://www.ajunews.com/view/20261209160426543"
+    },
+    {
+     "title": "7-11, 헬로키티로 꾸미는 크리스마스 굿즈",
+     "link": "https://cooknchefnews.com/news/view/1065577082889894"
+    },
+    {
+     "title": "가방에 거는 교통카드…티머니, 헬로키티·한교동 키링 출시",
+     "link": "https://www.newsis.com/view/NISX20261207_0003899043"
+    },
+    {
+     "title": "크리스탈·라인스톤 더한 헬로키티 온다…케이스티파이, 신규 테크 액세...",
+     "link": "https://www.cnet.co.kr/view/?no=20261207144848"
+    },
+    {
+     "title": "티머니, 헬로키티·한교동 '쉐이커키링' 선봬…16일까지 사전예약",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092076"
+    }
+   ],
+   "signal": 70,
+   "spread": true,
+   "score": 115,
+   "reasons": [
+    "확산",
+    "콜라보",
+    "대형 IP·유통",
+    "캐릭터",
+    "기사 10건"
+   ],
+   "trend": {
+    "latest": 25.72,
+    "baseline": 25.99,
+    "ratio": 0.99
+   },
+   "important": true
+  },
+  {
    "id": "0b6e80dcf5",
    "brand": "테슬라",
    "ip": null,
    "round": null,
    "group": "기타",
    "category": "테크",
-   "title": "테슬라, 2026년 연말 업데이트 공개…FSD…",
+   "title": "BMW iX부터 테슬라 모델 S까지! 2026…",
    "date": "2026-12-01",
    "end": null,
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-09",
    "limited": "상시",
    "has_date": false,
-   "article_count": 24,
+   "article_count": 25,
    "link": "https://www.edaily.co.kr/News/Read?newsId=01974566645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
    "articles": [
+    {
+     "title": "BMW iX부터 테슬라 모델 S까지! 2026년 '단종되는 자동차' 5",
+     "link": "https://www.esquirekorea.co.kr/article/1914651"
+    },
     {
      "title": "테슬라, 2026년 연말 업데이트 공개…FSD v15 배포·구형 모델에도 그록...",
      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721737"
@@ -200,10 +259,6 @@
     {
      "title": "지커, 가성비 깬 고급화·초고속 대응···테슬라에 '도전장'",
      "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2502101"
-    },
-    {
-     "title": "테슬라·스페이스X 합병 결국 무산…역대 최대 M&A 불발",
-     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005979589"
     }
    ],
    "signal": 55,
@@ -213,7 +268,7 @@
     "확산",
     "대형 IP·유통",
     "테크",
-    "기사 24건"
+    "기사 25건"
    ],
    "trend": {
     "latest": 36.12,
@@ -398,9 +453,13 @@
    "last_seen": "2026-12-09",
    "limited": "시즌반복",
    "has_date": false,
-   "article_count": 23,
+   "article_count": 24,
    "link": "https://zdnet.co.kr/view/?no=20261202084831",
    "articles": [
+    {
+     "title": "[오늘의 ESG] 동아오츠카·우아한형제들·쿠팡·스타벅스",
+     "link": "http://www.financialreview.co.kr/news/articleView.html?idxno=47011"
+    },
     {
      "title": "불매서 오픈런으로…신동우의 스타벅스, 반전의 6개월",
      "link": "https://www.fntimes.com/html/view.php?ud=202612091429228781b5b890e35c_18"
@@ -416,10 +475,6 @@
     {
      "title": "[똑똑한한끼] 삼양식품, 농심, 스타벅스, BBQ, bhc, 파리바게뜨, 자연별...",
      "link": "https://www.ekn.kr/web/view.php?key=20261209027010680"
-    },
-    {
-     "title": "\"다신 안 간다더니\"…불매운동에 휘청였던 스타벅스 '대반전'",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612080207&t=NN"
     }
    ],
    "signal": 55,
@@ -428,7 +483,7 @@
    "reasons": [
     "확산",
     "대형 IP·유통",
-    "기사 23건"
+    "기사 24건"
    ],
    "trend": {
     "latest": 20.61,
@@ -617,59 +672,6 @@
     "ratio": 0.96
    },
    "important": false
-  },
-  {
-   "id": "3102b4495f",
-   "brand": "LG전자",
-   "ip": null,
-   "round": null,
-   "group": "발표",
-   "category": "테크",
-   "title": "[LG전자] 공개 발표회",
-   "date": "2026-12-01",
-   "end": null,
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-08",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 163,
-   "link": "https://biz.chosun.com/it-science/ict/2026/12/01/SWXAZGNINBBH3AUNZBOTQJJREQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-   "articles": [
-    {
-     "title": "[Tech 뷰] LG전자, CES 2027서 ‘사운드 스위트’ 신제품 공개",
-     "link": "https://theviewers.co.kr/View.aspx?No=4348968"
-    },
-    {
-     "title": "크기 줄여 침실·서재까지 파고든다…LG전자, '사운드 스위트' 컴팩트 모...",
-     "link": "http://www.bizwnews.com/news/articleView.html?idxno=154528"
-    },
-    {
-     "title": "LG전자, CES 2027서 사운드 스위트 신제품 2종 공개",
-     "link": "http://www.financialreview.co.kr/news/articleView.html?idxno=46975"
-    },
-    {
-     "title": "[기업] LG전자, CES서 사운드바 등 음향기기 신제품 공개",
-     "link": "https://www.ytn.co.kr/_ln/0102_202612081711470679"
-    },
-    {
-     "title": "[산업 뉴스브리핑] 크기는 줄이고 입체감은 키웠다…LG전자, CES 2027서 '...",
-     "link": "https://www.asiatime.co.kr/article/20261208500384"
-    }
-   ],
-   "signal": 15,
-   "spread": false,
-   "score": 65,
-   "reasons": [
-    "한정",
-    "테크",
-    "기사 163건"
-   ],
-   "trend": {
-    "latest": 40.9,
-    "baseline": 28.98,
-    "ratio": 1.41
-   },
-   "important": true
   }
  ],
  "watch": [
@@ -810,79 +812,6 @@
    }
   },
   {
-   "id": "f5ef09f6c2",
-   "brand": null,
-   "ip": "헬로키티",
-   "round": null,
-   "group": "출시",
-   "category": "캐릭터",
-   "title": "[헬로키티] MD 출시",
-   "date": "2026-12-01",
-   "end": "2026-12-16",
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-09",
-   "limited": "기간한정",
-   "has_date": false,
-   "article_count": 9,
-   "link": "https://www.newsen.com/news_view.php?uid=202611271800582610",
-   "articles": [
-    {
-     "title": "7-11, 헬로키티로 꾸미는 크리스마스 굿즈",
-     "link": "https://cooknchefnews.com/news/view/1065577082889894"
-    },
-    {
-     "title": "가방에 거는 교통카드…티머니, 헬로키티·한교동 키링 출시",
-     "link": "https://www.newsis.com/view/NISX20261207_0003899043"
-    },
-    {
-     "title": "크리스탈·라인스톤 더한 헬로키티 온다…케이스티파이, 신규 테크 액세...",
-     "link": "https://www.cnet.co.kr/view/?no=20261207144848"
-    },
-    {
-     "title": "티머니, 헬로키티·한교동 '쉐이커키링' 선봬…16일까지 사전예약",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092076"
-    },
-    {
-     "title": "티머니, 헬로키티·한교동 쉐이커키링 교통카드 출시",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=787753"
-    }
-   ],
-   "signal": 15,
-   "spread": false,
-   "score": 58,
-   "reasons": [
-    "대형 IP·유통",
-    "캐릭터",
-    "기사 9건"
-   ],
-   "trend": {
-    "latest": 25.72,
-    "baseline": 25.99,
-    "ratio": 0.99
-   },
-   "important": false,
-   "history": {
-    "hits": 2,
-    "spread": 1,
-    "examples": [
-     {
-      "title": "[스타벅스×헬로키티] MD 출시",
-      "date": "2026-11-16",
-      "article_count": 26,
-      "spread": true,
-      "link": "https://www.insight.co.kr/news/582211"
-     },
-     {
-      "title": "[세븐일레븐×헬로키티] 콜라보",
-      "date": "2026-11-23",
-      "article_count": 10,
-      "spread": false,
-      "link": "https://www.slist.kr/news/articleView.html?idxno=783845"
-     }
-    ]
-   }
-  },
-  {
    "id": "96b55f5fa5",
    "brand": "LG생활건강",
    "ip": null,
@@ -896,9 +825,13 @@
    "last_seen": "2026-12-09",
    "limited": "상시",
    "has_date": false,
-   "article_count": 8,
+   "article_count": 9,
    "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2408502",
    "articles": [
+    {
+     "title": "[오늘의 뷰티] LG생활건강·몽클로스·애경산업·에이피알·파켓",
+     "link": "http://www.financialreview.co.kr/news/articleView.html?idxno=47005"
+    },
     {
      "title": "[민주 유통가] LG생활건강·에이피알·아모레퍼시픽",
      "link": "http://www.iminju.net/news/articleView.html?idxno=173821"
@@ -914,19 +847,15 @@
     {
      "title": "LG생활건강 VDL·글린트, 일본 큐텐 뷰티 어워즈 수상",
      "link": "https://hbnpress.com/news/view/1065575327432017"
-    },
-    {
-     "title": "[뷰티톡톡] 에이피 뷰티ㆍLG생활건강ㆍ콜마비앤에이치ㆍ애경산업ㆍ큐텐...",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612090935134180551"
     }
    ],
    "signal": 15,
    "spread": false,
-   "score": 57,
+   "score": 58,
    "reasons": [
     "대형 IP·유통",
     "뷰티",
-    "기사 8건"
+    "기사 9건"
    ],
    "trend": {
     "latest": 1.69,
@@ -1033,9 +962,13 @@
    "last_seen": "2026-12-09",
    "limited": "수량한정",
    "has_date": true,
-   "article_count": 26,
+   "article_count": 27,
    "link": "https://zdnet.co.kr/view/?no=20261209085157",
    "articles": [
+    {
+     "title": "세븐일레븐, 헬로키티 크리스마스 굿즈 4종 출시",
+     "link": "https://www.ngetnews.com/news/articleView.html?idxno=556878"
+    },
     {
      "title": "세븐일레븐, 헬로키티 크리스마스 굿즈 4종 출시 … 캐릭터 상품 매출 ...",
      "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93515"
@@ -1051,10 +984,6 @@
     {
      "title": "세븐일레븐, 캐릭터 상품 매출 350% 증가…헬로키티 굿즈 확대",
      "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7198046"
-    },
-    {
-     "title": "세븐일레븐, ‘헬로키티 크리스마스 기획 굿즈’ 4종 출시",
-     "link": "http://www.breaknews.com/1258155"
     }
    ],
    "signal": 95,
@@ -1067,7 +996,7 @@
     "대형 IP·유통",
     "캐릭터",
     "일정 확정",
-    "기사 26건"
+    "기사 27건"
    ],
    "trend": {
     "latest": 0.06,
@@ -1090,9 +1019,13 @@
    "last_seen": "2026-12-09",
    "limited": "상시",
    "has_date": false,
-   "article_count": 8,
+   "article_count": 9,
    "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2408502",
    "articles": [
+    {
+     "title": "[오늘의 뷰티] LG생활건강·몽클로스·애경산업·에이피알·파켓",
+     "link": "http://www.financialreview.co.kr/news/articleView.html?idxno=47005"
+    },
     {
      "title": "[민주 유통가] LG생활건강·에이피알·아모레퍼시픽",
      "link": "http://www.iminju.net/news/articleView.html?idxno=173821"
@@ -1108,19 +1041,15 @@
     {
      "title": "LG생활건강 VDL·글린트, 일본 큐텐 뷰티 어워즈 수상",
      "link": "https://hbnpress.com/news/view/1065575327432017"
-    },
-    {
-     "title": "[뷰티톡톡] 에이피 뷰티ㆍLG생활건강ㆍ콜마비앤에이치ㆍ애경산업ㆍ큐텐...",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612090935134180551"
     }
    ],
    "signal": 15,
    "spread": false,
-   "score": 57,
+   "score": 58,
    "reasons": [
     "대형 IP·유통",
     "뷰티",
-    "기사 8건"
+    "기사 9건"
    ],
    "trend": {
     "latest": 1.69,
@@ -1216,9 +1145,13 @@
    "last_seen": "2026-12-09",
    "limited": "상시",
    "has_date": true,
-   "article_count": 45,
+   "article_count": 46,
    "link": "https://www.ceoscoredaily.com/page/view/2026120412380411909",
    "articles": [
+    {
+     "title": "삼성도 뛰어든 AI 안경 시장…스마트폰 있는데 따로 살 이유는",
+     "link": "https://www.kpinews.kr/newsView/1065597839555102"
+    },
     {
      "title": "中 CXMT, 벌써 ‘HBM3E’ 양산 돌입…삼성·SK, HBM4 앞세워 추격 따돌린...",
      "link": "https://www.ceoscoredaily.com/page/view/2026120915423887493"
@@ -1234,10 +1167,6 @@
     {
      "title": "41g 초경량에 패션·AI 더했다…삼성 AI 안경, 메타 독주 깰까",
      "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=371533"
-    },
-    {
-     "title": "수주 19조·AA- 삼성E&A, '외형 성장' 넘어 '고마진 체질' 굳힌다",
-     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=723640"
     }
    ],
    "signal": 80,
@@ -1249,7 +1178,7 @@
     "대형 IP·유통",
     "테크",
     "일정 확정",
-    "기사 45건"
+    "기사 46건"
    ],
    "trend": {
     "latest": 67.34,
