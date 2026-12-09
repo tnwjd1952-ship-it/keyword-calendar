@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T11:41:05+09:00",
+ "updated_at": "2026-12-09T13:24:49+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -290,9 +290,13 @@
    "last_seen": "2026-12-09",
    "limited": "수량한정",
    "has_date": false,
-   "article_count": 90,
+   "article_count": 91,
    "link": "https://www.mk.co.kr/article/12212543",
    "articles": [
+    {
+     "title": "아모레퍼시픽, 미국서 경쟁력 확인···일리윤·에스트라 끌고 에이피...",
+     "link": "http://www.koreastocknews.com/news/articleView.html?idxno=122761"
+    },
     {
      "title": "[Weekly 뷰티] 아모레퍼시픽·AP BEAUTY·에이피알·구다이글로벌",
      "link": "https://www.startuptoday.co.kr/news/articleView.html?idxno=821316"
@@ -308,10 +312,6 @@
     {
      "title": "아모레퍼시픽, ‘프라임 리저브 리트리니티 오일 인 젤 클렌저' 출시",
      "link": "https://hbnpress.com/news/view/1065573795055534"
-    },
-    {
-     "title": "[핀포인트 줌인] 서경배의 15조원 비전…달라지는 아모레퍼시픽",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512335"
     }
    ],
    "signal": 45,
@@ -322,7 +322,7 @@
     "한정",
     "대형 IP·유통",
     "뷰티",
-    "기사 90건"
+    "기사 91건"
    ],
    "trend": {
     "latest": 6.31,
@@ -451,9 +451,13 @@
    "last_seen": "2026-12-09",
    "limited": "상시",
    "has_date": false,
-   "article_count": 93,
+   "article_count": 94,
    "link": "https://www.viva100.com/article/20261206500025",
    "articles": [
+    {
+     "title": "[현대차·기아 포커스] 현대차·기아, 미래차 경쟁력 강화…새 싼타페·...",
+     "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204191"
+    },
     {
      "title": "현대차·기아 ‘신차’가 몰려온다",
      "link": "https://biz.heraldcorp.com/article/10963873?ref=naver"
@@ -469,10 +473,6 @@
     {
      "title": "현대차, 3년 만에 새로워진 싼타페 공개...H-엣지 라이팅·플레오스 커넥...",
      "link": "https://www.joongangenews.com/news/articleView.html?idxno=569842"
-    },
-    {
-     "title": "앞뒤 H 조명 다듬고 실내 화면 바꿨다…현대차 '더 뉴 싼타페' 첫 공개",
-     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5067385"
     }
    ],
    "signal": 40,
@@ -481,7 +481,7 @@
    "reasons": [
     "확산",
     "테크",
-    "기사 93건"
+    "기사 94건"
    ],
    "trend": {
     "latest": 49.25,
@@ -896,9 +896,13 @@
    "last_seen": "2026-12-09",
    "limited": "상시",
    "has_date": false,
-   "article_count": 6,
+   "article_count": 7,
    "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2408502",
    "articles": [
+    {
+     "title": "[뷰티 트랜드] LG생활건강 VDL·글린트, 큐텐 뷰티 어워즈 2년 연속 수상...",
+     "link": "https://www.ibabynews.com/news/articleView.html?idxno=157779"
+    },
     {
      "title": "LG생활건강 VDL·글린트, 日 큐텐 뷰티 어워즈 2년 연속 수상",
      "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=133850"
@@ -914,19 +918,15 @@
     {
      "title": "LG생활건강 VDL·글린트, 일본 큐텐 뷰티 어워즈 2년 연속 수상",
      "link": "https://www.fetv.co.kr/news/articleView.html?idxno=315038"
-    },
-    {
-     "title": "LG생활건강 ‘숨37°’, 美 코스트코 뚫었다…북미 유통망 확대",
-     "link": "https://www.theguru.co.kr/news/article.html?no=110811"
     }
    ],
    "signal": 15,
    "spread": false,
-   "score": 53,
+   "score": 55,
    "reasons": [
     "대형 IP·유통",
     "뷰티",
-    "기사 6건"
+    "기사 7건"
    ],
    "trend": {
     "latest": 1.69,
@@ -1081,9 +1081,13 @@
    "last_seen": "2026-12-09",
    "limited": "상시",
    "has_date": false,
-   "article_count": 6,
+   "article_count": 7,
    "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2408502",
    "articles": [
+    {
+     "title": "[뷰티 트랜드] LG생활건강 VDL·글린트, 큐텐 뷰티 어워즈 2년 연속 수상...",
+     "link": "https://www.ibabynews.com/news/articleView.html?idxno=157779"
+    },
     {
      "title": "LG생활건강 VDL·글린트, 日 큐텐 뷰티 어워즈 2년 연속 수상",
      "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=133850"
@@ -1099,19 +1103,15 @@
     {
      "title": "LG생활건강 VDL·글린트, 일본 큐텐 뷰티 어워즈 2년 연속 수상",
      "link": "https://www.fetv.co.kr/news/articleView.html?idxno=315038"
-    },
-    {
-     "title": "LG생활건강 ‘숨37°’, 美 코스트코 뚫었다…북미 유통망 확대",
-     "link": "https://www.theguru.co.kr/news/article.html?no=110811"
     }
    ],
    "signal": 15,
    "spread": false,
-   "score": 53,
+   "score": 55,
    "reasons": [
     "대형 IP·유통",
     "뷰티",
-    "기사 6건"
+    "기사 7건"
    ],
    "trend": {
     "latest": 1.69,
@@ -1154,9 +1154,21 @@
    "last_seen": "2026-12-09",
    "limited": "상시",
    "has_date": true,
-   "article_count": 38,
+   "article_count": 41,
    "link": "https://www.ceoscoredaily.com/page/view/2026120412380411909",
    "articles": [
+    {
+     "title": "수주 19조·AA- 삼성E&A, '외형 성장' 넘어 '고마진 체질' 굳힌다",
+     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=723640"
+    },
+    {
+     "title": "[오전시황] 상한가 4개…삼성공조·한국전자인증·자이언트스텝 이유는",
+     "link": "https://www.junggi.co.kr/news/articleView.html?idxno=38833"
+    },
+    {
+     "title": "외국어 몰라도 눈 맞추며 막힘없는 대화…삼성·구글·젠틀몬스터 합작...",
+     "link": "https://www.widedaily.com/news/articleView.html?idxno=306041"
+    },
     {
      "title": "[특징주] 자이언트스텝, 삼성전자 AI 안경 출시 앞두고 XR주 강세에 상한...",
      "link": "https://www.widedaily.com/news/articleView.html?idxno=306001"
@@ -1164,18 +1176,6 @@
     {
      "title": "[광고로 본 경영 : 삼성전자 ②] 세계를 사로잡은 삼성 광고…이재용, ...",
      "link": "https://www.news2day.co.kr/article/20261203500203"
-    },
-    {
-     "title": "젠틀몬스터 AI 안경 10일 출시…삼성전자·구글 협업, 구매 전 확인할 5...",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16297031"
-    },
-    {
-     "title": "건설기준도 AI가 검토한다…삼성SDS·현대건설 수혜 촉각",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512297"
-    },
-    {
-     "title": "삼성전자·SK하이닉스·마이크론, CES 2027 총출동… “HBM 다음 격전지...",
-     "link": "https://biz.chosun.com/it-science/ict/2026/12/09/HPJRGUYAEZAHXDXM3Y56M5QZIU/?utm_source=naver&utm_medium=original&utm_campaign=biz"
     }
    ],
    "signal": 80,
@@ -1187,7 +1187,7 @@
     "대형 IP·유통",
     "테크",
     "일정 확정",
-    "기사 38건"
+    "기사 41건"
    ],
    "trend": {
     "latest": 67.34,
