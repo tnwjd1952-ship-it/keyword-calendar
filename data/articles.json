@@ -1,7 +1,506 @@
 {
- "updated_at": "2026-12-09T15:08:09+09:00",
- "count": 4594,
+ "updated_at": "2026-12-09T17:33:11+09:00",
+ "count": 4649,
  "articles": [
+  {
+   "title": "세븐일레븐, 헬로키티 크리스마스 굿즈 4종 출시 … 캐릭터 상품 매출 ...",
+   "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93515",
+   "published_at": "2026-12-09T17:24:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "[단독] ‘모두의 AI’ 14일 첫 공개...막오르는 ‘에이전트 슈퍼위크’",
+   "link": "https://www.sedaily.com/article/20124779?ref=naver",
+   "published_at": "2026-12-09T17:22:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "[오늘의 특징주] 현대약품 상한가…국내 첫 임신중지약 허가에 급등",
+   "link": "https://www.ppss.kr/news/articleView.html?idxno=325747",
+   "published_at": "2026-12-09T17:21:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "에이피 뷰티, 안티에이징 라인 확장…오일 인 젤 클렌저 선보여",
+   "link": "https://www.lawissue.co.kr/view.php?ud=202612091714017591204ead0791_12",
+   "published_at": "2026-12-09T17:18:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "오픈AI 코리아, 정기현 신임 대표 선임...소비자 사업 지휘봉",
+   "link": "https://www.dizzotv.com/site/data/html_dir/2026/12/09/2026120980168.html",
+   "published_at": "2026-12-09T17:04:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "JLR코리아 신임 대표, 한국에서 무엇을 보여줄까",
+   "link": "https://www.sisaweek.com/news/articleView.html?idxno=239428",
+   "published_at": "2026-12-09T17:04:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "中 CXMT, 벌써 ‘HBM3E’ 양산 돌입…삼성·SK, HBM4 앞세워 추격 따돌린...",
+   "link": "https://www.ceoscoredaily.com/page/view/2026120915423887493",
+   "published_at": "2026-12-09T17:02:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "[취준생을 위하여(326)] 삼성전자, 노태문 대표의 피지컬 AI 전략을 탐구...",
+   "link": "https://www.news2day.co.kr/article/20261205500023",
+   "published_at": "2026-12-09T17:02:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "네이버웹툰 릴레이 팝업, 마지막 주자는 ‘포그랜드’",
+   "link": "http://www.breaknews.com/1258244",
+   "published_at": "2026-12-09T17:00:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "[똑똑한유통] KT&G 인천공항 ‘프리미엄 스토어’ 오픈, 롯데웰푸드 칸...",
+   "link": "https://www.ekn.kr/web/view.php?key=20261209023181069",
+   "published_at": "2026-12-09T17:00:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "에이피 뷰티, 안티에이징 케어 클렌징까지 확대",
+   "link": "http://www.finomy.com/news/articleView.html?idxno=269427",
+   "published_at": "2026-12-09T17:00:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "아모레퍼시픽, 에이피 뷰티 '프라임 리저브 리트리니티 오일 인 젤 클렌...",
+   "link": "https://www.wsobi.com/news/articleView.html?idxno=400336",
+   "published_at": "2026-12-09T16:58:00+09:00",
+   "queries": [
+    "프리퀀시 증정",
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "코스피, 美 금리 결정 앞두고 경계심으로 1.27% 하락 마감",
+   "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126528",
+   "published_at": "2026-12-09T16:58:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "하이닉스・삼성전자・네이버 다 아니었다… ‘꿈의 직장’ 1위 차지한 ...",
+   "link": "https://www.wikitree.co.kr/articles/1181813",
+   "published_at": "2026-12-09T16:58:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "세븐일레븐, 캐릭터 상품 매출 350%↑···IP 협업 확대",
+   "link": "http://www.finomy.com/news/articleView.html?idxno=269416",
+   "published_at": "2026-12-09T16:56:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "[리테일 위클리] 동물복지 반숙란부터 불닭 스시까지…연말 신제품 경쟁",
+   "link": "https://www.seoultimes.news/news/article.html?no=2000103267",
+   "published_at": "2026-12-09T16:46:00+09:00",
+   "queries": [
+    "뷰티 한정판 출시",
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "“중고차 산 지 일주일 만에 고장” 구매자 불만에 네티즌들 의외의 반...",
+   "link": "https://thedrive.co.kr/news/newsview.php?ncode=1065598908963303",
+   "published_at": "2026-12-09T16:44:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "[비즈톡톡] 백화점 VIP 체험도 선물한다… 연말 선물 ‘경험 판매’로 ...",
+   "link": "https://biz.chosun.com/distribution/channel/2026/12/09/OKTSDX7QANB7NBPFWURVWJEOI4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "published_at": "2026-12-09T16:41:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "한 조각에 담긴 연말 승부...유통업계, 연말 케이크 경쟁",
+   "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108680",
+   "published_at": "2026-12-09T16:38:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "세븐일레븐, 캐릭터 상품 매출 350% 급증…헬로키티 굿즈 흥행 잇는다",
+   "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215936",
+   "published_at": "2026-12-09T16:38:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "[제약업계 소식] 12월 9일",
+   "link": "http://www.doctorstimes.com/news/articleView.html?idxno=241511",
+   "published_at": "2026-12-09T16:38:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "아모레퍼시픽, 에이피 뷰티 클렌징…\"세 번의 럭셔리 세안\"",
+   "link": "https://www.metroseoul.co.kr/article/20261209501028",
+   "published_at": "2026-12-09T16:32:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "스몰럭셔리 붐에 … 뷰티 넓히는 루이 비통·프라다",
+   "link": "https://www.mk.co.kr/article/12230045",
+   "published_at": "2026-12-09T16:27:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "아이폰 출시 전략 바꾼 애플…삼성, 상반기 독주체제 흔들리나",
+   "link": "https://www.metroseoul.co.kr/article/20261209500940",
+   "published_at": "2026-12-09T16:22:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "애플 신제품 발표",
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "BYD는 가성비, 지커는 프리미엄… 중국 '샌드위치 전략'에 국산차 비상",
+   "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=733147",
+   "published_at": "2026-12-09T16:22:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "정부, 순환경제 10년 대계 시동…국고 10조6000억 원 투입",
+   "link": "https://www.mediapen.com/news/view/1143610",
+   "published_at": "2026-12-09T16:22:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "로봇 대장주보다 더 튄 부품株…'휴머노이드 경쟁' 불붙어[핫종목]",
+   "link": "https://www.news1.kr/finance/market-exr/6381432",
+   "published_at": "2026-12-09T16:19:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "호텔 프런트도 로봇이 대체? 中 스타 다이나믹스, 고객 응대용 휴머노이...",
+   "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602913",
+   "published_at": "2026-12-09T16:14:00+09:00",
+   "queries": [
+    "신제품 발표회"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "에이피 뷰티, '프라임 리저브 리트리니티 오일 인 젤 클렌저' 출시",
+   "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364019",
+   "published_at": "2026-12-09T16:10:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "[마켓뷰] FOMC·엔비디아 보고서 앞둔 경계감… 코스피 1.27% 하락 마감",
+   "link": "https://biz.chosun.com/stock/stock_general/2026/12/09/HA2JM22T4RFDNLRLT27IHCFDZA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "published_at": "2026-12-09T16:08:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "아모레퍼시픽 에이피 뷰티, 프라임 리저브 클렌저 출시",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512616",
+   "published_at": "2026-12-09T16:08:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "재개봉 앞서 낭만 예열…‘러브 액츄얼리’ 로맨틱 팝업 개최",
+   "link": "https://www.kukinews.com/article/view/kuk202612090175?mtm_campaign=naver",
+   "published_at": "2026-12-09T16:04:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "美 블프서 미쟝센 매출 6배…스킨케어 넘어 영토 넓히는 K뷰티",
+   "link": "https://www.etoday.co.kr/news/view/2658917",
+   "published_at": "2026-12-09T16:02:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "정부, AI·반도체·배터리 16조 투자 지원..인프라가 속도 가른다",
+   "link": "http://www.4th.kr/news/articleView.html?idxno=2123780",
+   "published_at": "2026-12-09T15:58:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "일상에서 길어올린 가치…거창함 대신 '쓸모'를 담았다",
+   "link": "https://www.hankyung.com/article/2026120984221",
+   "published_at": "2026-12-09T15:57:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "'2026 대한민국 지방시대 엑스포', 10일부터 충북 오송 오스코에서 사흘...",
+   "link": "https://www.imaeil.com/page/view/2026120915265328589",
+   "published_at": "2026-12-09T15:56:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "[톺아보기] 카카오뱅크 독주 속 케이뱅크·토스뱅크 2위 '각축전'",
+   "link": "https://www.seoulfn.com/news/articleView.html?idxno=645361",
+   "published_at": "2026-12-09T15:56:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "스파이더, '2026 배드민턴 슈퍼시리즈 클래식' 대회 성료",
+   "link": "https://www.ftimes.kr/news/articleView.html?idxno=41600",
+   "published_at": "2026-12-09T15:52:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "\"탄소중립한다며 가스발전소는 왜 짓나\"",
+   "link": "https://www.nocutnews.co.kr/news/6619427?utm_source=naver&utm_medium=article&utm_campaign=20261209154802",
+   "published_at": "2026-12-09T15:49:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "아모레퍼시픽, 잔주름 펴고, 속탄력 채우는 '빛의 입자'",
+   "link": "https://www.hankyung.com/article/2026120984311",
+   "published_at": "2026-12-09T15:49:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "유명 女배우, '10세 연상' F1 드라이버와 30년 사실혼 정리→첫 공식 석...",
+   "link": "https://mhnse.com/news/articleView.html?idxno=1730737",
+   "published_at": "2026-12-09T15:42:00+09:00",
+   "queries": [
+    "신제품 발표회"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "약국서 홈쇼핑으로…DK센텔리안, 더마 화장품 판로 확대",
+   "link": "https://www.thepublic.kr/news/articleView.html?idxno=330705",
+   "published_at": "2026-12-09T15:42:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "세븐일레븐, 헬로키티 협업 상품 잇단 완판···크리스마스 굿즈 4종 출...",
+   "link": "https://www.ziksir.com/news/articleView.html?idxno=156396",
+   "published_at": "2026-12-09T15:38:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "[커피·음료 트렌드]식사 30분 전 채소 착즙주스 마셨더니… 식후 최고...",
+   "link": "https://www.ibabynews.com/news/articleView.html?idxno=158000",
+   "published_at": "2026-12-09T15:38:00+09:00",
+   "queries": [
+    "프리퀀시 증정"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "[월가 톡톡] 문어·낙타·로봇…스페이스X의 '흔한' 송년회",
+   "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448789",
+   "published_at": "2026-12-09T15:36:00+09:00",
+   "queries": [
+    "테슬라 로드스터"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "【규제트래커】해운 탄소세 또 연기...배터리 여권 앞둔 스바루·선우다...",
+   "link": "https://www.impacton.net/news/articleView.html?idxno=31049",
+   "published_at": "2026-12-09T15:36:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "[리테일 인사이드] 삼양식품·키녹·세븐일레븐, 크리스마스 수요 공략...",
+   "link": "http://www.kdfnews.com/news/articleView.html?idxno=192038",
+   "published_at": "2026-12-09T15:32:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "글로벌 1억 1600만 조회수 ‘포그랜드’…현실에 교도소 열렸다, 죄수복...",
+   "link": "https://www.sportsseoul.com/news/read/1655519?ref=naver",
+   "published_at": "2026-12-09T15:32:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "\"주름 개선 넘어 피부 노화 원인까지\"…아모레퍼시픽, '롱제비티'로 연...",
+   "link": "https://www.ezyeconomy.com/news/articleView.html?idxno=242666",
+   "published_at": "2026-12-09T15:30:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "[오늘의 신상품] 풀무원, '그릭콩포트 블루베리' 락토프리·저지방으로...",
+   "link": "https://www.getnews.co.kr/news/articleView.html?idxno=890125",
+   "published_at": "2026-12-09T15:28:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "[뷰티 돋보기] 에이피알, 미국 아마존 매출 전년比 2배 이상…에잇세컨...",
+   "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9368",
+   "published_at": "2026-12-09T15:26:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "아모레퍼시픽 에이피 뷰티, 안티에이징 영역 클렌징까지 확대",
+   "link": "https://www.inthenews.co.kr/news/article.html?no=95701",
+   "published_at": "2026-12-09T15:24:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "[이상기후 청구서] “호빵 대신 아이스크림”…계절 잃은 유통가",
+   "link": "http://www.segyebiz.com/newsView/20261209512671?OutUrl=naver",
+   "published_at": "2026-12-09T15:22:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "고양이 vs 강아지, 매일 같은 퍼즐로 팀 기록 겨룬다",
+   "link": "https://www.thisisgame.com/articles/434072",
+   "published_at": "2026-12-09T15:18:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
+  {
+   "title": "차봇, 창립 10주년 맞아 ‘차봇 3.0’ 공개…\"AI 모빌리티 기업 전환\"",
+   "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612090139&t=NN",
+   "published_at": "2026-12-09T15:18:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-09T17:33:11+09:00"
+  },
   {
    "title": "7-11, 헬로키티로 꾸미는 크리스마스 굿즈",
    "link": "https://cooknchefnews.com/news/view/1065577082889894",

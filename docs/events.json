@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T15:09:11+09:00",
+ "updated_at": "2026-12-09T17:35:26+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -343,28 +343,28 @@
    "last_seen": "2026-12-09",
    "limited": "수량한정",
    "has_date": false,
-   "article_count": 93,
+   "article_count": 99,
    "link": "https://www.mk.co.kr/article/12212543",
    "articles": [
     {
-     "title": "세안부터 안티에이징⋯아모레 에이피 뷰티, 프리미엄 클렌저 출시",
-     "link": "https://www.etoday.co.kr/news/view/2658831"
+     "title": "아모레퍼시픽, 에이피 뷰티 '프라임 리저브 리트리니티 오일 인 젤 클렌...",
+     "link": "https://www.wsobi.com/news/articleView.html?idxno=400336"
     },
     {
-     "title": "[유통 레이더] 아모레퍼시픽·무신사, 시장 공략 강화…새 클렌저·상하...",
-     "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204185"
+     "title": "아모레퍼시픽, 에이피 뷰티 클렌징…\"세 번의 럭셔리 세안\"",
+     "link": "https://www.metroseoul.co.kr/article/20261209501028"
     },
     {
-     "title": "아모레퍼시픽, 미국서 경쟁력 확인···일리윤·에스트라 끌고 에이피...",
-     "link": "http://www.koreastocknews.com/news/articleView.html?idxno=122761"
+     "title": "아모레퍼시픽 에이피 뷰티, 프라임 리저브 클렌저 출시",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512616"
     },
     {
-     "title": "[Weekly 뷰티] 아모레퍼시픽·AP BEAUTY·에이피알·구다이글로벌",
-     "link": "https://www.startuptoday.co.kr/news/articleView.html?idxno=821316"
+     "title": "아모레퍼시픽, 잔주름 펴고, 속탄력 채우는 '빛의 입자'",
+     "link": "https://www.hankyung.com/article/2026120984311"
     },
     {
-     "title": "아모레퍼시픽, 고급 화장품 라인업 확대…에이피 뷰티 클렌징 제품 출시",
-     "link": "http://www.paxetv.com/news/articleView.html?idxno=289001"
+     "title": "\"주름 개선 넘어 피부 노화 원인까지\"…아모레퍼시픽, '롱제비티'로 연...",
+     "link": "https://www.ezyeconomy.com/news/articleView.html?idxno=242666"
     }
    ],
    "signal": 45,
@@ -375,7 +375,7 @@
     "한정",
     "대형 IP·유통",
     "뷰티",
-    "기사 93건"
+    "기사 99건"
    ],
    "trend": {
     "latest": 6.31,
@@ -969,9 +969,17 @@
    "last_seen": "2026-12-09",
    "limited": "상시",
    "has_date": false,
-   "article_count": 2,
+   "article_count": 4,
    "link": "https://www.businessplus.kr/news/articleView.html?idxno=120809",
    "articles": [
+    {
+     "title": "세븐일레븐, 캐릭터 상품 매출 350%↑···IP 협업 확대",
+     "link": "http://www.finomy.com/news/articleView.html?idxno=269416"
+    },
+    {
+     "title": "[리테일 인사이드] 삼양식품·키녹·세븐일레븐, 크리스마스 수요 공략...",
+     "link": "http://www.kdfnews.com/news/articleView.html?idxno=192038"
+    },
     {
      "title": "세븐일레븐, 헬로티티 크리스마스 기획 굿즈 4종 출시",
      "link": "https://www.etnews.com/20261209000077"
@@ -981,11 +989,12 @@
      "link": "https://www.businessplus.kr/news/articleView.html?idxno=120809"
     }
    ],
-   "signal": 0,
+   "signal": 15,
    "spread": false,
-   "score": 16,
+   "score": 38,
    "reasons": [
-    "기사 2건"
+    "콜라보",
+    "기사 4건"
    ],
    "history": {
     "hits": 2,
@@ -1024,9 +1033,21 @@
    "last_seen": "2026-12-09",
    "limited": "수량한정",
    "has_date": true,
-   "article_count": 23,
+   "article_count": 26,
    "link": "https://zdnet.co.kr/view/?no=20261209085157",
    "articles": [
+    {
+     "title": "세븐일레븐, 헬로키티 크리스마스 굿즈 4종 출시 … 캐릭터 상품 매출 ...",
+     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93515"
+    },
+    {
+     "title": "세븐일레븐, 캐릭터 상품 매출 350% 급증…헬로키티 굿즈 흥행 잇는다",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215936"
+    },
+    {
+     "title": "세븐일레븐, 헬로키티 협업 상품 잇단 완판···크리스마스 굿즈 4종 출...",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=156396"
+    },
     {
      "title": "세븐일레븐, 캐릭터 상품 매출 350% 증가…헬로키티 굿즈 확대",
      "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7198046"
@@ -1034,18 +1055,6 @@
     {
      "title": "세븐일레븐, ‘헬로키티 크리스마스 기획 굿즈’ 4종 출시",
      "link": "http://www.breaknews.com/1258155"
-    },
-    {
-     "title": "세븐일레븐, 캐릭터 상품 매출 350% 급증…헬로키티 협업 흥행",
-     "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=133863"
-    },
-    {
-     "title": "락앤락, 기후 변화 대응 평가 A등급…세븐일레븐, 헬로키티 한정판 굿즈...",
-     "link": "https://www.newspost.kr/news/articleView.html?idxno=228259"
-    },
-    {
-     "title": "헬로키티 다이어리 일주일 만에 6만개 완판...세븐일레븐, 굿즈 4종 선보...",
-     "link": "https://www.mt.co.kr/living/2026/12/09/2026120910242347550"
     }
    ],
    "signal": 95,
@@ -1058,7 +1067,7 @@
     "대형 IP·유통",
     "캐릭터",
     "일정 확정",
-    "기사 23건"
+    "기사 26건"
    ],
    "trend": {
     "latest": 0.06,
@@ -1141,6 +1150,59 @@
    }
   },
   {
+   "id": "212af9567f",
+   "brand": "애플",
+   "ip": "아이폰",
+   "round": null,
+   "group": "출시",
+   "category": "테크",
+   "title": "[애플 아이폰] 신상 출시",
+   "date": "2026-12-09",
+   "end": null,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 6,
+   "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602857",
+   "articles": [
+    {
+     "title": "아이폰 출시 전략 바꾼 애플…삼성, 상반기 독주체제 흔들리나",
+     "link": "https://www.metroseoul.co.kr/article/20261209500940"
+    },
+    {
+     "title": "가짜 앱도 통과한 애플 앱스토어…폐쇄형 아이폰 생태계는 안전한가",
+     "link": "https://www.itdaily.kr/news/articleView.html?idxno=243553"
+    },
+    {
+     "title": "애플, 연체 시 앱·기능 잠그는 아이폰 할부 금융 도입…소비자 권리 침...",
+     "link": "https://www.widedaily.com/news/articleView.html?idxno=306027"
+    },
+    {
+     "title": "[디지털포스트 모닝픽] 아이폰 기기값 연체 시 '앱 잠금'... 애플, 새 할...",
+     "link": "https://www.ilovepc.co.kr/news/articleView.html?idxno=61618"
+    },
+    {
+     "title": "\"할부금 밀리면 앱 잠긴다\"…애플, 새 아이폰 할부 금융 도입",
+     "link": "https://www.newsis.com/view/NISX20261208_0003900779"
+    }
+   ],
+   "signal": 15,
+   "spread": false,
+   "score": 53,
+   "reasons": [
+    "대형 IP·유통",
+    "테크",
+    "기사 6건"
+   ],
+   "trend": {
+    "latest": 2.89,
+    "baseline": 2.91,
+    "ratio": 0.99
+   },
+   "important": false
+  },
+  {
    "id": "a17ad81944",
    "brand": "삼성전자",
    "ip": null,
@@ -1154,9 +1216,21 @@
    "last_seen": "2026-12-09",
    "limited": "상시",
    "has_date": true,
-   "article_count": 42,
+   "article_count": 45,
    "link": "https://www.ceoscoredaily.com/page/view/2026120412380411909",
    "articles": [
+    {
+     "title": "中 CXMT, 벌써 ‘HBM3E’ 양산 돌입…삼성·SK, HBM4 앞세워 추격 따돌린...",
+     "link": "https://www.ceoscoredaily.com/page/view/2026120915423887493"
+    },
+    {
+     "title": "[취준생을 위하여(326)] 삼성전자, 노태문 대표의 피지컬 AI 전략을 탐구...",
+     "link": "https://www.news2day.co.kr/article/20261205500023"
+    },
+    {
+     "title": "하이닉스・삼성전자・네이버 다 아니었다… ‘꿈의 직장’ 1위 차지한 ...",
+     "link": "https://www.wikitree.co.kr/articles/1181813"
+    },
     {
      "title": "41g 초경량에 패션·AI 더했다…삼성 AI 안경, 메타 독주 깰까",
      "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=371533"
@@ -1164,18 +1238,6 @@
     {
      "title": "수주 19조·AA- 삼성E&A, '외형 성장' 넘어 '고마진 체질' 굳힌다",
      "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=723640"
-    },
-    {
-     "title": "[오전시황] 상한가 4개…삼성공조·한국전자인증·자이언트스텝 이유는",
-     "link": "https://www.junggi.co.kr/news/articleView.html?idxno=38833"
-    },
-    {
-     "title": "외국어 몰라도 눈 맞추며 막힘없는 대화…삼성·구글·젠틀몬스터 합작...",
-     "link": "https://www.widedaily.com/news/articleView.html?idxno=306041"
-    },
-    {
-     "title": "[특징주] 자이언트스텝, 삼성전자 AI 안경 출시 앞두고 XR주 강세에 상한...",
-     "link": "https://www.widedaily.com/news/articleView.html?idxno=306001"
     }
    ],
    "signal": 80,
@@ -1187,7 +1249,7 @@
     "대형 IP·유통",
     "테크",
     "일정 확정",
-    "기사 42건"
+    "기사 45건"
    ],
    "trend": {
     "latest": 67.34,
