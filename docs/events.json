@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T06:07:21+09:00",
+ "updated_at": "2026-12-10T07:39:27+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -1001,12 +1001,16 @@
    "date": "2026-12-10",
    "end": null,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "limited": "상시",
    "has_date": true,
-   "article_count": 46,
+   "article_count": 47,
    "link": "https://www.ceoscoredaily.com/page/view/2026120412380411909",
    "articles": [
+    {
+     "title": "미래 가전 한마당⋯ 삼성·LG, ‘CES 2027’ 앞두고 신기술 격돌",
+     "link": "https://www.viva100.com/article/20261209500690"
+    },
     {
      "title": "삼성도 뛰어든 AI 안경 시장…스마트폰 있는데 따로 살 이유는",
      "link": "https://www.kpinews.kr/newsView/1065597839555102"
@@ -1022,10 +1026,6 @@
     {
      "title": "하이닉스・삼성전자・네이버 다 아니었다… ‘꿈의 직장’ 1위 차지한 ...",
      "link": "https://www.wikitree.co.kr/articles/1181813"
-    },
-    {
-     "title": "41g 초경량에 패션·AI 더했다…삼성 AI 안경, 메타 독주 깰까",
-     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=371533"
     }
    ],
    "signal": 80,
@@ -1037,7 +1037,7 @@
     "대형 IP·유통",
     "테크",
     "일정 확정",
-    "기사 46건"
+    "기사 47건"
    ],
    "trend": {
     "latest": 67.34,
