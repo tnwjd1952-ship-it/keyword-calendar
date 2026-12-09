@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T10:14:51+09:00",
+ "updated_at": "2026-12-09T11:41:05+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -290,9 +290,13 @@
    "last_seen": "2026-12-09",
    "limited": "수량한정",
    "has_date": false,
-   "article_count": 89,
+   "article_count": 90,
    "link": "https://www.mk.co.kr/article/12212543",
    "articles": [
+    {
+     "title": "[Weekly 뷰티] 아모레퍼시픽·AP BEAUTY·에이피알·구다이글로벌",
+     "link": "https://www.startuptoday.co.kr/news/articleView.html?idxno=821316"
+    },
     {
      "title": "아모레퍼시픽, 고급 화장품 라인업 확대…에이피 뷰티 클렌징 제품 출시",
      "link": "http://www.paxetv.com/news/articleView.html?idxno=289001"
@@ -308,10 +312,6 @@
     {
      "title": "[핀포인트 줌인] 서경배의 15조원 비전…달라지는 아모레퍼시픽",
      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512335"
-    },
-    {
-     "title": "[오늘의 특가] 아모레몰, ‘2026 Winter 아모레 세일 페스타’ 개최…헌...",
-     "link": "https://www.ibabynews.com/news/articleView.html?idxno=157744"
     }
    ],
    "signal": 45,
@@ -322,7 +322,7 @@
     "한정",
     "대형 IP·유통",
     "뷰티",
-    "기사 89건"
+    "기사 90건"
    ],
    "trend": {
     "latest": 6.31,
@@ -342,12 +342,24 @@
    "date": "2026-12-02",
    "end": null,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "limited": "시즌반복",
    "has_date": false,
-   "article_count": 19,
+   "article_count": 22,
    "link": "https://zdnet.co.kr/view/?no=20261202084831",
    "articles": [
+    {
+     "title": "[유통家 단신] bhc·농심·스타벅스·배달의민족 등",
+     "link": "https://www.ezyeconomy.com/news/articleView.html?idxno=242657"
+    },
+    {
+     "title": "[기획] 스벅·메가커피 흥행 속 이디야의 고민",
+     "link": "https://www.tleaves.co.kr/news/articleView.html?idxno=10261"
+    },
+    {
+     "title": "[똑똑한한끼] 삼양식품, 농심, 스타벅스, BBQ, bhc, 파리바게뜨, 자연별...",
+     "link": "https://www.ekn.kr/web/view.php?key=20261209027010680"
+    },
     {
      "title": "\"다신 안 간다더니\"…불매운동에 휘청였던 스타벅스 '대반전'",
      "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612080207&t=NN"
@@ -355,18 +367,6 @@
     {
      "title": "스타벅스 문 열자마자 우르르…또 '오픈런' 벌어진 이유",
      "link": "https://www.hankyung.com/article/2026120873671"
-    },
-    {
-     "title": "신뢰 회복엔 말 아낀 스타벅스…‘4분기 흑자’ 자신한 이유 있었나",
-     "link": "https://www.g-enews.com/view.php?ud=202612081606322965740eacf404_1"
-    },
-    {
-     "title": "[트렌드 리뷰] 한옥 품은 남산 스타벅스서 누룽지 라떼 한잔",
-     "link": "https://www.cnbizm.com/news/articleView.html?idxno=324092"
-    },
-    {
-     "title": "\"커피보다 '이거\" 받으러 왔어요\"…스타벅스에 벌어진 일 [강윤지의 유...",
-     "link": "https://www.hankyung.com/article/202612074161i"
     }
    ],
    "signal": 55,
@@ -375,7 +375,7 @@
    "reasons": [
     "확산",
     "대형 IP·유통",
-    "기사 19건"
+    "기사 22건"
    ],
    "trend": {
     "latest": 20.61,
@@ -398,9 +398,13 @@
    "last_seen": "2026-12-09",
    "limited": "상시",
    "has_date": false,
-   "article_count": 6,
+   "article_count": 7,
    "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229511",
    "articles": [
+    {
+     "title": "무신사, 상하이서 K패션 인기 실감했다",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093040"
+    },
     {
      "title": "무신사, 상하이 팝업 흥행...3만 5천명 몰려",
      "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229511"
@@ -416,19 +420,15 @@
     {
      "title": "[유통레이더] 쿠팡, 신세계몰, 11번가, 코스맥스, 무신사, 매일유업, 롯...",
      "link": "https://daily.hankooki.com/news/articleView.html?idxno=1431219"
-    },
-    {
-     "title": "[잘먹잘살+]신세계몰·무신사뷰티·웅진·에듀윌·SK매직·롯데百·아모...",
-     "link": "https://www.businessplus.kr/news/articleView.html?idxno=120812"
     }
    ],
    "signal": 65,
    "spread": true,
-   "score": 93,
+   "score": 95,
    "reasons": [
     "확산",
     "이벤트·발표",
-    "기사 6건"
+    "기사 7건"
    ],
    "trend": {
     "latest": 36.58,
@@ -451,9 +451,17 @@
    "last_seen": "2026-12-09",
    "limited": "상시",
    "has_date": false,
-   "article_count": 91,
+   "article_count": 93,
    "link": "https://www.viva100.com/article/20261206500025",
    "articles": [
+    {
+     "title": "현대차·기아 ‘신차’가 몰려온다",
+     "link": "https://biz.heraldcorp.com/article/10963873?ref=naver"
+    },
+    {
+     "title": "현대차, 중형 SUV '더 뉴 싼타페' 내·외장 디자인 최초 공개",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454027"
+    },
     {
      "title": "[특징주] 전기차 세액공제·신차 기대감에 현대차그룹주 강세",
      "link": "https://www.viva100.com/article/20261209500294"
@@ -465,14 +473,6 @@
     {
      "title": "앞뒤 H 조명 다듬고 실내 화면 바꿨다…현대차 '더 뉴 싼타페' 첫 공개",
      "link": "https://www.newsinside.kr/news/articleView.html?idxno=5067385"
-    },
-    {
-     "title": "[2027 EV]① 현대차, 가격인하 여건 속 '신차 부족' 과제 풀까",
-     "link": "https://www.bloter.net/news/articleView.html?idxno=680780"
-    },
-    {
-     "title": "현대차,‘더 뉴 싼타페’미디어 시승 코앞 ‘정제된 존재감’ 예고",
-     "link": "https://sports.khan.co.kr/article/202612081822003?pt=nv"
     }
    ],
    "signal": 40,
@@ -481,7 +481,7 @@
    "reasons": [
     "확산",
     "테크",
-    "기사 91건"
+    "기사 93건"
    ],
    "trend": {
     "latest": 49.25,
@@ -896,9 +896,13 @@
    "last_seen": "2026-12-09",
    "limited": "상시",
    "has_date": false,
-   "article_count": 5,
+   "article_count": 6,
    "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2408502",
    "articles": [
+    {
+     "title": "LG생활건강 VDL·글린트, 日 큐텐 뷰티 어워즈 2년 연속 수상",
+     "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=133850"
+    },
     {
      "title": "LG생활건강 VDL·글린트, 일본 큐텐 뷰티 어워즈 수상",
      "link": "https://hbnpress.com/news/view/1065575327432017"
@@ -914,19 +918,15 @@
     {
      "title": "LG생활건강 ‘숨37°’, 美 코스트코 뚫었다…북미 유통망 확대",
      "link": "https://www.theguru.co.kr/news/article.html?no=110811"
-    },
-    {
-     "title": "[LG생활건강] 닥터노비드 20만개 판매 넘어…액상 콜라겐 신제품 출시",
-     "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2408502"
     }
    ],
    "signal": 15,
    "spread": false,
-   "score": 51,
+   "score": 53,
    "reasons": [
     "대형 IP·유통",
     "뷰티",
-    "기사 5건"
+    "기사 6건"
    ],
    "trend": {
     "latest": 1.69,
@@ -1024,9 +1024,21 @@
    "last_seen": "2026-12-09",
    "limited": "수량한정",
    "has_date": true,
-   "article_count": 17,
+   "article_count": 20,
    "link": "https://zdnet.co.kr/view/?no=20261209085157",
    "articles": [
+    {
+     "title": "락앤락, 기후 변화 대응 평가 A등급…세븐일레븐, 헬로키티 한정판 굿즈...",
+     "link": "https://www.newspost.kr/news/articleView.html?idxno=228259"
+    },
+    {
+     "title": "헬로키티 다이어리 일주일 만에 6만개 완판...세븐일레븐, 굿즈 4종 선보...",
+     "link": "https://www.mt.co.kr/living/2026/12/09/2026120910242347550"
+    },
+    {
+     "title": "세븐일레븐, 헬로키티 협업 흥행 이어간다...굿즈·케이크·주류 상품 강...",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141838"
+    },
     {
      "title": "\"헬로키티 굿즈 사세요\"…세븐일레븐, 크리스마스 한정판 4종 선보여",
      "link": "https://www.ddaily.co.kr/page/view/2026120909574746881"
@@ -1034,30 +1046,19 @@
     {
      "title": "세븐일레븐, 헬로키티 크리스마스 기획 상품 4종 출시",
      "link": "https://www.yna.co.kr/view/AKR20261209026900030?input=1195m"
-    },
-    {
-     "title": "세븐일레븐, 헬로키티 굿즈 완판…캐릭터 상품 매출 350%↑",
-     "link": "https://www.newsis.com/view/NISX20261209_0003901182"
-    },
-    {
-     "title": "세븐일레븐, 헬로키티 크리스마스 굿즈 4종 출시…다이어리 재판매",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=569826"
-    },
-    {
-     "title": "세븐일레븐, '헬로키티 크리스마스 굿즈' 출시···\"완판 기록 이어간다...",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2502301"
     }
    ],
-   "signal": 80,
+   "signal": 95,
    "spread": true,
-   "score": 130,
+   "score": 145,
    "reasons": [
     "확산",
+    "콜라보",
     "한정",
     "대형 IP·유통",
     "캐릭터",
     "일정 확정",
-    "기사 17건"
+    "기사 20건"
    ],
    "trend": {
     "latest": 0.06,
@@ -1080,9 +1081,13 @@
    "last_seen": "2026-12-09",
    "limited": "상시",
    "has_date": false,
-   "article_count": 5,
+   "article_count": 6,
    "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2408502",
    "articles": [
+    {
+     "title": "LG생활건강 VDL·글린트, 日 큐텐 뷰티 어워즈 2년 연속 수상",
+     "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=133850"
+    },
     {
      "title": "LG생활건강 VDL·글린트, 일본 큐텐 뷰티 어워즈 수상",
      "link": "https://hbnpress.com/news/view/1065575327432017"
@@ -1098,19 +1103,15 @@
     {
      "title": "LG생활건강 ‘숨37°’, 美 코스트코 뚫었다…북미 유통망 확대",
      "link": "https://www.theguru.co.kr/news/article.html?no=110811"
-    },
-    {
-     "title": "[LG생활건강] 닥터노비드 20만개 판매 넘어…액상 콜라겐 신제품 출시",
-     "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2408502"
     }
    ],
    "signal": 15,
    "spread": false,
-   "score": 51,
+   "score": 53,
    "reasons": [
     "대형 IP·유통",
     "뷰티",
-    "기사 5건"
+    "기사 6건"
    ],
    "trend": {
     "latest": 1.69,
@@ -1153,9 +1154,17 @@
    "last_seen": "2026-12-09",
    "limited": "상시",
    "has_date": true,
-   "article_count": 36,
+   "article_count": 38,
    "link": "https://www.ceoscoredaily.com/page/view/2026120412380411909",
    "articles": [
+    {
+     "title": "[특징주] 자이언트스텝, 삼성전자 AI 안경 출시 앞두고 XR주 강세에 상한...",
+     "link": "https://www.widedaily.com/news/articleView.html?idxno=306001"
+    },
+    {
+     "title": "[광고로 본 경영 : 삼성전자 ②] 세계를 사로잡은 삼성 광고…이재용, ...",
+     "link": "https://www.news2day.co.kr/article/20261203500203"
+    },
     {
      "title": "젠틀몬스터 AI 안경 10일 출시…삼성전자·구글 협업, 구매 전 확인할 5...",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16297031"
@@ -1167,14 +1176,6 @@
     {
      "title": "삼성전자·SK하이닉스·마이크론, CES 2027 총출동… “HBM 다음 격전지...",
      "link": "https://biz.chosun.com/it-science/ict/2026/12/09/HPJRGUYAEZAHXDXM3Y56M5QZIU/?utm_source=naver&utm_medium=original&utm_campaign=biz"
-    },
-    {
-     "title": "삼성·구글·젠몬 ‘AI 안경’ 후기…실시간 통·번역에 촬영까지",
-     "link": "https://www.kmib.co.kr/article/20261208502085"
-    },
-    {
-     "title": "[똑똑한패션&케어] 삼성물산 패션 르메르, 알로, 블랙야크 키즈, 세정 웰...",
-     "link": "https://www.ekn.kr/web/view.php?key=20261209023500543"
     }
    ],
    "signal": 80,
@@ -1186,7 +1187,7 @@
     "대형 IP·유통",
     "테크",
     "일정 확정",
-    "기사 36건"
+    "기사 38건"
    ],
    "trend": {
     "latest": 67.34,

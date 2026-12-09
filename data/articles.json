@@ -1,7 +1,399 @@
 {
- "updated_at": "2026-12-09T10:13:46+09:00",
- "count": 4482,
+ "updated_at": "2026-12-09T11:40:00+09:00",
+ "count": 4525,
  "articles": [
+  {
+   "title": "락앤락, 기후 변화 대응 평가 A등급…세븐일레븐, 헬로키티 한정판 굿즈...",
+   "link": "https://www.newspost.kr/news/articleView.html?idxno=228259",
+   "published_at": "2026-12-09T11:38:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-09T11:40:00+09:00"
+  },
+  {
+   "title": "현대차·기아 ‘신차’가 몰려온다",
+   "link": "https://biz.heraldcorp.com/article/10963873?ref=naver",
+   "published_at": "2026-12-09T11:36:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-09T11:40:00+09:00"
+  },
+  {
+   "title": "DK 센텔리안, 약국서 출발한 '마데카파마시아'...백화점 이어 홈쇼핑 진...",
+   "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108662",
+   "published_at": "2026-12-09T11:36:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-09T11:40:00+09:00"
+  },
+  {
+   "title": "[IT는 지금] 업스테이지 '솔라 미니 4.5', 글로벌 소형 AI 모델 최상위권...",
+   "link": "https://dealsite.co.kr/articles/174348",
+   "published_at": "2026-12-09T11:34:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-09T11:40:00+09:00"
+  },
+  {
+   "title": "DK 센텔리안, '마데카파마시아' 홈쇼핑 진출…신제품 앰플 출시",
+   "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7197965",
+   "published_at": "2026-12-09T11:34:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-09T11:40:00+09:00"
+  },
+  {
+   "title": "'맛집 골목'에서 '쇼핑 명소'로…북촌·서촌 소매업 매출 비중 3년 새 2배...",
+   "link": "https://www.widedaily.com/news/articleView.html?idxno=306036",
+   "published_at": "2026-12-09T11:32:00+09:00",
+   "queries": [
+    "올리브영 한정판"
+   ],
+   "collected_at": "2026-12-09T11:40:00+09:00"
+  },
+  {
+   "title": "차봇, 창립 10년 만에 'AI 모빌리티 기업' 선언...견적 상담 체계 바꾼다",
+   "link": "https://www.livebiz.today/news/articleView.html?idxno=207411",
+   "published_at": "2026-12-09T11:32:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-09T11:40:00+09:00"
+  },
+  {
+   "title": "[뷰티 인사이드] 에이피 뷰티·파켓·에이피알·더샘·토니모리...\"클렌...",
+   "link": "http://www.kdfnews.com/news/articleView.html?idxno=192007",
+   "published_at": "2026-12-09T11:32:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-09T11:40:00+09:00"
+  },
+  {
+   "title": "현대차·기아 74만 원·65만 원…퀘벡 신차 딜러 수수료 반환 소송 피소",
+   "link": "https://www.g-enews.com/view.php?ud=202612091122234455fbbec65dfb_1",
+   "published_at": "2026-12-09T11:30:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-09T11:40:00+09:00"
+  },
+  {
+   "title": "[유통家 단신] bhc·농심·스타벅스·배달의민족 등",
+   "link": "https://www.ezyeconomy.com/news/articleView.html?idxno=242657",
+   "published_at": "2026-12-09T11:26:00+09:00",
+   "queries": [
+    "스타벅스 굿즈",
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-09T11:40:00+09:00"
+  },
+  {
+   "title": "애플, 연체 시 앱·기능 잠그는 아이폰 할부 금융 도입…소비자 권리 침...",
+   "link": "https://www.widedaily.com/news/articleView.html?idxno=306027",
+   "published_at": "2026-12-09T11:26:00+09:00",
+   "queries": [
+    "애플 신제품 발표",
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-09T11:40:00+09:00"
+  },
+  {
+   "title": "일론 머스크가 던진 '자율주행 캠핑카' 구상…뭐가 다르나",
+   "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721660",
+   "published_at": "2026-12-09T11:20:00+09:00",
+   "queries": [
+    "테슬라 로드스터"
+   ],
+   "collected_at": "2026-12-09T11:40:00+09:00"
+  },
+  {
+   "title": "LG생활건강 VDL·글린트, 日 큐텐 뷰티 어워즈 2년 연속 수상",
+   "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=133850",
+   "published_at": "2026-12-09T11:16:00+09:00",
+   "queries": [
+    "LG생활건강 출시"
+   ],
+   "collected_at": "2026-12-09T11:40:00+09:00"
+  },
+  {
+   "title": "오픈AI, 정기현 신임 한국 대표 선임",
+   "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065579024662000",
+   "published_at": "2026-12-09T11:12:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-09T11:40:00+09:00"
+  },
+  {
+   "title": "무신사, 상하이서 K패션 인기 실감했다",
+   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093040",
+   "published_at": "2026-12-09T11:12:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-09T11:40:00+09:00"
+  },
+  {
+   "title": "건축·도로 등 7개 분야 건설기준 디지털화 완료…내년 상반기 무료 공...",
+   "link": "https://idsn.co.kr/news/view/1065578600726223",
+   "published_at": "2026-12-09T11:10:00+09:00",
+   "queries": [
+    "삼성전자 발표회"
+   ],
+   "collected_at": "2026-12-09T11:40:00+09:00"
+  },
+  {
+   "title": "에이피 뷰티, 안티에이징 라인 ‘프라임 리저브’ 클렌저 출시",
+   "link": "http://kor.theasian.asia/archives/424523",
+   "published_at": "2026-12-09T11:10:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-09T11:40:00+09:00"
+  },
+  {
+   "title": "DK 센텔리안, ‘마데카파마시아’ 현대홈쇼핑 론칭…‘테카플러스포뮬...",
+   "link": "https://www.socialvalue.kr/news/view/1065578758232182",
+   "published_at": "2026-12-09T11:08:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-09T11:40:00+09:00"
+  },
+  {
+   "title": "현대차, 중형 SUV '더 뉴 싼타페' 내·외장 디자인 최초 공개",
+   "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454027",
+   "published_at": "2026-12-09T11:06:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-09T11:40:00+09:00"
+  },
+  {
+   "title": "[기획] 스벅·메가커피 흥행 속 이디야의 고민",
+   "link": "https://www.tleaves.co.kr/news/articleView.html?idxno=10261",
+   "published_at": "2026-12-09T11:04:00+09:00",
+   "queries": [
+    "스타벅스 굿즈"
+   ],
+   "collected_at": "2026-12-09T11:40:00+09:00"
+  },
+  {
+   "title": "크림, ‘스미스앤레더’ 인니 2차 팝업 흥행",
+   "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229515",
+   "published_at": "2026-12-09T11:04:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-09T11:40:00+09:00"
+  },
+  {
+   "title": "[똑똑한한끼] 삼양식품, 농심, 스타벅스, BBQ, bhc, 파리바게뜨, 자연별...",
+   "link": "https://www.ekn.kr/web/view.php?key=20261209027010680",
+   "published_at": "2026-12-09T11:00:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-09T11:40:00+09:00"
+  },
+  {
+   "title": "헬로키티 다이어리 일주일 만에 6만개 완판...세븐일레븐, 굿즈 4종 선보...",
+   "link": "https://www.mt.co.kr/living/2026/12/09/2026120910242347550",
+   "published_at": "2026-12-09T10:59:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-09T11:40:00+09:00"
+  },
+  {
+   "title": "차봇, ‘차봇 3.0’ 선포…데이터 기반 AI 모빌리티 기업 전환",
+   "link": "https://biz.chosun.com/it-science/ict/2026/12/09/6AOMFKY5FFCCBO7LV2XSIWB3HM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "published_at": "2026-12-09T10:59:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-09T11:40:00+09:00"
+  },
+  {
+   "title": "세븐일레븐, 헬로키티 협업 흥행 이어간다...굿즈·케이크·주류 상품 강...",
+   "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141838",
+   "published_at": "2026-12-09T10:58:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-09T11:40:00+09:00"
+  },
+  {
+   "title": "전통 ‘갓’부터 미니케이크까지…연말 홀리데이 케이크 대전",
+   "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/08/2026120880141.html",
+   "published_at": "2026-12-09T10:52:00+09:00",
+   "queries": [
+    "헬로키티 한정",
+    "스타벅스 굿즈"
+   ],
+   "collected_at": "2026-12-09T11:40:00+09:00"
+  },
+  {
+   "title": "[특징주] 자이언트스텝, 삼성전자 AI 안경 출시 앞두고 XR주 강세에 상한...",
+   "link": "https://www.widedaily.com/news/articleView.html?idxno=306001",
+   "published_at": "2026-12-09T10:50:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-09T11:40:00+09:00"
+  },
+  {
+   "title": "고유의 견고한 실루엣 유지한 '더 뉴 싼타페' 디자인 첫 선",
+   "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305798",
+   "published_at": "2026-12-09T10:48:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-09T11:40:00+09:00"
+  },
+  {
+   "title": "글로벌 누적 조회수 1억 돌파… 네이버웹툰, 용산에서 '이 작품' 릴레이...",
+   "link": "https://www.wikitree.co.kr/articles/1181647",
+   "published_at": "2026-12-09T10:46:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-09T11:40:00+09:00"
+  },
+  {
+   "title": "에이피알 메디큐브, 미국·유럽 아마존서 역대 최대 월매출 기록",
+   "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=770084",
+   "published_at": "2026-12-09T10:46:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-09T11:40:00+09:00"
+  },
+  {
+   "title": "[Weekly 뷰티] 아모레퍼시픽·AP BEAUTY·에이피알·구다이글로벌",
+   "link": "https://www.startuptoday.co.kr/news/articleView.html?idxno=821316",
+   "published_at": "2026-12-09T10:42:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-09T11:40:00+09:00"
+  },
+  {
+   "title": "에이피 뷰티 '프라임 리저브 리트리니티 오일 인 젤 클렌저' 출시",
+   "link": "http://www.bokuennews.com/news/article.html?no=288392",
+   "published_at": "2026-12-09T10:40:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-09T11:40:00+09:00"
+  },
+  {
+   "title": "에이피 뷰티, 안티에이징 케어 클렌징까지 확대",
+   "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=6517",
+   "published_at": "2026-12-09T10:40:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-09T11:40:00+09:00"
+  },
+  {
+   "title": "콜마 뷰티·제약 해외 승부수",
+   "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367261",
+   "published_at": "2026-12-09T10:40:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시",
+    "LG생활건강 출시"
+   ],
+   "collected_at": "2026-12-09T11:40:00+09:00"
+  },
+  {
+   "title": "크림, ‘스미스앤레더 인니 팝업’ 주말 매출 3배↑… 내년 플래그십 추...",
+   "link": "https://www.fashionbiz.co.kr/article/231719",
+   "published_at": "2026-12-09T10:34:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-09T11:40:00+09:00"
+  },
+  {
+   "title": "에이피 뷰티, 안티에이징 라인 '프라임 리저브'에 클렌저 추가…'리트리...",
+   "link": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255835",
+   "published_at": "2026-12-09T10:34:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-09T11:40:00+09:00"
+  },
+  {
+   "title": "[광고로 본 경영 : 삼성전자 ②] 세계를 사로잡은 삼성 광고…이재용, ...",
+   "link": "https://www.news2day.co.kr/article/20261203500203",
+   "published_at": "2026-12-09T10:30:00+09:00",
+   "queries": [
+    "갤럭시 언팩",
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-09T11:40:00+09:00"
+  },
+  {
+   "title": "태영코스메틱, 보토시카 신제품 ‘더마 리프팅 듀얼 BB’ 출시 예정",
+   "link": "https://biz.chosun.com/industry/business_info/2026/12/09/FIG3ZOBD2FBR5F2BMDKD5KES6Y/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "published_at": "2026-12-09T10:22:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-09T11:40:00+09:00"
+  },
+  {
+   "title": "KB국민은행, 민음사 한정판 다이어리 증정 이벤트…'텍스트힙' 열풍 잇...",
+   "link": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80144",
+   "published_at": "2026-12-09T10:20:00+09:00",
+   "queries": [
+    "한정판 콜라보"
+   ],
+   "collected_at": "2026-12-09T11:40:00+09:00"
+  },
+  {
+   "title": "차봇, 새 BI와 함께 '차봇 3.0' 선포…AI 모빌리티 기업 전환",
+   "link": "https://www.epnc.co.kr/news/articleView.html?idxno=410943",
+   "published_at": "2026-12-09T10:20:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-09T11:40:00+09:00"
+  },
+  {
+   "title": "100만 운전자 데이터에 AI 접목…차봇, 모빌리티 플랫폼 진화",
+   "link": "https://www.fnnews.com/news/202612090959340544",
+   "published_at": "2026-12-09T10:15:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-09T11:40:00+09:00"
+  },
+  {
+   "title": "\"차 고를 땐 확신, 탈 땐 안심\"…차봇, ‘AI 컨시어지’ 앞세워 3.0 시대...",
+   "link": "https://zdnet.co.kr/view/?no=20261209101454",
+   "published_at": "2026-12-09T10:15:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-09T11:40:00+09:00"
+  },
+  {
+   "title": "[제약·바이오 브리핑]셀트리온·종근당바이오·JW중외제약·동화약품·...",
+   "link": "https://www.businessplus.kr/news/articleView.html?idxno=121171",
+   "published_at": "2026-12-09T10:14:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-09T11:40:00+09:00"
+  },
   {
    "title": "신형 '싼타페', 얼굴·뒷태 디자인 다듬었다…'H-엣지 라이팅' 품고 출격",
    "link": "https://www.newsis.com/view/NISX20261209_0003901272",
