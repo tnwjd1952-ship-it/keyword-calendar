@@ -1,8 +1,65 @@
 {
- "updated_at": "2026-12-09T23:55:31+09:00",
+ "updated_at": "2026-12-10T01:42:10+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
+  {
+   "id": "50722d7f45",
+   "brand": "세븐일레븐",
+   "ip": "헬로키티",
+   "round": null,
+   "group": "출시",
+   "category": "캐릭터",
+   "title": "[세븐일레븐×헬로키티] MD 출시",
+   "date": "2026-12-09",
+   "end": null,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-09",
+   "limited": "수량한정",
+   "has_date": true,
+   "article_count": 27,
+   "link": "https://zdnet.co.kr/view/?no=20261209085157",
+   "articles": [
+    {
+     "title": "세븐일레븐, 헬로키티 크리스마스 굿즈 4종 출시",
+     "link": "https://www.ngetnews.com/news/articleView.html?idxno=556878"
+    },
+    {
+     "title": "세븐일레븐, 헬로키티 크리스마스 굿즈 4종 출시 … 캐릭터 상품 매출 ...",
+     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93515"
+    },
+    {
+     "title": "세븐일레븐, 캐릭터 상품 매출 350% 급증…헬로키티 굿즈 흥행 잇는다",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215936"
+    },
+    {
+     "title": "세븐일레븐, 헬로키티 협업 상품 잇단 완판···크리스마스 굿즈 4종 출...",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=156396"
+    },
+    {
+     "title": "세븐일레븐, 캐릭터 상품 매출 350% 증가…헬로키티 굿즈 확대",
+     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7198046"
+    }
+   ],
+   "signal": 95,
+   "spread": true,
+   "score": 145,
+   "reasons": [
+    "확산",
+    "콜라보",
+    "한정",
+    "대형 IP·유통",
+    "캐릭터",
+    "일정 확정",
+    "기사 27건"
+   ],
+   "trend": {
+    "latest": 0.06,
+    "baseline": 0.04,
+    "ratio": 0.12
+   },
+   "important": true
+  },
   {
    "id": "6578b774ed",
    "brand": "올리브영",
@@ -546,81 +603,6 @@
    "important": true
   },
   {
-   "id": "3747a495e2",
-   "brand": "스타벅스",
-   "ip": "헬로키티",
-   "round": 1,
-   "group": "증정",
-   "category": "캐릭터",
-   "title": "[스타벅스×헬로키티] 1차 리유저블컵 증정",
-   "date": "2026-12-03",
-   "end": null,
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-06",
-   "limited": "상시",
-   "has_date": true,
-   "article_count": 6,
-   "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196535",
-   "articles": [
-    {
-     "title": "스타벅스, 다시 대기줄 세운 프리퀀시·헬로키티 덕에 결제액 연중 최대",
-     "link": "https://www.etoday.co.kr/news/view/2657305"
-    },
-    {
-     "title": "프리퀀시·헬로키티에 다시 줄 섰다…스타벅스 결제액 연중 최대",
-     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261204235404vj1"
-    },
-    {
-     "title": "키티 컵에 다시 줄 선 고객들…스타벅스, 적자 벗어날까 [D테일]",
-     "link": "https://www.ddaily.co.kr/page/view/2026120514290036895"
-    },
-    {
-     "title": "불매 멈췄나... 스타벅스 '헬로키티 리유저블 컵 1차' 오늘까지, 2차 일...",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1197317"
-    },
-    {
-     "title": "SNS에서 난리 난 스타벅스 '헬로키티 컵'…이렇게 해야 받을 수 있다",
-     "link": "https://www.wikitree.co.kr/articles/1179250"
-    }
-   ],
-   "signal": 50,
-   "spread": false,
-   "score": 88,
-   "reasons": [
-    "이벤트·발표",
-    "대형 IP·유통",
-    "캐릭터",
-    "일정 확정",
-    "기사 6건"
-   ],
-   "trend": {
-    "latest": 2.4,
-    "baseline": 1.36,
-    "ratio": 1.76
-   },
-   "important": false,
-   "history": {
-    "hits": 6,
-    "spread": 3,
-    "examples": [
-     {
-      "title": "[스타벅스×헬로키티] MD 출시",
-      "date": "2026-11-16",
-      "article_count": 26,
-      "spread": true,
-      "link": "https://www.insight.co.kr/news/582211"
-     },
-     {
-      "title": "[스타벅스] MD 출시",
-      "date": "2026-11-15",
-      "article_count": 73,
-      "spread": true,
-      "link": "http://www.srtimes.kr/news/articleView.html?idxno=218713"
-     }
-    ]
-   }
-  },
-  {
    "id": "2f4e60ec69",
    "brand": "다이소",
    "ip": null,
@@ -948,189 +930,6 @@
   }
  ],
  "events": [
-  {
-   "id": "50722d7f45",
-   "brand": "세븐일레븐",
-   "ip": "헬로키티",
-   "round": null,
-   "group": "출시",
-   "category": "캐릭터",
-   "title": "[세븐일레븐×헬로키티] MD 출시",
-   "date": "2026-12-09",
-   "end": null,
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-09",
-   "limited": "수량한정",
-   "has_date": true,
-   "article_count": 27,
-   "link": "https://zdnet.co.kr/view/?no=20261209085157",
-   "articles": [
-    {
-     "title": "세븐일레븐, 헬로키티 크리스마스 굿즈 4종 출시",
-     "link": "https://www.ngetnews.com/news/articleView.html?idxno=556878"
-    },
-    {
-     "title": "세븐일레븐, 헬로키티 크리스마스 굿즈 4종 출시 … 캐릭터 상품 매출 ...",
-     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93515"
-    },
-    {
-     "title": "세븐일레븐, 캐릭터 상품 매출 350% 급증…헬로키티 굿즈 흥행 잇는다",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215936"
-    },
-    {
-     "title": "세븐일레븐, 헬로키티 협업 상품 잇단 완판···크리스마스 굿즈 4종 출...",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=156396"
-    },
-    {
-     "title": "세븐일레븐, 캐릭터 상품 매출 350% 증가…헬로키티 굿즈 확대",
-     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7198046"
-    }
-   ],
-   "signal": 95,
-   "spread": true,
-   "score": 145,
-   "reasons": [
-    "확산",
-    "콜라보",
-    "한정",
-    "대형 IP·유통",
-    "캐릭터",
-    "일정 확정",
-    "기사 27건"
-   ],
-   "trend": {
-    "latest": 0.06,
-    "baseline": 0.04,
-    "ratio": 0.12
-   },
-   "important": true
-  },
-  {
-   "id": "96b55f5fa5",
-   "brand": "LG생활건강",
-   "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "뷰티",
-   "title": "[LG생활건강] 신상 출시",
-   "date": "2026-12-09",
-   "end": null,
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 9,
-   "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2408502",
-   "articles": [
-    {
-     "title": "[오늘의 뷰티] LG생활건강·몽클로스·애경산업·에이피알·파켓",
-     "link": "http://www.financialreview.co.kr/news/articleView.html?idxno=47005"
-    },
-    {
-     "title": "[민주 유통가] LG생활건강·에이피알·아모레퍼시픽",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=173821"
-    },
-    {
-     "title": "[뷰티 트랜드] LG생활건강 VDL·글린트, 큐텐 뷰티 어워즈 2년 연속 수상...",
-     "link": "https://www.ibabynews.com/news/articleView.html?idxno=157779"
-    },
-    {
-     "title": "LG생활건강 VDL·글린트, 日 큐텐 뷰티 어워즈 2년 연속 수상",
-     "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=133850"
-    },
-    {
-     "title": "LG생활건강 VDL·글린트, 일본 큐텐 뷰티 어워즈 수상",
-     "link": "https://hbnpress.com/news/view/1065575327432017"
-    }
-   ],
-   "signal": 15,
-   "spread": false,
-   "score": 58,
-   "reasons": [
-    "대형 IP·유통",
-    "뷰티",
-    "기사 9건"
-   ],
-   "trend": {
-    "latest": 1.69,
-    "baseline": 1.66,
-    "ratio": 1.02
-   },
-   "important": false,
-   "history": {
-    "hits": 2,
-    "spread": 0,
-    "examples": [
-     {
-      "title": "[LG생활건강] 신상 출시",
-      "date": "2026-11-23",
-      "article_count": 64,
-      "spread": false,
-      "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=50773"
-     },
-     {
-      "title": "[LG생활건강] 한정판 출시",
-      "date": "2026-11-05",
-      "article_count": 16,
-      "spread": false,
-      "link": "http://www.apparelnews.co.kr/news/news_view/?idx=228761"
-     }
-    ]
-   }
-  },
-  {
-   "id": "212af9567f",
-   "brand": "애플",
-   "ip": "아이폰",
-   "round": null,
-   "group": "출시",
-   "category": "테크",
-   "title": "[애플 아이폰] 신상 출시",
-   "date": "2026-12-09",
-   "end": null,
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 6,
-   "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602857",
-   "articles": [
-    {
-     "title": "아이폰 출시 전략 바꾼 애플…삼성, 상반기 독주체제 흔들리나",
-     "link": "https://www.metroseoul.co.kr/article/20261209500940"
-    },
-    {
-     "title": "가짜 앱도 통과한 애플 앱스토어…폐쇄형 아이폰 생태계는 안전한가",
-     "link": "https://www.itdaily.kr/news/articleView.html?idxno=243553"
-    },
-    {
-     "title": "애플, 연체 시 앱·기능 잠그는 아이폰 할부 금융 도입…소비자 권리 침...",
-     "link": "https://www.widedaily.com/news/articleView.html?idxno=306027"
-    },
-    {
-     "title": "[디지털포스트 모닝픽] 아이폰 기기값 연체 시 '앱 잠금'... 애플, 새 할...",
-     "link": "https://www.ilovepc.co.kr/news/articleView.html?idxno=61618"
-    },
-    {
-     "title": "\"할부금 밀리면 앱 잠긴다\"…애플, 새 아이폰 할부 금융 도입",
-     "link": "https://www.newsis.com/view/NISX20261208_0003900779"
-    }
-   ],
-   "signal": 15,
-   "spread": false,
-   "score": 53,
-   "reasons": [
-    "대형 IP·유통",
-    "테크",
-    "기사 6건"
-   ],
-   "trend": {
-    "latest": 2.89,
-    "baseline": 2.91,
-    "ratio": 0.99
-   },
-   "important": false
-  },
   {
    "id": "a17ad81944",
    "brand": "삼성전자",
