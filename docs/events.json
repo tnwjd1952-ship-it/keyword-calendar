@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T14:40:25+09:00",
+ "updated_at": "2026-12-10T16:49:33+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -348,9 +348,13 @@
    "last_seen": "2026-12-10",
    "limited": "상시",
    "has_date": false,
-   "article_count": 98,
+   "article_count": 99,
    "link": "https://www.viva100.com/article/20261206500025",
    "articles": [
+    {
+     "title": "현대차 '싼타페' 두 번 실패는 없다, 디자인 반전 호평에 호세 무뇨스도...",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454195"
+    },
     {
      "title": "[코리아 테크 페스티벌] 레고처럼 조립하는 차체…현대차·기아 PBV 기술...",
      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306103"
@@ -366,10 +370,6 @@
     {
      "title": "현대차그룹, 기술·디자인·ESG 삼박자 성과… 수소차 기네스 경신에 신...",
      "link": "http://www.popcornnews.net/news/articleView.html?idxno=143432"
-    },
-    {
-     "title": "[현대차·기아 포커스] 현대차·기아, 미래차 경쟁력 강화…새 싼타페·...",
-     "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204191"
     }
    ],
    "signal": 55,
@@ -379,7 +379,7 @@
     "확산",
     "한정",
     "테크",
-    "기사 98건"
+    "기사 99건"
    ],
    "trend": {
     "latest": 47.36,
@@ -449,16 +449,24 @@
    "round": null,
    "group": "출시",
    "category": "유통·식음료",
-   "title": "[무신사] 콜라보",
+   "title": "[무신사] 신상 출시",
    "date": "2026-12-03",
    "end": null,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "limited": "상시",
    "has_date": true,
-   "article_count": 23,
+   "article_count": 25,
    "link": "https://www.kukinews.com/article/view/kuk202611300054",
    "articles": [
+    {
+     "title": "메타, AI 에이전트 '뮤즈' 한국 출시…무신사·요기요·쏘카 등과 제휴",
+     "link": "https://www.widedaily.com/news/articleView.html?idxno=306137"
+    },
+    {
+     "title": "메타 AI 비서 '뮤즈' 韓 상륙…무신사·올리브영·요기요·쏘카와 맞손",
+     "link": "https://www.newsis.com/view/NISX20261210_0003903069"
+    },
     {
      "title": "[MD라이프] 무신사 스탠다드 제주 도남점, 개장 11일 만에 거래액 10억 돌...",
      "link": "https://www.mydaily.co.kr/page/view/2026120719574247576"
@@ -470,14 +478,6 @@
     {
      "title": "무신사, 보이그룹 '롱샷'과 '한국의 겨울' 화보 공개",
      "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229442"
-    },
-    {
-     "title": "11일 만에 10억 팔았다…무신사·유니클로가 제주로 몰리는 이유",
-     "link": "https://www.segye.com/newsView/20261207502582?OutUrl=naver"
-    },
-    {
-     "title": "[유프로의 AI 픽] \"무신사 블프 4132억원 신화, 올영세일 막차!\" 패션·뷰...",
-     "link": "https://www.mediapen.com/news/view/1142580"
     }
    ],
    "signal": 65,
@@ -487,7 +487,7 @@
     "확산",
     "콜라보",
     "일정 확정",
-    "기사 23건"
+    "기사 25건"
    ],
    "trend": {
     "latest": 37.4,
@@ -507,16 +507,12 @@
    "date": "2026-12-02",
    "end": null,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-09",
    "limited": "상시",
    "has_date": false,
-   "article_count": 10,
+   "article_count": 9,
    "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229511",
    "articles": [
-    {
-     "title": "메타 AI 비서 '뮤즈' 韓 상륙…무신사·올리브영·요기요·쏘카와 맞손",
-     "link": "https://www.newsis.com/view/NISX20261210_0003903069"
-    },
     {
      "title": "체급 키운 무신사, CJ올리브영 상대로 '내용증명' 선공 날린 이유는?",
      "link": "http://www.financialreview.co.kr/news/articleView.html?idxno=46994"
@@ -532,22 +528,26 @@
     {
      "title": "무신사, 상하이 팝업 흥행...3만 5천명 몰려",
      "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229511"
+    },
+    {
+     "title": "패션 플랫폼 넘어 글로벌 유통 거점으로… 무신사, 성장 무대 넓힌다",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3455444"
     }
    ],
    "signal": 65,
    "spread": true,
-   "score": 100,
+   "score": 98,
    "reasons": [
     "확산",
     "이벤트·발표",
-    "기사 10건"
+    "기사 9건"
    ],
    "trend": {
     "latest": 37.4,
     "baseline": 49.91,
     "ratio": 0.75
    },
-   "important": true
+   "important": false
   },
   {
    "id": "6af56a1dfe",
@@ -801,12 +801,20 @@
    "date": "2026-12-09",
    "end": null,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "limited": "상시",
    "has_date": false,
-   "article_count": 4,
+   "article_count": 6,
    "link": "https://www.businessplus.kr/news/articleView.html?idxno=120809",
    "articles": [
+    {
+     "title": "[유통가 오늘] 쿠팡이츠ㆍ홈앤쇼핑ㆍ세븐일레븐ㆍ이랜드이츠",
+     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1027607"
+    },
+    {
+     "title": "세븐일레븐, 성시경 손잡고 3900원 프리미엄 육개장라면 출시",
+     "link": "https://www.viva100.com/article/20261210500824"
+    },
     {
      "title": "세븐일레븐, 캐릭터 상품 매출 350%↑···IP 협업 확대",
      "link": "http://www.finomy.com/news/articleView.html?idxno=269416"
@@ -818,19 +826,16 @@
     {
      "title": "세븐일레븐, 헬로티티 크리스마스 기획 굿즈 4종 출시",
      "link": "https://www.etnews.com/20261209000077"
-    },
-    {
-     "title": "[잘먹잘살+]세븐일레븐·이마트24·BBQ·오뚜기·동서식품·롯데칠성·오...",
-     "link": "https://www.businessplus.kr/news/articleView.html?idxno=120809"
     }
    ],
    "signal": 15,
    "spread": false,
-   "score": 38,
+   "score": 43,
    "reasons": [
     "콜라보",
-    "기사 4건"
+    "기사 6건"
    ],
+   "important": false,
    "history": {
     "hits": 2,
     "spread": 0,
@@ -868,9 +873,13 @@
    "last_seen": "2026-12-10",
    "limited": "상시",
    "has_date": true,
-   "article_count": 54,
+   "article_count": 55,
    "link": "https://www.ceoscoredaily.com/page/view/2026120412380411909",
    "articles": [
+    {
+     "title": "\"사람처럼 정교하게\"…삼성전자·LG전자, CES서 휴머노이드 대전",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1434287"
+    },
     {
      "title": "삼성웰스토리, 2027 F&B 키워드 선정…“대체식품·AI 소비자”",
      "link": "https://www.dt.co.kr/article/12100010?ref=naver"
@@ -886,10 +895,6 @@
     {
      "title": "대추씨로 커피 만들고 AI에 신제품 평가 맡긴다...삼성웰스토리가 꼽은...",
      "link": "https://www.chosun.com/economy/market_trend/2026/12/10/G22YTRHCURGFZN6K4IPPCAJBTY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news"
-    },
-    {
-     "title": "삼성전자 '맥세이프·Qi2 호환 자석 내장' 신형 포터블 SSD 출시",
-     "link": "https://www.theguru.co.kr/news/article.html?no=110886"
     }
    ],
    "signal": 80,
@@ -901,7 +906,7 @@
     "대형 IP·유통",
     "테크",
     "일정 확정",
-    "기사 54건"
+    "기사 55건"
    ],
    "trend": {
     "latest": 62.85,

@@ -1,7 +1,448 @@
 {
- "updated_at": "2026-12-10T14:39:19+09:00",
- "count": 4914,
+ "updated_at": "2026-12-10T16:48:25+09:00",
+ "count": 4958,
  "articles": [
+  {
+   "title": "향기로 만나는 서울…서울시×어노브, 내일 헤어 마스크 등 출시",
+   "link": "https://www.seoul.co.kr/news/publicnews/2026/12/10/20261210500234?wlog_tag3=naver",
+   "published_at": "2026-12-10T16:46:00+09:00",
+   "queries": [
+    "뷰티 한정판 출시"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "[유통갤러리] 11번가, 메타 '뮤즈' 연동 추진 外",
+   "link": "https://theviewers.co.kr/View.aspx?No=4352671",
+   "published_at": "2026-12-10T16:42:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "전동화 승부 건 KGM…‘렉스턴 PHEV’에 눌러 담은 기술",
+   "link": "https://economist.co.kr/article/view/ecn202612100032",
+   "published_at": "2026-12-10T16:37:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "[더밸류 브리핑] 오늘의 ETF 소식...미래에셋자산운용·한국투자신탁운...",
+   "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204256",
+   "published_at": "2026-12-10T16:34:00+09:00",
+   "queries": [
+    "스타벅스 굿즈",
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "AI가 가전 판도 가른다, 비전 대결 점화 [뉴스Q]",
+   "link": "https://www.newsq.co.kr/news/articleView.html?idxno=501245",
+   "published_at": "2026-12-10T16:28:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "수익률 긍정적이라는 기아 주식...100주 있으면 배당금 얼마?",
+   "link": "https://www.wikitree.co.kr/articles/1182174",
+   "published_at": "2026-12-10T16:28:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "넷마블·넥슨, 연말 콘텐츠 강화…그라비티 '아르타' 콘솔 시장 진출",
+   "link": "http://www.popcornnews.net/news/articleView.html?idxno=143679",
+   "published_at": "2026-12-10T16:28:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "코리아세븐, 캐릭터 IP로 상품 차별화…'굿즈 경제' 공략",
+   "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196081",
+   "published_at": "2026-12-10T16:26:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "챗GPT, 미국 아이폰 앱 2년 연속 1위...제미나이 10위서 2위로",
+   "link": "https://www.aitimes.com/news/articleView.html?idxno=218308",
+   "published_at": "2026-12-10T16:26:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "지역 성장산업·정책 한자리에…2026 지방시대 엑스포 청주서 개막",
+   "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216039",
+   "published_at": "2026-12-10T16:22:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "롯데하이마트, 20년 된 징글로 마케팅 재가동…광고 화제성 매출로 잇는...",
+   "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216034",
+   "published_at": "2026-12-10T16:22:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "[유통가 오늘] 쿠팡이츠ㆍ홈앤쇼핑ㆍ세븐일레븐ㆍ이랜드이츠",
+   "link": "https://www.cnbnews.com/news/articleView.html?idxno=1027607",
+   "published_at": "2026-12-10T16:22:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "롯데백화점·신세계백화점·현대리바트, 할인·웰니스·맞춤형 가구로 ...",
+   "link": "https://sateconomy.co.kr/news/view/1065595724133265",
+   "published_at": "2026-12-10T16:16:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "K-바이오헬스 수출 337억 달러 전망…화장품·바이오의약품 성장 견인",
+   "link": "https://www.m-i.kr/news/articleView.html?idxno=2029666",
+   "published_at": "2026-12-10T16:14:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "'승무원 미스트'로 5000억 신화…반성연의 뷰티 비결[라이프 인사이드]",
+   "link": "https://www.newsway.co.kr/news/view?ud=2026121015494321979",
+   "published_at": "2026-12-10T16:14:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "[유통 레이더] 매일유업·롯데웰푸드·롯데물산, 사회와 동행… 셰프학...",
+   "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204243",
+   "published_at": "2026-12-10T16:10:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "[의료기기업계 소식] 12월 10일",
+   "link": "http://www.doctorstimes.com/news/articleView.html?idxno=241533",
+   "published_at": "2026-12-10T16:08:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "[제약업계 소식] 12월 10일",
+   "link": "http://www.doctorstimes.com/news/articleView.html?idxno=241528",
+   "published_at": "2026-12-10T16:08:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "K뷰티 호황에 바이오헬스 수출…내년 388억달러 전망",
+   "link": "https://www.mediaus.co.kr/news/articleView.html?idxno=319515",
+   "published_at": "2026-12-10T16:04:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "디지털터치 '진격의 거인 3' PS5 등 발매",
+   "link": "https://www.tgdaily.co.kr/news/articleView.html?idxno=408502",
+   "published_at": "2026-12-10T16:02:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "[체험기] '커졌고 강력했다'…역대급 성능 갤럭시 워치 울트라2",
+   "link": "https://www.econovill.com/news/articleView.html?idxno=760324",
+   "published_at": "2026-12-10T16:00:00+09:00",
+   "queries": [
+    "갤럭시 언팩"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "“새벽 빗속 4시부터 줄섰는데 품절”…맥도날드 ‘치이카와’ 오픈런...",
+   "link": "https://www.mk.co.kr/article/12231070",
+   "published_at": "2026-12-10T15:58:00+09:00",
+   "queries": [
+    "굿즈 오픈런",
+    "굿즈 품절 대란"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "스마트폰 앱 재유입 광고비 53조 원…증가율은 신규 고객 확보의 2.5배",
+   "link": "https://www.kgnews.co.kr/news/article.html?no=923325",
+   "published_at": "2026-12-10T15:58:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "메타, AI 에이전트 '뮤즈' 한국 출시…무신사·요기요·쏘카 등과 제휴",
+   "link": "https://www.widedaily.com/news/articleView.html?idxno=306137",
+   "published_at": "2026-12-10T15:58:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "캐릭터에 할인까지…식품업계, 연말 디저트 경쟁 '후끈'",
+   "link": "https://www.namdonews.com/news/articleView.html?idxno=931956",
+   "published_at": "2026-12-10T15:52:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "500만원짜리 명품가방 출고가, 현지 취재로 폭로... 믿기지 않는 액수",
+   "link": "https://www.wikitree.co.kr/articles/1182156",
+   "published_at": "2026-12-10T15:52:00+09:00",
+   "queries": [
+    "명품 뷰티 한정판"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "아이폰에서도 파이어폭스 무료 VPN 쓴다…월 5GB 데이터 제공",
+   "link": "https://kbench.com/?q=node/284067",
+   "published_at": "2026-12-10T15:50:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "스마트폰 밖으로 나온 갤럭시 생태계…삼성 인텔리전트 아이웨어, 메타...",
+   "link": "https://www.ddaily.co.kr/page/view/2026121014465806802",
+   "published_at": "2026-12-10T15:49:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "현대차 '싼타페' 두 번 실패는 없다, 디자인 반전 호평에 호세 무뇨스도...",
+   "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454195",
+   "published_at": "2026-12-10T15:44:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "겨울 패딩 최대 80% 할인…롯데백화점 대전점 11일부터 할인전",
+   "link": "https://www.news1.kr/local/daejeon-chungnam/6382873",
+   "published_at": "2026-12-10T15:43:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "KGM 렉스턴 PHEV, 전기로만 141km 주행…464마력 고성능 SUV로 변신",
+   "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321924",
+   "published_at": "2026-12-10T15:40:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "트루릴리젼, 더현대서울 '음양오행' 팝업...최대 75% 할인",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=788809",
+   "published_at": "2026-12-10T15:38:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "추억부터 미식까지… 유통가, 연말 고객 잡기 나섰다",
+   "link": "https://www.pressman.kr/news/articleView.html?idxno=104922",
+   "published_at": "2026-12-10T15:36:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "새벽 4시 맥도날드 오픈런…‘치이카와’ 열풍 어디까지",
+   "link": "https://sports.donga.com/ent/article/all/20261210/135174934/1",
+   "published_at": "2026-12-10T15:33:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "굿즈 오픈런"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "DDP쇼룸에서 만나는 JEONGHAN × JOSHUA: ENYA MUSIC",
+   "link": "https://dhnews.co.kr/news/view/1065594276303723",
+   "published_at": "2026-12-10T15:28:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "[유통24시] 롯데월드타워, '불꽃' 새해 카운트다운 진행 外",
+   "link": "https://news.dealsitetv.com/articles/179883",
+   "published_at": "2026-12-10T15:22:00+09:00",
+   "queries": [
+    "LG생활건강 출시",
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "[산업 뉴스브리핑] 샤오미코리아, 귀에 거는 5.5g 클립 이어폰·9.9mm 슬림...",
+   "link": "https://www.asiatime.co.kr/article/20261210500350",
+   "published_at": "2026-12-10T15:14:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "크리스마스 케이크도 '극과 극'…호텔은 '초고가'·편의점은 '실속형'",
+   "link": "https://www.sisaon.co.kr/news/articleView.html?idxno=206856",
+   "published_at": "2026-12-10T15:12:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "AWAK, '2027 대한민국 올해의 차' 부문별 후보 발표",
+   "link": "https://daily.hankooki.com/news/articleView.html?idxno=1434288",
+   "published_at": "2026-12-10T15:12:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "롯데百, 오프프라이스 브랜드 '마크오프' 론칭…의왕에 1호점 오픈",
+   "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906259",
+   "published_at": "2026-12-10T15:10:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "\"사람처럼 정교하게\"…삼성전자·LG전자, CES서 휴머노이드 대전",
+   "link": "https://daily.hankooki.com/news/articleView.html?idxno=1434287",
+   "published_at": "2026-12-10T15:08:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "외식･식품업계가 2027년을 준비하는 방법",
+   "link": "https://cooknchefnews.com/news/view/1065567091401373",
+   "published_at": "2026-12-10T15:06:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "KGM, 중국산 ‘택갈이’ 오명 벗기 안간힘…“렉스턴 PHEV, 한국형 기술...",
+   "link": "https://www.kmib.co.kr/article/20261210500011",
+   "published_at": "2026-12-10T15:04:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "티앤알바이오팹 \"블리스팩 '슈퍼 모이스처', 뷰티매터 어워드 수상\"",
+   "link": "https://www.newspim.com/news/view/20261210000862",
+   "published_at": "2026-12-10T15:00:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "세븐일레븐, 성시경 손잡고 3900원 프리미엄 육개장라면 출시",
+   "link": "https://www.viva100.com/article/20261210500824",
+   "published_at": "2026-12-10T14:50:00+09:00",
+   "queries": [
+    "헬로키티 콜라보",
+    "헬로키티 한정",
+    "편의점 콜라보 한정",
+    "한정판 콜라보"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "롯데百, OPS 브랜드 '마크오프' 론칭…\"직매입 역량·유통 노하우 집약한...",
+   "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329512",
+   "published_at": "2026-12-10T14:48:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "중국 기술 입은 렉스턴…KGM만의 PHEV ‘색깔찾기’",
+   "link": "http://www.newstomato.com/ReadNews.aspx?no=1323681&inflow=N",
+   "published_at": "2026-12-10T14:48:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
+  {
+   "title": "[종합] '매파' 美 연준, 만장일치 금리 인상에 추가 인상 시사…내년 5%...",
+   "link": "https://www.ajunews.com/view/20261210132648952",
+   "published_at": "2026-12-10T14:40:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-10T16:48:25+09:00"
+  },
   {
    "title": "카카오 이모티콘 15년 3400억건 \"채팅방 밖에서도 캐릭터 키운다\"",
    "link": "https://www.econovill.com/news/articleView.html?idxno=760334",
@@ -45302,42 +45743,6 @@
    "published_at": "2026-09-11T17:08:00+09:00",
    "queries": [
     "스타벅스 콜라보"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00"
-  },
-  {
-   "title": "[포커스] K뷰티 대장 에이피알, 서구 안방 뒤집는다",
-   "link": "https://www.startuptoday.co.kr/news/articleView.html?idxno=812840",
-   "published_at": "2026-09-11T16:30:00+09:00",
-   "queries": [
-    "헬로키티 콜라보"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00"
-  },
-  {
-   "title": "에이피알, 메디큐브 에이지알 '부스터 글로우 헬로키티 에디션' 출시",
-   "link": "https://www.cnbnews.com/news/articleView.html?idxno=1015441",
-   "published_at": "2026-09-11T16:16:00+09:00",
-   "queries": [
-    "헬로키티 콜라보"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00"
-  },
-  {
-   "title": "에이피알, 메디큐브 소장하고픈 '부스터 글로우 헬로키티 에디션' 론칭",
-   "link": "http://www.sisacast.kr/news/articleView.html?idxno=99952",
-   "published_at": "2026-09-11T15:08:00+09:00",
-   "queries": [
-    "헬로키티 콜라보"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00"
-  },
-  {
-   "title": "핑크빛 헬로키티가 뷰티 디바이스로…에이피알, 한정판 콜라보",
-   "link": "https://www.g-enews.com/view.php?ud=202609111319373310740eacf404_1",
-   "published_at": "2026-09-11T14:58:00+09:00",
-   "queries": [
-    "헬로키티 콜라보"
    ],
    "collected_at": "2026-12-03T21:51:14+09:00"
   }
