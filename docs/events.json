@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T19:00:23+09:00",
+ "updated_at": "2026-12-10T20:46:25+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -395,16 +395,20 @@
    "round": null,
    "group": "기타",
    "category": "테크",
-   "title": "테슬라, 크리스마스 업데이트에 FSD v15 …",
+   "title": "리비안, 앤트로픽 클로드로 차량용 AI 강화 …",
    "date": "2026-12-01",
    "end": null,
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-10",
    "limited": "상시",
    "has_date": false,
-   "article_count": 28,
+   "article_count": 29,
    "link": "https://www.edaily.co.kr/News/Read?newsId=01974566645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
    "articles": [
+    {
+     "title": "리비안, 앤트로픽 클로드로 차량용 AI 강화 추진…테슬라와 기술 경쟁",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851152"
+    },
     {
      "title": "테슬라, 크리스마스 업데이트에 FSD v15 탑재…한국 11만대 돌파, 내년 ...",
      "link": "https://www.betanews.net/article/view/beta202612100152"
@@ -420,10 +424,6 @@
     {
      "title": "BMW iX부터 테슬라 모델 S까지! 2026년 '단종되는 자동차' 5",
      "link": "https://www.esquirekorea.co.kr/article/1914651"
-    },
-    {
-     "title": "테슬라, 2026년 연말 업데이트 공개…FSD v15 배포·구형 모델에도 그록...",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721737"
     }
    ],
    "signal": 55,
@@ -433,7 +433,7 @@
     "확산",
     "대형 IP·유통",
     "테크",
-    "기사 28건"
+    "기사 29건"
    ],
    "trend": {
     "latest": 36.12,
@@ -947,9 +947,13 @@
    "last_seen": "2026-12-10",
    "limited": "상시",
    "has_date": true,
-   "article_count": 55,
+   "article_count": 56,
    "link": "https://www.ceoscoredaily.com/page/view/2026120412380411909",
    "articles": [
+    {
+     "title": "AI TV부터 휴머노이드까지…삼성·LG, CES 2027서 기술 맞대결 예고",
+     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=371743"
+    },
     {
      "title": "\"사람처럼 정교하게\"…삼성전자·LG전자, CES서 휴머노이드 대전",
      "link": "https://daily.hankooki.com/news/articleView.html?idxno=1434287"
@@ -965,10 +969,6 @@
     {
      "title": "[건설브리핑] 삼성물산 홈닉, 25개 건설사 도입 외",
      "link": "https://www.seoulfn.com/news/articleView.html?idxno=645445"
-    },
-    {
-     "title": "대추씨로 커피 만들고 AI에 신제품 평가 맡긴다...삼성웰스토리가 꼽은...",
-     "link": "https://www.chosun.com/economy/market_trend/2026/12/10/G22YTRHCURGFZN6K4IPPCAJBTY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news"
     }
    ],
    "signal": 80,
@@ -980,7 +980,7 @@
     "대형 IP·유통",
     "테크",
     "일정 확정",
-    "기사 55건"
+    "기사 56건"
    ],
    "trend": {
     "latest": 62.85,
