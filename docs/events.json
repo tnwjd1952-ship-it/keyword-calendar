@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T12:39:41+09:00",
+ "updated_at": "2026-12-10T14:40:25+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -294,9 +294,17 @@
    "last_seen": "2026-12-10",
    "limited": "시즌반복",
    "has_date": false,
-   "article_count": 31,
+   "article_count": 33,
    "link": "https://zdnet.co.kr/view/?no=20261202084831",
    "articles": [
+    {
+     "title": "행복한 연말 위한 달콤한 준비…스타벅스 케이크 예약 'D-1'",
+     "link": "http://www.inews24.com/view/2036013"
+    },
+    {
+     "title": "스타벅스, 연말 시즌 맞아 특별한 크리스마스 홀케이크 출시",
+     "link": "http://www.babytimes.co.kr/news/articleView.html?idxno=74961"
+    },
     {
      "title": "[민주 식품가] 이디야커피·스타벅스·hy",
      "link": "http://www.iminju.net/news/articleView.html?idxno=173898"
@@ -308,14 +316,6 @@
     {
      "title": "[똑똑한한끼] 던킨, 스타벅스, 풀무원, 서울우유, 남양유업, 이금기, 일...",
      "link": "https://www.ekn.kr/web/view.php?key=20261210026021262"
-    },
-    {
-     "title": "스타벅스, 크리스마스 홀케이크 예약 '마감 D-1'…특별한 연말 위한 한정...",
-     "link": "http://www.bizwnews.com/news/articleView.html?idxno=154721"
-    },
-    {
-     "title": "'크리스마스 대목 잡아라'…스타벅스·컴포즈·롯데리아, 시즌 메뉴 총출...",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=581482&class=17&grp="
     }
    ],
    "signal": 70,
@@ -325,7 +325,7 @@
     "확산",
     "한정",
     "대형 IP·유통",
-    "기사 31건"
+    "기사 33건"
    ],
    "trend": {
     "latest": 21.5,
@@ -348,9 +348,17 @@
    "last_seen": "2026-12-10",
    "limited": "상시",
    "has_date": false,
-   "article_count": 96,
+   "article_count": 98,
    "link": "https://www.viva100.com/article/20261206500025",
    "articles": [
+    {
+     "title": "[코리아 테크 페스티벌] 레고처럼 조립하는 차체…현대차·기아 PBV 기술...",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306103"
+    },
+    {
+     "title": "[코리아 테크 페스티벌] 현대차·기아, PBV 기술 공개",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306109"
+    },
     {
      "title": "[단독] 현대차, BYD 배터리까지 뜯어본다…정의선의 中 전기차 승부수",
      "link": "https://www.dailian.co.kr/news/view/1725673/?sc=Naver"
@@ -362,14 +370,6 @@
     {
      "title": "[현대차·기아 포커스] 현대차·기아, 미래차 경쟁력 강화…새 싼타페·...",
      "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204191"
-    },
-    {
-     "title": "현대차·기아 ‘신차’가 몰려온다",
-     "link": "https://biz.heraldcorp.com/article/10963873?ref=naver"
-    },
-    {
-     "title": "현대차, 중형 SUV '더 뉴 싼타페' 내·외장 디자인 최초 공개",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454027"
     }
    ],
    "signal": 55,
@@ -379,7 +379,7 @@
     "확산",
     "한정",
     "테크",
-    "기사 96건"
+    "기사 98건"
    ],
    "trend": {
     "latest": 47.36,
@@ -395,16 +395,20 @@
    "round": null,
    "group": "기타",
    "category": "테크",
-   "title": "127년 피아트 안방서 돌풍 일으킨 中 전기차…",
+   "title": "스페이스X CFO \"테슬라와 협력 이어갈 것……",
    "date": "2026-12-01",
    "end": null,
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-10",
    "limited": "상시",
    "has_date": false,
-   "article_count": 26,
+   "article_count": 27,
    "link": "https://www.edaily.co.kr/News/Read?newsId=01974566645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
    "articles": [
+    {
+     "title": "스페이스X CFO \"테슬라와 협력 이어갈 것…합병 여부와 무관\"",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721902"
+    },
     {
      "title": "127년 피아트 안방서 돌풍 일으킨 中 전기차…테슬라 판매량 4배",
      "link": "https://www.sedaily.com/article/20124974?ref=naver"
@@ -420,10 +424,6 @@
     {
      "title": "테슬라, 스페이스X 합병 무산에 독자 생존능력 시험대",
      "link": "https://www.bloter.net/news/articleView.html?idxno=680777"
-    },
-    {
-     "title": "'빅딜' 깨진 테슬라의 민낯…차는 뒷전, 로봇은 아직",
-     "link": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612080114&t=NNv"
     }
    ],
    "signal": 55,
@@ -433,7 +433,7 @@
     "확산",
     "대형 IP·유통",
     "테크",
-    "기사 26건"
+    "기사 27건"
    ],
    "trend": {
     "latest": 36.12,
@@ -868,9 +868,13 @@
    "last_seen": "2026-12-10",
    "limited": "상시",
    "has_date": true,
-   "article_count": 53,
+   "article_count": 54,
    "link": "https://www.ceoscoredaily.com/page/view/2026120412380411909",
    "articles": [
+    {
+     "title": "삼성웰스토리, 2027 F&B 키워드 선정…“대체식품·AI 소비자”",
+     "link": "https://www.dt.co.kr/article/12100010?ref=naver"
+    },
     {
      "title": "실시간 통역에 요리까지 추천…삼성과 구글, 젠틀몬스터 합작 ‘AI 안경...",
      "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563828"
@@ -886,10 +890,6 @@
     {
      "title": "삼성전자 '맥세이프·Qi2 호환 자석 내장' 신형 포터블 SSD 출시",
      "link": "https://www.theguru.co.kr/news/article.html?no=110886"
-    },
-    {
-     "title": "[BDN MZ지수] 삼성, 10대 그룹중 11월 'MZ지수' 1위...\"미래 성장성도 탄...",
-     "link": "https://www.thebigdata.co.kr/view.php?ud=202612092346226050d0a8833aad_23"
     }
    ],
    "signal": 80,
@@ -901,7 +901,7 @@
     "대형 IP·유통",
     "테크",
     "일정 확정",
-    "기사 53건"
+    "기사 54건"
    ],
    "trend": {
     "latest": 62.85,

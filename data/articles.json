@@ -1,7 +1,292 @@
 {
- "updated_at": "2026-12-10T12:38:29+09:00",
- "count": 4885,
+ "updated_at": "2026-12-10T14:39:19+09:00",
+ "count": 4914,
  "articles": [
+  {
+   "title": "카카오 이모티콘 15년 3400억건 \"채팅방 밖에서도 캐릭터 키운다\"",
+   "link": "https://www.econovill.com/news/articleView.html?idxno=760334",
+   "published_at": "2026-12-10T14:38:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-10T14:39:19+09:00"
+  },
+  {
+   "title": "아크릴, 美 나스닥 상장사 넷앱·크레도와 맞손",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=03181606645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "published_at": "2026-12-10T14:38:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-10T14:39:19+09:00"
+  },
+  {
+   "title": "중국 심장 달고 돌아온 ‘렉스턴’…‘자동차 기술 거점’ 노리는 中",
+   "link": "https://www.joongang.co.kr/article/25486374",
+   "published_at": "2026-12-10T14:36:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-10T14:39:19+09:00"
+  },
+  {
+   "title": "[TOP's Pick] [유통] 이마트, 최저배당금 3000원 '20% 상향'…연 4회 배당...",
+   "link": "https://www.topdaily.kr/articles/113415",
+   "published_at": "2026-12-10T14:35:00+09:00",
+   "queries": [
+    "LG생활건강 출시"
+   ],
+   "collected_at": "2026-12-10T14:39:19+09:00"
+  },
+  {
+   "title": "[뷰티트렌드] K뷰티, 큐텐재팬 메가 뷰티 어워즈 3회 연속 정상…62개 부...",
+   "link": "https://www.ibabynews.com/news/articleView.html?idxno=158068",
+   "published_at": "2026-12-10T14:34:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-10T14:39:19+09:00"
+  },
+  {
+   "title": "한투운용, 연말 맞아 ACE ETF 고객 감사 이벤트",
+   "link": "https://www.fnnews.com/news/202612101357267212",
+   "published_at": "2026-12-10T14:32:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-10T14:39:19+09:00"
+  },
+  {
+   "title": "삼성웰스토리, 2027 F&B 키워드 선정…“대체식품·AI 소비자”",
+   "link": "https://www.dt.co.kr/article/12100010?ref=naver",
+   "published_at": "2026-12-10T14:32:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-10T14:39:19+09:00"
+  },
+  {
+   "title": "'맥도날드' 치이카와 해피밀 품절 대란…타오바오 직구 관심",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298067",
+   "published_at": "2026-12-10T14:30:00+09:00",
+   "queries": [
+    "굿즈 품절 대란"
+   ],
+   "collected_at": "2026-12-10T14:39:19+09:00"
+  },
+  {
+   "title": "K뷰티가 끌고 바이오의약품이 받친다…내년 바이오헬스 수출 51兆 전망",
+   "link": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/10/KA47OYBDD5DM7FL66NG5N6OBLM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "published_at": "2026-12-10T14:28:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-10T14:39:19+09:00"
+  },
+  {
+   "title": "행복한 연말 위한 달콤한 준비…스타벅스 케이크 예약 'D-1'",
+   "link": "http://www.inews24.com/view/2036013",
+   "published_at": "2026-12-10T14:19:00+09:00",
+   "queries": [
+    "헬로키티 한정",
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-10T14:39:19+09:00"
+  },
+  {
+   "title": "[오늘의 브랜드] 롯데월드 자체 캐릭터 IP ‘로티프렌즈’, 2026 대한민국...",
+   "link": "https://www.ibabynews.com/news/articleView.html?idxno=158052",
+   "published_at": "2026-12-10T14:18:00+09:00",
+   "queries": [
+    "LG생활건강 출시",
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-10T14:39:19+09:00"
+  },
+  {
+   "title": "학생들의 아이디어가 한 접시의 작품으로...대구공업대, 졸업작품 전시...",
+   "link": "https://www.pressian.com/pages/articles/2026121013003793558?utm_source=naver&utm_medium=search",
+   "published_at": "2026-12-10T14:14:00+09:00",
+   "queries": [
+    "신제품 발표회"
+   ],
+   "collected_at": "2026-12-10T14:39:19+09:00"
+  },
+  {
+   "title": "와이즈플래닛컴퍼니, 비건 뷰티 '채식주의' 바디케어 신제품 출시",
+   "link": "https://www.the-stock.kr/news/articleView.html?idxno=34053",
+   "published_at": "2026-12-10T14:14:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-10T14:39:19+09:00"
+  },
+  {
+   "title": "EU 하이브리드차 역외 수입서 한국산 비중 5.9%",
+   "link": "https://www.dailyt.co.kr/newsView/dlt202612100019",
+   "published_at": "2026-12-10T13:54:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-10T14:39:19+09:00"
+  },
+  {
+   "title": "LG전자 15만7,000원…CES 앞두고 TV·오디오 공개 예고",
+   "link": "https://www.job-post.co.kr/news/articleView.html?idxno=244413",
+   "published_at": "2026-12-10T13:48:00+09:00",
+   "queries": [
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-10T14:39:19+09:00"
+  },
+  {
+   "title": "스타벅스, 연말 시즌 맞아 특별한 크리스마스 홀케이크 출시",
+   "link": "http://www.babytimes.co.kr/news/articleView.html?idxno=74961",
+   "published_at": "2026-12-10T13:46:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-10T14:39:19+09:00"
+  },
+  {
+   "title": "품질 논란 반복되더니…아이폰 듀오, 폴더블폰 평가 전 항목서 갤럭시Z...",
+   "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=770192",
+   "published_at": "2026-12-10T13:46:00+09:00",
+   "queries": [
+    "갤럭시 언팩",
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-10T14:39:19+09:00"
+  },
+  {
+   "title": "에이피 뷰티, 안티에이징 케어 클렌징까지 확대",
+   "link": "http://www.ktnews.com/news/articleView.html?idxno=150829",
+   "published_at": "2026-12-10T13:46:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-10T14:39:19+09:00"
+  },
+  {
+   "title": "롯데백화점, 오프프라이스 ‘마크오프’ 출범…최대 90% 상시 할인",
+   "link": "https://www.seoultimes.news/news/article.html?no=2000103322",
+   "published_at": "2026-12-10T13:36:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-10T14:39:19+09:00"
+  },
+  {
+   "title": "한국레노버·AMD, 코엑스 팝업스토어 운영…AI PC '아이디어패드 바이브...",
+   "link": "https://www.joongangenews.com/news/articleView.html?idxno=570114",
+   "published_at": "2026-12-10T13:30:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-10T14:39:19+09:00"
+  },
+  {
+   "title": "LG생활건강, 日 큐텐 뷰티 어워즈 2년 연속 수상…현지 브랜드 경쟁력 ...",
+   "link": "https://sateconomy.co.kr/news/view/1065576156573332",
+   "published_at": "2026-12-10T13:30:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시",
+    "LG생활건강 출시"
+   ],
+   "collected_at": "2026-12-10T14:39:19+09:00"
+  },
+  {
+   "title": "롯데백화점, 오프프라이스 브랜드 '마크오프' 출범...명품 등 최대 90% 상...",
+   "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321905",
+   "published_at": "2026-12-10T13:26:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-10T14:39:19+09:00"
+  },
+  {
+   "title": "[코리아 테크 페스티벌] 레고처럼 조립하는 차체…현대차·기아 PBV 기술...",
+   "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306103",
+   "published_at": "2026-12-10T13:26:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-10T14:39:19+09:00"
+  },
+  {
+   "title": "[코리아 테크 페스티벌] 현대차·기아, PBV 기술 공개",
+   "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306109",
+   "published_at": "2026-12-10T13:24:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-10T14:39:19+09:00"
+  },
+  {
+   "title": "애플·구글·삼성·소니 줄줄이 인상…'가성비' 사라진 2026년 IT 기기 시...",
+   "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721907",
+   "published_at": "2026-12-10T13:22:00+09:00",
+   "queries": [
+    "애플 신제품 발표"
+   ],
+   "collected_at": "2026-12-10T14:39:19+09:00"
+  },
+  {
+   "title": "스페이스X CFO \"테슬라와 협력 이어갈 것…합병 여부와 무관\"",
+   "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721902",
+   "published_at": "2026-12-10T13:22:00+09:00",
+   "queries": [
+    "테슬라 로드스터"
+   ],
+   "collected_at": "2026-12-10T14:39:19+09:00"
+  },
+  {
+   "title": "출시 3년만에 연매출 60억, 내년 200억 목표…맞춤형 진단 통했다",
+   "link": "https://www.mt.co.kr/economy/2026/12/10/2026121009083968589",
+   "published_at": "2026-12-10T13:15:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-10T14:39:19+09:00"
+  },
+  {
+   "title": "KIAT, 청주 오스코서 ‘K-BALANCE 2026’ 개최",
+   "link": "https://www.lawissue.co.kr/view.php?ud=202612101303387275f4ab64559d_12",
+   "published_at": "2026-12-10T13:08:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-10T14:39:19+09:00"
+  },
+  {
+   "title": "[똑똑한리빙] 모나리자, 라이온코리아, 소노시즌, 시디즈, 신세계까사 ...",
+   "link": "https://www.ekn.kr/web/view.php?key=20261210022541281",
+   "published_at": "2026-12-10T13:00:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-10T14:39:19+09:00"
+  },
+  {
+   "title": "[유통레이더] CJ제일제당, 파리바게뜨, hy, BBQ 파티센타, 노랑풍선, 소...",
+   "link": "https://daily.hankooki.com/news/articleView.html?idxno=1434187",
+   "published_at": "2026-12-10T13:00:00+09:00",
+   "queries": [
+    "LG생활건강 출시",
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-10T14:39:19+09:00"
+  },
+  {
+   "title": "연말 선물 고르기, '받는 사람'상상해 보면…카메라부터 호텔 케이크까...",
+   "link": "https://www.wikitree.co.kr/articles/1182081",
+   "published_at": "2026-12-10T12:46:00+09:00",
+   "queries": [
+    "설화수 한정판"
+   ],
+   "collected_at": "2026-12-10T14:39:19+09:00"
+  },
   {
    "title": "[단독] 현대차, BYD 배터리까지 뜯어본다…정의선의 中 전기차 승부수",
    "link": "https://www.dailian.co.kr/news/view/1725673/?sc=Naver",
@@ -45053,25 +45338,6 @@
    "published_at": "2026-09-11T14:58:00+09:00",
    "queries": [
     "헬로키티 콜라보"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00"
-  },
-  {
-   "title": "에이피알, 에이지알 '부스터 글로우 헬로키티 에디션' 공개",
-   "link": "http://www.finomy.com/news/articleView.html?idxno=261380",
-   "published_at": "2026-09-11T13:56:00+09:00",
-   "queries": [
-    "헬로키티 콜라보"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00"
-  },
-  {
-   "title": "[TOP's Pick] [유통] 에이피알, 메디큐브 에이지알 '부스터 글로우 헬로...",
-   "link": "https://www.topdaily.kr/articles/111907",
-   "published_at": "2026-09-11T13:47:00+09:00",
-   "queries": [
-    "헬로키티 콜라보",
-    "화장품 콜라보 출시"
    ],
    "collected_at": "2026-12-03T21:51:14+09:00"
   }
