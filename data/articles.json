@@ -1,7 +1,478 @@
 {
- "updated_at": "2026-12-10T10:37:11+09:00",
- "count": 4836,
+ "updated_at": "2026-12-10T12:38:29+09:00",
+ "count": 4885,
  "articles": [
+  {
+   "title": "[단독] 현대차, BYD 배터리까지 뜯어본다…정의선의 中 전기차 승부수",
+   "link": "https://www.dailian.co.kr/news/view/1725673/?sc=Naver",
+   "published_at": "2026-12-10T12:34:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "트루릴리젼, 더현대 서울 ‘음양오행’ 팝업 오픈",
+   "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229551",
+   "published_at": "2026-12-10T12:32:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "LG생건 더후 APEC 국빈세트, '굿디자인 어워드' 동상 수상",
+   "link": "http://www.newswell.co.kr/news/articleView.html?idxno=24439",
+   "published_at": "2026-12-10T12:22:00+09:00",
+   "queries": [
+    "LG생활건강 출시"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "'택갈이' 반박한 KGM, 체리 동맹의 불편한 기술 현실",
+   "link": "http://www.newsprime.co.kr/news/article.html?no=758649",
+   "published_at": "2026-12-10T12:14:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "“크리스마스에도 헬로키티”…스타벅스, 홀케이크 사전 예약 내일 마감",
+   "link": "https://economist.co.kr/article/view/ecn202612100025",
+   "published_at": "2026-12-10T12:12:00+09:00",
+   "queries": [
+    "스타벅스 굿즈",
+    "스타벅스 증정",
+    "굿즈 오픈런",
+    "리유저블컵 증정"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "[민주 식품가] 이디야커피·스타벅스·hy",
+   "link": "http://www.iminju.net/news/articleView.html?idxno=173898",
+   "published_at": "2026-12-10T12:10:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "삼성전자 ‘갤럭시Z 폴드8’ 이용자 평가서 애플 앞서",
+   "link": "https://www.munhwa.com/article/11637749?ref=naver",
+   "published_at": "2026-12-10T12:08:00+09:00",
+   "queries": [
+    "애플 신제품 발표"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "중국 쿠션BB 시장동향",
+   "link": "http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=190&CONTENTS_NO=2&bbsGbn=254&bbsSn=254&pNttSn=245619",
+   "published_at": "2026-12-10T12:07:00+09:00",
+   "queries": [
+    "설화수 한정판"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "바이오헬스 수출 400억달러 눈앞···K-뷰티가 성장 견인",
+   "link": "https://www.seoulfn.com/news/articleView.html?idxno=645446",
+   "published_at": "2026-12-10T12:00:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "제미나이, 2026 韓 아이폰·아이패드 무료 앱 1위…챗GPT 제쳤다",
+   "link": "https://www.itdaily.kr/news/articleView.html?idxno=243591",
+   "published_at": "2026-12-10T11:42:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "스타벅스 크리스마스 홀케이크, 11일 사전 예약 종료",
+   "link": "https://www.dailyt.co.kr/newsView/dlt202612100016",
+   "published_at": "2026-12-10T11:38:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "제네시스, 대형 세단 '더 뉴 G90' 내·외장 디자인 최초 공개",
+   "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454135",
+   "published_at": "2026-12-10T11:38:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "[똑똑한소비] 아누아, 로레알 그룹, LG생건 더후, 코스메카코리아, 롤링...",
+   "link": "https://www.ekn.kr/web/view.php?key=20261210026471341",
+   "published_at": "2026-12-10T11:30:00+09:00",
+   "queries": [
+    "LG생활건강 출시",
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "\"딸기는 이렇게 먹어야 제맛\"...취향따라 즐기는 딸기 메뉴 총집합",
+   "link": "https://www.mt.co.kr/living/2026/12/10/2026121010105112078",
+   "published_at": "2026-12-10T11:29:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "[2027 EV]② 기아 야심작 PV7…전기차 주도권 굳힐까",
+   "link": "https://www.bloter.net/news/articleView.html?idxno=680918",
+   "published_at": "2026-12-10T11:29:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "각국 정상에 선물한 LG생활건강 '더후'···국내외 디자인 경쟁력 입증",
+   "link": "https://www.smartbizn.com/news/articleView.html?idxno=162084",
+   "published_at": "2026-12-10T11:26:00+09:00",
+   "queries": [
+    "LG생활건강 출시"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "실시간 통역에 요리까지 추천…삼성과 구글, 젠틀몬스터 합작 ‘AI 안경...",
+   "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563828",
+   "published_at": "2026-12-10T11:24:00+09:00",
+   "queries": [
+    "갤럭시 언팩",
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "“내년 바이오헬스 수출 15% 성장”…증가분 75%는 화장품",
+   "link": "https://www.etnews.com/20261210000224",
+   "published_at": "2026-12-10T11:24:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "[핫이슈] 번인 다음은 '에지 롯'…LG OLED 화면 테두리 화소 저하 논란 ...",
+   "link": "https://www.the-today.com/news/articleView.html?idxno=94879",
+   "published_at": "2026-12-10T11:18:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "그릴 지우고 전장 늘리고…제네시스 G90, 5년 만의 부분변경",
+   "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906209",
+   "published_at": "2026-12-10T11:18:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "서울을 향기로 담았다…서울시·어노브, 한정판 헤어케어 2종 출시",
+   "link": "https://www.ajunews.com/view/20261210100730242",
+   "published_at": "2026-12-10T11:16:00+09:00",
+   "queries": [
+    "올리브영 한정판",
+    "뷰티 한정판 출시"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "새벽 4시 빗속 오픈런에 키오스크까지 멈췄다…맥도날드, 먼작귀 ‘치이...",
+   "link": "https://www.mydaily.co.kr/page/view/2026121009355543754",
+   "published_at": "2026-12-10T11:16:00+09:00",
+   "queries": [
+    "굿즈 오픈런",
+    "굿즈 품절 대란"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "신차부터 상생·판매 결속까지…제네시스·기아·GM, 연말 행보 '가속'",
+   "link": "http://www.popcornnews.net/news/articleView.html?idxno=143592",
+   "published_at": "2026-12-10T11:16:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "서울시·어노브, 한정판 헤어케어 제품 출시",
+   "link": "https://www.yna.co.kr/view/AKR20261210047400004?input=1195m",
+   "published_at": "2026-12-10T11:15:00+09:00",
+   "queries": [
+    "올리브영 한정판",
+    "뷰티 한정판 출시"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "한투운용, ACE ETF 고객 감사 행사",
+   "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=669766",
+   "published_at": "2026-12-10T11:12:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "[포토] 마크 리, N번째 감각",
+   "link": "http://enews.imbc.com/News/RetrieveNewsInfo/527692",
+   "published_at": "2026-12-10T11:06:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "롯데百, 오프프라이스 브랜드 '마크오프' 출범",
+   "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229545",
+   "published_at": "2026-12-10T11:04:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "달라진 SUV에 문화·스포츠까지… 모빌리티 업계 고객 접점 확대",
+   "link": "https://www.pressman.kr/news/articleView.html?idxno=104915",
+   "published_at": "2026-12-10T11:02:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "[식음료브리핑] CJ푸드빌, 협력사 17곳과 안전 협의회 개최 외",
+   "link": "https://www.seoulfn.com/news/articleView.html?idxno=645434",
+   "published_at": "2026-12-10T11:00:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "[건설브리핑] 삼성물산 홈닉, 25개 건설사 도입 외",
+   "link": "https://www.seoulfn.com/news/articleView.html?idxno=645445",
+   "published_at": "2026-12-10T11:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "온라인 소비 분석 ③: 디지털·가전 결제액 17% 늘고 패션의류 19% 줄어…...",
+   "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204149",
+   "published_at": "2026-12-10T11:00:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "SAMG엔터, 메탈카드봇 첫 팝업 연다",
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892572",
+   "published_at": "2026-12-10T10:58:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "KGM, 차세대 SUV '렉스턴 PHEV' 기술 공개…전기 주행거리 141㎞",
+   "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134664",
+   "published_at": "2026-12-10T10:58:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "[증권街이벤트]미래에셋자산운용ㆍ한국투자신탁운용",
+   "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51353",
+   "published_at": "2026-12-10T10:56:00+09:00",
+   "queries": [
+    "스타벅스 굿즈",
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "[HD포토] 트와이스 정연, '한손에 다 가려질 것 같은 얼굴 크기' (메종 마...",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16297958",
+   "published_at": "2026-12-10T10:56:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "한 번 충전·주유로 1191km…KGM, 차세대 패밀리 SUV '렉스턴 PHEV' 베일 벗...",
+   "link": "http://www.popcornnews.net/news/articleView.html?idxno=143586",
+   "published_at": "2026-12-10T10:56:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "[HD포토] 트와이스 정연, '시그널 보내' (메종 마르지엘라 포토콜)",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16297956",
+   "published_at": "2026-12-10T10:54:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "13년 만에 돌아온 레이튼 교수, 스팀 평 '대체로 긍정적'",
+   "link": "https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1785259",
+   "published_at": "2026-12-10T10:54:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "[포토] 정연, 배우와 아이돌 사이",
+   "link": "http://enews.imbc.com/News/RetrieveNewsInfo/527689",
+   "published_at": "2026-12-10T10:53:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "KGM, ‘렉스턴 PHEV’ 내년 1월 출격…전기 주행거리 141㎞ 확보",
+   "link": "https://www.thebigdata.co.kr/view.php?ud=2026121010163461920ecbf9426b_23",
+   "published_at": "2026-12-10T10:52:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "연말 앞두고 '크리스마스 케이크 대전'…제품 차별화·할인 경쟁",
+   "link": "https://www.yna.co.kr/view/AKR20261210074300030?input=1195m",
+   "published_at": "2026-12-10T10:48:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "[HD포토] 트와이스 정연, '누누슴이 귀여워' (메종 마르지엘라 포토콜)",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16297950",
+   "published_at": "2026-12-10T10:46:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "美 블랙프라이데이부터 日 뷰티 어워즈까지... K뷰티, 연말에도 글로벌...",
+   "link": "https://www.meconomynews.com/news/articleView.html?idxno=204719",
+   "published_at": "2026-12-10T10:46:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "소비자 선택은 갤럭시 Z 폴드8…329만원 아이폰 듀오, 가격·무게·품질...",
+   "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=212853",
+   "published_at": "2026-12-10T10:46:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "애플 신제품 발표",
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "일본어 메뉴판 보며 “번역해줘”…귀에 들려온 “참치 뱃살 초밥” [삼...",
+   "link": "https://www.ekn.kr/web/view.php?key=20261210029301334",
+   "published_at": "2026-12-10T10:44:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "[오늘의식탁]CJ제일제당ㆍ대상펫라이프ㆍ롯데웰푸드ㆍ오뚜기ㆍ삼립ㆍ풀...",
+   "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612100833222180718",
+   "published_at": "2026-12-10T10:42:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "[현장에서] KGM, 내년 1월 출시 '렉스턴 PHEV' 5대 핵심기술 'R·E·A·D·Y'...",
+   "link": "http://www.bizwnews.com/news/articleView.html?idxno=154783",
+   "published_at": "2026-12-10T10:42:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "틱톡·인스타 제쳤다…챗GPT, 美 아이폰 앱 다운로드 2년 연속 1위",
+   "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721893",
+   "published_at": "2026-12-10T10:40:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "제미나이, 챗GPT 제쳤다…올해 韓 아이폰·아이패드 무료 앱 1위",
+   "link": "https://www.newsis.com/view/NISX20261210_0003903212",
+   "published_at": "2026-12-10T10:40:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "\"중국차 아닌 한국차\"···KGM, 렉스턴 PHEV '택갈이' 의혹에 기술로 답...",
+   "link": "https://www.smartbizn.com/news/articleView.html?idxno=162064",
+   "published_at": "2026-12-10T10:40:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
+  {
+   "title": "[특징주] 자이언트스텝, AI 안경 출시 기대감에 메타버스 테마 강세...장...",
+   "link": "https://www.widedaily.com/news/articleView.html?idxno=306069",
+   "published_at": "2026-12-10T10:38:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-10T12:38:29+09:00"
+  },
   {
    "title": "‘이탈리아 명차’ 마세라티의 굴욕…판매량 줄자 중국 화웨이에 러브콜",
    "link": "https://www.mk.co.kr/article/12230766",
@@ -44601,24 +45072,6 @@
    "queries": [
     "헬로키티 콜라보",
     "화장품 콜라보 출시"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00"
-  },
-  {
-   "title": "스타벅스, 15일부터 '카스텔라 고구마 라떼' 출시…국내산 밤 디저트도",
-   "link": "https://www.pennmike.com/news/articleView.html?idxno=127589",
-   "published_at": "2026-09-11T11:28:00+09:00",
-   "queries": [
-    "스타벅스 콜라보"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00"
-  },
-  {
-   "title": "[유통24시] 에이피알, 에이지알 '헬로키티 에디션' 선봬 外",
-   "link": "https://news.dealsitetv.com/articles/175885",
-   "published_at": "2026-09-11T11:04:00+09:00",
-   "queries": [
-    "헬로키티 콜라보"
    ],
    "collected_at": "2026-12-03T21:51:14+09:00"
   }

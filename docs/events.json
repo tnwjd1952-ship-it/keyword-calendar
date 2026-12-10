@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T10:38:19+09:00",
+ "updated_at": "2026-12-10T12:39:41+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -294,9 +294,17 @@
    "last_seen": "2026-12-10",
    "limited": "시즌반복",
    "has_date": false,
-   "article_count": 29,
+   "article_count": 31,
    "link": "https://zdnet.co.kr/view/?no=20261202084831",
    "articles": [
+    {
+     "title": "[민주 식품가] 이디야커피·스타벅스·hy",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=173898"
+    },
+    {
+     "title": "스타벅스 크리스마스 홀케이크, 11일 사전 예약 종료",
+     "link": "https://www.dailyt.co.kr/newsView/dlt202612100016"
+    },
     {
      "title": "[똑똑한한끼] 던킨, 스타벅스, 풀무원, 서울우유, 남양유업, 이금기, 일...",
      "link": "https://www.ekn.kr/web/view.php?key=20261210026021262"
@@ -308,14 +316,6 @@
     {
      "title": "'크리스마스 대목 잡아라'…스타벅스·컴포즈·롯데리아, 시즌 메뉴 총출...",
      "link": "http://www.joseilbo.com/news/news_read.php?uid=581482&class=17&grp="
-    },
-    {
-     "title": "\"크리스마스 케이크 아직 못 골랐다면\" 스타벅스, 사전예약 마감 D-1",
-     "link": "https://www.newsis.com/view/NISX20261210_0003903099"
-    },
-    {
-     "title": "스타벅스 크리스마스 홀케이크 예약 'D-1'…11일 마감",
-     "link": "https://www.news1.kr/industry/distribution/6382000"
     }
    ],
    "signal": 70,
@@ -325,12 +325,66 @@
     "확산",
     "한정",
     "대형 IP·유통",
-    "기사 29건"
+    "기사 31건"
    ],
    "trend": {
     "latest": 21.5,
     "baseline": 20.74,
     "ratio": 1.04
+   },
+   "important": true
+  },
+  {
+   "id": "6c22453a5b",
+   "brand": "현대자동차",
+   "ip": null,
+   "round": null,
+   "group": "발표",
+   "category": "테크",
+   "title": "[현대자동차] 공개 발표회",
+   "date": "2026-12-03",
+   "end": null,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-10",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 96,
+   "link": "https://www.viva100.com/article/20261206500025",
+   "articles": [
+    {
+     "title": "[단독] 현대차, BYD 배터리까지 뜯어본다…정의선의 中 전기차 승부수",
+     "link": "https://www.dailian.co.kr/news/view/1725673/?sc=Naver"
+    },
+    {
+     "title": "현대차그룹, 기술·디자인·ESG 삼박자 성과… 수소차 기네스 경신에 신...",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=143432"
+    },
+    {
+     "title": "[현대차·기아 포커스] 현대차·기아, 미래차 경쟁력 강화…새 싼타페·...",
+     "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204191"
+    },
+    {
+     "title": "현대차·기아 ‘신차’가 몰려온다",
+     "link": "https://biz.heraldcorp.com/article/10963873?ref=naver"
+    },
+    {
+     "title": "현대차, 중형 SUV '더 뉴 싼타페' 내·외장 디자인 최초 공개",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454027"
+    }
+   ],
+   "signal": 55,
+   "spread": true,
+   "score": 105,
+   "reasons": [
+    "확산",
+    "한정",
+    "테크",
+    "기사 96건"
+   ],
+   "trend": {
+    "latest": 47.36,
+    "baseline": 43.82,
+    "ratio": 1.08
    },
    "important": true
   },
@@ -551,59 +605,6 @@
    "important": true
   },
   {
-   "id": "6c22453a5b",
-   "brand": "현대자동차",
-   "ip": null,
-   "round": null,
-   "group": "발표",
-   "category": "테크",
-   "title": "[현대자동차] 공개 발표회",
-   "date": "2026-12-03",
-   "end": null,
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-09",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 95,
-   "link": "https://www.viva100.com/article/20261206500025",
-   "articles": [
-    {
-     "title": "현대차그룹, 기술·디자인·ESG 삼박자 성과… 수소차 기네스 경신에 신...",
-     "link": "http://www.popcornnews.net/news/articleView.html?idxno=143432"
-    },
-    {
-     "title": "[현대차·기아 포커스] 현대차·기아, 미래차 경쟁력 강화…새 싼타페·...",
-     "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204191"
-    },
-    {
-     "title": "현대차·기아 ‘신차’가 몰려온다",
-     "link": "https://biz.heraldcorp.com/article/10963873?ref=naver"
-    },
-    {
-     "title": "현대차, 중형 SUV '더 뉴 싼타페' 내·외장 디자인 최초 공개",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454027"
-    },
-    {
-     "title": "[특징주] 전기차 세액공제·신차 기대감에 현대차그룹주 강세",
-     "link": "https://www.viva100.com/article/20261209500294"
-    }
-   ],
-   "signal": 40,
-   "spread": true,
-   "score": 90,
-   "reasons": [
-    "확산",
-    "테크",
-    "기사 95건"
-   ],
-   "trend": {
-    "latest": 47.36,
-    "baseline": 43.82,
-    "ratio": 1.08
-   },
-   "important": true
-  },
-  {
    "id": "2f4e60ec69",
    "brand": "다이소",
    "ip": null,
@@ -658,71 +659,6 @@
   }
  ],
  "watch": [
-  {
-   "id": "5b14e3a840",
-   "brand": "스타벅스",
-   "ip": "헬로키티",
-   "round": 2,
-   "group": "증정",
-   "category": "캐릭터",
-   "title": "[스타벅스×헬로키티] 2차 리유저블컵 증정",
-   "date": "2026-12-07",
-   "end": null,
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-08",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 3,
-   "link": "https://www.wikitree.co.kr/articles/1180048",
-   "articles": [
-    {
-     "title": "'탱크데이' 논란 잊었나?... 스타벅스 '헬로키티 컵 2차' 행사 언제까지...",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1198010"
-    },
-    {
-     "title": "[위클리비즈] \"헬로키티 컵에 담아드려요\"…스타벅스 연말 승부수",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612020221"
-    },
-    {
-     "title": "스타벅스 헬로키티 리유저블 컵 텀블러 2차 행사 시간",
-     "link": "https://www.wikitree.co.kr/articles/1180048"
-    }
-   ],
-   "signal": 15,
-   "spread": false,
-   "score": 65,
-   "reasons": [
-    "대형 IP·유통",
-    "캐릭터",
-    "기사 3건",
-    "후속 차수"
-   ],
-   "trend": {
-    "latest": 2.31,
-    "baseline": 1.45,
-    "ratio": 1.6
-   },
-   "history": {
-    "hits": 7,
-    "spread": 4,
-    "examples": [
-     {
-      "title": "[스타벅스×헬로키티] MD 출시",
-      "date": "2026-11-16",
-      "article_count": 26,
-      "spread": true,
-      "link": "https://www.insight.co.kr/news/582211"
-     },
-     {
-      "title": "[스타벅스×헬로키티] MD 출시",
-      "date": "2026-12-01",
-      "article_count": 12,
-      "spread": true,
-      "link": "https://www.viva100.com/article/20261201500454"
-     }
-    ]
-   }
-  },
   {
    "id": "c0a54a27c0",
    "brand": null,
@@ -932,9 +868,17 @@
    "last_seen": "2026-12-10",
    "limited": "상시",
    "has_date": true,
-   "article_count": 51,
+   "article_count": 53,
    "link": "https://www.ceoscoredaily.com/page/view/2026120412380411909",
    "articles": [
+    {
+     "title": "실시간 통역에 요리까지 추천…삼성과 구글, 젠틀몬스터 합작 ‘AI 안경...",
+     "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563828"
+    },
+    {
+     "title": "[건설브리핑] 삼성물산 홈닉, 25개 건설사 도입 외",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=645445"
+    },
     {
      "title": "대추씨로 커피 만들고 AI에 신제품 평가 맡긴다...삼성웰스토리가 꼽은...",
      "link": "https://www.chosun.com/economy/market_trend/2026/12/10/G22YTRHCURGFZN6K4IPPCAJBTY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news"
@@ -946,14 +890,6 @@
     {
      "title": "[BDN MZ지수] 삼성, 10대 그룹중 11월 'MZ지수' 1위...\"미래 성장성도 탄...",
      "link": "https://www.thebigdata.co.kr/view.php?ud=202612092346226050d0a8833aad_23"
-    },
-    {
-     "title": "원두 없는 커피부터 AI 가상 소비자까지 … 삼성웰스토리, 2027년 식음 트...",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/10/2026121050029.html"
-    },
-    {
-     "title": "미래 가전 한마당⋯ 삼성·LG, ‘CES 2027’ 앞두고 신기술 격돌",
-     "link": "https://www.viva100.com/article/20261209500690"
     }
    ],
    "signal": 80,
@@ -965,12 +901,69 @@
     "대형 IP·유통",
     "테크",
     "일정 확정",
-    "기사 51건"
+    "기사 53건"
    ],
    "trend": {
     "latest": 62.85,
     "baseline": 59.55,
     "ratio": 1.06
+   },
+   "important": true
+  },
+  {
+   "id": "a684531254",
+   "brand": "스타벅스",
+   "ip": "헬로키티",
+   "round": null,
+   "group": "출시",
+   "category": "캐릭터",
+   "title": "[스타벅스×헬로키티] MD 출시",
+   "date": "2026-12-11",
+   "end": null,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-10",
+   "limited": "수량한정",
+   "has_date": true,
+   "article_count": 15,
+   "link": "https://www.viva100.com/article/20261201500454",
+   "articles": [
+    {
+     "title": "“크리스마스에도 헬로키티”…스타벅스, 홀케이크 사전 예약 내일 마감",
+     "link": "https://economist.co.kr/article/view/ecn202612100025"
+    },
+    {
+     "title": "'탱크데이' 논란 잊었나?... 스타벅스 '헬로키티 컵 2차' 행사 언제까지...",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1198010"
+    },
+    {
+     "title": "[위클리비즈] \"헬로키티 컵에 담아드려요\"…스타벅스 연말 승부수",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612020221"
+    },
+    {
+     "title": "“스타벅스 안 간다더니” 키티 굿즈는 8분 만에 품절…결제액도 올해 ...",
+     "link": "https://www.sedaily.com/article/20123159?ref=naver"
+    },
+    {
+     "title": "“이 컵 뭐길래, 공짜로 주던 컵이 4만원”…스타벅스 헬로키티 컵 ‘웃...",
+     "link": "https://www.mk.co.kr/article/12226912"
+    }
+   ],
+   "signal": 95,
+   "spread": true,
+   "score": 145,
+   "reasons": [
+    "확산",
+    "콜라보",
+    "한정",
+    "대형 IP·유통",
+    "캐릭터",
+    "일정 확정",
+    "기사 15건"
+   ],
+   "trend": {
+    "latest": 2.31,
+    "baseline": 1.45,
+    "ratio": 1.6
    },
    "important": true
   },
