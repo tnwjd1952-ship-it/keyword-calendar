@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T06:51:02+09:00",
+ "updated_at": "2026-12-11T08:13:42+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -203,12 +203,16 @@
    "date": "2026-12-10",
    "end": null,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "limited": "상시",
    "has_date": true,
-   "article_count": 57,
+   "article_count": 58,
    "link": "https://www.ceoscoredaily.com/page/view/2026120412380411909",
    "articles": [
+    {
+     "title": "TSMC·삼성 멈춰 세운 미 반도체 규정…중국 전기차 자체 칩의 발목 잡다",
+     "link": "https://www.g-enews.com/view.php?ud=202612110759519840fbbec65dfb_1"
+    },
     {
      "title": "사전예약 완판 이어 오픈런…삼성·구글·젠틀몬스터 'AI 안경' 韓·美 출...",
      "link": "https://www.etnews.com/20261210000552"
@@ -224,10 +228,6 @@
     {
      "title": "삼성웰스토리, 2027 F&B 키워드 선정…“대체식품·AI 소비자”",
      "link": "https://www.dt.co.kr/article/12100010?ref=naver"
-    },
-    {
-     "title": "실시간 통역에 요리까지 추천…삼성과 구글, 젠틀몬스터 합작 ‘AI 안경...",
-     "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563828"
     }
    ],
    "signal": 80,
@@ -239,7 +239,7 @@
     "대형 IP·유통",
     "테크",
     "일정 확정",
-    "기사 57건"
+    "기사 58건"
    ],
    "trend": {
     "latest": 62.85,
