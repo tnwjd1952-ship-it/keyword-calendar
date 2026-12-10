@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T07:39:27+09:00",
+ "updated_at": "2026-12-10T09:00:26+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -54,9 +54,9 @@
     "기사 27건"
    ],
    "trend": {
-    "latest": 0.06,
+    "latest": 0.07,
     "baseline": 0.04,
-    "ratio": 0.12
+    "ratio": 0.14
    },
    "important": true
   },
@@ -110,9 +110,9 @@
     "기사 61건"
    ],
    "trend": {
-    "latest": 7.72,
-    "baseline": 9.58,
-    "ratio": 0.81
+    "latest": 7.54,
+    "baseline": 9.54,
+    "ratio": 0.79
    },
    "important": true
   },
@@ -165,9 +165,9 @@
     "기사 33건"
    ],
    "trend": {
-    "latest": 2.89,
-    "baseline": 2.91,
-    "ratio": 0.99
+    "latest": 2.8,
+    "baseline": 2.92,
+    "ratio": 0.96
    },
    "important": true
   },
@@ -219,9 +219,9 @@
     "기사 22건"
    ],
    "trend": {
-    "latest": 20.61,
-    "baseline": 20.5,
-    "ratio": 1.01
+    "latest": 21.5,
+    "baseline": 20.74,
+    "ratio": 1.04
    },
    "important": true
   },
@@ -274,8 +274,8 @@
     "기사 10건"
    ],
    "trend": {
-    "latest": 25.72,
-    "baseline": 25.99,
+    "latest": 0.84,
+    "baseline": 0.85,
     "ratio": 0.99
    },
    "important": true
@@ -329,8 +329,8 @@
    ],
    "trend": {
     "latest": 36.12,
-    "baseline": 18.21,
-    "ratio": 1.98
+    "baseline": 18.83,
+    "ratio": 1.92
    },
    "important": true
   },
@@ -382,9 +382,9 @@
     "기사 23건"
    ],
    "trend": {
-    "latest": 36.58,
-    "baseline": 50.28,
-    "ratio": 0.73
+    "latest": 37.4,
+    "baseline": 49.91,
+    "ratio": 0.75
    },
    "important": true
   },
@@ -435,9 +435,9 @@
     "기사 9건"
    ],
    "trend": {
-    "latest": 36.58,
-    "baseline": 50.28,
-    "ratio": 0.73
+    "latest": 37.4,
+    "baseline": 49.91,
+    "ratio": 0.75
    },
    "important": false
   },
@@ -490,9 +490,9 @@
     "기사 100건"
    ],
    "trend": {
-    "latest": 6.31,
-    "baseline": 3.23,
-    "ratio": 1.95
+    "latest": 8.3,
+    "baseline": 5.25,
+    "ratio": 1.58
    },
    "important": true
   },
@@ -507,12 +507,16 @@
    "date": "2026-12-02",
    "end": null,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "limited": "시즌반복",
    "has_date": false,
-   "article_count": 24,
+   "article_count": 25,
    "link": "https://zdnet.co.kr/view/?no=20261202084831",
    "articles": [
+    {
+     "title": "스타벅스 크리스마스 홀케이크 예약 'D-1'…11일 마감",
+     "link": "https://www.news1.kr/industry/distribution/6382000"
+    },
     {
      "title": "[오늘의 ESG] 동아오츠카·우아한형제들·쿠팡·스타벅스",
      "link": "http://www.financialreview.co.kr/news/articleView.html?idxno=47011"
@@ -528,10 +532,6 @@
     {
      "title": "[기획] 스벅·메가커피 흥행 속 이디야의 고민",
      "link": "https://www.tleaves.co.kr/news/articleView.html?idxno=10261"
-    },
-    {
-     "title": "[똑똑한한끼] 삼양식품, 농심, 스타벅스, BBQ, bhc, 파리바게뜨, 자연별...",
-     "link": "https://www.ekn.kr/web/view.php?key=20261209027010680"
     }
    ],
    "signal": 55,
@@ -540,12 +540,12 @@
    "reasons": [
     "확산",
     "대형 IP·유통",
-    "기사 24건"
+    "기사 25건"
    ],
    "trend": {
-    "latest": 20.61,
-    "baseline": 20.5,
-    "ratio": 1.01
+    "latest": 21.5,
+    "baseline": 20.74,
+    "ratio": 1.04
    },
    "important": true
   },
@@ -596,9 +596,9 @@
     "기사 95건"
    ],
    "trend": {
-    "latest": 49.25,
-    "baseline": 44.12,
-    "ratio": 1.12
+    "latest": 47.36,
+    "baseline": 43.82,
+    "ratio": 1.08
    },
    "important": true
   },
@@ -650,8 +650,8 @@
    ],
    "trend": {
     "latest": 77.17,
-    "baseline": 80.28,
-    "ratio": 0.96
+    "baseline": 79.73,
+    "ratio": 0.97
    },
    "important": false
   }
@@ -697,9 +697,9 @@
     "후속 차수"
    ],
    "trend": {
-    "latest": 2.4,
-    "baseline": 1.36,
-    "ratio": 1.76
+    "latest": 2.31,
+    "baseline": 1.45,
+    "ratio": 1.6
    },
    "history": {
     "hits": 7,
@@ -768,8 +768,8 @@
     "후속 차수"
    ],
    "trend": {
-    "latest": 3.2,
-    "baseline": 3.52,
+    "latest": 3.16,
+    "baseline": 3.48,
     "ratio": 0.91
    },
    "history": {
@@ -828,9 +828,9 @@
     "기사 2건"
    ],
    "trend": {
-    "latest": 7.72,
-    "baseline": 9.58,
-    "ratio": 0.81
+    "latest": 7.54,
+    "baseline": 9.54,
+    "ratio": 0.79
    },
    "history": {
     "hits": 2,
@@ -1004,9 +1004,13 @@
    "last_seen": "2026-12-10",
    "limited": "상시",
    "has_date": true,
-   "article_count": 47,
+   "article_count": 48,
    "link": "https://www.ceoscoredaily.com/page/view/2026120412380411909",
    "articles": [
+    {
+     "title": "원두 없는 커피부터 AI 가상 소비자까지 … 삼성웰스토리, 2027년 식음 트...",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/10/2026121050029.html"
+    },
     {
      "title": "미래 가전 한마당⋯ 삼성·LG, ‘CES 2027’ 앞두고 신기술 격돌",
      "link": "https://www.viva100.com/article/20261209500690"
@@ -1022,10 +1026,6 @@
     {
      "title": "[취준생을 위하여(326)] 삼성전자, 노태문 대표의 피지컬 AI 전략을 탐구...",
      "link": "https://www.news2day.co.kr/article/20261205500023"
-    },
-    {
-     "title": "하이닉스・삼성전자・네이버 다 아니었다… ‘꿈의 직장’ 1위 차지한 ...",
-     "link": "https://www.wikitree.co.kr/articles/1181813"
     }
    ],
    "signal": 80,
@@ -1037,12 +1037,12 @@
     "대형 IP·유통",
     "테크",
     "일정 확정",
-    "기사 47건"
+    "기사 48건"
    ],
    "trend": {
-    "latest": 67.34,
-    "baseline": 60.57,
-    "ratio": 1.11
+    "latest": 62.85,
+    "baseline": 59.55,
+    "ratio": 1.06
    },
    "important": true
   },
@@ -1096,9 +1096,9 @@
     "기사 118건"
    ],
    "trend": {
-    "latest": 67.34,
-    "baseline": 60.57,
-    "ratio": 1.11
+    "latest": 62.85,
+    "baseline": 59.55,
+    "ratio": 1.06
    },
    "important": true
   }
