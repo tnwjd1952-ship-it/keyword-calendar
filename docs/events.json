@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T03:54:24+09:00",
+ "updated_at": "2026-12-11T05:26:25+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -115,6 +115,82 @@
     "ratio": 0.79
    },
    "important": true
+  },
+  {
+   "id": "c0a54a27c0",
+   "brand": null,
+   "ip": "치이카와",
+   "round": 2,
+   "group": "팝업",
+   "category": "캐릭터",
+   "title": "[치이카와] 2차 팝업스토어",
+   "date": "2026-12-07",
+   "end": null,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-11",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 5,
+   "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321727",
+   "articles": [
+    {
+     "title": "‘치이카와’만 붙으면 난리…매장 오픈런에 중고거래 되팔이까지",
+     "link": "https://www.segye.com/newsView/20261210514434?OutUrl=naver"
+    },
+    {
+     "title": "일본서 품절 대란 일으킨 '치이카와' 해피밀...10일 한국 상륙",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321727"
+    },
+    {
+     "title": "\"2차 예약창 어디에?\" 치이카와 클리닉 팝업 예약 혼선... 취소표·현장...",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1197965"
+    },
+    {
+     "title": "치이카와 클리닉 팝업, 오늘(7일) 2차 예약 오픈",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16295144"
+    },
+    {
+     "title": "\"치이카와부터 헬로키티·호빵맨까지…연말 전국 캐릭터 팝업 열풍\"",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089208"
+    }
+   ],
+   "signal": 75,
+   "spread": true,
+   "score": 131,
+   "reasons": [
+    "확산",
+    "이벤트·발표",
+    "캐릭터",
+    "일정 확정",
+    "기사 5건",
+    "후속 차수"
+   ],
+   "trend": {
+    "latest": 3.16,
+    "baseline": 3.48,
+    "ratio": 0.91
+   },
+   "important": false,
+   "history": {
+    "hits": 2,
+    "spread": 2,
+    "examples": [
+     {
+      "title": "[치이카와] MD 출시",
+      "date": "2026-10-12",
+      "article_count": 8,
+      "spread": true,
+      "link": "https://www.donga.com/news/Economy/article/all/20261012/134826920/2"
+     },
+     {
+      "title": "[치이카와] 증정 이벤트",
+      "date": "2026-11-03",
+      "article_count": 2,
+      "spread": true,
+      "link": "https://www.greened.kr/news/articleView.html?idxno=353754"
+     }
+    ]
+   }
   },
   {
    "id": "a17ad81944",
@@ -552,8 +628,8 @@
    },
    "important": false,
    "history": {
-    "hits": 4,
-    "spread": 4,
+    "hits": 3,
+    "spread": 3,
     "examples": [
      {
       "title": "[치이카와] MD 출시",
@@ -563,11 +639,11 @@
       "link": "https://www.donga.com/news/Economy/article/all/20261012/134826920/2"
      },
      {
-      "title": "[치이카와] 2차 팝업스토어",
-      "date": "2026-12-07",
-      "article_count": 4,
+      "title": "[치이카와] 증정 이벤트",
+      "date": "2026-11-03",
+      "article_count": 2,
       "spread": true,
-      "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321727"
+      "link": "https://www.greened.kr/news/articleView.html?idxno=353754"
      }
     ]
    }
@@ -624,61 +700,6 @@
     "ratio": 0.75
    },
    "important": false
-  },
-  {
-   "id": "6af56a1dfe",
-   "brand": "아모레퍼시픽",
-   "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "뷰티",
-   "title": "[아모레퍼시픽] 신상 출시",
-   "date": "2026-11-30",
-   "end": "2026-12-22",
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
-   "limited": "수량한정",
-   "has_date": false,
-   "article_count": 100,
-   "link": "https://www.mk.co.kr/article/12212543",
-   "articles": [
-    {
-     "title": "아모레퍼시픽, '2026 Winter 아모레 세일 페스타'로 연말 혜택 강화…헌...",
-     "link": "http://www.bizwnews.com/news/articleView.html?idxno=154415"
-    },
-    {
-     "title": "아모레퍼시픽, 에이피 뷰티 '프라임 리저브 리트리니티 오일 인 젤 클렌...",
-     "link": "https://www.wsobi.com/news/articleView.html?idxno=400336"
-    },
-    {
-     "title": "아모레퍼시픽, 에이피 뷰티 클렌징…\"세 번의 럭셔리 세안\"",
-     "link": "https://www.metroseoul.co.kr/article/20261209501028"
-    },
-    {
-     "title": "아모레퍼시픽 에이피 뷰티, 프라임 리저브 클렌저 출시",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512616"
-    },
-    {
-     "title": "아모레퍼시픽, 잔주름 펴고, 속탄력 채우는 '빛의 입자'",
-     "link": "https://www.hankyung.com/article/2026120984311"
-    }
-   ],
-   "signal": 45,
-   "spread": false,
-   "score": 95,
-   "reasons": [
-    "콜라보",
-    "한정",
-    "대형 IP·유통",
-    "뷰티",
-    "기사 100건"
-   ],
-   "trend": {
-    "latest": 8.3,
-    "baseline": 5.25,
-    "ratio": 1.58
-   },
-   "important": true
   }
  ],
  "watch": [
@@ -736,8 +757,8 @@
    },
    "important": false,
    "history": {
-    "hits": 4,
-    "spread": 4,
+    "hits": 3,
+    "spread": 3,
     "examples": [
      {
       "title": "[치이카와] MD 출시",
@@ -747,11 +768,11 @@
       "link": "https://www.donga.com/news/Economy/article/all/20261012/134826920/2"
      },
      {
-      "title": "[치이카와] 2차 팝업스토어",
-      "date": "2026-12-07",
-      "article_count": 4,
+      "title": "[치이카와] 증정 이벤트",
+      "date": "2026-11-03",
+      "article_count": 2,
       "spread": true,
-      "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321727"
+      "link": "https://www.greened.kr/news/articleView.html?idxno=353754"
      }
     ]
    }
@@ -767,12 +788,16 @@
    "date": "2026-12-07",
    "end": null,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-11",
    "limited": "상시",
    "has_date": true,
-   "article_count": 4,
+   "article_count": 5,
    "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321727",
    "articles": [
+    {
+     "title": "‘치이카와’만 붙으면 난리…매장 오픈런에 중고거래 되팔이까지",
+     "link": "https://www.segye.com/newsView/20261210514434?OutUrl=naver"
+    },
     {
      "title": "일본서 품절 대란 일으킨 '치이카와' 해피밀...10일 한국 상륙",
      "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321727"
@@ -792,13 +817,13 @@
    ],
    "signal": 75,
    "spread": true,
-   "score": 128,
+   "score": 131,
    "reasons": [
     "확산",
     "이벤트·발표",
     "캐릭터",
     "일정 확정",
-    "기사 4건",
+    "기사 5건",
     "후속 차수"
    ],
    "trend": {
@@ -806,6 +831,7 @@
     "baseline": 3.48,
     "ratio": 0.91
    },
+   "important": false,
    "history": {
     "hits": 2,
     "spread": 2,
