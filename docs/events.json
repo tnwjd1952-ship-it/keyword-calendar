@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T16:49:33+09:00",
+ "updated_at": "2026-12-10T19:00:23+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -395,16 +395,20 @@
    "round": null,
    "group": "기타",
    "category": "테크",
-   "title": "스페이스X CFO \"테슬라와 협력 이어갈 것……",
+   "title": "테슬라, 크리스마스 업데이트에 FSD v15 …",
    "date": "2026-12-01",
    "end": null,
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-10",
    "limited": "상시",
    "has_date": false,
-   "article_count": 27,
+   "article_count": 28,
    "link": "https://www.edaily.co.kr/News/Read?newsId=01974566645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
    "articles": [
+    {
+     "title": "테슬라, 크리스마스 업데이트에 FSD v15 탑재…한국 11만대 돌파, 내년 ...",
+     "link": "https://www.betanews.net/article/view/beta202612100152"
+    },
     {
      "title": "스페이스X CFO \"테슬라와 협력 이어갈 것…합병 여부와 무관\"",
      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721902"
@@ -420,10 +424,6 @@
     {
      "title": "테슬라, 2026년 연말 업데이트 공개…FSD v15 배포·구형 모델에도 그록...",
      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721737"
-    },
-    {
-     "title": "테슬라, 스페이스X 합병 무산에 독자 생존능력 시험대",
-     "link": "https://www.bloter.net/news/articleView.html?idxno=680777"
     }
    ],
    "signal": 55,
@@ -433,7 +433,7 @@
     "확산",
     "대형 IP·유통",
     "테크",
-    "기사 27건"
+    "기사 28건"
    ],
    "trend": {
     "latest": 36.12,
@@ -456,9 +456,13 @@
    "last_seen": "2026-12-10",
    "limited": "상시",
    "has_date": true,
-   "article_count": 25,
+   "article_count": 26,
    "link": "https://www.kukinews.com/article/view/kuk202611300054",
    "articles": [
+    {
+     "title": "무신사는 왜 올리브영을 저격하나…K-뷰티 ‘유통 패권’ 전쟁 서막 [이...",
+     "link": "https://www.ekn.kr/web/view.php?key=20261210027531449"
+    },
     {
      "title": "메타, AI 에이전트 '뮤즈' 한국 출시…무신사·요기요·쏘카 등과 제휴",
      "link": "https://www.widedaily.com/news/articleView.html?idxno=306137"
@@ -474,10 +478,6 @@
     {
      "title": "[유통단신] 무신사 스탠다드 제주 도남점, 11일 만에 거래액 10억 돌파 ...",
      "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889839"
-    },
-    {
-     "title": "무신사, 보이그룹 '롱샷'과 '한국의 겨울' 화보 공개",
-     "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229442"
     }
    ],
    "signal": 65,
@@ -487,7 +487,7 @@
     "확산",
     "콜라보",
     "일정 확정",
-    "기사 25건"
+    "기사 26건"
    ],
    "trend": {
     "latest": 37.4,
@@ -659,6 +659,80 @@
   }
  ],
  "watch": [
+  {
+   "id": "11eb110af9",
+   "brand": "맥도날드",
+   "ip": "치이카와",
+   "round": null,
+   "group": "출시",
+   "category": "캐릭터",
+   "title": "[맥도날드×치이카와] 신상 출시",
+   "date": "2026-12-10",
+   "end": null,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 7,
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3777551",
+   "articles": [
+    {
+     "title": "\"새벽 4시부터 오픈런\" 맥도날드 치이카와 해피밀, 출시 첫날 '품절'",
+     "link": "https://www.newsis.com/view/NISX20261210_0003904232"
+    },
+    {
+     "title": "“새벽 빗속 4시부터 줄섰는데 품절”…맥도날드 ‘치이카와’ 오픈런...",
+     "link": "https://www.mk.co.kr/article/12231070"
+    },
+    {
+     "title": "새벽 4시 맥도날드 오픈런…‘치이카와’ 열풍 어디까지",
+     "link": "https://sports.donga.com/ent/article/all/20261210/135174934/1"
+    },
+    {
+     "title": "'맥도날드' 치이카와 해피밀 품절 대란…타오바오 직구 관심",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298067"
+    },
+    {
+     "title": "새벽 4시 전부터 줄 섰는데 품절…'치이카와' 맥도날드 해피밀 오픈런 ...",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3777551"
+    }
+   ],
+   "signal": 40,
+   "spread": true,
+   "score": 100,
+   "reasons": [
+    "확산",
+    "캐릭터",
+    "기사 7건",
+    "검색 30.5배"
+   ],
+   "trend": {
+    "latest": 42.13,
+    "baseline": 1.38,
+    "ratio": 30.5
+   },
+   "important": false,
+   "history": {
+    "hits": 4,
+    "spread": 4,
+    "examples": [
+     {
+      "title": "[치이카와] MD 출시",
+      "date": "2026-10-12",
+      "article_count": 8,
+      "spread": true,
+      "link": "https://www.donga.com/news/Economy/article/all/20261012/134826920/2"
+     },
+     {
+      "title": "[치이카와] 2차 팝업스토어",
+      "date": "2026-12-07",
+      "article_count": 4,
+      "spread": true,
+      "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321727"
+     }
+    ]
+   }
+  },
   {
    "id": "c0a54a27c0",
    "brand": null,
@@ -914,6 +988,80 @@
     "ratio": 1.06
    },
    "important": true
+  },
+  {
+   "id": "11eb110af9",
+   "brand": "맥도날드",
+   "ip": "치이카와",
+   "round": null,
+   "group": "출시",
+   "category": "캐릭터",
+   "title": "[맥도날드×치이카와] 신상 출시",
+   "date": "2026-12-10",
+   "end": null,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 7,
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3777551",
+   "articles": [
+    {
+     "title": "\"새벽 4시부터 오픈런\" 맥도날드 치이카와 해피밀, 출시 첫날 '품절'",
+     "link": "https://www.newsis.com/view/NISX20261210_0003904232"
+    },
+    {
+     "title": "“새벽 빗속 4시부터 줄섰는데 품절”…맥도날드 ‘치이카와’ 오픈런...",
+     "link": "https://www.mk.co.kr/article/12231070"
+    },
+    {
+     "title": "새벽 4시 맥도날드 오픈런…‘치이카와’ 열풍 어디까지",
+     "link": "https://sports.donga.com/ent/article/all/20261210/135174934/1"
+    },
+    {
+     "title": "'맥도날드' 치이카와 해피밀 품절 대란…타오바오 직구 관심",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298067"
+    },
+    {
+     "title": "새벽 4시 전부터 줄 섰는데 품절…'치이카와' 맥도날드 해피밀 오픈런 ...",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3777551"
+    }
+   ],
+   "signal": 40,
+   "spread": true,
+   "score": 100,
+   "reasons": [
+    "확산",
+    "캐릭터",
+    "기사 7건",
+    "검색 30.5배"
+   ],
+   "trend": {
+    "latest": 42.13,
+    "baseline": 1.38,
+    "ratio": 30.5
+   },
+   "important": false,
+   "history": {
+    "hits": 4,
+    "spread": 4,
+    "examples": [
+     {
+      "title": "[치이카와] MD 출시",
+      "date": "2026-10-12",
+      "article_count": 8,
+      "spread": true,
+      "link": "https://www.donga.com/news/Economy/article/all/20261012/134826920/2"
+     },
+     {
+      "title": "[치이카와] 2차 팝업스토어",
+      "date": "2026-12-07",
+      "article_count": 4,
+      "spread": true,
+      "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321727"
+     }
+    ]
+   }
   },
   {
    "id": "a684531254",
