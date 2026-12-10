@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T22:38:52+09:00",
+ "updated_at": "2026-12-11T00:41:02+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -117,6 +117,62 @@
    "important": true
   },
   {
+   "id": "a17ad81944",
+   "brand": "삼성전자",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "테크",
+   "title": "[삼성전자] 신상 출시",
+   "date": "2026-12-10",
+   "end": null,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-10",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 57,
+   "link": "https://www.ceoscoredaily.com/page/view/2026120412380411909",
+   "articles": [
+    {
+     "title": "사전예약 완판 이어 오픈런…삼성·구글·젠틀몬스터 'AI 안경' 韓·美 출...",
+     "link": "https://www.etnews.com/20261210000552"
+    },
+    {
+     "title": "AI TV부터 휴머노이드까지…삼성·LG, CES 2027서 기술 맞대결 예고",
+     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=371743"
+    },
+    {
+     "title": "\"사람처럼 정교하게\"…삼성전자·LG전자, CES서 휴머노이드 대전",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1434287"
+    },
+    {
+     "title": "삼성웰스토리, 2027 F&B 키워드 선정…“대체식품·AI 소비자”",
+     "link": "https://www.dt.co.kr/article/12100010?ref=naver"
+    },
+    {
+     "title": "실시간 통역에 요리까지 추천…삼성과 구글, 젠틀몬스터 합작 ‘AI 안경...",
+     "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563828"
+    }
+   ],
+   "signal": 80,
+   "spread": true,
+   "score": 130,
+   "reasons": [
+    "확산",
+    "콜라보",
+    "대형 IP·유통",
+    "테크",
+    "일정 확정",
+    "기사 57건"
+   ],
+   "trend": {
+    "latest": 62.85,
+    "baseline": 59.55,
+    "ratio": 1.06
+   },
+   "important": true
+  },
+  {
    "id": "a47bacb05d",
    "brand": "애플",
    "ip": "아이폰",
@@ -168,60 +224,6 @@
     "latest": 2.8,
     "baseline": 2.92,
     "ratio": 0.96
-   },
-   "important": true
-  },
-  {
-   "id": "4201aa7c2c",
-   "brand": "스타벅스",
-   "ip": null,
-   "round": null,
-   "group": "증정",
-   "category": "유통·식음료",
-   "title": "[스타벅스] 프리퀀시",
-   "date": "2026-11-24",
-   "end": null,
-   "first_seen": "2026-11-24",
-   "last_seen": "2026-12-07",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 22,
-   "link": "https://view.asiae.co.kr/article/2026120616351684709",
-   "articles": [
-    {
-     "title": "“스벅 안 간다”던 발길 돌렸다…유통가 흔든 ‘귀여워야 팔린다’ 공...",
-     "link": "https://www.kyeonggi.com/article/20261207580379"
-    },
-    {
-     "title": "\"리유저블컵 받자\" 행사 전부터 대기 행렬…스타벅스·배라, 캐릭터 마...",
-     "link": "https://www.news2day.co.kr/article/20261207500242"
-    },
-    {
-     "title": "돌아온 스타벅스, 월 결제액 올해 ‘최대’",
-     "link": "https://biz.heraldcorp.com/article/10961256?ref=naver"
-    },
-    {
-     "title": "\"다신 안간다더니 반전\" 대박…오픈런 난리더니 스타벅스 되살린 '이것...",
-     "link": "https://view.asiae.co.kr/article/2026120616351684709"
-    },
-    {
-     "title": "폴바셋 '이찬혁 러그'부터 스타벅스 '렉슨 스피커'까지, 커피전문점 연...",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453644"
-    }
-   ],
-   "signal": 80,
-   "spread": true,
-   "score": 120,
-   "reasons": [
-    "확산",
-    "이벤트·발표",
-    "대형 IP·유통",
-    "기사 22건"
-   ],
-   "trend": {
-    "latest": 21.5,
-    "baseline": 20.74,
-    "ratio": 1.04
    },
    "important": true
   },
@@ -497,6 +499,80 @@
    "important": true
   },
   {
+   "id": "11eb110af9",
+   "brand": "맥도날드",
+   "ip": "치이카와",
+   "round": null,
+   "group": "출시",
+   "category": "캐릭터",
+   "title": "[맥도날드×치이카와] 신상 출시",
+   "date": "2026-12-10",
+   "end": null,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 7,
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3777551",
+   "articles": [
+    {
+     "title": "\"새벽 4시부터 오픈런\" 맥도날드 치이카와 해피밀, 출시 첫날 '품절'",
+     "link": "https://www.newsis.com/view/NISX20261210_0003904232"
+    },
+    {
+     "title": "“새벽 빗속 4시부터 줄섰는데 품절”…맥도날드 ‘치이카와’ 오픈런...",
+     "link": "https://www.mk.co.kr/article/12231070"
+    },
+    {
+     "title": "새벽 4시 맥도날드 오픈런…‘치이카와’ 열풍 어디까지",
+     "link": "https://sports.donga.com/ent/article/all/20261210/135174934/1"
+    },
+    {
+     "title": "'맥도날드' 치이카와 해피밀 품절 대란…타오바오 직구 관심",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298067"
+    },
+    {
+     "title": "새벽 4시 전부터 줄 섰는데 품절…'치이카와' 맥도날드 해피밀 오픈런 ...",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3777551"
+    }
+   ],
+   "signal": 40,
+   "spread": true,
+   "score": 100,
+   "reasons": [
+    "확산",
+    "캐릭터",
+    "기사 7건",
+    "검색 30.5배"
+   ],
+   "trend": {
+    "latest": 42.13,
+    "baseline": 1.38,
+    "ratio": 30.5
+   },
+   "important": false,
+   "history": {
+    "hits": 4,
+    "spread": 4,
+    "examples": [
+     {
+      "title": "[치이카와] MD 출시",
+      "date": "2026-10-12",
+      "article_count": 8,
+      "spread": true,
+      "link": "https://www.donga.com/news/Economy/article/all/20261012/134826920/2"
+     },
+     {
+      "title": "[치이카와] 2차 팝업스토어",
+      "date": "2026-12-07",
+      "article_count": 4,
+      "spread": true,
+      "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321727"
+     }
+    ]
+   }
+  },
+  {
    "id": "84b6af0612",
    "brand": "무신사",
    "ip": null,
@@ -603,59 +679,6 @@
     "ratio": 1.58
    },
    "important": true
-  },
-  {
-   "id": "2f4e60ec69",
-   "brand": "다이소",
-   "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "유통·식음료",
-   "title": "[다이소] 신상 출시",
-   "date": "2026-12-04",
-   "end": null,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-08",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 6,
-   "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905671",
-   "articles": [
-    {
-     "title": "이걸 다이소에서 판다고?…또 품절 대란 예고된 '다이소 신상품'",
-     "link": "https://www.wikitree.co.kr/articles/1181106"
-    },
-    {
-     "title": "“1인당 2개 제한” 돈 있어도 못 산다더니...다이소서 올해 가장 많이...",
-     "link": "https://www.sedaily.com/article/20124275?ref=naver"
-    },
-    {
-     "title": "[민주 유통가] CJ온스타일·다이소·SSG닷컴",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=173708"
-    },
-    {
-     "title": "\"연말 막바지 혜택\" 코웨이·SSG닷컴·다이소, 고객 성원 연말 결산 행사",
-     "link": "http://www.srtimes.kr/news/articleView.html?idxno=219620"
-    },
-    {
-     "title": "[오늘의 유통가] 다이소, ‘2026 다이소몰 연말결산’ 진행 外",
-     "link": "https://dealsite.co.kr/articles/174201"
-    }
-   ],
-   "signal": 55,
-   "spread": true,
-   "score": 83,
-   "reasons": [
-    "확산",
-    "대형 IP·유통",
-    "기사 6건"
-   ],
-   "trend": {
-    "latest": 77.17,
-    "baseline": 79.73,
-    "ratio": 0.97
-   },
-   "important": false
   }
  ],
  "watch": [
@@ -933,136 +956,6 @@
   }
  ],
  "events": [
-  {
-   "id": "a17ad81944",
-   "brand": "삼성전자",
-   "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "테크",
-   "title": "[삼성전자] 신상 출시",
-   "date": "2026-12-10",
-   "end": null,
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-10",
-   "limited": "상시",
-   "has_date": true,
-   "article_count": 56,
-   "link": "https://www.ceoscoredaily.com/page/view/2026120412380411909",
-   "articles": [
-    {
-     "title": "AI TV부터 휴머노이드까지…삼성·LG, CES 2027서 기술 맞대결 예고",
-     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=371743"
-    },
-    {
-     "title": "\"사람처럼 정교하게\"…삼성전자·LG전자, CES서 휴머노이드 대전",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1434287"
-    },
-    {
-     "title": "삼성웰스토리, 2027 F&B 키워드 선정…“대체식품·AI 소비자”",
-     "link": "https://www.dt.co.kr/article/12100010?ref=naver"
-    },
-    {
-     "title": "실시간 통역에 요리까지 추천…삼성과 구글, 젠틀몬스터 합작 ‘AI 안경...",
-     "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563828"
-    },
-    {
-     "title": "[건설브리핑] 삼성물산 홈닉, 25개 건설사 도입 외",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=645445"
-    }
-   ],
-   "signal": 80,
-   "spread": true,
-   "score": 130,
-   "reasons": [
-    "확산",
-    "콜라보",
-    "대형 IP·유통",
-    "테크",
-    "일정 확정",
-    "기사 56건"
-   ],
-   "trend": {
-    "latest": 62.85,
-    "baseline": 59.55,
-    "ratio": 1.06
-   },
-   "important": true
-  },
-  {
-   "id": "11eb110af9",
-   "brand": "맥도날드",
-   "ip": "치이카와",
-   "round": null,
-   "group": "출시",
-   "category": "캐릭터",
-   "title": "[맥도날드×치이카와] 신상 출시",
-   "date": "2026-12-10",
-   "end": null,
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 7,
-   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3777551",
-   "articles": [
-    {
-     "title": "\"새벽 4시부터 오픈런\" 맥도날드 치이카와 해피밀, 출시 첫날 '품절'",
-     "link": "https://www.newsis.com/view/NISX20261210_0003904232"
-    },
-    {
-     "title": "“새벽 빗속 4시부터 줄섰는데 품절”…맥도날드 ‘치이카와’ 오픈런...",
-     "link": "https://www.mk.co.kr/article/12231070"
-    },
-    {
-     "title": "새벽 4시 맥도날드 오픈런…‘치이카와’ 열풍 어디까지",
-     "link": "https://sports.donga.com/ent/article/all/20261210/135174934/1"
-    },
-    {
-     "title": "'맥도날드' 치이카와 해피밀 품절 대란…타오바오 직구 관심",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298067"
-    },
-    {
-     "title": "새벽 4시 전부터 줄 섰는데 품절…'치이카와' 맥도날드 해피밀 오픈런 ...",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3777551"
-    }
-   ],
-   "signal": 40,
-   "spread": true,
-   "score": 100,
-   "reasons": [
-    "확산",
-    "캐릭터",
-    "기사 7건",
-    "검색 30.5배"
-   ],
-   "trend": {
-    "latest": 42.13,
-    "baseline": 1.38,
-    "ratio": 30.5
-   },
-   "important": false,
-   "history": {
-    "hits": 4,
-    "spread": 4,
-    "examples": [
-     {
-      "title": "[치이카와] MD 출시",
-      "date": "2026-10-12",
-      "article_count": 8,
-      "spread": true,
-      "link": "https://www.donga.com/news/Economy/article/all/20261012/134826920/2"
-     },
-     {
-      "title": "[치이카와] 2차 팝업스토어",
-      "date": "2026-12-07",
-      "article_count": 4,
-      "spread": true,
-      "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321727"
-     }
-    ]
-   }
-  },
   {
    "id": "a684531254",
    "brand": "스타벅스",
