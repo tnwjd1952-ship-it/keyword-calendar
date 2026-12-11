@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T09:38:43+09:00",
+ "updated_at": "2026-12-11T11:48:58+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -207,9 +207,21 @@
    "last_seen": "2026-12-11",
    "limited": "상시",
    "has_date": true,
-   "article_count": 60,
+   "article_count": 63,
    "link": "https://www.ceoscoredaily.com/page/view/2026120412380411909",
    "articles": [
+    {
+     "title": "中 반도체, 삼성 턱밑까지…HBM 수율 40%보다 무서운 '물량'",
+     "link": "https://www.ajunews.com/view/20261211111510493"
+    },
+    {
+     "title": "멀어지는 TSMC, 턱밑 추격 中SMIC...삼성 파운드리 위기돌파 전략",
+     "link": "https://sateconomy.co.kr/news/view/1065577108996355"
+    },
+    {
+     "title": "39g 안경에 제미나이 탑재…삼성·구글 협업한 AI안경 출시",
+     "link": "https://www.fnnews.com/news/202612110955193066"
+    },
     {
      "title": "시높시스, 반도체 개발 시간 단축하는 시뮬레이터 공개…삼성전자와 협...",
      "link": "https://biz.chosun.com/it-science/ict/2026/12/11/K3JU3A4MSND7TNCGZMNGAC37SQ/?utm_source=naver&utm_medium=original&utm_campaign=biz"
@@ -217,18 +229,6 @@
     {
      "title": "[기업이슈] 삼성 휴머노이드 예고에 로봇주 '들썩'",
      "link": "https://biz.sbs.co.kr/article_hub/20000352122?division=NAVER"
-    },
-    {
-     "title": "TSMC·삼성 멈춰 세운 미 반도체 규정…중국 전기차 자체 칩의 발목 잡다",
-     "link": "https://www.g-enews.com/view.php?ud=202612110759519840fbbec65dfb_1"
-    },
-    {
-     "title": "사전예약 완판 이어 오픈런…삼성·구글·젠틀몬스터 'AI 안경' 韓·美 출...",
-     "link": "https://www.etnews.com/20261210000552"
-    },
-    {
-     "title": "AI TV부터 휴머노이드까지…삼성·LG, CES 2027서 기술 맞대결 예고",
-     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=371743"
     }
    ],
    "signal": 80,
@@ -240,7 +240,7 @@
     "대형 IP·유통",
     "테크",
     "일정 확정",
-    "기사 60건"
+    "기사 63건"
    ],
    "trend": {
     "latest": 60.45,
@@ -586,12 +586,24 @@
    "date": "2026-12-10",
    "end": null,
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "limited": "상시",
    "has_date": false,
-   "article_count": 7,
+   "article_count": 10,
    "link": "https://www.gukjenews.com/news/articleView.html?idxno=3777551",
    "articles": [
+    {
+     "title": "\"새벽 4시 빗속에 오픈런\"... 하루만에 품절된 맥도날드 '치이카와 해피...",
+     "link": "https://www.hankookilbo.com/news/article/A2026121109320002824?did=NA"
+    },
+    {
+     "title": "日 \"NO 재팬 한다며?\"...韓 맥도날드 치이카와 품절대란 꼬집어",
+     "link": "https://zdnet.co.kr/view/?no=20261211085734"
+    },
+    {
+     "title": "맥도날드 치이카와 해피밀 운영 \"엉망\"…빼돌리기 논란까지",
+     "link": "https://www.consumuch.com/news/articleView.html?idxno=79812"
+    },
     {
      "title": "\"새벽 4시부터 오픈런\" 맥도날드 치이카와 해피밀, 출시 첫날 '품절'",
      "link": "https://www.newsis.com/view/NISX20261210_0003904232"
@@ -599,27 +611,15 @@
     {
      "title": "“새벽 빗속 4시부터 줄섰는데 품절”…맥도날드 ‘치이카와’ 오픈런...",
      "link": "https://www.mk.co.kr/article/12231070"
-    },
-    {
-     "title": "새벽 4시 맥도날드 오픈런…‘치이카와’ 열풍 어디까지",
-     "link": "https://sports.donga.com/ent/article/all/20261210/135174934/1"
-    },
-    {
-     "title": "'맥도날드' 치이카와 해피밀 품절 대란…타오바오 직구 관심",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298067"
-    },
-    {
-     "title": "새벽 4시 전부터 줄 섰는데 품절…'치이카와' 맥도날드 해피밀 오픈런 ...",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3777551"
     }
    ],
    "signal": 40,
    "spread": true,
-   "score": 100,
+   "score": 105,
    "reasons": [
     "확산",
     "캐릭터",
-    "기사 7건",
+    "기사 10건",
     "검색 80.74배"
    ],
    "trend": {
@@ -627,27 +627,7 @@
     "baseline": 1.24,
     "ratio": 80.74
    },
-   "important": false,
-   "history": {
-    "hits": 3,
-    "spread": 3,
-    "examples": [
-     {
-      "title": "[치이카와] MD 출시",
-      "date": "2026-10-12",
-      "article_count": 8,
-      "spread": true,
-      "link": "https://www.donga.com/news/Economy/article/all/20261012/134826920/2"
-     },
-     {
-      "title": "[치이카와] 증정 이벤트",
-      "date": "2026-11-03",
-      "article_count": 2,
-      "spread": true,
-      "link": "https://www.greened.kr/news/articleView.html?idxno=353754"
-     }
-    ]
-   }
+   "important": true
   },
   {
    "id": "84b6af0612",
@@ -704,80 +684,6 @@
   }
  ],
  "watch": [
-  {
-   "id": "11eb110af9",
-   "brand": "맥도날드",
-   "ip": "치이카와",
-   "round": null,
-   "group": "출시",
-   "category": "캐릭터",
-   "title": "[맥도날드×치이카와] 신상 출시",
-   "date": "2026-12-10",
-   "end": null,
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 7,
-   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3777551",
-   "articles": [
-    {
-     "title": "\"새벽 4시부터 오픈런\" 맥도날드 치이카와 해피밀, 출시 첫날 '품절'",
-     "link": "https://www.newsis.com/view/NISX20261210_0003904232"
-    },
-    {
-     "title": "“새벽 빗속 4시부터 줄섰는데 품절”…맥도날드 ‘치이카와’ 오픈런...",
-     "link": "https://www.mk.co.kr/article/12231070"
-    },
-    {
-     "title": "새벽 4시 맥도날드 오픈런…‘치이카와’ 열풍 어디까지",
-     "link": "https://sports.donga.com/ent/article/all/20261210/135174934/1"
-    },
-    {
-     "title": "'맥도날드' 치이카와 해피밀 품절 대란…타오바오 직구 관심",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298067"
-    },
-    {
-     "title": "새벽 4시 전부터 줄 섰는데 품절…'치이카와' 맥도날드 해피밀 오픈런 ...",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3777551"
-    }
-   ],
-   "signal": 40,
-   "spread": true,
-   "score": 100,
-   "reasons": [
-    "확산",
-    "캐릭터",
-    "기사 7건",
-    "검색 80.74배"
-   ],
-   "trend": {
-    "latest": 100.0,
-    "baseline": 1.24,
-    "ratio": 80.74
-   },
-   "important": false,
-   "history": {
-    "hits": 3,
-    "spread": 3,
-    "examples": [
-     {
-      "title": "[치이카와] MD 출시",
-      "date": "2026-10-12",
-      "article_count": 8,
-      "spread": true,
-      "link": "https://www.donga.com/news/Economy/article/all/20261012/134826920/2"
-     },
-     {
-      "title": "[치이카와] 증정 이벤트",
-      "date": "2026-11-03",
-      "article_count": 2,
-      "spread": true,
-      "link": "https://www.greened.kr/news/articleView.html?idxno=353754"
-     }
-    ]
-   }
-  },
   {
    "id": "c0a54a27c0",
    "brand": null,
@@ -866,12 +772,16 @@
    "date": "2026-12-09",
    "end": null,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "limited": "상시",
    "has_date": false,
-   "article_count": 2,
+   "article_count": 3,
    "link": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255869",
    "articles": [
+    {
+     "title": "CJ올리브영, 제주에 '체류형 매장' 조성..유통업계 '제주특화 경쟁' 가열",
+     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173968"
+    },
     {
      "title": "올리브영이 투자한 브랜드도 무신사 매장에…'입점 방해' 공방 새 국면",
      "link": "https://www.news1.kr/industry/distribution/6381624"
@@ -883,11 +793,11 @@
    ],
    "signal": 15,
    "spread": false,
-   "score": 41,
+   "score": 45,
    "reasons": [
     "대형 IP·유통",
     "뷰티",
-    "기사 2건"
+    "기사 3건"
    ],
    "trend": {
     "latest": 7.49,
@@ -1055,28 +965,28 @@
    "last_seen": "2026-12-11",
    "limited": "상시",
    "has_date": false,
-   "article_count": 17,
+   "article_count": 32,
    "link": "https://www.slist.kr/news/articleView.html?idxno=788983",
    "articles": [
     {
-     "title": "'그린으로 동맹' 스타벅스×네이버페이, 신규 고객 접점 확대",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=760466"
+     "title": "스타벅스, 네이버페이 QR 결제 도입…연말 맞아 포인트·음료 할인",
+     "link": "https://www.etnews.com/20261211000170"
     },
     {
-     "title": "스타벅스, 매장에 네이버페이 QR 결제 도입…연말까지 20% 적립 행사",
-     "link": "https://www.viva100.com/article/20261211500105"
+     "title": "스타벅스, 오늘부터 네이버페이 QR 결제 가능",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3456692"
     },
     {
-     "title": "스타벅스, 오늘부터 전국 매장서 네이버페이 QR 결제 도입",
-     "link": "https://www.yna.co.kr/view/AKR20261211042800030?input=1195m"
+     "title": "스타벅스, 네이버페이 QR 결제 도입…매장 결제 수단 확대",
+     "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/11/2026121180078.html"
     },
     {
-     "title": "스타벅스, 네이버페이 QR 결제 도입…간편결제 제휴 확대",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2029859"
+     "title": "스타벅스, 네이버페이 QR 결제 도입…연말까지 결제액 20% 적립",
+     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91334"
     },
     {
-     "title": "스타벅스, 네이버페이 QR 결제 도입… 매장 결제수단 확대",
-     "link": "https://biz.chosun.com/distribution/food/2026/12/11/TLMKW2VMK5AJ3MQAFLECZJ7SGY/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+     "title": "[똑똑한한끼] 샤브올데이, 스타벅스, 맥도날드, 풀무원, 정관장 이너제...",
+     "link": "https://www.ekn.kr/web/view.php?key=20261211022061895"
     }
    ],
    "signal": 40,
@@ -1085,7 +995,7 @@
    "reasons": [
     "이벤트·발표",
     "대형 IP·유통",
-    "기사 17건"
+    "기사 32건"
    ],
    "trend": {
     "latest": 21.5,
@@ -1108,38 +1018,39 @@
    "last_seen": "2026-12-11",
    "limited": "상시",
    "has_date": false,
-   "article_count": 10,
+   "article_count": 16,
    "link": "https://www.sisaon.co.kr/news/articleView.html?idxno=206511",
    "articles": [
     {
-     "title": "젠틀몬스터, 구글·삼성과 만든 AI 안경 출시...음성으로 제미나이 호출...",
-     "link": "https://www.thebigdata.co.kr/view.php?ud=202612110926103230ecbf9426b_23"
+     "title": "젠틀몬스터, 구글·삼성전자와 만든 '인텔리전트 아이웨어' 한국·미국 ...",
+     "link": "https://www.betanews.net/article/view/beta202612110042"
     },
     {
-     "title": "\"안경 쓰고 AI와 대화한다\"…젠틀몬스터·구글·삼성전자 손잡은 스마트...",
-     "link": "https://www.gpkorea.com/news/articleView.html?idxno=149521"
+     "title": "젠틀몬스터, 구글·삼성전자와 만든 'AI 안경' 공식 출시",
+     "link": "http://www.breaknews.com/1259004"
     },
     {
-     "title": "구글·아마존 ‘자체 칩’ 85% 늘어난다고?…韓 HBM 공급망, 엔비디아 의...",
-     "link": "https://biz.heraldcorp.com/article/10965816?ref=naver"
+     "title": "젠틀몬스터, 구글·삼성전자 협업 AI 안경 한·미 출시",
+     "link": "http://www.ktnews.com/news/articleView.html?idxno=150860"
     },
     {
-     "title": "[현장] 구글·삼성, 패스키 복구·이전 강화…\"OTP 허점 없앤다\"",
-     "link": "https://www.itdaily.kr/news/articleView.html?idxno=243533"
+     "title": "젠틀몬스터·구글·삼성 합작 안경 나왔다... 16종 디자인, 배터리 최대...",
+     "link": "http://www.newskr.kr/news/articleView.html?idxno=108792"
     },
     {
-     "title": "구글, 31일부터 외부결제 허용…앱 수수료 낮추고 가격 비교까지",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890457"
+     "title": "젠틀몬스터, 구글·삼성 기술 접목한 '인텔리전트 아이웨어' 한국·미국...",
+     "link": "http://kor.theasian.asia/archives/424784"
     }
    ],
-   "signal": 0,
+   "signal": 15,
    "spread": false,
-   "score": 45,
+   "score": 65,
    "reasons": [
+    "콜라보",
     "테크",
-    "기사 10건"
+    "기사 16건"
    ],
-   "important": false
+   "important": true
   },
   {
    "id": "ce851143a2",
