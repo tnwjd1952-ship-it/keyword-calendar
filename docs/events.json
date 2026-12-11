@@ -1,84 +1,521 @@
 {
- "updated_at": "2026-12-11T15:35:31+09:00",
+ "updated_at": "2026-12-11T17:55:52+09:00",
  "days_ahead": 30,
+ "days_back": 7,
  "min_score": 30,
- "ongoing": [
+ "ongoing": [],
+ "watch": [],
+ "events": [
   {
-   "id": "c0a54a27c0",
-   "brand": null,
-   "ip": "치이카와",
-   "round": 2,
+   "id": "080d2a9a2a",
+   "brand": "BBQ",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "유통·식음료",
+   "title": "[BBQ] 쏘이뿜",
+   "date": "2026-12-04",
+   "end": "2026-12-10",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "limited": "기간한정",
+   "has_date": true,
+   "article_count": 13,
+   "link": "https://www.newsis.com/view/NISX20261211_0003904843",
+   "articles": [
+    {
+     "title": "BBQ 간장치킨 '쏘이뿜', 출시 일주일 만에 15만 마리 판매...11월 '간장' ...",
+     "link": "https://www.thebigdata.co.kr/view.php?ud=202612111605264620d0a8833aad_23"
+    },
+    {
+     "title": "BBQ, 간장치킨 '쏘이뿜' 흥행…일주일 만에 15만 마리 판매 돌파",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216225"
+    },
+    {
+     "title": "BBQ 간장치킨 신메뉴 '쏘이뿜', 출시 일주일 만에 15만마리 돌파",
+     "link": "http://www.finomy.com/news/articleView.html?idxno=269699"
+    },
+    {
+     "title": "BBQ, 간장치킨 신메뉴 '쏘이뿜' 출시…특제 소이소스 차별화",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093924"
+    },
+    {
+     "title": "BBQ '쏘이뿜' 출시 일주일 만에 15만 마리 판매... 민통선에선 나눔 활동",
+     "link": "https://www.greened.kr/news/articleView.html?idxno=357218"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "signal": 50,
+   "spread": true,
+   "score": 88,
+   "reasons": [
+    "확산",
+    "일정 확정",
+    "기사 13건"
+   ],
+   "important": true
+  },
+  {
+   "id": "13e4e82a09",
+   "brand": "신세계",
+   "ip": null,
+   "round": null,
    "group": "팝업",
-   "category": "캐릭터",
-   "title": "[치이카와] 2차 팝업스토어",
+   "category": "유통·식음료",
+   "title": "[신세계] 뷰티레스트 팝업스토어",
+   "date": "2026-12-04",
+   "end": "2026-12-17",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-06",
+   "limited": "기간한정",
+   "has_date": false,
+   "article_count": 15,
+   "link": "http://www.ikld.kr/news/articleView.html?idxno=345422",
+   "articles": [
+    {
+     "title": "시몬스, 신세계百 강남점에 ‘뷰티레스트 팝업스토어’ 오픈",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612041516192800038"
+    },
+    {
+     "title": "시몬스, 신세계百 강남점에 뷰티레스트 팝업…프리미엄 매트리스 판매 ...",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=329978"
+    },
+    {
+     "title": "시몬스·에몬스, 신세계백화점 강남점에 '뷰티레스트 팝업스토어' 오픈...",
+     "link": "https://www.wsobi.com/news/articleView.html?idxno=400165"
+    },
+    {
+     "title": "시몬스, 신세계백화점 강남점에 뷰티레스트 팝업스토어 오픈",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245149"
+    },
+    {
+     "title": "시몬스, 신세계百 강남점에 ‘뷰티레스트 팝업스토어’ 문 열어",
+     "link": "https://www.seoultimes.news/news/article.html?no=2000103103"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "signal": 25,
+   "spread": false,
+   "score": 65,
+   "reasons": [
+    "이벤트·발표",
+    "기사 15건"
+   ],
+   "important": true
+  },
+  {
+   "id": "73d71930c3",
+   "brand": "LG생활건강",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "뷰티",
+   "title": "[LG생활건강] 닥터노비드",
+   "date": "2026-12-04",
+   "end": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 6,
+   "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=722835",
+   "articles": [
+    {
+     "title": "LG생활건강, '닥터노비드' 출시 7개월 만에 20만 개 판매",
+     "link": "https://www.kpinews.kr/newsView/1065605325931450"
+    },
+    {
+     "title": "LG생활건강 닥터노비드, 출시 7개월 만에 20만개 판매",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305117"
+    },
+    {
+     "title": "LG생활건강 '닥터노비드', 출시 7개월 만에 20만개 판매",
+     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126269"
+    },
+    {
+     "title": "LG생활건강 닥터노비드, 출시 7개월 만에 누적 판매 20만개 돌파",
+     "link": "https://www.ezyeconomy.com/news/articleView.html?idxno=242512"
+    },
+    {
+     "title": "LG생활건강 ‘닥터노비드’, 출시 7개월 만에 누적 판매량 20만 개 돌파",
+     "link": "https://www.fntimes.com/html/view.php?ud=20261204112206515b5b890e35c_18"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "signal": 15,
+   "spread": false,
+   "score": 53,
+   "reasons": [
+    "대형 IP·유통",
+    "뷰티",
+    "기사 6건"
+   ],
+   "trend": {
+    "latest": 0.92,
+    "baseline": 0.95,
+    "ratio": 0.96
+   },
+   "important": false
+  },
+  {
+   "id": "61c2a7390b",
+   "brand": "LG전자",
+   "ip": null,
+   "round": null,
+   "group": "발표",
+   "category": "테크",
+   "title": "[LG전자] 사운드 스위트",
+   "date": "2026-12-06",
+   "end": null,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 14,
+   "link": "https://thetracker.co.kr/View.aspx?No=4347783",
+   "articles": [
+    {
+     "title": "[Tech 뷰] LG전자, CES 2027서 ‘사운드 스위트’ 신제품 공개",
+     "link": "https://theviewers.co.kr/View.aspx?No=4348968"
+    },
+    {
+     "title": "LG전자, CES 2027서 콤팩트형 홈 오디오 신제품 공개",
+     "link": "https://www.dizzotv.com/site/data/html_dir/2026/12/08/2026120880055.html"
+    },
+    {
+     "title": "LG전자, CES 2027서 프리미엄 홈 오디오 '사운드 스위트' 신제품 공개",
+     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602848"
+    },
+    {
+     "title": "LG전자, ‘사운드 스위트’ 제품군 확대…CES 2027서 소형 신제품 공개",
+     "link": "https://www.seoultimes.news/news/article.html?no=2000103239"
+    },
+    {
+     "title": "LG전자, CES 2027서 사운드바 신제품 공개...컴팩트 제품군 추가",
+     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=141969"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "signal": 10,
+   "spread": false,
+   "score": 59,
+   "reasons": [
+    "테크",
+    "일정 확정",
+    "기사 14건"
+   ],
+   "trend": {
+    "latest": 54.81,
+    "baseline": 47.17,
+    "ratio": 1.16
+   },
+   "important": true
+  },
+  {
+   "id": "45c5d799e6",
+   "brand": "아모레퍼시픽",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "뷰티",
+   "title": "[아모레퍼시픽] 아세페",
+   "date": "2026-12-07",
+   "end": "2026-12-22",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "limited": "수량한정",
+   "has_date": false,
+   "article_count": 21,
+   "link": "https://view.asiae.co.kr/article/2026120709092957014",
+   "articles": [
+    {
+     "title": "아모레몰, 헌터 협업 상품부터 주 7일 배송까지…온라인 경쟁력 강화",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215766"
+    },
+    {
+     "title": "아모레몰, 겨울 할인 행사 '아세페' 개최…헌터 협업 굿즈·단독 상품 8...",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141691"
+    },
+    {
+     "title": "아모레몰, 겨울 '아모레 세일 페스타' 개최…헌터 협업·주7일 배송",
+     "link": "https://www.news2day.co.kr/article/20261207500213"
+    },
+    {
+     "title": "헌터 한정판부터 단독 상품 84종까지… 아모레몰, 연말 쇼핑 수요 공략",
+     "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=6401"
+    },
+    {
+     "title": "아모레몰, '2026 Winter 아모레 세일 페스타' 개최... 헌터 협업 컬렉션...",
+     "link": "https://www.insight.co.kr/news/585138"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "signal": 45,
+   "spread": false,
+   "score": 95,
+   "reasons": [
+    "콜라보",
+    "한정",
+    "대형 IP·유통",
+    "뷰티",
+    "기사 21건"
+   ],
+   "trend": {
+    "latest": 4.48,
+    "baseline": 3.12,
+    "ratio": 1.43
+   },
+   "important": true
+  },
+  {
+   "id": "cd49e92b71",
+   "brand": "LG전자",
+   "ip": null,
+   "round": null,
+   "group": "발표",
+   "category": "테크",
+   "title": "[LG전자] 더 프리뷰",
    "date": "2026-12-07",
    "end": null,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-07",
    "limited": "상시",
-   "has_date": true,
-   "article_count": 5,
-   "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321727",
+   "has_date": false,
+   "article_count": 15,
+   "link": "http://www.popcornnews.net/news/articleView.html?idxno=142971",
    "articles": [
     {
-     "title": "‘치이카와’만 붙으면 난리…매장 오픈런에 중고거래 되팔이까지",
-     "link": "https://www.segye.com/newsView/20261210514434?OutUrl=naver"
+     "title": "LG전자, CES 2027서 AI 입은 TV·오디오 신제품 공개",
+     "link": "https://www.thebigdata.co.kr/view.php?ud=2026120709353159450ecbf9426b_23"
     },
     {
-     "title": "일본서 품절 대란 일으킨 '치이카와' 해피밀...10일 한국 상륙",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321727"
+     "title": "LG전자, 에이전틱 AI로 TV의 진화…CES 2027서 신제품 공개",
+     "link": "https://www.thedailypost.kr/news/articleView.html?idxno=117705"
     },
     {
-     "title": "\"2차 예약창 어디에?\" 치이카와 클리닉 팝업 예약 혼선... 취소표·현장...",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1197965"
+     "title": "LG전자, CES 2027서 '에이전틱 AI' TV 첫 공개",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/07/2026120790195.html"
     },
     {
-     "title": "치이카와 클리닉 팝업, 오늘(7일) 2차 예약 오픈",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16295144"
+     "title": "LG전자, CES 2027서 '에이전틱 AI 적용' TV 첫 공개",
+     "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269507"
     },
     {
-     "title": "\"치이카와부터 헬로키티·호빵맨까지…연말 전국 캐릭터 팝업 열풍\"",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089208"
+     "title": "LG전자, CES 2027 개막 전 단독 행사 '더 프리뷰' 첫 개최",
+     "link": "https://www.hankookilbo.com/news/article/A2026120710320005953?did=NA"
     }
    ],
-   "signal": 75,
-   "spread": true,
-   "score": 151,
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "signal": 15,
+   "spread": false,
+   "score": 65,
    "reasons": [
-    "확산",
-    "이벤트·발표",
-    "캐릭터",
-    "일정 확정",
-    "기사 5건",
-    "후속 차수",
-    "검색 3.3배"
+    "한정",
+    "테크",
+    "기사 15건"
    ],
    "trend": {
-    "latest": 11.3,
-    "baseline": 3.43,
-    "ratio": 3.3
+    "latest": 54.81,
+    "baseline": 47.17,
+    "ratio": 1.16
    },
-   "important": false,
-   "history": {
-    "hits": 2,
-    "spread": 2,
-    "examples": [
-     {
-      "title": "[치이카와] MD 출시",
-      "date": "2026-10-12",
-      "article_count": 8,
-      "spread": true,
-      "link": "https://www.donga.com/news/Economy/article/all/20261012/134826920/2"
-     },
-     {
-      "title": "[치이카와] 증정 이벤트",
-      "date": "2026-11-03",
-      "article_count": 2,
-      "spread": true,
-      "link": "https://www.greened.kr/news/articleView.html?idxno=353754"
-     }
-    ]
-   }
+   "important": true
+  },
+  {
+   "id": "d4b405c002",
+   "brand": "버거킹",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "유통·식음료",
+   "title": "[버거킹] \"와퍼로 해장하세요\"…버거킹, 최자와 협업한 신…",
+   "date": "2026-12-07",
+   "end": "2027-01-05",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-08",
+   "limited": "기간한정",
+   "has_date": true,
+   "article_count": 4,
+   "link": "http://www.newsdream.kr/news/articleView.html?idxno=123647",
+   "articles": [
+    {
+     "title": "커플 데이트 성지 된 버거킹 '불맛 연구소'... 신메뉴 산실 '익선동 플레...",
+     "link": "https://www.insight.co.kr/news/585314"
+    },
+    {
+     "title": "\"내가 만든 와퍼가 신메뉴로?\"…버거킹 연구소 가보니 [현장]",
+     "link": "http://www.inews24.com/view/2035154"
+    },
+    {
+     "title": "\"와퍼로 해장하세요\"…버거킹, 최자와 협업한 신메뉴 출시",
+     "link": "https://news.tf.co.kr/read/economy/2396908.htm"
+    },
+    {
+     "title": "버거킹, 가수 최자 협업 '최자의 해장 와퍼' 한정 출시",
+     "link": "http://www.newsdream.kr/news/articleView.html?idxno=123647"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "signal": 40,
+   "spread": false,
+   "score": 63,
+   "reasons": [
+    "콜라보",
+    "한정",
+    "일정 확정",
+    "기사 4건"
+   ],
+   "important": false
+  },
+  {
+   "id": "1802edbdfa",
+   "brand": "GS25",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "유통·식음료",
+   "title": "[GS25] 겨울 제철 딸기 디저트 출시",
+   "date": "2026-12-08",
+   "end": null,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 3,
+   "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=6409",
+   "articles": [
+    {
+     "title": "GS25, '딸기 디저트 페스티벌' 개막…신상 딸기 디저트 라인업 '눈길'",
+     "link": "http://www.bizwnews.com/news/articleView.html?idxno=154417"
+    },
+    {
+     "title": "[유통소식] GS25, 겨울 제철 딸기 디저트 출시",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2123683"
+    },
+    {
+     "title": "GS25, 딸기 디저트 잇달아 출시…샌드위치·아이스크림 선보여",
+     "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=6409"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "signal": 10,
+   "spread": false,
+   "score": 30,
+   "reasons": [
+    "일정 확정",
+    "기사 3건"
+   ],
+   "important": false
+  },
+  {
+   "id": "45a5af27b5",
+   "brand": "LG전자",
+   "ip": null,
+   "round": null,
+   "group": "발표",
+   "category": "테크",
+   "title": "[LG전자] 작지만 풍성한 사운드…LG전자, CES서 홈 오…",
+   "date": "2026-12-08",
+   "end": null,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 3,
+   "link": "https://www.mt.co.kr/industry/2026/12/08/2026120809001733601",
+   "articles": [
+    {
+     "title": "LG전자, CES서 오디오 신제품 공개…“200가지 조합 선택 가능”",
+     "link": "https://www.etnews.com/20261208000118"
+    },
+    {
+     "title": "작지만 풍성한 사운드…LG전자, CES서 홈 오디오 신제품 공개",
+     "link": "https://www.mt.co.kr/industry/2026/12/08/2026120809001733601"
+    },
+    {
+     "title": "LG전자 \"내 맘대로 조합하는 홈 오디오\"…CES서 신제품 공개",
+     "link": "https://www.news1.kr/industry/general-industry/6379228"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "signal": 0,
+   "spread": false,
+   "score": 30,
+   "reasons": [
+    "테크",
+    "기사 3건"
+   ],
+   "trend": {
+    "latest": 54.81,
+    "baseline": 47.17,
+    "ratio": 1.16
+   },
+   "important": false
+  },
+  {
+   "id": "c5ed413d5d",
+   "brand": "LG전자",
+   "ip": null,
+   "round": null,
+   "group": "발표",
+   "category": "테크",
+   "title": "[LG전자] 더 작아진 사운드바·서브우퍼 신제품…",
+   "date": "2026-12-08",
+   "end": null,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 3,
+   "link": "https://www.fntimes.com/html/view.php?ud=20261208091802837de3572ddd_18",
+   "articles": [
+    {
+     "title": "LG전자, CES 2027서 사운드바 신제품 공개 … 작아진 크기에 입체음향 더...",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/08/2026120850082.html"
+    },
+    {
+     "title": "LG전자, CES 2027서 소형 사운드바·서브우퍼 신제품 공개",
+     "link": "https://hbnpress.com/news/view/1065575237581713"
+    },
+    {
+     "title": "LG전자, 더 작아진 사운드바·서브우퍼 신제품 공개",
+     "link": "https://www.fntimes.com/html/view.php?ud=20261208091802837de3572ddd_18"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "signal": 0,
+   "spread": false,
+   "score": 30,
+   "reasons": [
+    "테크",
+    "기사 3건"
+   ],
+   "trend": {
+    "latest": 54.81,
+    "baseline": 47.17,
+    "ratio": 1.16
+   },
+   "important": false
   },
   {
    "id": "50722d7f45",
@@ -94,7 +531,7 @@
    "last_seen": "2026-12-09",
    "limited": "수량한정",
    "has_date": true,
-   "article_count": 27,
+   "article_count": 23,
    "link": "https://zdnet.co.kr/view/?no=20261209085157",
    "articles": [
     {
@@ -110,14 +547,17 @@
      "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215936"
     },
     {
-     "title": "세븐일레븐, 헬로키티 협업 상품 잇단 완판···크리스마스 굿즈 4종 출...",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=156396"
-    },
-    {
      "title": "세븐일레븐, 캐릭터 상품 매출 350% 증가…헬로키티 굿즈 확대",
      "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7198046"
+    },
+    {
+     "title": "세븐일레븐, ‘헬로키티 크리스마스 기획 굿즈’ 4종 출시",
+     "link": "http://www.breaknews.com/1258155"
     }
    ],
+   "verified": true,
+   "collab": true,
+   "label_ok": true,
    "signal": 95,
    "spread": true,
    "score": 145,
@@ -128,7 +568,7 @@
     "대형 IP·유통",
     "캐릭터",
     "일정 확정",
-    "기사 27건"
+    "기사 23건"
    ],
    "trend": {
     "latest": 0.08,
@@ -138,434 +578,311 @@
    "important": true
   },
   {
-   "id": "6578b774ed",
-   "brand": "올리브영",
+   "id": "47c6e4b269",
+   "brand": "아모레퍼시픽",
    "ip": null,
    "round": null,
    "group": "출시",
    "category": "뷰티",
-   "title": "[올리브영] 기획세트",
-   "date": "2026-11-23",
+   "title": "[아모레퍼시픽] 에이피 뷰티, 안티에이징 클렌저 출…",
+   "date": "2026-12-09",
    "end": null,
-   "first_seen": "2026-11-23",
-   "last_seen": "2026-12-08",
-   "limited": "수량한정",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "limited": "상시",
    "has_date": false,
-   "article_count": 61,
-   "link": "https://www.news1.kr/industry/distribution/6360814",
+   "article_count": 4,
+   "link": "https://hbnpress.com/news/view/1065573795055534",
    "articles": [
     {
-     "title": "질레트, '질레트랩스 딥클렌징바' 올리브영 어워즈 2년 연속 1위…한정...",
-     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=371483"
+     "title": "아모레퍼시픽 에이피 뷰티, 프라임 리저브 클렌저 출시",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512616"
     },
     {
-     "title": "마이쮸가 올리브영에, 스팸이 무신사에…이종 협업에 빠진 유통가 [똑똑...",
-     "link": "https://www.sedaily.com/article/20123828?ref=naver"
+     "title": "세안부터 안티에이징⋯아모레 에이피 뷰티, 프리미엄 클렌저 출시",
+     "link": "https://www.etoday.co.kr/news/view/2658831"
     },
     {
-     "title": "올리브영서 포착된 K뷰티 변화, 헤어케어 시장 부상 [뉴스Q]",
-     "link": "https://www.newsq.co.kr/news/articleView.html?idxno=501195"
+     "title": "아모레퍼시픽 에이피 뷰티, 안티에이징 클렌저 출시…프라임 리저브 라...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630418"
     },
     {
-     "title": "[유통레이더] CJ올리브영, G마켓, 홈플러스 익스프레스, 아모레퍼시픽,...",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1432263"
-    },
-    {
-     "title": "[유통家 단신] 삼양식품·CJ ENM·CJ올리브영·시몬스 등",
-     "link": "https://www.ezyeconomy.com/news/articleView.html?idxno=242510"
+     "title": "아모레퍼시픽, ‘프라임 리저브 리트리니티 오일 인 젤 클렌저' 출시",
+     "link": "https://hbnpress.com/news/view/1065573795055534"
     }
    ],
-   "signal": 85,
-   "spread": true,
-   "score": 135,
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "signal": 15,
+   "spread": false,
+   "score": 48,
    "reasons": [
-    "확산",
-    "콜라보",
-    "한정",
     "대형 IP·유통",
     "뷰티",
-    "기사 61건"
+    "기사 4건"
    ],
    "trend": {
-    "latest": 7.49,
-    "baseline": 9.51,
-    "ratio": 0.79
+    "latest": 4.48,
+    "baseline": 3.12,
+    "ratio": 1.43
    },
-   "important": true
+   "important": false
   },
   {
-   "id": "a17ad81944",
+   "id": "cd940706ba",
    "brand": "삼성전자",
    "ip": null,
    "round": null,
    "group": "출시",
    "category": "테크",
-   "title": "[삼성전자] 신상 출시",
+   "title": "[삼성전자] AI 안경",
    "date": "2026-12-10",
    "end": null,
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-11",
+   "first_seen": "2026-11-13",
+   "last_seen": "2026-11-18",
    "limited": "상시",
    "has_date": true,
-   "article_count": 67,
-   "link": "https://www.ceoscoredaily.com/page/view/2026120412380411909",
+   "article_count": 14,
+   "link": "http://www.4th.kr/news/articleView.html?idxno=2121768",
    "articles": [
     {
-     "title": "한밤중부터 줄 섰다…젠틀몬스터·삼성 AI 안경 ‘오픈런’",
-     "link": "https://www.mk.co.kr/article/12231968"
+     "title": "삼성, 젠틀몬스터 입힌 AI 안경 출시… 가격·출시일은?",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1192978"
     },
     {
-     "title": "[CES 2027 프리뷰] 삼성전자·SK하이닉스, 차세대 AI 메모리 공개…서버...",
-     "link": "https://www.greened.kr/news/articleView.html?idxno=357211"
+     "title": "삼성전자, 'AI 안경' 승부수…메타 선점 시장에 안경 브랜드 협업으로 ...",
+     "link": "http://www.dailypop.kr/news/articleView.html?idxno=104594"
     },
     {
-     "title": "AI가 재편한 파운드리 시장…삼성 점유율은 왜 줄었나",
-     "link": "https://www.dailian.co.kr/news/view/1726234/?sc=Naver"
+     "title": "삼성전자, 구글 AI 탑재한 스마트 안경 공개…12월 10일 국내 출시",
+     "link": "https://www.businessplus.kr/news/articleView.html?idxno=119841"
     },
     {
-     "title": "[이번주 소비노트] 삼성 AI 안경부터 100만원 여행상품권까지…신제품·...",
-     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5068952"
+     "title": "삼성전자, 구글-젠틀몬스터-워비파커와 협업한 AI 안경 30종 공개",
+     "link": "http://www.efnews.co.kr/news/articleView.html?idxno=133936"
     },
     {
-     "title": "中 반도체, 삼성 턱밑까지…HBM 수율 40%보다 무서운 '물량'",
-     "link": "https://www.ajunews.com/view/20261211111510493"
+     "title": "삼성전자, 'AI 안경' 전체 라인업 공개…12월 10일 국내 출시",
+     "link": "https://www.koit.co.kr/news/articleView.html?idxno=209893"
     }
    ],
-   "signal": 80,
-   "spread": true,
-   "score": 130,
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "signal": 40,
+   "spread": false,
+   "score": 89,
    "reasons": [
-    "확산",
     "콜라보",
     "대형 IP·유통",
     "테크",
     "일정 확정",
-    "기사 67건"
+    "기사 14건"
    ],
-   "trend": {
-    "latest": 60.45,
-    "baseline": 58.77,
-    "ratio": 1.03
-   },
    "important": true
   },
   {
-   "id": "a47bacb05d",
-   "brand": "애플",
-   "ip": "아이폰",
+   "id": "0fd24b676b",
+   "brand": "메가커피",
+   "ip": null,
    "round": null,
    "group": "출시",
-   "category": "테크",
-   "title": "[애플 아이폰] 신상 출시",
-   "date": "2026-12-01",
+   "category": "유통·식음료",
+   "title": "[메가커피] 메가MGC커피, 어묵탕 흥행 이어 홍삼·딸기 메…",
+   "date": "2026-12-10",
    "end": null,
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-08",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
    "limited": "상시",
    "has_date": false,
-   "article_count": 33,
-   "link": "https://www.g-enews.com/view.php?ud=202612041429278782fbbec65dfb_1",
+   "article_count": 5,
+   "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142013",
    "articles": [
     {
-     "title": "애플, 2027년 상반기 라인업 윤곽…아이폰·아이패드·맥북 신제품 줄줄...",
-     "link": "https://kbench.com/?q=node/283974"
+     "title": "메가MGC커피, 어묵탕 흥행 이어 홍삼·딸기 메뉴...겨울 라인업 다변화",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142013"
     },
     {
-     "title": "[리뷰] 애플 '아이폰 듀오', 대화면 게임의 가능성과 한계",
-     "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=62961"
+     "title": "메가MGC커피, 홍삼 음료·겨울 신메뉴",
+     "link": "https://cooknchefnews.com/news/view/1065576984451755"
     },
     {
-     "title": "아이폰 듀오, 지디넷 에디터스 초이스 받았지만 “추천은 어렵다”…앱...",
-     "link": "https://www.wikitree.co.kr/articles/1181207"
+     "title": "[커피·음료 트렌드] 메가MGC커피, 겨울 신메뉴 출시…어묵탕 이어 꿀홍...",
+     "link": "https://www.ibabynews.com/news/articleView.html?idxno=158073"
     },
     {
-     "title": "'환경 보호' 위해 가죽 버린 애플…이젠 버섯으로 아이폰 케이스 만들까",
-     "link": "https://www.newsis.com/view/NISX20261207_0003898202"
+     "title": "메가MGC커피, 겨울 메뉴 확대…홍삼차·호떡모찌 베이글 등 선보여",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612101305309780204ead0791_12"
     },
     {
-     "title": "화면 주름·힌지 논란에도…아이폰 듀오, 중국 누적 판매량 50만대 눈앞",
-     "link": "https://kbench.com/?q=node/283944"
+     "title": "메가MGC커피, '호떡모찌 베이글' 등 겨울 신메뉴 출시",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=788651"
     }
    ],
-   "signal": 70,
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "signal": 40,
    "spread": true,
-   "score": 120,
+   "score": 66,
    "reasons": [
     "확산",
-    "한정",
-    "대형 IP·유통",
-    "테크",
-    "기사 33건"
+    "기사 5건"
    ],
-   "trend": {
-    "latest": 2.77,
-    "baseline": 2.91,
-    "ratio": 0.95
-   },
-   "important": true
+   "important": false
   },
   {
-   "id": "f5ef09f6c2",
-   "brand": null,
+   "id": "9fc7b8c06b",
+   "brand": "젠틀몬스터",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "유통·식음료",
+   "title": "[젠틀몬스터] 구글·삼성전자와 만든 'AI 안경'…",
+   "date": "2026-12-10",
+   "end": null,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 4,
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16297031",
+   "articles": [
+    {
+     "title": "젠틀몬스터, 구글·삼성전자와 만든 'AI 안경' 공식 출시",
+     "link": "http://www.breaknews.com/1259004"
+    },
+    {
+     "title": "젠틀몬스터, 구글·삼성과 만든 AI 안경 출시...음성으로 제미나이 호출...",
+     "link": "https://www.thebigdata.co.kr/view.php?ud=202612110926103230ecbf9426b_23"
+    },
+    {
+     "title": "스마트폰 꺼내지 않고 번역·촬영까지⋯젠틀몬스터 AI 안경 출시",
+     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602953"
+    },
+    {
+     "title": "젠틀몬스터 AI 안경 10일 출시…삼성전자·구글 협업, 구매 전 확인할 5...",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16297031"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "signal": 25,
+   "spread": false,
+   "score": 48,
+   "reasons": [
+    "콜라보",
+    "일정 확정",
+    "기사 4건"
+   ],
+   "important": false
+  },
+  {
+   "id": "8cd53db338",
+   "brand": "스타벅스",
    "ip": "헬로키티",
    "round": null,
    "group": "출시",
    "category": "캐릭터",
-   "title": "[헬로키티] MD 출시",
-   "date": "2026-12-01",
-   "end": "2026-12-16",
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-11",
+   "title": "[스타벅스×헬로키티] MD 출시",
+   "date": "2026-11-19",
+   "end": "2026-12-31",
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-25",
    "limited": "기간한정",
-   "has_date": false,
-   "article_count": 11,
-   "link": "https://www.ajunews.com/view/20261209160426543",
+   "has_date": true,
+   "article_count": 23,
+   "link": "https://www.insight.co.kr/news/582211",
    "articles": [
     {
-     "title": "[취재후일담] 해리포터·헬로키티·포켓몬…유통가가 '팬심'에 베팅하는...",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261211010004686"
+     "title": "헬로키티와 손잡은 스타벅스 … \"연말 한정음료·굿즈 즐기세요\"",
+     "link": "https://www.mk.co.kr/article/12218224"
     },
     {
-     "title": "[캐릭터 협업의 경제학] 키티에 오픈런, 치이카와에 떠들썩.. '영업사원...",
-     "link": "https://www.ajunews.com/view/20261209160426543"
+     "title": "스타벅스, 헬로키티와 만났다... 크리스마스 한정 라인업은?",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1193418"
     },
     {
-     "title": "7-11, 헬로키티로 꾸미는 크리스마스 굿즈",
-     "link": "https://cooknchefnews.com/news/view/1065577082889894"
+     "title": "\"1분 만에 품절\"...스타벅스 헬로키티 굿즈, 오픈런에 리셀까지",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=321956"
     },
     {
-     "title": "가방에 거는 교통카드…티머니, 헬로키티·한교동 키링 출시",
-     "link": "https://www.newsis.com/view/NISX20261207_0003899043"
+     "title": "스타벅스-헬로키티 협업, 품절대란과 '리셀' 열풍으로 뜨겁다",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=886452"
     },
     {
-     "title": "크리스탈·라인스톤 더한 헬로키티 온다…케이스티파이, 신규 테크 액세...",
-     "link": "https://www.cnet.co.kr/view/?no=20261207144848"
+     "title": "인기 되찾은 스타벅스 굿즈...'헬로키티 굿즈'에 오픈런",
+     "link": "https://www.livebiz.today/news/articleView.html?idxno=206688"
     }
    ],
-   "signal": 70,
+   "verified": true,
+   "collab": true,
+   "label_ok": true,
+   "signal": 95,
    "spread": true,
-   "score": 116,
+   "score": 145,
    "reasons": [
     "확산",
     "콜라보",
+    "한정",
     "대형 IP·유통",
     "캐릭터",
-    "기사 11건"
+    "일정 확정",
+    "기사 23건"
    ],
-   "trend": {
-    "latest": 0.87,
-    "baseline": 0.84,
-    "ratio": 1.03
-   },
-   "important": true
+   "important": true,
+   "ongoing": true
   },
   {
-   "id": "63b0b408c7",
-   "brand": "스타벅스",
-   "ip": null,
-   "round": null,
+   "id": "c9469e39b4",
+   "brand": "맥도날드",
+   "ip": "치이카와",
+   "round": 1,
    "group": "출시",
-   "category": "유통·식음료",
-   "title": "[스타벅스] MD 출시",
-   "date": "2026-12-02",
+   "category": "캐릭터",
+   "title": "[맥도날드×치이카와] 치이카와 해피밀",
+   "date": "2026-12-11",
    "end": null,
-   "first_seen": "2026-12-02",
+   "first_seen": "2026-12-11",
    "last_seen": "2026-12-11",
-   "limited": "시즌반복",
+   "limited": "상시",
    "has_date": false,
-   "article_count": 34,
-   "link": "https://zdnet.co.kr/view/?no=20261202084831",
+   "article_count": 45,
+   "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990170.html",
    "articles": [
     {
-     "title": "스타벅스, 네이버페이 QR 결제 도입",
-     "link": "https://view.asiae.co.kr/article/2026121108441139693"
+     "title": "맥도날드 '치이카와' 장난감 4개 4만원…첫날부터 중고 매물",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=758904"
     },
     {
-     "title": "행복한 연말 위한 달콤한 준비…스타벅스 케이크 예약 'D-1'",
-     "link": "http://www.inews24.com/view/2036013"
+     "title": "17일 맥도날드 ‘치이카와 해피밀’ 또 온다",
+     "link": "https://cooknchefnews.com/news/view/1065589254533922"
     },
     {
-     "title": "스타벅스, 연말 시즌 맞아 특별한 크리스마스 홀케이크 출시",
-     "link": "http://www.babytimes.co.kr/news/articleView.html?idxno=74961"
+     "title": "'치이카와'가 뭐길래…새벽 4시 오픈런에 맥도날드 품절 대란",
+     "link": "https://www.sisajournal.com/news/articleView.html?idxno=397288"
     },
     {
-     "title": "[민주 식품가] 이디야커피·스타벅스·hy",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=173898"
+     "title": "맥도날드 치이카와 해피밀 토이 1차 출시 제품 품절",
+     "link": "https://www.newsis.com/view/NISI20261211_0021564970"
     },
     {
-     "title": "스타벅스 크리스마스 홀케이크, 11일 사전 예약 종료",
-     "link": "https://www.dailyt.co.kr/newsView/dlt202612100016"
+     "title": "'오픈런도 못산다' 맥도날드 치이카와 토이 품절",
+     "link": "https://www.newsis.com/view/NISI20261211_0021564968"
     }
    ],
-   "signal": 70,
+   "verified": true,
+   "collab": true,
+   "label_ok": false,
+   "signal": 40,
    "spread": true,
    "score": 110,
    "reasons": [
     "확산",
-    "한정",
-    "대형 IP·유통",
-    "기사 34건"
-   ],
-   "trend": {
-    "latest": 21.5,
-    "baseline": 20.95,
-    "ratio": 1.03
-   },
-   "important": true
-  },
-  {
-   "id": "0b6e80dcf5",
-   "brand": "테슬라",
-   "ip": null,
-   "round": null,
-   "group": "기타",
-   "category": "테크",
-   "title": "빅딜 깨진 테슬라에 '대반격' ···BMW·벤…",
-   "date": "2026-12-01",
-   "end": null,
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-11",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 30,
-   "link": "https://www.edaily.co.kr/News/Read?newsId=01974566645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-   "articles": [
-    {
-     "title": "빅딜 깨진 테슬라에 '대반격' ···BMW·벤츠·폭스바겐, 2027년 신차大...",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2503454"
-    },
-    {
-     "title": "리비안, 앤트로픽 클로드로 차량용 AI 강화 추진…테슬라와 기술 경쟁",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851152"
-    },
-    {
-     "title": "테슬라, 크리스마스 업데이트에 FSD v15 탑재…한국 11만대 돌파, 내년 ...",
-     "link": "https://www.betanews.net/article/view/beta202612100152"
-    },
-    {
-     "title": "스페이스X CFO \"테슬라와 협력 이어갈 것…합병 여부와 무관\"",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721902"
-    },
-    {
-     "title": "127년 피아트 안방서 돌풍 일으킨 中 전기차…테슬라 판매량 4배",
-     "link": "https://www.sedaily.com/article/20124974?ref=naver"
-    }
-   ],
-   "signal": 55,
-   "spread": true,
-   "score": 105,
-   "reasons": [
-    "확산",
-    "대형 IP·유통",
-    "테크",
-    "기사 30건"
-   ],
-   "trend": {
-    "latest": 21.92,
-    "baseline": 17.71,
-    "ratio": 1.24
-   },
-   "important": true
-  },
-  {
-   "id": "b34c6abbea",
-   "brand": "무신사",
-   "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "유통·식음료",
-   "title": "[무신사] 신상 출시",
-   "date": "2026-12-03",
-   "end": null,
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-12-11",
-   "limited": "상시",
-   "has_date": true,
-   "article_count": 27,
-   "link": "https://www.kukinews.com/article/view/kuk202611300054",
-   "articles": [
-    {
-     "title": "옷 팔던 무신사도, 5000원 다이소도…화장품에 꽂힌 유통업계",
-     "link": "https://www.segye.com/newsView/20261211502913?OutUrl=naver"
-    },
-    {
-     "title": "무신사는 왜 올리브영을 저격하나…K-뷰티 ‘유통 패권’ 전쟁 서막 [이...",
-     "link": "https://www.ekn.kr/web/view.php?key=20261210027531449"
-    },
-    {
-     "title": "메타, AI 에이전트 '뮤즈' 한국 출시…무신사·요기요·쏘카 등과 제휴",
-     "link": "https://www.widedaily.com/news/articleView.html?idxno=306137"
-    },
-    {
-     "title": "메타 AI 비서 '뮤즈' 韓 상륙…무신사·올리브영·요기요·쏘카와 맞손",
-     "link": "https://www.newsis.com/view/NISX20261210_0003903069"
-    },
-    {
-     "title": "[MD라이프] 무신사 스탠다드 제주 도남점, 개장 11일 만에 거래액 10억 돌...",
-     "link": "https://www.mydaily.co.kr/page/view/2026120719574247576"
-    }
-   ],
-   "signal": 65,
-   "spread": true,
-   "score": 105,
-   "reasons": [
-    "확산",
-    "콜라보",
-    "일정 확정",
-    "기사 27건"
-   ],
-   "trend": {
-    "latest": 37.4,
-    "baseline": 49.59,
-    "ratio": 0.75
-   },
-   "important": true
-  },
-  {
-   "id": "11eb110af9",
-   "brand": "맥도날드",
-   "ip": "치이카와",
-   "round": null,
-   "group": "출시",
-   "category": "캐릭터",
-   "title": "[맥도날드×치이카와] 신상 출시",
-   "date": "2026-12-10",
-   "end": null,
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-11",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 10,
-   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3777551",
-   "articles": [
-    {
-     "title": "\"새벽 4시 빗속에 오픈런\"... 하루만에 품절된 맥도날드 '치이카와 해피...",
-     "link": "https://www.hankookilbo.com/news/article/A2026121109320002824?did=NA"
-    },
-    {
-     "title": "日 \"NO 재팬 한다며?\"...韓 맥도날드 치이카와 품절대란 꼬집어",
-     "link": "https://zdnet.co.kr/view/?no=20261211085734"
-    },
-    {
-     "title": "맥도날드 치이카와 해피밀 운영 \"엉망\"…빼돌리기 논란까지",
-     "link": "https://www.consumuch.com/news/articleView.html?idxno=79812"
-    },
-    {
-     "title": "\"새벽 4시부터 오픈런\" 맥도날드 치이카와 해피밀, 출시 첫날 '품절'",
-     "link": "https://www.newsis.com/view/NISX20261210_0003904232"
-    },
-    {
-     "title": "“새벽 빗속 4시부터 줄섰는데 품절”…맥도날드 ‘치이카와’ 오픈런...",
-     "link": "https://www.mk.co.kr/article/12231070"
-    }
-   ],
-   "signal": 40,
-   "spread": true,
-   "score": 105,
-   "reasons": [
-    "확산",
     "캐릭터",
-    "기사 10건",
+    "기사 45건",
     "검색 80.74배"
    ],
    "trend": {
@@ -576,530 +893,152 @@
    "important": true
   },
   {
-   "id": "84b6af0612",
-   "brand": "무신사",
-   "ip": null,
-   "round": null,
-   "group": "팝업",
-   "category": "유통·식음료",
-   "title": "[무신사] 팝업스토어",
-   "date": "2026-12-02",
-   "end": null,
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-09",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 9,
-   "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229511",
-   "articles": [
-    {
-     "title": "체급 키운 무신사, CJ올리브영 상대로 '내용증명' 선공 날린 이유는?",
-     "link": "http://www.financialreview.co.kr/news/articleView.html?idxno=46994"
-    },
-    {
-     "title": "딥 첫 팝업 성수 무신사서 오픈, 최예나·로이킴·채령 현장 방문",
-     "link": "https://www.wikitree.co.kr/articles/1181737"
-    },
-    {
-     "title": "무신사, 상하이서 K패션 인기 실감했다",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093040"
-    },
-    {
-     "title": "무신사, 상하이 팝업 흥행...3만 5천명 몰려",
-     "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229511"
-    },
-    {
-     "title": "패션 플랫폼 넘어 글로벌 유통 거점으로… 무신사, 성장 무대 넓힌다",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3455444"
-    }
-   ],
-   "signal": 65,
-   "spread": true,
-   "score": 98,
-   "reasons": [
-    "확산",
-    "이벤트·발표",
-    "기사 9건"
-   ],
-   "trend": {
-    "latest": 37.4,
-    "baseline": 49.59,
-    "ratio": 0.75
-   },
-   "important": false
-  },
-  {
-   "id": "6af56a1dfe",
-   "brand": "아모레퍼시픽",
+   "id": "0cf90e1ad1",
+   "brand": "맘스터치",
    "ip": null,
    "round": null,
    "group": "출시",
-   "category": "뷰티",
-   "title": "[아모레퍼시픽] 신상 출시",
-   "date": "2026-11-30",
-   "end": "2026-12-22",
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-12-11",
+   "category": "유통·식음료",
+   "title": "[맘스터치] 블루 아카이브",
+   "date": "2026-12-01",
+   "end": "2026-12-27",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
    "limited": "수량한정",
-   "has_date": false,
-   "article_count": 101,
-   "link": "https://www.mk.co.kr/article/12212543",
+   "has_date": true,
+   "article_count": 7,
+   "link": "https://theviewers.co.kr/View.aspx?No=4337086",
    "articles": [
     {
-     "title": "아모레퍼시픽 2035 뷰티 혁신 청사진 'AI·디바이스·바이오'",
-     "link": "https://www.thebk.co.kr/news/articleView.html?idxno=313201"
+     "title": "맘스터치, 블루 아카이브와 네 번째 협업…크리스마스 한정 굿즈 선보여",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065615871653912"
     },
     {
-     "title": "아모레퍼시픽, '2026 Winter 아모레 세일 페스타'로 연말 혜택 강화…헌...",
-     "link": "http://www.bizwnews.com/news/articleView.html?idxno=154415"
+     "title": "게임 팬심 잡는 맘스터치…블루 아카이브와 네 번째 협업",
+     "link": "https://www.sportsseoul.com/news/read/1653472?ref=naver"
     },
     {
-     "title": "아모레퍼시픽, 에이피 뷰티 '프라임 리저브 리트리니티 오일 인 젤 클렌...",
-     "link": "https://www.wsobi.com/news/articleView.html?idxno=400336"
+     "title": "아크릴 스탠드·LED 무드등·코롯토까지…맘스터치 블루 아카이브 협업...",
+     "link": "https://www.wikitree.co.kr/articles/1179302"
     },
     {
-     "title": "아모레퍼시픽, 에이피 뷰티 클렌징…\"세 번의 럭셔리 세안\"",
-     "link": "https://www.metroseoul.co.kr/article/20261209501028"
+     "title": "맘스터치, '블루 아카이브'와 네 번째 협업…크리스마스 한정판 굿즈 출...",
+     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90548"
     },
     {
-     "title": "아모레퍼시픽 에이피 뷰티, 프라임 리저브 클렌저 출시",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512616"
+     "title": "맘스터치, 블루 아카이브 네 번째 협업…캐릭터 굿즈 4종 선보여",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141127"
     }
    ],
-   "signal": 45,
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "signal": 40,
    "spread": false,
-   "score": 95,
+   "score": 70,
    "reasons": [
     "콜라보",
     "한정",
-    "대형 IP·유통",
-    "뷰티",
-    "기사 101건"
-   ],
-   "trend": {
-    "latest": 4.48,
-    "baseline": 3.12,
-    "ratio": 1.43
-   },
-   "important": true
-  }
- ],
- "watch": [
-  {
-   "id": "c0a54a27c0",
-   "brand": null,
-   "ip": "치이카와",
-   "round": 2,
-   "group": "팝업",
-   "category": "캐릭터",
-   "title": "[치이카와] 2차 팝업스토어",
-   "date": "2026-12-07",
-   "end": null,
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-11",
-   "limited": "상시",
-   "has_date": true,
-   "article_count": 5,
-   "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321727",
-   "articles": [
-    {
-     "title": "‘치이카와’만 붙으면 난리…매장 오픈런에 중고거래 되팔이까지",
-     "link": "https://www.segye.com/newsView/20261210514434?OutUrl=naver"
-    },
-    {
-     "title": "일본서 품절 대란 일으킨 '치이카와' 해피밀...10일 한국 상륙",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321727"
-    },
-    {
-     "title": "\"2차 예약창 어디에?\" 치이카와 클리닉 팝업 예약 혼선... 취소표·현장...",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1197965"
-    },
-    {
-     "title": "치이카와 클리닉 팝업, 오늘(7일) 2차 예약 오픈",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16295144"
-    },
-    {
-     "title": "\"치이카와부터 헬로키티·호빵맨까지…연말 전국 캐릭터 팝업 열풍\"",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089208"
-    }
-   ],
-   "signal": 75,
-   "spread": true,
-   "score": 151,
-   "reasons": [
-    "확산",
-    "이벤트·발표",
-    "캐릭터",
     "일정 확정",
-    "기사 5건",
-    "후속 차수",
-    "검색 3.3배"
+    "기사 7건"
    ],
-   "trend": {
-    "latest": 11.3,
-    "baseline": 3.43,
-    "ratio": 3.3
-   },
    "important": false,
-   "history": {
-    "hits": 2,
-    "spread": 2,
-    "examples": [
-     {
-      "title": "[치이카와] MD 출시",
-      "date": "2026-10-12",
-      "article_count": 8,
-      "spread": true,
-      "link": "https://www.donga.com/news/Economy/article/all/20261012/134826920/2"
-     },
-     {
-      "title": "[치이카와] 증정 이벤트",
-      "date": "2026-11-03",
-      "article_count": 2,
-      "spread": true,
-      "link": "https://www.greened.kr/news/articleView.html?idxno=353754"
-     }
-    ]
-   }
+   "ongoing": true
   },
   {
-   "id": "4f4403f690",
-   "brand": "올리브영",
-   "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "뷰티",
-   "title": "[올리브영] 신상 출시",
-   "date": "2026-12-09",
-   "end": null,
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 6,
-   "link": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255869",
-   "articles": [
-    {
-     "title": "[TOP's Pick] [유통] CJ올리브영, 체험·휴식 더한 '제주연북로점' 오픈 ...",
-     "link": "https://www.topdaily.kr/articles/113434"
-    },
-    {
-     "title": "[유통딜리버리]쿠팡ㆍ배달의민족ㆍGS리테일ㆍ한진ㆍCJ올리브영ㆍ아성다...",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612111144236780940"
-    },
-    {
-     "title": "[똑똑한소비] CJ올리브영, 신세계V, LG생건 오휘, 무신사 뷰티, 믹순, GS...",
-     "link": "https://www.ekn.kr/web/view.php?key=20261211022261917"
-    },
-    {
-     "title": "CJ올리브영, 제주에 '체류형 매장' 조성..유통업계 '제주특화 경쟁' 가열",
-     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173968"
-    },
-    {
-     "title": "올리브영이 투자한 브랜드도 무신사 매장에…'입점 방해' 공방 새 국면",
-     "link": "https://www.news1.kr/industry/distribution/6381624"
-    }
-   ],
-   "signal": 15,
-   "spread": false,
-   "score": 53,
-   "reasons": [
-    "대형 IP·유통",
-    "뷰티",
-    "기사 6건"
-   ],
-   "trend": {
-    "latest": 7.49,
-    "baseline": 9.51,
-    "ratio": 0.79
-   },
-   "important": false,
-   "history": {
-    "hits": 2,
-    "spread": 2,
-    "examples": [
-     {
-      "title": "[올리브영] 기획세트",
-      "date": "2026-11-23",
-      "article_count": 61,
-      "spread": true,
-      "link": "https://www.news1.kr/industry/distribution/6360814"
-     },
-     {
-      "title": "[올리브영] 콜라보",
-      "date": "2026-11-02",
-      "article_count": 7,
-      "spread": true,
-      "link": "https://biz.heraldcorp.com/article/10927000?ref=naver"
-     }
-    ]
-   }
-  },
-  {
-   "id": "b078f952cc",
-   "brand": "세븐일레븐",
-   "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "유통·식음료",
-   "title": "[세븐일레븐] MD 출시",
-   "date": "2026-12-09",
-   "end": null,
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-10",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 6,
-   "link": "https://www.businessplus.kr/news/articleView.html?idxno=120809",
-   "articles": [
-    {
-     "title": "[유통가 오늘] 쿠팡이츠ㆍ홈앤쇼핑ㆍ세븐일레븐ㆍ이랜드이츠",
-     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1027607"
-    },
-    {
-     "title": "세븐일레븐, 성시경 손잡고 3900원 프리미엄 육개장라면 출시",
-     "link": "https://www.viva100.com/article/20261210500824"
-    },
-    {
-     "title": "세븐일레븐, 캐릭터 상품 매출 350%↑···IP 협업 확대",
-     "link": "http://www.finomy.com/news/articleView.html?idxno=269416"
-    },
-    {
-     "title": "[리테일 인사이드] 삼양식품·키녹·세븐일레븐, 크리스마스 수요 공략...",
-     "link": "http://www.kdfnews.com/news/articleView.html?idxno=192038"
-    },
-    {
-     "title": "세븐일레븐, 헬로티티 크리스마스 기획 굿즈 4종 출시",
-     "link": "https://www.etnews.com/20261209000077"
-    }
-   ],
-   "signal": 15,
-   "spread": false,
-   "score": 43,
-   "reasons": [
-    "콜라보",
-    "기사 6건"
-   ],
-   "important": false,
-   "history": {
-    "hits": 2,
-    "spread": 0,
-    "examples": [
-     {
-      "title": "[세븐일레븐] 신상 출시",
-      "date": "2026-11-20",
-      "article_count": 22,
-      "spread": false,
-      "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611150916124370077"
-     },
-     {
-      "title": "[세븐일레븐×헬로키티] 콜라보",
-      "date": "2026-11-23",
-      "article_count": 10,
-      "spread": false,
-      "link": "https://www.slist.kr/news/articleView.html?idxno=783845"
-     }
-    ]
-   }
-  }
- ],
- "events": [
-  {
-   "id": "a684531254",
-   "brand": "스타벅스",
+   "id": "81c976b9c4",
+   "brand": null,
    "ip": "헬로키티",
    "round": null,
    "group": "출시",
    "category": "캐릭터",
-   "title": "[스타벅스×헬로키티] MD 출시",
-   "date": "2026-12-11",
-   "end": null,
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10",
-   "limited": "수량한정",
+   "title": "[헬로키티] 티머니, 헬로키티·한교동 쉐이커키링 교통카드 출…",
+   "date": "2026-12-31",
+   "end": "2026-12-16",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "limited": "기간한정",
    "has_date": true,
-   "article_count": 15,
-   "link": "https://www.viva100.com/article/20261201500454",
+   "article_count": 4,
+   "link": "https://www.munhwa.com/article/11636715?ref=naver",
    "articles": [
     {
-     "title": "“크리스마스에도 헬로키티”…스타벅스, 홀케이크 사전 예약 내일 마감",
-     "link": "https://economist.co.kr/article/view/ecn202612100025"
+     "title": "가방에 거는 교통카드…티머니, 헬로키티·한교동 키링 출시",
+     "link": "https://www.newsis.com/view/NISX20261207_0003899043"
     },
     {
-     "title": "'탱크데이' 논란 잊었나?... 스타벅스 '헬로키티 컵 2차' 행사 언제까지...",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1198010"
+     "title": "티머니, 헬로키티·한교동 '쉐이커키링' 선봬…16일까지 사전예약",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092076"
     },
     {
-     "title": "[위클리비즈] \"헬로키티 컵에 담아드려요\"…스타벅스 연말 승부수",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612020221"
+     "title": "티머니, 헬로키티·한교동 쉐이커키링 교통카드 출시",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=787753"
     },
     {
-     "title": "“스타벅스 안 간다더니” 키티 굿즈는 8분 만에 품절…결제액도 올해 ...",
-     "link": "https://www.sedaily.com/article/20123159?ref=naver"
-    },
-    {
-     "title": "“이 컵 뭐길래, 공짜로 주던 컵이 4만원”…스타벅스 헬로키티 컵 ‘웃...",
-     "link": "https://www.mk.co.kr/article/12226912"
+     "title": "티머니, 헬로키티·한교동 담은 ‘쉐이커키링 티머니’ 출시",
+     "link": "https://www.munhwa.com/article/11636715?ref=naver"
     }
    ],
-   "signal": 95,
-   "spread": true,
-   "score": 145,
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "signal": 25,
+   "spread": false,
+   "score": 58,
    "reasons": [
-    "확산",
-    "콜라보",
-    "한정",
     "대형 IP·유통",
     "캐릭터",
     "일정 확정",
-    "기사 15건"
+    "기사 4건"
    ],
    "trend": {
-    "latest": 2.0,
-    "baseline": 1.53,
-    "ratio": 1.31
-   },
-   "important": true
-  },
-  {
-   "id": "6b9d92a7b1",
-   "brand": "스타벅스",
-   "ip": null,
-   "round": null,
-   "group": "증정",
-   "category": "유통·식음료",
-   "title": "[스타벅스] 이벤트",
-   "date": "2026-12-11",
-   "end": null,
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 44,
-   "link": "https://www.slist.kr/news/articleView.html?idxno=788983",
-   "articles": [
-    {
-     "title": "스타벅스, 매장에 네이버페이 QR 결제 도입",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003177"
-    },
-    {
-     "title": "스타벅스, 오늘부터 네이버페이 QR 결제 도입",
-     "link": "https://www.cnbizm.com/news/articleView.html?idxno=324643"
-    },
-    {
-     "title": "스타벅스, 네이버페이 QR 결제 도입...매장 간편결제 접점 확대",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142077"
-    },
-    {
-     "title": "스타벅스, 네이버페이 QR 결제 도입",
-     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=142349"
-    },
-    {
-     "title": "스타벅스, 네이버페이 손잡고 오프라인 고객 접점 확대",
-     "link": "https://www.meconomynews.com/news/articleView.html?idxno=204768"
-    }
-   ],
-   "signal": 40,
-   "spread": false,
-   "score": 80,
-   "reasons": [
-    "이벤트·발표",
-    "대형 IP·유통",
-    "기사 44건"
-   ],
-   "trend": {
-    "latest": 21.5,
-    "baseline": 20.95,
+    "latest": 0.87,
+    "baseline": 0.84,
     "ratio": 1.03
    },
-   "important": true
+   "important": false
   },
   {
-   "id": "19cf4ecdae",
-   "brand": "구글",
-   "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "테크",
-   "title": "[구글] 신상 출시",
-   "date": "2026-12-11",
-   "end": null,
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 16,
-   "link": "https://www.sisaon.co.kr/news/articleView.html?idxno=206511",
-   "articles": [
-    {
-     "title": "젠틀몬스터, 구글·삼성전자와 만든 '인텔리전트 아이웨어' 한국·미국 ...",
-     "link": "https://www.betanews.net/article/view/beta202612110042"
-    },
-    {
-     "title": "젠틀몬스터, 구글·삼성전자와 만든 'AI 안경' 공식 출시",
-     "link": "http://www.breaknews.com/1259004"
-    },
-    {
-     "title": "젠틀몬스터, 구글·삼성전자 협업 AI 안경 한·미 출시",
-     "link": "http://www.ktnews.com/news/articleView.html?idxno=150860"
-    },
-    {
-     "title": "젠틀몬스터·구글·삼성 합작 안경 나왔다... 16종 디자인, 배터리 최대...",
-     "link": "http://www.newskr.kr/news/articleView.html?idxno=108792"
-    },
-    {
-     "title": "젠틀몬스터, 구글·삼성 기술 접목한 '인텔리전트 아이웨어' 한국·미국...",
-     "link": "http://kor.theasian.asia/archives/424784"
-    }
-   ],
-   "signal": 15,
-   "spread": false,
-   "score": 65,
-   "reasons": [
-    "콜라보",
-    "테크",
-    "기사 16건"
-   ],
-   "important": true
-  },
-  {
-   "id": "ce851143a2",
+   "id": "9cf7c37c67",
    "brand": "삼성전자",
    "ip": null,
    "round": null,
    "group": "발표",
    "category": "테크",
-   "title": "[삼성전자] 공개 발표회",
-   "date": "2027-01-05",
+   "title": "[삼성전자] 더 퍼스트 룩",
+   "date": "2027-01-04",
    "end": null,
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-04",
-   "limited": "시즌반복",
+   "limited": "상시",
    "has_date": true,
-   "article_count": 118,
-   "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065574082317420",
+   "article_count": 17,
+   "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720217",
    "articles": [
-    {
-     "title": "삼성전자 첫 ‘2000불 탑’ AI 메모리로 새 역사",
-     "link": "https://www.sedaily.com/article/20122995?ref=naver"
-    },
-    {
-     "title": "삼성디스플레이, 대형개발실장에 안기완 부사장 선임",
-     "link": "https://zdnet.co.kr/view/?no=20261204153853"
-    },
     {
      "title": "삼성전자, 내년 1월 4일 '더 퍼스트 룩 2027' 개최… AI 신제품 공개",
      "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363814"
     },
     {
-     "title": "반도체 호황의 역설…삼성전자, 메모리 웃고 스마트폰 원가 부담 내년 ...",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568930"
+     "title": "삼성전자, CES 2027 앞두고 단독 행사 '더 퍼스트 룩 2027' 개최",
+     "link": "https://www.betanews.net/article/view/beta202612030057"
     },
     {
-     "title": "삼성전자, CES 2027서 AI 신제품 공개…노태문 사장 비전 발표",
-     "link": "http://www.kjdaily.com/article.php?aid=1796311727694259276"
+     "title": "삼성전자, CES 2027 앞서 '더 퍼스트 룩' 개최…AI 신제품 공개",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=202612031629121761de3f0aa1be_7"
+    },
+    {
+     "title": "60주년 맞는 CES…삼성, 개막 이틀 전 AI 신제품 공개",
+     "link": "https://www.hani.co.kr/arti/economy/marketing/1290391.html"
+    },
+    {
+     "title": "[CES 2027] 삼성전자, 美서 '더 퍼스트 룩' 개최…AI 기반 신제품 공개",
+     "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134513"
     }
    ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
    "signal": 55,
    "spread": false,
    "score": 105,
@@ -1109,7 +1048,7 @@
     "대형 발표회",
     "테크",
     "일정 확정",
-    "기사 118건"
+    "기사 17건"
    ],
    "trend": {
     "latest": 60.45,
