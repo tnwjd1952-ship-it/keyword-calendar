@@ -1,7 +1,804 @@
 {
- "updated_at": "2026-12-11T13:37:01+09:00",
- "count": 5248,
+ "updated_at": "2026-12-11T15:34:19+09:00",
+ "count": 5335,
  "articles": [
+  {
+   "title": "[포토] 임지연, 올 화이트 패션도 완벽 소화",
+   "link": "https://www.ajunews.com/view/20261211153021167",
+   "published_at": "2026-12-11T15:32:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "[포토] 포즈 취하는 임지연 (AZH 포토콜)",
+   "link": "https://www.ajunews.com/view/20261211152910165",
+   "published_at": "2026-12-11T15:32:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "빙그레, 연말연시 겨냥 한정판·축제 협업 진행",
+   "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=212980",
+   "published_at": "2026-12-11T15:30:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "[A 오늘의 유통] bhc·아성다이소·빙그레·스타벅스·프레비츠·쿠팡 外",
+   "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=275630",
+   "published_at": "2026-12-11T15:30:00+09:00",
+   "queries": [
+    "다이소 뷰티 한정",
+    "뷰티 한정판 출시",
+    "스타벅스 증정",
+    "프리퀀시 증정"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "[포토] AZH 전속모델 임지연, 성수동 팝업스토어 방문",
+   "link": "https://www.ajunews.com/view/20261211152730144",
+   "published_at": "2026-12-11T15:30:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "스타벅스, 매장에 네이버페이 QR 결제 도입",
+   "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003177",
+   "published_at": "2026-12-11T15:28:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "[포토] AZH, 무신사 뷰티 성수 팝업스토어 오픈 기념 전속모델 임지연 방...",
+   "link": "https://www.ajunews.com/view/20261211152429131",
+   "published_at": "2026-12-11T15:28:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "[포토] 임지연, 'AZH 팝업스토어' 방문",
+   "link": "https://www.ajunews.com/view/20261211152643143",
+   "published_at": "2026-12-11T15:28:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "[포토] 임지연, 남다른 팬 사랑",
+   "link": "https://www.ajunews.com/view/20261211152325119",
+   "published_at": "2026-12-11T15:26:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "아이폰 듀오, 100만회 접어도 디스플레이 '이상 무'…힌지는 40만회부터...",
+   "link": "https://kbench.com/?q=node/284107",
+   "published_at": "2026-12-11T15:26:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "스타벅스, 오늘부터 네이버페이 QR 결제 도입",
+   "link": "https://www.cnbizm.com/news/articleView.html?idxno=324643",
+   "published_at": "2026-12-11T15:24:00+09:00",
+   "queries": [
+    "헬로키티 한정",
+    "스타벅스 굿즈",
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "[포토] '임지연 보러 왔어요'...무신사 뷰티 성수점이 들썩",
+   "link": "https://www.ajunews.com/view/20261211152200116",
+   "published_at": "2026-12-11T15:24:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "[포토] 팬들과 즐거운 시간 보내는 임지연",
+   "link": "https://www.ajunews.com/view/20261211152114114",
+   "published_at": "2026-12-11T15:22:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "겨울 패션, 실용성에 개성 더했다…협업·체험형 마케팅으로 차별화",
+   "link": "https://www.segye.com/newsView/20261211508897?OutUrl=naver",
+   "published_at": "2026-12-11T15:18:00+09:00",
+   "queries": [
+    "뷰티 한정판 출시",
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "역전재판, 새로운 그래픽 더해 신작 개발 중",
+   "link": "https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1785392",
+   "published_at": "2026-12-11T15:18:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "한밤중부터 줄 섰다…젠틀몬스터·삼성 AI 안경 ‘오픈런’",
+   "link": "https://www.mk.co.kr/article/12231968",
+   "published_at": "2026-12-11T15:17:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "롯데면세점, 월드타워점에 '지미추' 매장 오픈",
+   "link": "https://www.cnbizm.com/news/articleView.html?idxno=324640",
+   "published_at": "2026-12-11T15:16:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "마세라티, 신형 '르반떼'로 E-세그먼트 복귀 예고···'트리덴테 콘셉트...",
+   "link": "https://www.seoulfn.com/news/articleView.html?idxno=645587",
+   "published_at": "2026-12-11T15:16:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "GTA 6, 더게임어워드서 ‘올해의 게임’ 등 8관왕…펄어비스 붉은사막도...",
+   "link": "https://biz.chosun.com/it-science/ict/2026/12/11/H4DELZC7XNFPFMBAEFKMQUKJ2E/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "published_at": "2026-12-11T15:06:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "[산대리의 게임탐구]“그림책 속으로 여행”…왈츠앤잼, 동심 자극하는...",
+   "link": "https://www.mediapen.com/news/view/1144060",
+   "published_at": "2026-12-11T15:04:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "TGA 2026에 K게임 대거 출격..펄어비스 ‘붉은사막’ 커뮤니티 지원상 수...",
+   "link": "https://kpenews.com/View.aspx?No=4354439",
+   "published_at": "2026-12-11T15:02:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "롯데면세점, 월드타워점 패션 경쟁력 강화…'지미추' 입점",
+   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094063",
+   "published_at": "2026-12-11T15:00:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "[특징주] 코스피 하락에도 AI·로봇주 강세 지속…CES 호재",
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893181",
+   "published_at": "2026-12-11T15:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "마세라티, 2028년 르반떼 부활…고급 SUV 라인업 넓힌다",
+   "link": "https://www.dailian.co.kr/news/view/1726337/?sc=Naver",
+   "published_at": "2026-12-11T14:59:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "LG생활건강 오휘 앰플, 피부 탄력 개선 효과 입증",
+   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094062",
+   "published_at": "2026-12-11T14:56:00+09:00",
+   "queries": [
+    "LG생활건강 출시"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "루트락 급등·HLB·파마리서치 약세… 의료기기주 체크할 변수는?",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513401",
+   "published_at": "2026-12-11T14:56:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "빅딜 깨진 테슬라에 '대반격' ···BMW·벤츠·폭스바겐, 2027년 신차大...",
+   "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2503454",
+   "published_at": "2026-12-11T14:55:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "시프트업, 미카미 신지 디렉팅 신작 3종 TGA서 첫선",
+   "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=113947",
+   "published_at": "2026-12-11T14:54:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "대기번호 750번, 3시간 줄 서도 못 사…1년 내내 디저트에 난리 난 한국",
+   "link": "https://biz.heraldcorp.com/article/10966919?ref=naver",
+   "published_at": "2026-12-11T14:52:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "외국인 소비 늘어난 제주···유통·식품업계, 현지 사업 확장",
+   "link": "https://www.seoulfn.com/news/articleView.html?idxno=645552",
+   "published_at": "2026-12-11T14:50:00+09:00",
+   "queries": [
+    "스타벅스 굿즈",
+    "올리브영 단독 출시"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "EA, '잇 테이크 투' 후속작 2028년 출시…아버지와 딸의 새로운 모험",
+   "link": "https://www.gpkorea.com/news/articleView.html?idxno=149554",
+   "published_at": "2026-12-11T14:50:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "bhc, 연말 기념 '뿌링퀀시 X-mas 챌린지' 프로모션 진행ㅍ",
+   "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=6737",
+   "published_at": "2026-12-11T14:48:00+09:00",
+   "queries": [
+    "프리퀀시 증정"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "[맥락 재구성] 중국 손잡은 마세라티…판매 급감 속 바뀐 생존전략",
+   "link": "http://www.newsprime.co.kr/news/article.html?no=758888",
+   "published_at": "2026-12-11T14:46:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "[유통단신] 아성다이소, 필사 상품 기획전 개시 外 오뚜기·무신사·이마...",
+   "link": "https://www.getnews.co.kr/news/articleView.html?idxno=890409",
+   "published_at": "2026-12-11T14:44:00+09:00",
+   "queries": [
+    "한정판 콜라보"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "덴마크 유아동 브랜드 콩제슬래드, 신세계百 센텀시티점 팝업스토어 오...",
+   "link": "https://kids.donga.com/news/articleView.html?idxno=170545",
+   "published_at": "2026-12-11T14:38:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "위민 레드 게임즈, 여성이 개발 주도한 게임 40편 이상 공개",
+   "link": "https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1785315",
+   "published_at": "2026-12-11T14:37:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "알랭 뒤카스 쇼콜라 파리, 연말 맞아 백화점 3사 팝업 동시 운영",
+   "link": "https://www.sportsworldi.com/newsView/20261211509422",
+   "published_at": "2026-12-11T14:36:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "나인앤컴퍼니 유아동 브랜드 콩제슬래드, 신세계百 센텀시티점 팝업스...",
+   "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=406057",
+   "published_at": "2026-12-11T14:32:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "터치소울 고체탈취제, 출시 한 달 만에 롯데백화점 잠실점 팝업 오픈",
+   "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=604408",
+   "published_at": "2026-12-11T14:30:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "TGA 2026, 'GTA6' 올해의 게임 등 8관왕 등극…'붉은사막'도 수상 영예",
+   "link": "http://game.dailyesports.com/view.php?ud=20261211140501874321ad998911_26",
+   "published_at": "2026-12-11T14:27:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "시프트업, 개발사 넘어 글로벌 퍼블리셔로…수익구조 다변화",
+   "link": "https://sateconomy.co.kr/news/view/1065589192466883",
+   "published_at": "2026-12-11T14:26:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "[TOP's Pick] [유통] CJ올리브영, 체험·휴식 더한 '제주연북로점' 오픈 ...",
+   "link": "https://www.topdaily.kr/articles/113434",
+   "published_at": "2026-12-11T14:25:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "롯데면세점, 월드타워점에 ‘지미추’ 매장 오픈…“상품 경쟁력 강화”",
+   "link": "https://www.munhwa.com/article/11638101?ref=naver",
+   "published_at": "2026-12-11T14:22:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "알랭 뒤카스 쇼콜라 파리, 백화점 3사 홀리데이 팝업 동시 개막",
+   "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283526",
+   "published_at": "2026-12-11T14:18:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "TGA 2026 휩쓴 'GTA 6'…넥슨·엔씨는 신작 테스트 일정 공개",
+   "link": "https://www.cstimes.com/news/articleView.html?idxno=731644",
+   "published_at": "2026-12-11T14:18:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "카카오게임즈 '패스 오브 엑자일 2' 무료 전환…게임업계 신작·콘텐츠...",
+   "link": "http://www.popcornnews.net/news/articleView.html?idxno=143813",
+   "published_at": "2026-12-11T14:18:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "이케아 코리아, '외곽에서 도심으로' 전략 적중…2026 회계연도 온·오프...",
+   "link": "https://www.widedaily.com/news/articleView.html?idxno=306257",
+   "published_at": "2026-12-11T14:16:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "정철동 LGD 사장, '일등 기술' 무색…OLED 품질 논란에 소비자 불만 ↑",
+   "link": "https://www.1conomynews.co.kr/news/articleView.html?idxno=52044",
+   "published_at": "2026-12-11T14:16:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "[리포트] KG모빌리티 '렉스턴' 정체성 재정립…\"정통 SUV에서 전동화 플...",
+   "link": "http://www.paxetv.com/news/articleView.html?idxno=289195",
+   "published_at": "2026-12-11T14:16:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "아우디 Q9 국내 인증...독일 3사 플래그십 SUV 정면승부",
+   "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734412",
+   "published_at": "2026-12-11T14:14:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "시프트업, 미카미 신지 스튜디오 신작 3종 공개",
+   "link": "https://www.fomos.kr/redirect/news_view?news_cate_id=2&entry_id=158123",
+   "published_at": "2026-12-11T14:14:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "시프트업, TGA 2026서 자회사 언바운드 신작 3종 세계 최초 발표",
+   "link": "https://www.thedailypost.kr/news/articleView.html?idxno=117867",
+   "published_at": "2026-12-11T14:14:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "나인앤컴퍼니, '콩제슬래드' 신세계 센텀시티점 팝업 오픈…오프라인 유...",
+   "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028821",
+   "published_at": "2026-12-11T14:12:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "애플, 20주년 아이폰 프로 4종 개발…베젤 없는 2종은 ‘더 비싼 선택지...",
+   "link": "https://www.wikitree.co.kr/articles/1182450",
+   "published_at": "2026-12-11T14:10:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "GTA 6 더게임어워드 8관왕…'위쳐 4' 등 대형 신작도 공개(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261211090451017?input=1195m",
+   "published_at": "2026-12-11T14:08:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "[CES 2027 프리뷰] 삼성전자·SK하이닉스, 차세대 AI 메모리 공개…서버...",
+   "link": "https://www.greened.kr/news/articleView.html?idxno=357211",
+   "published_at": "2026-12-11T14:04:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "클립스스튜디오, AI 광고 제작 서비스 ‘모노브’ 마케팅 스튜디오 출시",
+   "link": "https://www.sentv.co.kr/article/view/sentv202612110131",
+   "published_at": "2026-12-11T14:04:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "[유통레이더] 정관장, 아성다이소, 에이스침대, 쿠쿠, 신세계인터내셔날...",
+   "link": "https://daily.hankooki.com/news/articleView.html?idxno=1434604",
+   "published_at": "2026-12-11T14:00:00+09:00",
+   "queries": [
+    "다이소 뷰티 한정",
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "알랭 뒤카스 쇼콜라 파리, 연말 맞아 백화점 3사 동시 팝업 운영",
+   "link": "https://www.newspim.com/news/view/20261211000670",
+   "published_at": "2026-12-11T14:00:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "알랭 뒤카스 쇼콜라 파리, 강릉 넘어 서울 백화점 3사로 홀리데이 팝업...",
+   "link": "http://www.beyondpost.co.kr/view.php?ud=20261211135640189937600e7ec7_30",
+   "published_at": "2026-12-11T14:00:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "2K, ‘바이오쇼크’ 신작 두 편 공개…차기작 ‘메멘토 모리’ 베일 벗...",
+   "link": "https://www.gameshot.net/common/con_view.php?code=GA6b1b825230402",
+   "published_at": "2026-12-11T14:00:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "마리오아울렛, 11일부터 일주일간 연말 기획전·할인전",
+   "link": "https://www.cstimes.com/news/articleView.html?idxno=731582",
+   "published_at": "2026-12-11T13:58:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "종합광고대행사 풀다랩, 롯데웰푸드 '월드콘 40주년 어메이징 뮤지엄' ...",
+   "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=57387",
+   "published_at": "2026-12-11T13:58:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "'GTA 6' TGA 8관왕…붉은사막 수상에 K게임 신작 공개 잇따라",
+   "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722141",
+   "published_at": "2026-12-11T13:58:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "프롬소프트웨어, TGA 2026서 신작 '아머드 코어: 프리즈너스 비절' 깜짝...",
+   "link": "https://www.khgames.co.kr/news/articleView.html?idxno=311304",
+   "published_at": "2026-12-11T13:58:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "[펄어비스 리스크] 확률·과금 오류 반복… 이용자 유지에 신작 개발 부...",
+   "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086474",
+   "published_at": "2026-12-11T13:58:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "르노코리아, 中 지리차로 한국 공략…수익성 기대와 우려 '혼재'",
+   "link": "https://www.bloter.net/news/articleView.html?idxno=681055",
+   "published_at": "2026-12-11T13:57:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "[특징주] 솔트룩스, CES 2027 대기업 휴머노이드 기대감 확산에 1만8000원...",
+   "link": "https://www.widedaily.com/news/articleView.html?idxno=306233",
+   "published_at": "2026-12-11T13:56:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "알랭 뒤카스 쇼콜라 파리, 서울 백화점 3사 홀리데이 팝업 동시 진행",
+   "link": "https://www.fashionbiz.co.kr/article/231795",
+   "published_at": "2026-12-11T13:54:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "알랭 뒤카스 쇼콜라 파리, 서울 대표 백화점 3사 동시 팝업 스토어 진행",
+   "link": "https://www.globalepic.co.kr/view.php?ud=20261211135054397537600e7ec7_29",
+   "published_at": "2026-12-11T13:54:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "흥행도 작품성도 'GTA6'…게임계 오스카상 8관왕",
+   "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367418",
+   "published_at": "2026-12-11T13:54:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "하이라이트브랜즈, 내년 하반기 상장…‘시에라디자인’ 키운다",
+   "link": "https://www.newstopkorea.com/ko-kr/articles/49657",
+   "published_at": "2026-12-11T13:52:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "애플답지 않아…소프트웨어·내구성·판매량 '도마 위'",
+   "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722121",
+   "published_at": "2026-12-11T13:52:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "[기업 리포트] 역대 최대 실적 낸 폴스타코리아, '외화내빈'의 그림자",
+   "link": "http://www.bizwnews.com/news/articleView.html?idxno=154950",
+   "published_at": "2026-12-11T13:52:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "삼성전자, X-마스 성수기 앞두고 애플 '아이폰 듀오' 또 조롱…내구성 ...",
+   "link": "https://www.theguru.co.kr/news/article.html?no=110967",
+   "published_at": "2026-12-11T13:50:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "중국 기술 품는 럭셔리 대형 SUV…신형 마세라티 르반떼 부활",
+   "link": "https://thedrive.co.kr/news/newsview.php?ncode=1065588282731224",
+   "published_at": "2026-12-11T13:50:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "시프트업·언바운드, TGA 2026서 신작 3종 세계 최초 공개…미카미 신지...",
+   "link": "https://www.gameshot.net/common/con_view.php?code=GA6b1b7fdcda6b9",
+   "published_at": "2026-12-11T13:48:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "스타벅스, 네이버페이 QR 결제 도입...매장 간편결제 접점 확대",
+   "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142077",
+   "published_at": "2026-12-11T13:46:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "10년 침묵 '이의있음!' TGA 2026 뒤흔든 '역전재판' 신작 공개",
+   "link": "https://www.khgames.co.kr/news/articleView.html?idxno=311306",
+   "published_at": "2026-12-11T13:44:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "쇼핑 넘어 휴식까지…뷰티업계, 체험형 공간·기능성 제품 강화 [트렌드...",
+   "link": "https://www.segye.com/newsView/20261211508618?OutUrl=naver",
+   "published_at": "2026-12-11T13:41:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시",
+    "LG생활건강 출시",
+    "올리브영 단독 출시"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "[유통딜리버리]쿠팡ㆍ배달의민족ㆍGS리테일ㆍ한진ㆍCJ올리브영ㆍ아성다...",
+   "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612111144236780940",
+   "published_at": "2026-12-11T13:40:00+09:00",
+   "queries": [
+    "올리브영 한정판",
+    "다이소 뷰티 한정",
+    "뷰티 한정판 출시",
+    "올리브영 단독 출시"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "시프트업, TGA 2026서 언바운드 신작 3종 공개",
+   "link": "https://sports.hankooki.com/news/articleView.html?idxno=6945200",
+   "published_at": "2026-12-11T13:40:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "미카미 신지 신작 첫 공개… 언바운드, 3종 라인업 출격",
+   "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003153",
+   "published_at": "2026-12-11T13:40:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "클립스스튜디오, 푸드·뷰티 특화 AI 마케팅 플랫폼 'MONOV' 출시",
+   "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=604402",
+   "published_at": "2026-12-11T13:40:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "스타벅스, 네이버페이 QR 결제 도입",
+   "link": "http://www.newslock.co.kr/news/articleView.html?idxno=142349",
+   "published_at": "2026-12-11T13:38:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "대원씨아이, 용산서 '슬램덩크 디 오리진' 원명복원판 팝업스토어 오픈",
+   "link": "https://www.mt.co.kr/culture/2026/12/11/2026121113325611559",
+   "published_at": "2026-12-11T13:38:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
+  {
+   "title": "[종합] 이변은 없었다… 'GTA 6', 8관왕 싹쓸이로 TGA 2026 GOTY 등극",
+   "link": "https://www.thisisgame.com/articles/434212",
+   "published_at": "2026-12-11T13:38:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-11T15:34:19+09:00"
+  },
   {
    "title": "주도주가 사라진 국내 증시, 레인보우로보틱스 등 로봇주 강세에 눈길",
    "link": "http://www.babytimes.co.kr/news/articleView.html?idxno=74998",
