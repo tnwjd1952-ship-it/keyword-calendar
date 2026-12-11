@@ -19,6 +19,7 @@ import os
 import re
 import sys
 from collections import Counter
+from urllib.parse import quote
 from datetime import date, datetime, timedelta
 
 import requests
@@ -703,6 +704,52 @@ def predict_issues(events, cfg, now):
     return out
 
 
+# ---------------------------------------------------------------- 인기 키워드
+
+def trend_keyword(e, cfg):
+    """순위 목록에 보일 짧은 키워드: 콜라보는 '스타벅스×헬로키티', 그 밖에는 '브랜드 + 핵심 문구'."""
+    name = event_name(e["brand"] or "", e["ip"] or "", cfg)
+    if e.get("collab") or not name:
+        return name or e["title"]
+    phrase = precise.short_keyword([a["title"] for a in e.get("articles", [])], cfg)
+    if not phrase:
+        phrase = e["title"].split("] ", 1)[-1]
+        phrase = re.sub(r"^\W+", "", phrase)
+    if len(phrase) > 12:
+        phrase = phrase[:12].rstrip() + "…"
+    return f"{name} {phrase}"
+
+
+def build_trending(events, cfg, previous):
+    """최근 48시간 기사 수가 많은 소식 순으로 인기 키워드 10개. 지난 순위와 비교해 오름·내림·NEW 표시."""
+    tcfg = cfg.get("trending", {})
+    hidden = set(cfg.get("hidden_events", []))
+    allowed = set(cfg.get("calendar_groups", ["출시", "증정", "팝업", "발표"]))
+    pool = [e for e in events
+            if e["id"] not in hidden and e.get("recent_articles", 0) >= tcfg.get("min_articles", 2)
+            and e["group"] in allowed and (e.get("collab") or e.get("label_ok"))]
+    pool.sort(key=lambda e: (e["recent_articles"] + (20 if e.get("trend", {}).get("ratio", 0) >= 3 else 0),
+                             e["score"]), reverse=True)
+    prev_rank = {p["keyword"]: p["rank"] for p in previous if isinstance(p, dict)}
+    out, seen = [], set()
+    for e in pool:
+        kw = trend_keyword(e, cfg)
+        # '애플 홈뷰'처럼 앞에 나온 키워드에 이미 포함된 것은 건너뛴다
+        if kw in seen or any(set(kw.split()) <= set(k.split()) for k in seen):
+            continue
+        seen.add(kw)
+        rank = len(out) + 1
+        before = prev_rank.get(kw)
+        change = "new" if before is None else ("up" if before > rank else "down" if before < rank else "same")
+        out.append({"rank": rank, "keyword": kw, "change": change,
+                    "diff": abs(before - rank) if before else 0,
+                    "articles": e["recent_articles"], "link": e["link"],
+                    "search": "https://search.naver.com/search.naver?where=news&query=" + quote(kw.replace("×", " "))})
+        if len(out) >= tcfg.get("size", 10):
+            break
+    return out
+
+
 # ---------------------------------------------------------------- 실행
 
 def main():
@@ -728,6 +775,8 @@ def main():
         precise.fix_title(e, k, items, phrase, cfg)
         if phrase:  # 같은 브랜드의 다른 소식끼리 id가 겹치지 않게
             e["id"] = hashlib.sha1((e["id"] + phrase).encode("utf-8")).hexdigest()[:10]
+        recent_from = now - timedelta(hours=cfg.get("trending", {}).get("hours", 48))
+        e["recent_articles"] = len({t["article"]["link"] for t in items if t["pub"] >= recent_from})
         for t in items:
             t.pop("_words", None)
         events.append(e)
@@ -748,6 +797,8 @@ def main():
     for e in events:
         e.pop("_joined", None)
 
+    trending = build_trending(events, cfg, read_json(EVENTS_PATH, {}).get("trending", []))
+
     write_json(EVENTS_PATH, {
         "updated_at": now.isoformat(timespec="seconds"),
         "days_ahead": cfg.get("calendar_days_ahead", 30),
@@ -755,9 +806,11 @@ def main():
         "min_score": cfg.get("min_score", 50),
         "ongoing": ongoing,
         "watch": watch,
+        "trending": trending,
         "events": upcoming,
     })
 
+    print("인기 키워드: " + " / ".join(f"{t['rank']}.{t['keyword']}({t['articles']})" for t in trending))
     print(f"기사 {len(articles)}개 중 {len(tagged_all)}개가 브랜드·캐릭터에 걸림 → 정밀검사 통과 {len(tagged)}개 → 행사 {len(events)}개")
     imp = sum(1 for e in ongoing + upcoming if e.get("important"))
     print(f"캘린더 일정 {len(upcoming)}개 (최근 {cfg.get('calendar_days_back', 7)}일 ~ 앞으로 {cfg.get('calendar_days_ahead', 30)}일) "

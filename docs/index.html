@@ -73,6 +73,29 @@
   .why { font-size: 12px; color: var(--muted); margin-top: 6px; padding-top: 6px; border-top: 1px dashed var(--line); }
   .why b { color: var(--ink); font-weight: 600; }
 
+
+  /* 실시간 인기 키워드 (옛 실시간 검색어처럼 한 줄씩 올라감) */
+  .ticker { position: relative; display: flex; align-items: center; gap: 10px; background: var(--card);
+    border: 1px solid var(--line); border-radius: 12px; padding: 0 8px 0 14px; height: 44px; margin-bottom: 18px; }
+  .tk-label { font-size: 12px; font-weight: 700; color: var(--accent); white-space: nowrap; }
+  .tk-window { flex: 1; height: 28px; overflow: hidden; }
+  .tk-list { list-style: none; margin: 0; padding: 0; transition: transform .5s ease; }
+  .tk-list.jump { transition: none; }
+  .tk-item { height: 28px; display: flex; align-items: center; gap: 8px; font-size: 14px; }
+  .tk-item a, .tk-panel a { color: var(--ink); text-decoration: none; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .tk-item a:hover, .tk-panel a:hover { text-decoration: underline; }
+  .tk-rank { font-weight: 800; color: var(--accent); min-width: 18px; text-align: right; }
+  .tk-chg { font-size: 11px; font-weight: 700; white-space: nowrap; margin-left: auto; padding-left: 6px; }
+  .tk-chg.up { color: #e5484d; } .tk-chg.down { color: #3b82f6; } .tk-chg.same { color: var(--muted); }
+  .tk-chg.new { color: #fff; background: var(--accent); border-radius: 4px; padding: 0 4px; }
+  .tk-toggle { border: 0; background: transparent; color: var(--muted); font-size: 16px; cursor: pointer; padding: 6px; }
+  .tk-panel { position: absolute; z-index: 5; top: 48px; left: 0; right: 0; margin: 0; padding: 8px 12px;
+    list-style: none; background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0,0,0,.12); }
+  .tk-panel li { display: flex; align-items: center; gap: 10px; height: 34px; font-size: 14px; border-bottom: 1px dashed var(--line); }
+  .tk-panel li:last-child { border-bottom: 0; }
+  .tk-panel .tk-n { font-size: 11px; color: var(--muted); white-space: nowrap; }
+
   /* 달력 (넓은 화면) */
   .grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; }
   .dow { font-size: 12px; color: var(--muted); text-align: center; padding: 4px 0; }
@@ -120,6 +143,13 @@
     <h1>키워드 캘린더</h1>
     <span class="updated" id="updated"></span>
   </header>
+
+  <div class="ticker" id="ticker" hidden>
+    <span class="tk-label">실시간 인기</span>
+    <div class="tk-window"><ul class="tk-list" id="tk-list"></ul></div>
+    <button class="tk-toggle" id="tk-toggle" type="button" aria-label="전체 순위 보기" aria-expanded="false">▾</button>
+    <ol class="tk-panel" id="tk-panel" hidden></ol>
+  </div>
 
   <section>
     <h2 id="range-title">캘린더</h2>
@@ -216,12 +246,81 @@
     }, { passive: false });
   }
 
+
+  // 실시간 인기 키워드: 1위부터 한 줄씩 위로 넘어가고, ▾를 누르면 전체 순위가 펼쳐진다
+  function changeBadge(t) {
+    if (t.change === "new") return el("span", "tk-chg new", "NEW");
+    if (t.change === "up") return el("span", "tk-chg up", "▲" + (t.diff || ""));
+    if (t.change === "down") return el("span", "tk-chg down", "▼" + (t.diff || ""));
+    return el("span", "tk-chg same", "-");
+  }
+  function kwLink(t) {
+    var a = el("a", null, t.keyword);
+    a.href = t.search || t.link;
+    a.target = "_blank";
+    a.rel = "noopener noreferrer";
+    a.title = t.keyword + " 뉴스 검색";
+    return a;
+  }
+  function renderTicker(list) {
+    if (!list || !list.length) return;
+    var box = document.getElementById("ticker");
+    var ul = document.getElementById("tk-list");
+    var panel = document.getElementById("tk-panel");
+    var toggle = document.getElementById("tk-toggle");
+    box.hidden = false;
+    list.concat([list[0]]).forEach(function (t) {  // 끝에 1위를 한 번 더 붙여서 끊김 없이 돌게
+      var li = el("li", "tk-item");
+      li.appendChild(el("span", "tk-rank", String(t.rank)));
+      li.appendChild(kwLink(t));
+      li.appendChild(changeBadge(t));
+      ul.appendChild(li);
+    });
+    list.forEach(function (t) {
+      var li = el("li");
+      li.appendChild(el("span", "tk-rank", String(t.rank)));
+      li.appendChild(kwLink(t));
+      li.appendChild(el("span", "tk-n", "기사 " + t.articles + "건"));
+      li.appendChild(changeBadge(t));
+      panel.appendChild(li);
+    });
+    toggle.addEventListener("click", function () {
+      panel.hidden = !panel.hidden;
+      toggle.textContent = panel.hidden ? "▾" : "▴";
+      toggle.setAttribute("aria-expanded", String(!panel.hidden));
+    });
+    document.addEventListener("click", function (e) {
+      if (!box.contains(e.target) && !panel.hidden) {
+        panel.hidden = true; toggle.textContent = "▾"; toggle.setAttribute("aria-expanded", "false");
+      }
+    });
+    if (list.length < 2) return;
+    var i = 0, paused = false, H = 28;
+    box.addEventListener("mouseenter", function () { paused = true; });
+    box.addEventListener("mouseleave", function () { paused = false; });
+    setInterval(function () {
+      if (paused || !panel.hidden) return;
+      i += 1;
+      ul.classList.remove("jump");
+      ul.style.transform = "translateY(" + (-H * i) + "px)";
+      if (i === list.length) {  // 복사해 둔 1위에 도착하면 진짜 1위로 순간 이동
+        setTimeout(function () {
+          ul.classList.add("jump");
+          ul.style.transform = "translateY(0)";
+          i = 0;
+        }, 550);
+      }
+    }, 2500);
+  }
+
   function render(data) {
     var today = kstToday();
     var ahead = data.days_ahead || 30;
     var back = data.days_back == null ? 7 : data.days_back;
     var last = addDays(today, ahead);
     var first = addDays(today, -back);
+
+    renderTicker(data.trending);
 
     if (data.updated_at) {
       var u = data.updated_at.replace("T", " ").slice(0, 16);

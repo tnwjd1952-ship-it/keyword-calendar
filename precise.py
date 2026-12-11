@@ -222,3 +222,30 @@ def merge_duplicates(events):
         keep["article_count"] += drop["article_count"]
         best[k] = keep
     return list(best.values())
+
+
+def short_keyword(titles, cfg, limit=2):
+    """인기 키워드용 짧은 문구: 인용된 이름 → 여러 기사에 반복된 핵심 단어 순."""
+    names = _names(cfg)
+    items = [{"article": {"title": t}} for t in titles]
+    quotes = _quotes(items, names)
+    if quotes and quotes.most_common(1)[0][1] >= 2:
+        return quotes.most_common(1)[0][0]
+    order, counts = [], Counter()
+    for t in titles:
+        for w in _tokens(t, names):
+            counts[w] += 1
+    first = titles[0] if titles else ""
+    top = [w for w, n in counts.most_common(6) if n >= 2][:limit]
+    # 대표 기사 제목에 나오는 순서대로
+    top.sort(key=lambda w: first.find(w) if w in first else 999)
+    # 조사 떼기로 잘린 단어('네이버페')는 기사에 실제로 쓰인 모양('네이버페이')으로 되돌린다
+    words = [w for t in titles for w in WORD_RE.findall(t)]
+    def original(tok):
+        cands = [w for w in words if w.startswith(tok) and len(w) <= len(tok) + 1]
+        exact = [w for w in cands if w == tok]
+        if exact:
+            return tok
+        return Counter(cands).most_common(1)[0][0] if cands else tok
+    top = [original(w) for w in top]
+    return " ".join(top) if top else None
