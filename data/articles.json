@@ -1,7 +1,209 @@
 {
- "updated_at": "2026-12-11T21:21:25+09:00",
- "count": 7489,
+ "updated_at": "2026-12-11T23:15:24+09:00",
+ "count": 7507,
  "articles": [
+  {
+   "title": "카겜, 완전 무료 핵앤슬 〈패스오브엑자일2〉 12일 오전 4시 출격",
+   "link": "https://www.globale.co.kr/news/articleView.html?idxno=42204",
+   "published_at": "2026-12-11T23:12:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-11T23:15:24+09:00",
+   "event_start": "2026-12-12",
+   "event_end": "2027-01-10"
+  },
+  {
+   "title": "'TGA 2026' 미카미 신지, 신작 3종 최초 공개 \"재능 있는 디렉터들 비전...",
+   "link": "https://www.xportsnews.com/article/2228222",
+   "published_at": "2026-12-11T23:07:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-11T23:15:24+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "햄버거는 길바닥에 버리고 피규어만 ‘쏙’…“차라리 어려운 이웃에게...",
+   "link": "https://www.sedaily.com/article/20125862?ref=naver",
+   "published_at": "2026-12-11T23:07:00+09:00",
+   "queries": [
+    "해피밀 출시"
+   ],
+   "collected_at": "2026-12-11T23:15:24+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[패트롤] 보성군-고흥군-무안군",
+   "link": "https://www.ekn.kr/web/view.php?key=20261211028232037",
+   "published_at": "2026-12-11T23:04:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-11T23:15:24+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "산타 만나러 국립해양박물관으로... ‘특별한 겨울 이벤트’로 선물 선...",
+   "link": "https://www.munhwa.com/article/11638161?ref=naver",
+   "published_at": "2026-12-11T22:53:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-11T23:15:24+09:00",
+   "event_start": "2026-12-24",
+   "event_end": "2026-12-27"
+  },
+  {
+   "title": "트와이스 모모, 차 안 셀카로 근황 전했다",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299194",
+   "published_at": "2026-12-11T22:48:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-11T23:15:24+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "별의 운명을 건 마지막 싸움… '파이널 판타지 7 레벨레이션' 신규 트레...",
+   "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=228918",
+   "published_at": "2026-12-11T22:46:00+09:00",
+   "queries": [
+    "출시 예정 콜라보",
+    "콜라보 출시"
+   ],
+   "collected_at": "2026-12-11T23:15:24+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[명조] 4.0 버전, 무엇을 기대하든 그 이상입니다",
+   "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=113956",
+   "published_at": "2026-12-11T22:44:00+09:00",
+   "queries": [
+    "사전 예약 시작",
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-11T23:15:24+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[종합] 메카슈트 타고 신 연방으로, '명조:워더링 웨이브' 4.0 특별방송",
+   "link": "https://www.inven.co.kr/webzine/news/?news=324523",
+   "published_at": "2026-12-11T22:40:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-11T23:15:24+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "김숙진의 명품 송년음악회, 국내 정상급 아티스트와 제작진 총출동",
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779758",
+   "published_at": "2026-12-11T22:38:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-11T23:15:24+09:00",
+   "event_start": "2026-12-11",
+   "event_end": null
+  },
+  {
+   "title": "다시 랩처로, 그리고 새로운 세계로… '바이오쇼크' 리메이크와 차기작...",
+   "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=228916",
+   "published_at": "2026-12-11T22:32:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개",
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-11T23:15:24+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "열 살 된 '리니지2 레볼루션', 신서버 '아덴' 전격 업데이트…신규 클래...",
+   "link": "https://www.xportsnews.com/article/2228218",
+   "published_at": "2026-12-11T22:25:00+09:00",
+   "queries": [
+    "사전 예약 시작",
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-11T23:15:24+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "2005년 명작의 귀환… 반다이남코 '테일즈 오브 디 어비스: 리프라이즈...",
+   "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=228908",
+   "published_at": "2026-12-11T22:20:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-11T23:15:24+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"장난감만 쏙, 음식은 쓰레기통에\"…리셀가 10배까지 '껑충'",
+   "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612110167&t=NN",
+   "published_at": "2026-12-11T22:11:00+09:00",
+   "queries": [
+    "해피밀 출시"
+   ],
+   "collected_at": "2026-12-11T23:15:24+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "컴투스홀딩스, '가이더스 제로' 닌텐도 스위치판 선봬...11월 '스위치' 관...",
+   "link": "https://www.thebigdata.co.kr/view.php?ud=202612111558522628d0a8833aad_23",
+   "published_at": "2026-12-11T21:50:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-11T23:15:24+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "크림, 스니커즈에서 글로벌 IP 카드로…거래액 208배 성장한 컬렉터블 ...",
+   "link": "https://www.venturesquare.net/1136574/",
+   "published_at": "2026-12-11T21:40:00+09:00",
+   "queries": [
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-11T23:15:24+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "빙그레, 바나나맛우유 복단지 에디션 출시...11월 '바나나맛우유' 관심...",
+   "link": "https://www.thebigdata.co.kr/view.php?ud=202612111603503376d0a8833aad_23",
+   "published_at": "2026-12-11T21:34:00+09:00",
+   "queries": [
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-11T23:15:24+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[패트롤] 광명시-김포시-부천시-시흥시-안양시",
+   "link": "https://www.ekn.kr/web/view.php?key=20261211023452273",
+   "published_at": "2026-12-11T21:28:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-11T23:15:24+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "AZH 모델 임지연, 성수 팝업 방문",
    "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893318",
