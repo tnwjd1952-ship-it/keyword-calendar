@@ -1,7 +1,281 @@
 {
- "updated_at": "2026-12-12T05:46:31+09:00",
- "count": 7525,
+ "updated_at": "2026-12-12T07:00:26+09:00",
+ "count": 7549,
  "articles": [
+  {
+   "title": "‘배달비 0원’ 다음은 ‘AI 에이전트’ 경쟁…배달앱 3사, 수익성·락인...",
+   "link": "https://www.ceoscoredaily.com/page/view/2026120915594023928",
+   "published_at": "2026-12-12T07:00:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "팝업스토어 오픈 예정"
+   ],
+   "collected_at": "2026-12-12T07:00:26+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "포켓몬 빈백부터 먼작귀 캐릭터까지…연말 팝업 풍성[위클리 쇼핑]",
+   "link": "https://www.newsis.com/view/NISX20261211_0003906047",
+   "published_at": "2026-12-12T07:00:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-12T07:00:26+09:00",
+   "event_start": null,
+   "event_end": "2026-12-13"
+  },
+  {
+   "title": "\"크리스마스 선물부터 홈파티까지\"…유통가, 연말 수요 공략[주말쇼핑포...",
+   "link": "https://www.news1.kr/industry/distribution/6383946",
+   "published_at": "2026-12-12T07:00:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-12T07:00:26+09:00",
+   "event_start": null,
+   "event_end": "2026-12-13"
+  },
+  {
+   "title": "TV·가전이 집을 움직인다…삼성·LG전자 'AI 홈' 정면승부 [미리보는 CE...",
+   "link": "https://www.newsis.com/view/NISX20261211_0003905924",
+   "published_at": "2026-12-12T07:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-12T07:00:26+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "“XC90 사러 왔는데 EX90 고를까”…볼보의 두 플래그십 사이 [시승기]",
+   "link": "https://www.dailian.co.kr/news/view/1726483/?sc=Naver",
+   "published_at": "2026-12-12T07:00:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-12T07:00:26+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "100만 운전자 데이터 품은 차봇, 신차 커머스 AI 전환 속도",
+   "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425726",
+   "published_at": "2026-12-12T07:00:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-12T07:00:26+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[주차장] 12월 3주, 박진영 브랜드 홍보대사 발탁…아우디 외 3가지 차",
+   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094061",
+   "published_at": "2026-12-12T07:00:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-12T07:00:26+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "스트레이 키즈, 새 디지털 앨범 ‘SKZ-REPLAY 2026 Pt.2’ 타이틀곡은 ‘...",
+   "link": "https://sports.khan.co.kr/article/202612120659003?pt=nv",
+   "published_at": "2026-12-12T07:00:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-12T07:00:26+09:00",
+   "event_start": "2027-01-01",
+   "event_end": null
+  },
+  {
+   "title": "소주·맥주 소비 주춤하자…과일탄산주로 활로 찾는 주류업계",
+   "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003137",
+   "published_at": "2026-12-12T07:00:00+09:00",
+   "queries": [
+    "페스티벌 라인업"
+   ],
+   "collected_at": "2026-12-12T07:00:26+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성·현대차發 로봇 양산 경쟁…CES 앞두고 차기 주도주 기대감 '솔솔'",
+   "link": "https://www.newsway.co.kr/news/view?ud=2026121115021535008",
+   "published_at": "2026-12-12T06:32:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-12T07:00:26+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[위클리 수입차 리포트] 지리차 해외 판매 100만대 돌파…BYD ESG·롤스로...",
+   "link": "https://www.goodkyung.com/news/articleView.html?idxno=294414",
+   "published_at": "2026-12-12T06:30:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-12T07:00:26+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "5억 벤틀리 \"비싼 차에 싸구려 인성\"... 주차장 3칸 사용하여 논란",
+   "link": "https://www.insight.co.kr/news/585859",
+   "published_at": "2026-12-12T06:22:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-12T07:00:26+09:00",
+   "event_start": "2026-12-11",
+   "event_end": null
+  },
+  {
+   "title": "2027년 유행색은 청록색…K뷰티 '컬러마케팅'에 빠지다",
+   "link": "https://www.news1.kr/industry/general-industry/6382793",
+   "published_at": "2026-12-12T06:20:00+09:00",
+   "queries": [
+    "LG생활건강 출시",
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-12T07:00:26+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "“유재석, 성형과 교정 필요” ‘런닝맨’ 멤버들 내놓고 추천",
+   "link": "https://sports.donga.com/ent/article/all/20261211/135187087/1",
+   "published_at": "2026-12-12T06:06:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-12T07:00:26+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "제너시스BBQ 신메뉴 '쏘이뿜', 출시 일주일 만에 15만 마리 돌파",
+   "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028878",
+   "published_at": "2026-12-12T06:06:00+09:00",
+   "queries": [
+    "신메뉴 출시"
+   ],
+   "collected_at": "2026-12-12T07:00:26+09:00",
+   "event_start": null,
+   "event_end": "2026-12-10"
+  },
+  {
+   "title": "부활 시동 건 삼성 파운드리…수율·수익성은 숙제",
+   "link": "https://www.ajunews.com/view/20261211143929002",
+   "published_at": "2026-12-12T06:02:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-12T07:00:26+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[현장] 패밀리 레스토랑은 ‘모두의 다이닝’… 문턱 낮춰가는 매드포갈...",
+   "link": "https://www.sportsworldi.com/newsView/20261211515110",
+   "published_at": "2026-12-12T06:02:00+09:00",
+   "queries": [
+    "신메뉴 출시",
+    "한정 메뉴 출시",
+    "커피 신메뉴"
+   ],
+   "collected_at": "2026-12-12T07:00:26+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "피클 돌풍에 빅테크 공세…개인용 AI 비서 경쟁 본격화",
+   "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003156",
+   "published_at": "2026-12-12T06:00:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-12T07:00:26+09:00",
+   "event_start": "2026-12-17",
+   "event_end": "2026-12-20"
+  },
+  {
+   "title": "“오늘도 ‘퇴사’하러 갑니다”…옷 훌훌 벗은 MZ들 푹 빠진 이곳",
+   "link": "https://www.joongang.co.kr/article/25486929",
+   "published_at": "2026-12-12T06:00:00+09:00",
+   "queries": [
+    "굿즈 오픈런"
+   ],
+   "collected_at": "2026-12-12T07:00:26+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"40대는 후드티도 입지 마\" 금지 목록 우수수…2030 '영포티' 조롱, 왜",
+   "link": "https://www.mt.co.kr/society/2026/12/12/2026121015455731951",
+   "published_at": "2026-12-12T06:00:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-12T07:00:26+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[게임 직썰] 성장 공식 깨진 게임산업…IP·AI에서 돌파구 찾는다",
+   "link": "https://www.ziksir.com/news/articleView.html?idxno=156755",
+   "published_at": "2026-12-12T06:00:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-12T07:00:26+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[유통 직썰] \"캐릭터 하나에 극장·매장 들썩\"…'치이카와'가 보여준 IP...",
+   "link": "https://www.ziksir.com/news/articleView.html?idxno=156673",
+   "published_at": "2026-12-12T06:00:00+09:00",
+   "queries": [
+    "협업 굿즈 출시",
+    "해피밀 출시",
+    "사전 예약 시작",
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-12T07:00:26+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "“2원짜리 AI 토큰 팝니다”…中 라방서 벌어진 역대급 광경",
+   "link": "https://www.joongang.co.kr/article/25486944",
+   "published_at": "2026-12-12T06:00:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-12T07:00:26+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "더 싸게, 더 잘파는 다이소...동네 문방구와 상생 가능할까 [이지완의 유...",
+   "link": "https://economist.co.kr/article/view/ecn202612080071",
+   "published_at": "2026-12-12T06:00:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-12T07:00:26+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "[AI연예가] 뉴진스, 5인 체제 마침표부터 전도연, 골든글로브 여우주연...",
    "link": "https://www.newspim.com/news/view/20261211000962",

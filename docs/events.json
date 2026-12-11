@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T05:48:25+09:00",
+ "updated_at": "2026-12-12T07:02:22+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -20,7 +20,7 @@
    "keyword": "세븐일레븐×헬로키티",
    "change": "same",
    "diff": 0,
-   "articles": 22,
+   "articles": 21,
    "link": "https://zdnet.co.kr/view/?no=20261209085157",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90%20%ED%97%AC%EB%A1%9C%ED%82%A4%ED%8B%B0"
   },
@@ -29,7 +29,7 @@
    "keyword": "BBQ 쏘이뿜",
    "change": "same",
    "diff": 0,
-   "articles": 13,
+   "articles": 14,
    "link": "https://www.newsis.com/view/NISX20261211_0003904843",
    "search": "https://search.naver.com/search.naver?where=news&query=BBQ%20%EC%8F%98%EC%9D%B4%EB%BF%9C"
   },
@@ -62,21 +62,21 @@
   },
   {
    "rank": 7,
-   "keyword": "영훈 더보이즈 영훈",
+   "keyword": "영훈 영훈 한중일",
    "change": "new",
    "diff": 0,
    "articles": 6,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298629",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%98%81%ED%9B%88%20%EB%8D%94%EB%B3%B4%EC%9D%B4%EC%A6%88%20%EC%98%81%ED%9B%88"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%98%81%ED%9B%88%20%EC%98%81%ED%9B%88%20%ED%95%9C%EC%A4%91%EC%9D%BC"
   },
   {
    "rank": 8,
-   "keyword": "소극장 소극장 홍이삭",
+   "keyword": "홍이삭 홍이삭 소극장",
    "change": "new",
    "diff": 0,
    "articles": 5,
    "link": "https://www.newsis.com/view/NISX20261211_0003906034",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%86%8C%EA%B7%B9%EC%9E%A5%20%EC%86%8C%EA%B7%B9%EC%9E%A5%20%ED%99%8D%EC%9D%B4%EC%82%AD"
+   "search": "https://search.naver.com/search.naver?where=news&query=%ED%99%8D%EC%9D%B4%EC%82%AD%20%ED%99%8D%EC%9D%B4%EC%82%AD%20%EC%86%8C%EA%B7%B9%EC%9E%A5"
   },
   {
    "rank": 9,
@@ -89,12 +89,12 @@
   },
   {
    "rank": 10,
-   "keyword": "홍콩 문별 홍콩",
+   "keyword": "닌텐도 스위치 가이더스 제로",
    "change": "new",
    "diff": 0,
    "articles": 5,
-   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296909",
-   "search": "https://search.naver.com/search.naver?where=news&query=%ED%99%8D%EC%BD%A9%20%EB%AC%B8%EB%B3%84%20%ED%99%8D%EC%BD%A9"
+   "link": "https://view.asiae.co.kr/article/2026121110475520758",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%8B%8C%ED%85%90%EB%8F%84%20%EC%8A%A4%EC%9C%84%EC%B9%98%20%EA%B0%80%EC%9D%B4%EB%8D%94%EC%8A%A4%20%EC%A0%9C%EB%A1%9C"
   }
  ],
  "events": [
@@ -321,13 +321,13 @@
    "important": false
   },
   {
-   "id": "4a9e38159f",
-   "brand": "완주",
+   "id": "877795f2d4",
+   "brand": "몬스타엑스",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[완주] 몬스타엑스, 2026 월드투어 완주",
+   "title": "[몬스타엑스] 2026 월드투어 완주",
    "date": "2026-12-08",
    "end": "2026-12-09",
    "first_seen": "2026-12-11",
@@ -504,7 +504,7 @@
    "verified": true,
    "collab": true,
    "label_ok": true,
-   "recent_articles": 22,
+   "recent_articles": 21,
    "signal": 95,
    "spread": true,
    "score": 145,
@@ -850,13 +850,13 @@
    "important": true
   },
   {
-   "id": "417e28639e",
-   "brand": "소극장",
+   "id": "d2eb389a71",
+   "brand": "홍이삭",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[소극장] 홍이삭, 연말 소극장 콘서트 '결' 오늘 개막……",
+   "title": "[홍이삭] 연말 소극장 콘서트 '결' 오늘 개막……",
    "date": "2026-12-11",
    "end": null,
    "first_seen": "2026-12-11",
@@ -1105,7 +1105,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 5,
+   "recent_articles": 4,
    "signal": 25,
    "spread": false,
    "score": 51,
@@ -1117,13 +1117,13 @@
    "important": false
   },
   {
-   "id": "c219ed0b05",
-   "brand": "아이브",
+   "id": "dc5479908d",
+   "brand": "KSPO",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아이브] 2027년 KSPO 돔 앙코르 콘서트…",
+   "title": "[KSPO] 아이브, 2027년 KSPO 돔 앙코르 콘서트…",
    "date": "2026-12-16",
    "end": "2026-12-31",
    "first_seen": "2026-12-11",
@@ -1308,13 +1308,13 @@
    "important": true
   },
   {
-   "id": "5a67ae7e29",
-   "brand": "매진",
+   "id": "3890018b54",
+   "brand": "전석",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[매진] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
+   "title": "[전석] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
    "date": "2026-12-30",
    "end": null,
    "first_seen": "2026-12-08",
