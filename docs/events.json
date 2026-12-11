@@ -1,8 +1,85 @@
 {
- "updated_at": "2026-12-11T08:13:42+09:00",
+ "updated_at": "2026-12-11T09:38:43+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
+  {
+   "id": "c0a54a27c0",
+   "brand": null,
+   "ip": "치이카와",
+   "round": 2,
+   "group": "팝업",
+   "category": "캐릭터",
+   "title": "[치이카와] 2차 팝업스토어",
+   "date": "2026-12-07",
+   "end": null,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-11",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 5,
+   "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321727",
+   "articles": [
+    {
+     "title": "‘치이카와’만 붙으면 난리…매장 오픈런에 중고거래 되팔이까지",
+     "link": "https://www.segye.com/newsView/20261210514434?OutUrl=naver"
+    },
+    {
+     "title": "일본서 품절 대란 일으킨 '치이카와' 해피밀...10일 한국 상륙",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321727"
+    },
+    {
+     "title": "\"2차 예약창 어디에?\" 치이카와 클리닉 팝업 예약 혼선... 취소표·현장...",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1197965"
+    },
+    {
+     "title": "치이카와 클리닉 팝업, 오늘(7일) 2차 예약 오픈",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16295144"
+    },
+    {
+     "title": "\"치이카와부터 헬로키티·호빵맨까지…연말 전국 캐릭터 팝업 열풍\"",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089208"
+    }
+   ],
+   "signal": 75,
+   "spread": true,
+   "score": 151,
+   "reasons": [
+    "확산",
+    "이벤트·발표",
+    "캐릭터",
+    "일정 확정",
+    "기사 5건",
+    "후속 차수",
+    "검색 3.3배"
+   ],
+   "trend": {
+    "latest": 11.3,
+    "baseline": 3.43,
+    "ratio": 3.3
+   },
+   "important": false,
+   "history": {
+    "hits": 2,
+    "spread": 2,
+    "examples": [
+     {
+      "title": "[치이카와] MD 출시",
+      "date": "2026-10-12",
+      "article_count": 8,
+      "spread": true,
+      "link": "https://www.donga.com/news/Economy/article/all/20261012/134826920/2"
+     },
+     {
+      "title": "[치이카와] 증정 이벤트",
+      "date": "2026-11-03",
+      "article_count": 2,
+      "spread": true,
+      "link": "https://www.greened.kr/news/articleView.html?idxno=353754"
+     }
+    ]
+   }
+  },
   {
    "id": "50722d7f45",
    "brand": "세븐일레븐",
@@ -54,9 +131,9 @@
     "기사 27건"
    ],
    "trend": {
-    "latest": 0.07,
+    "latest": 0.08,
     "baseline": 0.04,
-    "ratio": 0.14
+    "ratio": 0.17
    },
    "important": true
   },
@@ -110,87 +187,11 @@
     "기사 61건"
    ],
    "trend": {
-    "latest": 7.54,
-    "baseline": 9.54,
+    "latest": 7.49,
+    "baseline": 9.51,
     "ratio": 0.79
    },
    "important": true
-  },
-  {
-   "id": "c0a54a27c0",
-   "brand": null,
-   "ip": "치이카와",
-   "round": 2,
-   "group": "팝업",
-   "category": "캐릭터",
-   "title": "[치이카와] 2차 팝업스토어",
-   "date": "2026-12-07",
-   "end": null,
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-11",
-   "limited": "상시",
-   "has_date": true,
-   "article_count": 5,
-   "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321727",
-   "articles": [
-    {
-     "title": "‘치이카와’만 붙으면 난리…매장 오픈런에 중고거래 되팔이까지",
-     "link": "https://www.segye.com/newsView/20261210514434?OutUrl=naver"
-    },
-    {
-     "title": "일본서 품절 대란 일으킨 '치이카와' 해피밀...10일 한국 상륙",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321727"
-    },
-    {
-     "title": "\"2차 예약창 어디에?\" 치이카와 클리닉 팝업 예약 혼선... 취소표·현장...",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1197965"
-    },
-    {
-     "title": "치이카와 클리닉 팝업, 오늘(7일) 2차 예약 오픈",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16295144"
-    },
-    {
-     "title": "\"치이카와부터 헬로키티·호빵맨까지…연말 전국 캐릭터 팝업 열풍\"",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089208"
-    }
-   ],
-   "signal": 75,
-   "spread": true,
-   "score": 131,
-   "reasons": [
-    "확산",
-    "이벤트·발표",
-    "캐릭터",
-    "일정 확정",
-    "기사 5건",
-    "후속 차수"
-   ],
-   "trend": {
-    "latest": 3.16,
-    "baseline": 3.48,
-    "ratio": 0.91
-   },
-   "important": false,
-   "history": {
-    "hits": 2,
-    "spread": 2,
-    "examples": [
-     {
-      "title": "[치이카와] MD 출시",
-      "date": "2026-10-12",
-      "article_count": 8,
-      "spread": true,
-      "link": "https://www.donga.com/news/Economy/article/all/20261012/134826920/2"
-     },
-     {
-      "title": "[치이카와] 증정 이벤트",
-      "date": "2026-11-03",
-      "article_count": 2,
-      "spread": true,
-      "link": "https://www.greened.kr/news/articleView.html?idxno=353754"
-     }
-    ]
-   }
   },
   {
    "id": "a17ad81944",
@@ -206,9 +207,17 @@
    "last_seen": "2026-12-11",
    "limited": "상시",
    "has_date": true,
-   "article_count": 58,
+   "article_count": 60,
    "link": "https://www.ceoscoredaily.com/page/view/2026120412380411909",
    "articles": [
+    {
+     "title": "시높시스, 반도체 개발 시간 단축하는 시뮬레이터 공개…삼성전자와 협...",
+     "link": "https://biz.chosun.com/it-science/ict/2026/12/11/K3JU3A4MSND7TNCGZMNGAC37SQ/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+    },
+    {
+     "title": "[기업이슈] 삼성 휴머노이드 예고에 로봇주 '들썩'",
+     "link": "https://biz.sbs.co.kr/article_hub/20000352122?division=NAVER"
+    },
     {
      "title": "TSMC·삼성 멈춰 세운 미 반도체 규정…중국 전기차 자체 칩의 발목 잡다",
      "link": "https://www.g-enews.com/view.php?ud=202612110759519840fbbec65dfb_1"
@@ -220,14 +229,6 @@
     {
      "title": "AI TV부터 휴머노이드까지…삼성·LG, CES 2027서 기술 맞대결 예고",
      "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=371743"
-    },
-    {
-     "title": "\"사람처럼 정교하게\"…삼성전자·LG전자, CES서 휴머노이드 대전",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1434287"
-    },
-    {
-     "title": "삼성웰스토리, 2027 F&B 키워드 선정…“대체식품·AI 소비자”",
-     "link": "https://www.dt.co.kr/article/12100010?ref=naver"
     }
    ],
    "signal": 80,
@@ -239,12 +240,12 @@
     "대형 IP·유통",
     "테크",
     "일정 확정",
-    "기사 58건"
+    "기사 60건"
    ],
    "trend": {
-    "latest": 62.85,
-    "baseline": 59.55,
-    "ratio": 1.06
+    "latest": 60.45,
+    "baseline": 58.77,
+    "ratio": 1.03
    },
    "important": true
   },
@@ -297,9 +298,9 @@
     "기사 33건"
    ],
    "trend": {
-    "latest": 2.8,
-    "baseline": 2.92,
-    "ratio": 0.96
+    "latest": 2.77,
+    "baseline": 2.91,
+    "ratio": 0.95
    },
    "important": true
   },
@@ -352,9 +353,9 @@
     "기사 10건"
    ],
    "trend": {
-    "latest": 0.84,
-    "baseline": 0.85,
-    "ratio": 0.99
+    "latest": 0.87,
+    "baseline": 0.84,
+    "ratio": 1.03
    },
    "important": true
   },
@@ -369,12 +370,16 @@
    "date": "2026-12-02",
    "end": null,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "limited": "시즌반복",
    "has_date": false,
-   "article_count": 33,
+   "article_count": 34,
    "link": "https://zdnet.co.kr/view/?no=20261202084831",
    "articles": [
+    {
+     "title": "스타벅스, 네이버페이 QR 결제 도입",
+     "link": "https://view.asiae.co.kr/article/2026121108441139693"
+    },
     {
      "title": "행복한 연말 위한 달콤한 준비…스타벅스 케이크 예약 'D-1'",
      "link": "http://www.inews24.com/view/2036013"
@@ -390,10 +395,6 @@
     {
      "title": "스타벅스 크리스마스 홀케이크, 11일 사전 예약 종료",
      "link": "https://www.dailyt.co.kr/newsView/dlt202612100016"
-    },
-    {
-     "title": "[똑똑한한끼] 던킨, 스타벅스, 풀무원, 서울우유, 남양유업, 이금기, 일...",
-     "link": "https://www.ekn.kr/web/view.php?key=20261210026021262"
     }
    ],
    "signal": 70,
@@ -403,12 +404,12 @@
     "확산",
     "한정",
     "대형 IP·유통",
-    "기사 33건"
+    "기사 34건"
    ],
    "trend": {
     "latest": 21.5,
-    "baseline": 20.74,
-    "ratio": 1.04
+    "baseline": 20.95,
+    "ratio": 1.03
    },
    "important": true
   },
@@ -460,9 +461,9 @@
     "기사 99건"
    ],
    "trend": {
-    "latest": 47.36,
-    "baseline": 43.82,
-    "ratio": 1.08
+    "latest": 38.62,
+    "baseline": 27.62,
+    "ratio": 1.4
    },
    "important": true
   },
@@ -514,9 +515,9 @@
     "기사 29건"
    ],
    "trend": {
-    "latest": 36.12,
-    "baseline": 18.83,
-    "ratio": 1.92
+    "latest": 21.92,
+    "baseline": 17.71,
+    "ratio": 1.24
    },
    "important": true
   },
@@ -531,12 +532,16 @@
    "date": "2026-12-03",
    "end": null,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "limited": "상시",
    "has_date": true,
-   "article_count": 26,
+   "article_count": 27,
    "link": "https://www.kukinews.com/article/view/kuk202611300054",
    "articles": [
+    {
+     "title": "옷 팔던 무신사도, 5000원 다이소도…화장품에 꽂힌 유통업계",
+     "link": "https://www.segye.com/newsView/20261211502913?OutUrl=naver"
+    },
     {
      "title": "무신사는 왜 올리브영을 저격하나…K-뷰티 ‘유통 패권’ 전쟁 서막 [이...",
      "link": "https://www.ekn.kr/web/view.php?key=20261210027531449"
@@ -552,10 +557,6 @@
     {
      "title": "[MD라이프] 무신사 스탠다드 제주 도남점, 개장 11일 만에 거래액 10억 돌...",
      "link": "https://www.mydaily.co.kr/page/view/2026120719574247576"
-    },
-    {
-     "title": "[유통단신] 무신사 스탠다드 제주 도남점, 11일 만에 거래액 10억 돌파 ...",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889839"
     }
    ],
    "signal": 65,
@@ -565,11 +566,11 @@
     "확산",
     "콜라보",
     "일정 확정",
-    "기사 26건"
+    "기사 27건"
    ],
    "trend": {
     "latest": 37.4,
-    "baseline": 49.91,
+    "baseline": 49.59,
     "ratio": 0.75
    },
    "important": true
@@ -619,12 +620,12 @@
     "확산",
     "캐릭터",
     "기사 7건",
-    "검색 30.5배"
+    "검색 80.74배"
    ],
    "trend": {
-    "latest": 42.13,
-    "baseline": 1.38,
-    "ratio": 30.5
+    "latest": 100.0,
+    "baseline": 1.24,
+    "ratio": 80.74
    },
    "important": false,
    "history": {
@@ -696,7 +697,7 @@
    ],
    "trend": {
     "latest": 37.4,
-    "baseline": 49.91,
+    "baseline": 49.59,
     "ratio": 0.75
    },
    "important": false
@@ -748,12 +749,12 @@
     "확산",
     "캐릭터",
     "기사 7건",
-    "검색 30.5배"
+    "검색 80.74배"
    ],
    "trend": {
-    "latest": 42.13,
-    "baseline": 1.38,
-    "ratio": 30.5
+    "latest": 100.0,
+    "baseline": 1.24,
+    "ratio": 80.74
    },
    "important": false,
    "history": {
@@ -817,19 +818,20 @@
    ],
    "signal": 75,
    "spread": true,
-   "score": 131,
+   "score": 151,
    "reasons": [
     "확산",
     "이벤트·발표",
     "캐릭터",
     "일정 확정",
     "기사 5건",
-    "후속 차수"
+    "후속 차수",
+    "검색 3.3배"
    ],
    "trend": {
-    "latest": 3.16,
-    "baseline": 3.48,
-    "ratio": 0.91
+    "latest": 11.3,
+    "baseline": 3.43,
+    "ratio": 3.3
    },
    "important": false,
    "history": {
@@ -888,8 +890,8 @@
     "기사 2건"
    ],
    "trend": {
-    "latest": 7.54,
-    "baseline": 9.54,
+    "latest": 7.49,
+    "baseline": 9.51,
     "ratio": 0.79
    },
    "history": {
@@ -1033,11 +1035,111 @@
     "기사 15건"
    ],
    "trend": {
-    "latest": 2.31,
-    "baseline": 1.45,
-    "ratio": 1.6
+    "latest": 2.0,
+    "baseline": 1.53,
+    "ratio": 1.31
    },
    "important": true
+  },
+  {
+   "id": "6b9d92a7b1",
+   "brand": "스타벅스",
+   "ip": null,
+   "round": null,
+   "group": "증정",
+   "category": "유통·식음료",
+   "title": "[스타벅스] 이벤트",
+   "date": "2026-12-11",
+   "end": null,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 17,
+   "link": "https://www.slist.kr/news/articleView.html?idxno=788983",
+   "articles": [
+    {
+     "title": "'그린으로 동맹' 스타벅스×네이버페이, 신규 고객 접점 확대",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=760466"
+    },
+    {
+     "title": "스타벅스, 매장에 네이버페이 QR 결제 도입…연말까지 20% 적립 행사",
+     "link": "https://www.viva100.com/article/20261211500105"
+    },
+    {
+     "title": "스타벅스, 오늘부터 전국 매장서 네이버페이 QR 결제 도입",
+     "link": "https://www.yna.co.kr/view/AKR20261211042800030?input=1195m"
+    },
+    {
+     "title": "스타벅스, 네이버페이 QR 결제 도입…간편결제 제휴 확대",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2029859"
+    },
+    {
+     "title": "스타벅스, 네이버페이 QR 결제 도입… 매장 결제수단 확대",
+     "link": "https://biz.chosun.com/distribution/food/2026/12/11/TLMKW2VMK5AJ3MQAFLECZJ7SGY/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+    }
+   ],
+   "signal": 40,
+   "spread": false,
+   "score": 80,
+   "reasons": [
+    "이벤트·발표",
+    "대형 IP·유통",
+    "기사 17건"
+   ],
+   "trend": {
+    "latest": 21.5,
+    "baseline": 20.95,
+    "ratio": 1.03
+   },
+   "important": true
+  },
+  {
+   "id": "19cf4ecdae",
+   "brand": "구글",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "테크",
+   "title": "[구글] 신상 출시",
+   "date": "2026-12-11",
+   "end": null,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 10,
+   "link": "https://www.sisaon.co.kr/news/articleView.html?idxno=206511",
+   "articles": [
+    {
+     "title": "젠틀몬스터, 구글·삼성과 만든 AI 안경 출시...음성으로 제미나이 호출...",
+     "link": "https://www.thebigdata.co.kr/view.php?ud=202612110926103230ecbf9426b_23"
+    },
+    {
+     "title": "\"안경 쓰고 AI와 대화한다\"…젠틀몬스터·구글·삼성전자 손잡은 스마트...",
+     "link": "https://www.gpkorea.com/news/articleView.html?idxno=149521"
+    },
+    {
+     "title": "구글·아마존 ‘자체 칩’ 85% 늘어난다고?…韓 HBM 공급망, 엔비디아 의...",
+     "link": "https://biz.heraldcorp.com/article/10965816?ref=naver"
+    },
+    {
+     "title": "[현장] 구글·삼성, 패스키 복구·이전 강화…\"OTP 허점 없앤다\"",
+     "link": "https://www.itdaily.kr/news/articleView.html?idxno=243533"
+    },
+    {
+     "title": "구글, 31일부터 외부결제 허용…앱 수수료 낮추고 가격 비교까지",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890457"
+    }
+   ],
+   "signal": 0,
+   "spread": false,
+   "score": 45,
+   "reasons": [
+    "테크",
+    "기사 10건"
+   ],
+   "important": false
   },
   {
    "id": "ce851143a2",
@@ -1089,9 +1191,9 @@
     "기사 118건"
    ],
    "trend": {
-    "latest": 62.85,
-    "baseline": 59.55,
-    "ratio": 1.06
+    "latest": 60.45,
+    "baseline": 58.77,
+    "ratio": 1.03
    },
    "important": true
   }

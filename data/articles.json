@@ -1,7 +1,506 @@
 {
- "updated_at": "2026-12-11T08:12:37+09:00",
- "count": 5035,
+ "updated_at": "2026-12-11T09:37:31+09:00",
+ "count": 5091,
  "articles": [
+  {
+   "title": "\"연말 쇼핑 수요 잡는다\"…마리오아울렛, 홀리데이 마켓 개최",
+   "link": "https://www.fnnews.com/news/202612110929425553",
+   "published_at": "2026-12-11T09:37:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "LG유플러스, 멤버십 쿠폰 닷새간 발급",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=789023",
+   "published_at": "2026-12-11T09:36:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "'그린으로 동맹' 스타벅스×네이버페이, 신규 고객 접점 확대",
+   "link": "https://www.econovill.com/news/articleView.html?idxno=760466",
+   "published_at": "2026-12-11T09:36:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "젠틀몬스터, 구글·삼성과 만든 AI 안경 출시...음성으로 제미나이 호출...",
+   "link": "https://www.thebigdata.co.kr/view.php?ud=202612110926103230ecbf9426b_23",
+   "published_at": "2026-12-11T09:36:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "샤페론 자회사, 탈모 샴푸 출시…염증 신약 기술 녹였다",
+   "link": "https://www.dailypharm.com/user/news/345623?REFERER=NP",
+   "published_at": "2026-12-11T09:36:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "스타벅스, 매장에 네이버페이 QR 결제 도입…연말까지 20% 적립 행사",
+   "link": "https://www.viva100.com/article/20261211500105",
+   "published_at": "2026-12-11T09:34:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "스타벅스, 오늘부터 전국 매장서 네이버페이 QR 결제 도입",
+   "link": "https://www.yna.co.kr/view/AKR20261211042800030?input=1195m",
+   "published_at": "2026-12-11T09:34:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "롯데면세점, 월드타워점에 지미추 매장 오픈",
+   "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306274",
+   "published_at": "2026-12-11T09:34:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "롯데免, 월드타워점에 지미추 입점…럭셔리 패션 강화",
+   "link": "http://www.popcornnews.net/news/articleView.html?idxno=143753",
+   "published_at": "2026-12-11T09:34:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "스타벅스, 네이버페이 QR 결제 도입…간편결제 제휴 확대",
+   "link": "https://www.m-i.kr/news/articleView.html?idxno=2029859",
+   "published_at": "2026-12-11T09:32:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "롯데면세점, 제주 팝업 이어 월드타워점에 최대 규모 지미추 매장",
+   "link": "http://www.kdfnews.com/news/articleView.html?idxno=192128",
+   "published_at": "2026-12-11T09:32:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "스니커즈 브랜드 ‘딥(Deepp)’ 성수 첫 팝업… 채령·로이킴 등 방문",
+   "link": "https://www.fashionbiz.co.kr/article/231763",
+   "published_at": "2026-12-11T09:32:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "LG생활건강 '이선주 체제' 1년...최악의 터널 지나 부활 신호탄 쏘아올...",
+   "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55807",
+   "published_at": "2026-12-11T09:30:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시",
+    "LG생활건강 출시"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "\"도심매장 늘리고 빠른배송 도입했더니...\" 이케아, 온·오프 방문 33%↑",
+   "link": "https://www.mt.co.kr/living/2026/12/11/2026121109172366125",
+   "published_at": "2026-12-11T09:28:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "시높시스, 반도체 개발 시간 단축하는 시뮬레이터 공개…삼성전자와 협...",
+   "link": "https://biz.chosun.com/it-science/ict/2026/12/11/K3JU3A4MSND7TNCGZMNGAC37SQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "published_at": "2026-12-11T09:25:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "롯데백화점, 오프프라이스 브랜드 '마크오프' 출범....OPS 시장 '공략' 본...",
+   "link": "https://www.thepublic.kr/news/articleView.html?idxno=330893",
+   "published_at": "2026-12-11T09:24:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "LG유플러스, 연말 멤버십 혜택 확대…5일간 쿠폰 선택 기회 제공",
+   "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93621",
+   "published_at": "2026-12-11T09:22:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "스타벅스, 네이버페이 QR 결제 도입… 매장 결제수단 확대",
+   "link": "https://biz.chosun.com/distribution/food/2026/12/11/TLMKW2VMK5AJ3MQAFLECZJ7SGY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "published_at": "2026-12-11T09:22:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "스타벅스, 네이버페이 QR 결제 도입…전국 매장서 간편결제 확대",
+   "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=604384",
+   "published_at": "2026-12-11T09:20:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "롯데면세점, 월드타워점에 국내 최대 규모 ‘지미추’ 매장 오픈",
+   "link": "https://www.inthenews.co.kr/news/article.html?no=95791",
+   "published_at": "2026-12-11T09:20:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "에이아이빅스랩, AI 추천 순위 공개",
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892994",
+   "published_at": "2026-12-11T09:18:00+09:00",
+   "queries": [
+    "올리브영 한정판",
+    "뷰티 한정판 출시",
+    "명품 뷰티 한정판",
+    "올리브영 단독 출시"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "스타벅스, 전 매장에 네이버페이 QR 결제 도입",
+   "link": "https://www.cstimes.com/news/articleView.html?idxno=731578",
+   "published_at": "2026-12-11T09:18:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "비만치료 후 처진 피부, LG생활건강 '오휘' 앰플로 최대 14% 탄력 개선",
+   "link": "https://www.maxmovie.com/news/articleView.html?idxno=503422",
+   "published_at": "2026-12-11T09:18:00+09:00",
+   "queries": [
+    "LG생활건강 출시"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "스타벅스, 매장에 네이버페이 QR 결제 도입",
+   "link": "https://www.mt.co.kr/living/2026/12/11/2026121109003429508",
+   "published_at": "2026-12-11T09:17:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "[통신업계 소식] LG유플러스, 연말 멤버십 혜택 주 단위로 늘린 ‘플러...",
+   "link": "https://www.viva100.com/article/20261211500056",
+   "published_at": "2026-12-11T09:14:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "스타벅스 전 매장서 네이버페이 QR 결제…연말 포인트 혜택도",
+   "link": "http://www.press9.kr/news/articleView.html?idxno=88183",
+   "published_at": "2026-12-11T09:14:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "LGU+, 플러스 위크 운영…연말 멤버십 혜택 주 단위로 늘려",
+   "link": "https://www.ajunews.com/view/20261211085850897",
+   "published_at": "2026-12-11T09:12:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "[유통갤러리] 쿠팡로지스틱스서비스, 혹한기 배송기사 건강관리 外",
+   "link": "https://theviewers.co.kr/View.aspx?No=4353476",
+   "published_at": "2026-12-11T09:12:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "LG유플러스, 연말 멤버십 혜택 주 단위로 늘린 '플러스 위크' 운영",
+   "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065571669495790",
+   "published_at": "2026-12-11T09:10:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "\"스벅 쿠폰 드립니다\"…LGU+, 14일부터 플러스 위크",
+   "link": "https://www.sidae.com/article/2026121108484715701",
+   "published_at": "2026-12-11T09:09:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "스타벅스, 네이버페이 QR 결제 도입...포인트 20% 적립 이벤트",
+   "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321965",
+   "published_at": "2026-12-11T09:08:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "아이유, SNS 게시물 사라졌다…무슨 일?",
+   "link": "https://www.ajunews.com/view/20261211083627823",
+   "published_at": "2026-12-11T09:06:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "미군 기지에 중국 차 출입 금지 추진…BYD 등 19개 기업 대상",
+   "link": "https://www.hankookilbo.com/news/article/A2026121108500004115?did=NA",
+   "published_at": "2026-12-11T09:06:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "스타벅스, 네이버페이 QR 결제 도입…31일까지 포인트 적립 행사",
+   "link": "https://www.news1.kr/industry/distribution/6383492",
+   "published_at": "2026-12-11T09:05:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "LG유플러스, 12월에도 '플러스 위크'…스타벅스·배민 등 쿠폰 닷새간 제...",
+   "link": "https://www.eroun.net/news/articleView.html?idxno=98621",
+   "published_at": "2026-12-11T09:04:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "스타벅스, 카카오페이 이어 네이버페이 제휴 확대…QR 결제 도입",
+   "link": "https://www.ajunews.com/view/20261211085901898",
+   "published_at": "2026-12-11T09:02:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "LG유플, 12월 ‘플러스 위크’ 진행…5일간 스타벅스 1+1 등 쿠폰 발급",
+   "link": "https://www.etoday.co.kr/news/view/2659688",
+   "published_at": "2026-12-11T09:02:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "LGU+, 5일간 멤버십 쿠폰 쏘는 ‘플러스 위크’ 이달도 진행",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=02004086645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "published_at": "2026-12-11T09:01:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "한화투자증권 \"현대모비스, 전동화 회복·로봇사업 확장 본격화\"",
+   "link": "https://www.g-enews.com/view.php?ud=20261211085030489644093b5d4e_1",
+   "published_at": "2026-12-11T09:00:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "지미추 앞세워 패션 경쟁력 UP…롯데免, 럭셔리 영토 확장",
+   "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065570731854365",
+   "published_at": "2026-12-11T08:56:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "현대모비스, 전동화·로봇 '쌍끌이 성장' 기대…내년 영업익 4조원 전망",
+   "link": "http://www.newsprime.co.kr/news/article.html?no=758782",
+   "published_at": "2026-12-11T08:56:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "롯데면세점, 월드타워점에 '지미추' 오픈…국내 시내면세점 최대 규모",
+   "link": "https://www.news1.kr/industry/distribution/6383455",
+   "published_at": "2026-12-11T08:53:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "스타벅스서 네이버페이로 결제한다…연말 포인트 적립·할인 혜택",
+   "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630936",
+   "published_at": "2026-12-11T08:52:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "스타벅스, 네이버페이 QR결제 도입...포인트 적립 및 할인 이벤트",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=788983",
+   "published_at": "2026-12-11T08:50:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "AGF 2026에 12만명 몰렸다…관람객 설문 81.9% \"내년에도 방문\"",
+   "link": "https://www.onews.tv/news/articleView.html?idxno=293663",
+   "published_at": "2026-12-11T08:50:00+09:00",
+   "queries": [
+    "한정판 콜라보"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "스타벅스, 네이버페이 QR 결제 도입",
+   "link": "https://view.asiae.co.kr/article/2026121108441139693",
+   "published_at": "2026-12-11T08:44:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "롯데면세점 월드타워점, 국내 시내면세 최대 ‘지미추’ 매장 오픈",
+   "link": "https://www.etoday.co.kr/news/view/2659671",
+   "published_at": "2026-12-11T08:36:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "[기업이슈] 삼성 휴머노이드 예고에 로봇주 '들썩'",
+   "link": "https://biz.sbs.co.kr/article_hub/20000352122?division=NAVER",
+   "published_at": "2026-12-11T08:36:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "전기차 베팅 흔들리고 중국서 밀리고…혼다·벤츠, 경영진 물갈이",
+   "link": "https://zdnet.co.kr/view/?no=20261211082613",
+   "published_at": "2026-12-11T08:34:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "아이폰 듀오, 100만 번 접었다 폈다…\"화면은 아직 멀쩡\"",
+   "link": "https://zdnet.co.kr/view/?no=20261211080000",
+   "published_at": "2026-12-11T08:27:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "엘앤피코스메틱 메디힐, 시부야서 연말 팝업…日 오프라인 접점↑",
+   "link": "https://www.theguru.co.kr/news/article.html?no=110947",
+   "published_at": "2026-12-11T08:24:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "롯데免 월드타워점, 지미추 매장 오픈…럭셔리 패션 라인업 확대",
+   "link": "https://view.asiae.co.kr/article/2026121108194252690",
+   "published_at": "2026-12-11T08:19:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "옷 팔던 무신사도, 5000원 다이소도…화장품에 꽂힌 유통업계",
+   "link": "https://www.segye.com/newsView/20261211502913?OutUrl=naver",
+   "published_at": "2026-12-11T08:19:00+09:00",
+   "queries": [
+    "LG생활건강 출시"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "롯데면세점, 지미추 팝업 이어 정식 매장…패션 브랜드 다변화",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513206",
+   "published_at": "2026-12-11T08:14:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
+  {
+   "title": "美의회, 한국 등 전세계 미군기지서 중국車 출입 금지 추진",
+   "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602959",
+   "published_at": "2026-12-11T08:14:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
+  },
   {
    "title": "TSMC·삼성 멈춰 세운 미 반도체 규정…중국 전기차 자체 칩의 발목 잡다",
    "link": "https://www.g-enews.com/view.php?ud=202612110759519840fbbec65dfb_1",
@@ -10,6 +509,15 @@
     "신차 공개"
    ],
    "collected_at": "2026-12-11T08:12:37+09:00"
+  },
+  {
+   "title": "[박정식의 국내 주식시황] AI 투자에 돈줄 막히나…엔스케일 공사 중단...",
+   "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=306915",
+   "published_at": "2026-12-11T08:12:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-11T09:37:31+09:00"
   },
   {
    "title": "롯데면세점, 국내 최대 '지미추' 면세매장…럭셔리 패션 강화",
