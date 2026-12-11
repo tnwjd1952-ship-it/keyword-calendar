@@ -123,6 +123,20 @@ def save_articles(articles, now):
     tmp.replace(ARTICLES_PATH)
 
 
+def desc_dates(description, pub):
+    """기사 요약문에서 행사 시작일·종료일만 뽑는다. 요약문 자체는 저장하지 않는다."""
+    if not description or not pub:
+        return {"event_start": None, "event_end": None}
+    from build import extract_dates  # build.py가 collect.py를 불러오므로 여기서 늦게 불러온다
+    try:
+        base = datetime.fromisoformat(pub).date()
+        start, end = extract_dates(clean_title(description), base)
+    except (ValueError, TypeError):
+        return {"event_start": None, "event_end": None}
+    return {"event_start": start.isoformat() if start else None,
+            "event_end": end.isoformat() if end else None}
+
+
 def merge_items(articles, items, query, exclude_words, now):
     """새 기사를 합친다. 같은 링크면 검색어만 추가한다. (추가 수, 제외 수)를 돌려준다."""
     by_link = {a["link"]: a for a in articles}
@@ -137,19 +151,23 @@ def merge_items(articles, items, query, exclude_words, now):
             excluded += 1
             continue
 
+        pub = parse_pub_date(item.get("pubDate"))
         existing = by_link.get(link)
         if existing:
             if query not in existing["queries"]:
                 existing["queries"].append(query)
+            if "event_start" not in existing:
+                existing.update(desc_dates(item.get("description"), pub))
             continue
 
         article = {
             "title": title,
             "link": link,
-            "published_at": parse_pub_date(item.get("pubDate")),
+            "published_at": pub,
             "queries": [query],
             "collected_at": now.isoformat(timespec="seconds"),
         }
+        article.update(desc_dates(item.get("description"), pub))
         articles.append(article)
         by_link[link] = article
         added += 1

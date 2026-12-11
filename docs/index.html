@@ -84,6 +84,7 @@
   .day.out { background: transparent; border-style: dashed; border-color: var(--line); }
   .day.out .num { color: var(--dim); }
   .day.today { border: 2px solid var(--today); }
+  .day.past, .list .date.past, .list .date.past + .card { opacity: .6; }
   .num { font-size: 12px; font-weight: 600; color: var(--muted); }
   .day.today .num { color: var(--ink); }
   .day.sun .num { color: var(--accent); }
@@ -121,22 +122,12 @@
   </header>
 
   <section>
-    <h2>지금 진행 중<span class="hint" id="ongoing-hint"></span></h2>
-    <div class="ongoing" id="ongoing"></div>
-  </section>
-
-  <section id="watch-section" hidden>
-    <h2>👀 이슈 예감<span class="hint" id="watch-hint"></span></h2>
-    <div class="ongoing" id="watch"></div>
-  </section>
-
-  <section>
-    <h2 id="range-title">앞으로 한 달</h2>
+    <h2 id="range-title">캘린더</h2>
     <div class="grid-wrap"><div class="grid" id="grid"></div></div>
     <div class="list" id="list"></div>
   </section>
 
-  <footer>제목을 누르면 원문 기사로 이동해요. 🔥와 분홍 바탕은 기준 점수를 넘은 중요한 소식, 바탕 없는 글자는 그 밖의 행사·이벤트 소식이에요. 날짜별로 최대 3개까지 보여줘요. 👀 이슈 예감은 아직 기사는 적지만 같은 브랜드·캐릭터의 지난 행사(최근 90일)가 품절·오픈런 등으로 화제였던 소식이에요.</footer>
+  <footer>대기업 콜라보, 이벤트, 신메뉴·신제품 출시, 발표회 일정만 모았어요. 제목을 누르면 원문 기사로 이동해요. 🔥와 분홍 바탕은 화제성이 큰 소식, 바탕 없는 글자는 그 밖의 일정이에요. 날짜별로 최대 3개까지 보여주고, 지난 7일은 흐리게 표시해요. ‘진행 중’은 이미 시작해서 아직 끝나지 않은 행사예요.</footer>
 </main>
 
 <script>
@@ -176,6 +167,7 @@
     if (ev.category && ev.category !== "기타") m.appendChild(el("span", "badge cat", ev.category));
     if (ev.limited && ev.limited !== "상시") m.appendChild(el("span", "badge", ev.limited));
     var parts = [];
+    if (ev.ongoing) parts.push("진행 중");
     if (ev.end) parts.push("~" + md(ev.end));
     parts.push("기사 " + ev.article_count + "건");
     m.appendChild(document.createTextNode(parts.join(" · ")));
@@ -227,71 +219,41 @@
   function render(data) {
     var today = kstToday();
     var ahead = data.days_ahead || 30;
+    var back = data.days_back == null ? 7 : data.days_back;
     var last = addDays(today, ahead);
+    var first = addDays(today, -back);
 
     if (data.updated_at) {
       var u = data.updated_at.replace("T", " ").slice(0, 16);
       document.getElementById("updated").textContent = "업데이트 " + u;
     }
     document.getElementById("range-title").textContent =
-      "앞으로 한 달 (" + md(today) + " ~ " + md(last) + ")";
+      "최근 " + back + "일 + 앞으로 한 달 (" + md(first) + " ~ " + md(last) + ")";
 
-    // 지금 진행 중
-    var ongoingBox = document.getElementById("ongoing");
-    var ongoing = (data.ongoing || []).filter(function (e) { return !e.end || e.end >= today; });
-    if (!ongoing.length) {
-      ongoingBox.appendChild(el("div", "empty", "지금 크게 화제가 되는 진행 중 행사는 없어요."));
-    } else {
-      ongoing.forEach(function (e) { ongoingBox.appendChild(card(e)); });
-      document.getElementById("ongoing-hint").textContent = ongoing.length + "개";
-      enableDragScroll(ongoingBox);
-      if (ongoingBox.scrollWidth > ongoingBox.clientWidth + 4) {
-        document.getElementById("ongoing-hint").textContent = ongoing.length + "개 · 옆으로 넘겨 보세요";
-      }
-    }
-
-    // 이슈 예감: 아직 🔥는 아니지만 같은 브랜드·IP의 지난 행사가 화제였던 것
-    var watch = (data.watch || []).filter(function (e) { return !e.end || e.end >= today; });
-    if (watch.length) {
-      var watchBox = document.getElementById("watch");
-      document.getElementById("watch-section").hidden = false;
-      watch.forEach(function (e) {
-        var c = card(e);
-        var when = c.querySelector(".meta");
-        when.insertBefore(document.createTextNode((e.date > today ? md(e.date) + " 예정 · " : "진행 중 · ")), when.firstChild);
-        var h = e.history || {};
-        var why = el("div", "why");
-        why.appendChild(el("b", null, "지난 화제 " + h.hits + "번"));
-        if (h.spread) why.appendChild(document.createTextNode(" (품절·오픈런 등 " + h.spread + "번)"));
-        (h.examples || []).slice(0, 1).forEach(function (x) {
-          why.appendChild(document.createTextNode(" · 예: " + md(x.date) + " " + x.title + " 기사 " + x.article_count + "건"));
-        });
-        c.appendChild(why);
-        watchBox.appendChild(c);
-      });
-      document.getElementById("watch-hint").textContent = "같은 브랜드·캐릭터의 지난 행사가 화제였어요";
-      enableDragScroll(watchBox);
-    }
-
-    // 앞으로 한 달: 오늘 ~ ahead일 뒤까지만
+    // 최근 며칠 + 앞으로 한 달. 오래전에 시작했지만 아직 진행 중인 행사는 오늘 칸에
     var byDay = {};
     (data.events || []).forEach(function (e) {
-      if (e.date < today || e.date > last) return;
-      (byDay[e.date] = byDay[e.date] || []).push(e);
+      var d = e.date;
+      if (e.ongoing || d < first) {
+        if (!e.end || e.end < today) return;
+        d = today;
+      }
+      if (d > last) return;
+      (byDay[d] = byDay[d] || []).push(e);
     });
 
     // 넓은 화면: 이번 주 일요일부터 마지막 날이 있는 주 토요일까지
     var grid = document.getElementById("grid");
     WD.forEach(function (w, i) { grid.appendChild(el("div", "dow" + (i === 0 ? " sun" : ""), w)); });
-    var start = addDays(today, -parse(today).getUTCDay());
+    var start = addDays(first, -parse(first).getUTCDay());
     var stop = addDays(last, 6 - parse(last).getUTCDay());
     for (var d = start; d <= stop; d = addDays(d, 1)) {
-      var inRange = d >= today && d <= last;
-      var cls = "day" + (inRange ? "" : " out") + (d === today ? " today" : "") +
+      var inRange = d >= first && d <= last;
+      var cls = "day" + (inRange ? "" : " out") + (inRange && d < today ? " past" : "") + (d === today ? " today" : "") +
                 (parse(d).getUTCDay() === 0 ? " sun" : "");
       var box = el("div", cls);
       var n = parse(d).getUTCDate();
-      box.appendChild(el("div", "num", n === 1 || d === today ? md(d) : String(n)));
+      box.appendChild(el("div", "num", n === 1 || d === first || d === today ? md(d) : String(n)));
       if (inRange) (byDay[d] || []).forEach(function (e) { box.appendChild(link(e)); });
       grid.appendChild(box);
     }
@@ -300,11 +262,12 @@
     var list = document.getElementById("list");
     var days = Object.keys(byDay).sort();
     if (!days.length) {
-      list.appendChild(el("div", "empty", "앞으로 한 달 동안 예정된 큰 행사가 아직 없어요. 발표가 나오면 자동으로 채워져요."));
+      list.appendChild(el("div", "empty", "아직 모인 일정이 없어요. 발표가 나오면 자동으로 채워져요."));
     }
     days.forEach(function (day) {
       var h = el("div", "date", md(day));
-      h.appendChild(el("span", "wd", WD[parse(day).getUTCDay()] + (day === today ? " · 오늘" : "")));
+      h.appendChild(el("span", "wd", WD[parse(day).getUTCDay()] + (day === today ? " · 오늘" : day < today ? " · 지난 소식" : "")));
+      if (day < today) h.className += " past";
       list.appendChild(h);
       byDay[day].forEach(function (e) { list.appendChild(card(e)); });
     });
@@ -319,7 +282,8 @@
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(render)
     .catch(function () {
-      var box = document.getElementById("ongoing");
+      var box = document.getElementById("list");
+      box.style.display = "block";
       box.appendChild(el("div", "empty error",
         "events.json을 불러오지 못했어요. 내 PC에서 볼 때는 docs 폴더에서 'python -m http.server 8000'을 실행한 뒤 http://localhost:8000 으로 열어 주세요."));
     });

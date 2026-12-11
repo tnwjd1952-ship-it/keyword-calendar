@@ -48,7 +48,24 @@
     "뷰티 콜라보",
     "화장품 신제품 출시",
     "명품 뷰티 한정판",
-    "올리브영 단독 출시"
+    "올리브영 단독 출시",
+    "언팩 개최",
+    "갤럭시 언팩 초대장",
+    "애플 신제품 공개 행사",
+    "출시 예정 콜라보",
+    "콜라보 출시",
+    "컬래버 한정판",
+    "협업 굿즈 출시",
+    "해피밀 출시",
+    "팝업스토어 오픈 예정",
+    "사전 예약 시작",
+    "신메뉴 출시",
+    "한정 메뉴 출시",
+    "버거 신메뉴",
+    "커피 신메뉴",
+    "신제품 출시 예정",
+    "출시 기념 이벤트",
+    "콜라보 메뉴"
   ],
   "all_queries": [
     "출시",
@@ -141,7 +158,7 @@
   "min_score": 30,
   "list_min_score": 10,
   "important_min_articles": 10,
-  "list_min_articles": 5,
+  "list_min_articles": 3,
   "important_min_signal": 10,
   "issue": {
     "enabled": true,
@@ -152,7 +169,7 @@
   },
   "ongoing_max": 12,
   "calendar_days_ahead": 30,
-  "ongoing_recent_days": 3,
+  "ongoing_recent_days": 7,
   "results_per_query": 100,
   "request_pause_seconds": 0.2,
   "retention_days": 90,
@@ -447,6 +464,142 @@
       "name": "조선미녀",
       "aliases": [],
       "category": "뷰티"
+    },
+    {
+      "name": "버거킹",
+      "aliases": [],
+      "category": "유통·식음료"
+    },
+    {
+      "name": "KFC",
+      "aliases": [],
+      "category": "유통·식음료"
+    },
+    {
+      "name": "맘스터치",
+      "aliases": [],
+      "category": "유통·식음료"
+    },
+    {
+      "name": "메가커피",
+      "aliases": [
+        "메가MGC커피"
+      ],
+      "category": "유통·식음료"
+    },
+    {
+      "name": "컴포즈커피",
+      "aliases": [],
+      "category": "유통·식음료"
+    },
+    {
+      "name": "이디야",
+      "aliases": [],
+      "category": "유통·식음료"
+    },
+    {
+      "name": "빽다방",
+      "aliases": [],
+      "category": "유통·식음료"
+    },
+    {
+      "name": "공차",
+      "aliases": [],
+      "category": "유통·식음료"
+    },
+    {
+      "name": "던킨",
+      "aliases": [],
+      "category": "유통·식음료"
+    },
+    {
+      "name": "교촌",
+      "aliases": [
+        "교촌치킨"
+      ],
+      "category": "유통·식음료"
+    },
+    {
+      "name": "BBQ",
+      "aliases": [],
+      "category": "유통·식음료"
+    },
+    {
+      "name": "bhc",
+      "aliases": [],
+      "category": "유통·식음료"
+    },
+    {
+      "name": "농심",
+      "aliases": [],
+      "category": "유통·식음료"
+    },
+    {
+      "name": "오뚜기",
+      "aliases": [],
+      "category": "유통·식음료"
+    },
+    {
+      "name": "삼양식품",
+      "aliases": [
+        "삼양"
+      ],
+      "category": "유통·식음료"
+    },
+    {
+      "name": "롯데웰푸드",
+      "aliases": [],
+      "category": "유통·식음료"
+    },
+    {
+      "name": "빙그레",
+      "aliases": [],
+      "category": "유통·식음료"
+    },
+    {
+      "name": "오리온",
+      "aliases": [],
+      "category": "유통·식음료"
+    },
+    {
+      "name": "하이트진로",
+      "aliases": [],
+      "category": "유통·식음료"
+    },
+    {
+      "name": "오비맥주",
+      "aliases": [],
+      "category": "유통·식음료"
+    },
+    {
+      "name": "신세계",
+      "aliases": [],
+      "category": "유통·식음료"
+    },
+    {
+      "name": "이마트",
+      "aliases": [],
+      "category": "유통·식음료"
+    },
+    {
+      "name": "홈플러스",
+      "aliases": [],
+      "category": "유통·식음료"
+    },
+    {
+      "name": "롯데백화점",
+      "aliases": [],
+      "category": "유통·식음료"
+    },
+    {
+      "name": "현대백화점",
+      "aliases": [],
+      "category": "유통·식음료"
+    },
+    {
+      "name": "젠틀몬스터",
+      "aliases": [],
+      "category": "유통·식음료"
     }
   ],
   "ips": [
@@ -655,6 +808,18 @@
         "월드 프리미어",
         "론칭 행사",
         "단독 행사"
+      ]
+    },
+    {
+      "label": "신메뉴 출시",
+      "group": "출시",
+      "words": [
+        "신메뉴",
+        "신 메뉴",
+        "한정 메뉴",
+        "시즌 메뉴",
+        "신제품 버거",
+        "신제품 음료"
       ]
     },
     {
@@ -932,5 +1097,85 @@
     "ages": [],
     "device": ""
   },
-  "all_retention_days": 30
+  "all_retention_days": 30,
+  "precision": {
+    "max_separators": 3,
+    "min_story_articles": 2,
+    "bad_brackets": [
+      "오늘",
+      "레이더",
+      "딜리버리",
+      "소비노트",
+      "Pick",
+      "인사이드",
+      "후일담",
+      "리뷰",
+      "칼럼",
+      "사설",
+      "기고",
+      "분석",
+      "프리뷰",
+      "경제학",
+      "전망",
+      "브리핑",
+      "모음",
+      "종합",
+      "똑똑한소비",
+      "이슈",
+      "인터뷰",
+      "기자수첩",
+      "데스크"
+    ],
+    "bad_words": [
+      "점유율",
+      "파운드리",
+      "반도체",
+      "메모리",
+      "HBM",
+      "선임",
+      "부사장",
+      "사장단",
+      "임원",
+      "인사",
+      "내용증명",
+      "패권",
+      "저격",
+      "분쟁",
+      "소송",
+      "공정위",
+      "과징금",
+      "세무조사",
+      "노조",
+      "주총",
+      "실적",
+      "영업이익",
+      "주가",
+      "목표주가",
+      "시가총액",
+      "투자",
+      "인수",
+      "합병",
+      "지분",
+      "IPO",
+      "상장",
+      "적자",
+      "흑자",
+      "CEO",
+      "양산",
+      "베타",
+      "공급망",
+      "관세",
+      "대표 취임",
+      "사장 취임"
+    ]
+  },
+  "collab_min_articles": 2,
+  "max_per_brand": 2,
+  "calendar_days_back": 7,
+  "calendar_groups": [
+    "출시",
+    "증정",
+    "팝업",
+    "발표"
+  ]
 }

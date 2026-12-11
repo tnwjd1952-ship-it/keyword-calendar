@@ -25,6 +25,7 @@ import requests
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from collect import KST, load_config, load_env_file, setup_console
+import precise
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 ARTICLES_PATH = os.path.join(BASE_DIR, "data", "articles.json")
@@ -197,6 +198,13 @@ def tag_article(article, cfg):
         return None
     et = find_event_type(title, cfg["event_types"])
     start, end = extract_dates(title, pub.date())
+    # 제목에 날짜가 없으면 수집할 때 요약문에서 뽑아 둔 날짜를 쓴다
+    if not start and article.get("event_start"):
+        start = date.fromisoformat(article["event_start"])
+    if not end and article.get("event_end"):
+        end = date.fromisoformat(article["event_end"])
+    if start and end and end < start:
+        end = None
     return {
         "article": article,
         "brand": brand,
@@ -577,13 +585,17 @@ def pick_best(events, cfg, now):
 
     imp_articles = cfg.get("important_min_articles", 10)
     list_articles = cfg.get("list_min_articles", 5)
+    collab_articles = cfg.get("collab_min_articles", 2)
+    brand_cap = cfg.get("max_per_brand", 2)
     min_signal = cfg.get("important_min_signal", 10)
 
     def ok(e):
         """기사가 적은 소식은 화제성이 없다고 보고 뺀다.
         🔥 중요: 기준 점수 이상 + 기사 10건 이상 + 기사 수 외 근거 10점 이상
         일반: 행사가 확인되고 기사 5건 이상 (숫자는 config.json 값을 따름)."""
-        if e["id"] in hidden or e["article_count"] < list_articles:
+        # 브랜드×캐릭터 콜라보는 그 자체로 소식이 분명해서 기사 수 기준을 낮게 둔다
+        need = collab_articles if (e["brand"] and e["ip"] and "×" in e["title"]) else list_articles
+        if e["id"] in hidden or e["article_count"] < need:
             return False
         e["important"] = (e["score"] >= min_score and e["article_count"] >= imp_articles
                           and e.get("signal", 0) >= min_signal)
@@ -591,33 +603,42 @@ def pick_best(events, cfg, now):
 
     def ranked(items, limit):
         items = sorted(items, key=lambda e: (e["score"], e["article_count"]), reverse=True)
-        out, seen = [], set()
+        out, seen, per_brand = [], set(), Counter()
         for e in items:
             if e["title"] in seen:
                 continue
+            who = e["brand"] or e["ip"] or e["title"]
+            if per_brand[who] >= brand_cap:
+                continue  # 한 브랜드가 목록을 다 차지하지 않게
             seen.add(e["title"])
+            per_brand[who] += 1
             out.append(e)
             if len(out) >= limit:
                 break
         return out
 
-    by_day, ongoing = {}, []
+    lo = today - timedelta(days=cfg.get("calendar_days_back", 7))
+    allowed = set(cfg.get("calendar_groups", ["출시", "증정", "팝업", "발표"]))
+    by_day = {}
     for e in events:
         if not ok(e):
             continue
+        # 콜라보·이벤트·신메뉴/신제품·발표회 일정만 (행사 종류를 알 수 없는 소식은 뺀다)
+        if e["group"] not in allowed:
+            continue
+        if not (e.get("collab") or e.get("label_ok")):
+            continue
         d = date.fromisoformat(e["date"])
-        if today <= d <= hi:
+        if lo <= d <= hi:
             by_day.setdefault(e["date"], []).append(e)
-        elif d < today:
-            end = date.fromisoformat(e["end"]) if e["end"] else None
-            still_on = (end and end >= today) or (not end and date.fromisoformat(e["last_seen"]) >= recent)
-            if still_on:
-                ongoing.append(e)
+        elif d < lo and e["end"] and date.fromisoformat(e["end"]) >= today:
+            e["ongoing"] = True  # 오래전에 시작해서 아직 진행 중이면 오늘 칸에
+            by_day.setdefault(today.isoformat(), []).append(e)
 
     upcoming = []
     for day in sorted(by_day):
         upcoming.extend(ranked(by_day[day], per_day))
-    return upcoming, ranked(ongoing, cfg.get("ongoing_max", 12))
+    return upcoming, []
 
 
 # ---------------------------------------------------------------- 이슈 예감
@@ -697,9 +718,20 @@ def main():
 
     data = read_json(ARTICLES_PATH, {"articles": []})
     articles = data.get("articles", []) if isinstance(data, dict) else data
-    tagged = [t for t in (tag_article(a, cfg) for a in articles) if t]
+    tagged_all = [t for t in (tag_article(a, cfg) for a in articles) if t]
+    # 기사 정밀검사: 모음·리뷰·실적 기사 거르기 → 소식별로 나누기 → 안 맞는 기사 빼고 제목 다시 만들기
+    tagged = [t for t in tagged_all if precise.is_event_article(t, cfg)]
     clusters = cluster(tagged, cfg.get("cluster_gap_days", 7))
-    events = [build_event(k, items, cfg) for k, items in clusters]
+    events = []
+    for k, items, phrase in precise.refine(clusters, cfg):
+        e = build_event(k, items, cfg)
+        precise.fix_title(e, k, items, phrase, cfg)
+        if phrase:  # 같은 브랜드의 다른 소식끼리 id가 겹치지 않게
+            e["id"] = hashlib.sha1((e["id"] + phrase).encode("utf-8")).hexdigest()[:10]
+        for t in items:
+            t.pop("_words", None)
+        events.append(e)
+    events = precise.merge_duplicates(events)
 
     for e in events:
         base_score(e, cfg)
@@ -712,33 +744,28 @@ def main():
     apply_trends(events, cache, cfg, now)
 
     upcoming, ongoing = pick_best(events, cfg, now)
-    watch = predict_issues(events, cfg, now)
+    watch = []  # 이슈 예감은 쓰지 않음 (모든 소식을 캘린더 한 곳에)
     for e in events:
         e.pop("_joined", None)
 
     write_json(EVENTS_PATH, {
         "updated_at": now.isoformat(timespec="seconds"),
         "days_ahead": cfg.get("calendar_days_ahead", 30),
+        "days_back": cfg.get("calendar_days_back", 7),
         "min_score": cfg.get("min_score", 50),
         "ongoing": ongoing,
         "watch": watch,
         "events": upcoming,
     })
 
-    print(f"기사 {len(articles)}개 중 {len(tagged)}개가 브랜드·캐릭터에 걸림 → 행사 {len(events)}개")
+    print(f"기사 {len(articles)}개 중 {len(tagged_all)}개가 브랜드·캐릭터에 걸림 → 정밀검사 통과 {len(tagged)}개 → 행사 {len(events)}개")
     imp = sum(1 for e in ongoing + upcoming if e.get("important"))
-    print(f"지금 진행 중 {len(ongoing)}개 / 앞으로 {cfg.get('calendar_days_ahead', 30)}일 일정 {len(upcoming)}개 "
+    print(f"캘린더 일정 {len(upcoming)}개 (최근 {cfg.get('calendar_days_back', 7)}일 ~ 앞으로 {cfg.get('calendar_days_ahead', 30)}일) "
           f"(그중 🔥 중요 {imp}개: {cfg.get('min_score', 50)}점 이상, 날짜별 최대 {cfg.get('best_per_day', 3)}개)")
-    for label, items in (("진행 중", ongoing), ("예정", upcoming)):
+    for label, items in (("일정", upcoming),):
         for e in items:
             mark = "🔥" if e.get("important") else "  "
             print(f"  {mark}[{label}] {e['date']}  {e['score']:>3}점  {e['title']}  ({', '.join(e['reasons'])})")
-    print(f"이슈 예감 {len(watch)}개 (같은 브랜드·IP의 지난 화제 행사 {cfg.get('issue', {}).get('min_past_hits', 2)}번 이상)")
-    for e in watch:
-        h = e["history"]
-        ex = h["examples"][0]
-        print(f"  👀 {e['date']}  기사 {e['article_count']:>2}건  {e['title']}  "
-              f"(지난 화제 {h['hits']}번, 품절·오픈런 등 {h['spread']}번 / 예: {ex['title']} 기사 {ex['article_count']}건)")
     return 0
 
 
