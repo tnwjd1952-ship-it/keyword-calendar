@@ -36,7 +36,7 @@ TREND_URL = "https://naverapihub.apigw.ntruss.com/search-trend/v1/search"
 
 ROUND_RE = re.compile(r"(\d)\s*차")
 MONTH_DAY_RE = re.compile(r"(\d{1,2})\s*월\s*(\d{1,2})\s*일")
-DAY_MARK_RE = re.compile(r"(?<![\d.])(\d{1,2})\s*일\s*(부터|까지|출시|오픈|개막|시작|진행|판매|공개)")
+DAY_MARK_RE = re.compile(r"(?<![\d.])(\d{1,2})\s*일\s*(부터|까지|출시|오픈|개막|시작|진행|판매|공개|개최|공연|예매|티켓|발매|오후|오전|정오|자정)")
 RANGE_RE = re.compile(r"(?<![\d.])(\d{1,2})\s*[~∼\-]\s*(\d{1,2})\s*일")
 
 
@@ -116,8 +116,8 @@ def resolve_day(day, base):
             continue
     if not candidates:
         return None
-    # 발표 기사는 보통 앞으로의 날짜를 말하므로, 기사보다 10일 넘게 과거인 날짜는 피한다
-    future_bias = [c for c in candidates if (c - base).days >= -10]
+    # 발표 기사는 보통 앞으로의 날짜를 말하므로, 기사보다 3일 넘게 과거인 날짜는 피한다
+    future_bias = [c for c in candidates if (c - base).days >= -3]
     pool = future_bias or candidates
     return min(pool, key=lambda c: abs((c - base).days))
 
@@ -137,6 +137,10 @@ def resolve_month_day(month, day, base):
 def extract_dates(title, base):
     """제목에서 (시작일, 종료일)을 찾는다. 못 찾으면 None."""
     start = end = None
+    # '내달 1일', '다음 달 5일'은 기사 날짜의 다음 달로 본다
+    if re.search(r"(내달|다음\s*달|익월)", title):
+        nm = date(base.year + (base.month == 12), base.month % 12 + 1, 1)
+        base = nm
 
     for m in MONTH_DAY_RE.finditer(title):
         d = resolve_month_day(int(m.group(1)), int(m.group(2)), base)
@@ -187,7 +191,10 @@ def tag_article(article, cfg):
     brand = find_first(title, cfg["brands"])
     ip = find_first(title, cfg["ips"])
     if not brand and not ip:
-        return None
+        # 공연·티켓팅은 가수 이름 사전이 없으므로, 행사 종류만 맞으면 일단 받아서 제목 유사도로 묶는다
+        et0 = find_event_type(title, cfg["event_types"])
+        if not et0 or et0["group"] not in cfg.get("brandless_groups", []):
+            return None
     if brand == ip:
         ip = None
     # 갤럭시→삼성, 로드스터→테슬라처럼 제품 라인이면 브랜드를 채운다
@@ -366,7 +373,7 @@ def build_event(key, items, cfg):
         "ip": ip or None,
         "round": rnd or None,
         "group": group,
-        "category": category_of(brand, ip, cfg),
+        "category": cfg.get("group_categories", {}).get(group) or category_of(brand, ip, cfg),
         "title": title,
         "date": start.isoformat(),
         "end": end.isoformat() if end else None,

@@ -25,6 +25,9 @@ GENERIC = {
     "확대", "인기", "화제", "행사", "이벤트", "고객", "소비자", "올해", "내년", "연말", "시즌",
     "기획", "판매", "제품", "상품", "브랜드", "협업", "콜라보", "컬래버", "단독", "종합", "속보",
     "사진", "영상", "포토", "뉴스", "기자", "오늘", "내일", "이번", "다양한", "특별", "맞아",
+    "콘서트", "공연", "티켓", "티켓팅", "예매", "선예매", "팬미팅", "투어", "월드투어", "내한", "서울",
+    "전국", "앙코르", "단독", "개막", "세일", "할인", "특가", "최대", "블랙프라이데이", "쇼핑", "축제",
+    "오후", "오전", "시작", "확정", "예정", "개최한다", "연다",
 }
 
 
@@ -113,11 +116,19 @@ def refine(clusters, cfg):
     names = _names(cfg)
     min_items = cfg.get("precision", {}).get("min_story_articles", 2)
     out = []
+    brandless_min = cfg.get("precision", {}).get("brandless_min_articles", 3)
     for key, items in clusters:
         if is_collab(key, cfg):
             out.append((key, items, None))
             continue
+        brandless = not key[0] and not key[1]
         for s in _split_by_story(items, names):
+            if brandless:
+                # 공연·티켓팅: 묶음 기사 60% 이상에 나오는 이름(가수·공연명)을 주인공으로, 기사 3건 이상만
+                subject = next((w for w, n in s["count"].most_common(3) if n >= max(2, len(s["items"]) * 0.6)), None)
+                if not subject or len({t["article"]["link"] for t in s["items"]}) < brandless_min:
+                    continue
+                key = (_original_word(subject, s["items"]), "", key[2], key[3])
             core = {w for w, n in s["count"].items() if n >= max(2, round(len(s["items"]) * 0.3))}
             # 핵심 단어를 하나도 공유하지 않는 기사는 뺀다 (기사 하나짜리 묶음은 그대로 판단)
             kept = [t for t in s["items"] if not core or t["_words"] & core]
@@ -205,6 +216,26 @@ def merge_duplicates(events):
             by_phrase[phrase] = e
     events = [e for e in events if not e.pop("_merged", False)]
 
+    # 같은 브랜드·비슷한 날짜에 핵심 단어가 많이 겹치는 소식('아모레 세일 페스타' / '아세페')도 하나로
+    words = {}
+    for e in events:
+        w = Counter()
+        for a in e.get("articles", []):
+            w.update(_tokens(a["title"]))
+        words[e["id"]] = {k for k, n in w.items() if n >= 2}
+    kept = []
+    for e in sorted(events, key=lambda e: -e["article_count"]):
+        twin = next((k for k in kept if k.get("brand") == e.get("brand") and not e.get("collab") and not k.get("collab")
+                     and abs((date.fromisoformat(k["first_seen"]) - date.fromisoformat(e["first_seen"])).days) <= 2
+                     and len(words[k["id"]] & words[e["id"]]) >= 3), None)
+        if twin is None:
+            kept.append(e)
+        else:
+            twin["article_count"] += e["article_count"]
+            if not twin.get("end") and e.get("end"):
+                twin["end"] = e["end"]
+    events = kept
+
     best = {}
     for e in events:
         k = (e.get("brand"), e.get("ip"), re.sub(r"\s+", "", e["title"]))
@@ -249,3 +280,11 @@ def short_keyword(titles, cfg, limit=2):
         return Counter(cands).most_common(1)[0][0] if cands else tok
     top = [original(w) for w in top]
     return " ".join(top) if top else None
+
+
+def _original_word(tok, items):
+    """조사 떼기로 잘린 이름을 기사에 실제로 쓰인 모양으로 되돌린다."""
+    words = [w for t in items for w in WORD_RE.findall(t["article"]["title"]) if w.startswith(tok)]
+    if tok in words or not words:
+        return tok
+    return Counter(w for w in words if len(w) <= len(tok) + 1).most_common(1)[0][0] if any(len(w) <= len(tok) + 1 for w in words) else tok
