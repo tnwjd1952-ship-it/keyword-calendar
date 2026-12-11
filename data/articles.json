@@ -1,7 +1,426 @@
 {
- "updated_at": "2026-12-11T17:54:26+09:00",
- "count": 6386,
+ "updated_at": "2026-12-11T19:39:05+09:00",
+ "count": 6422,
  "articles": [
+  {
+   "title": "[기획] 컴투스, 日 애니 IP로 성장세 잇는다",
+   "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=669863",
+   "published_at": "2026-12-11T19:32:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-11T19:39:05+09:00",
+   "event_start": "2026-12-01",
+   "event_end": null
+  },
+  {
+   "title": "넥슨, '메이플스토리 월드' AI 창작 기능 '휙' 국내 시범 서비스 오픈",
+   "link": "http://www.ttlnews.com/news/articleView.html?idxno=3171836",
+   "published_at": "2026-12-11T19:24:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-11T19:39:05+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "“먹는 음식인데, 장난감만 챙기고 버거는 길바닥에”…도 넘은 ‘굿즈...",
+   "link": "https://www.mk.co.kr/article/12232312",
+   "published_at": "2026-12-11T19:04:00+09:00",
+   "queries": [
+    "굿즈 품절 대란",
+    "해피밀 출시",
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-11T19:39:05+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "죽은 할머니 찾아 떠나는 고스트 호닝, 내년 3월 출시",
+   "link": "https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1785394",
+   "published_at": "2026-12-11T19:03:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-11T19:39:05+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "한국맥도날드, 치이카와 해피밀 첫날 품절·재판매 논란",
+   "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092547",
+   "published_at": "2026-12-11T19:00:00+09:00",
+   "queries": [
+    "해피밀 출시"
+   ],
+   "collected_at": "2026-12-11T19:39:05+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "카카오게임즈, '패스 오브 엑자일2' 12일 정식 출시",
+   "link": "https://www.getnews.co.kr/news/articleView.html?idxno=890467",
+   "published_at": "2026-12-11T18:58:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-11T19:39:05+09:00",
+   "event_start": null,
+   "event_end": "2027-01-10"
+  },
+  {
+   "title": "엘리멘타 '실버 팰리스' 사전예약 3500만 넘어",
+   "link": "https://www.tgdaily.co.kr/news/articleView.html?idxno=408532",
+   "published_at": "2026-12-11T18:52:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-11T19:39:05+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[위클리비즈] 걸어두면 돈 들어온다고?…606만 부 찍어도 은행 달력 품귀",
+   "link": "https://www.sentv.co.kr/article/view/sentv202612100071",
+   "published_at": "2026-12-11T18:46:00+09:00",
+   "queries": [
+    "뷰티 한정판 출시",
+    "화장품 콜라보 출시",
+    "한정판 콜라보",
+    "뷰티 콜라보",
+    "콜라보 출시",
+    "한정 메뉴 출시",
+    "콜라보 메뉴"
+   ],
+   "collected_at": "2026-12-11T19:39:05+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "2007년 원작 재구축 '바이오쇼크 리메이크' 2028년 초 출시",
+   "link": "https://gamefocus.co.kr/detail.php?number=181221",
+   "published_at": "2026-12-11T18:46:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개",
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-11T19:39:05+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "서수길 CVO와 함께하는 '와우 포에버' 챌린지… SOOP, 주말 양일간 오후...",
+   "link": "https://gamefocus.co.kr/detail.php?number=181220",
+   "published_at": "2026-12-11T18:46:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-11T19:39:05+09:00",
+   "event_start": "2026-11-05",
+   "event_end": null
+  },
+  {
+   "title": "[커밍쑨] 액션 RPG에 추리까지…3500만이 기다린 ‘실버 팰리스’",
+   "link": "https://www.ekn.kr/web/view.php?key=20261211022282051",
+   "published_at": "2026-12-11T18:42:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-11T19:39:05+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[車업계 이모저모] 수입·럭셔리카 업계, 도심 팝업·패션 협업·콘셉트...",
+   "link": "http://www.bizwnews.com/news/articleView.html?idxno=154971",
+   "published_at": "2026-12-11T18:40:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T19:39:05+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "새벽 3시부터 '해피밀' 대기줄…맥도날드 '치이카와' 마케팅 통했다",
+   "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906465",
+   "published_at": "2026-12-11T18:36:00+09:00",
+   "queries": [
+    "굿즈 오픈런",
+    "협업 굿즈 출시",
+    "해피밀 출시",
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-11T19:39:05+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[유통소식] KT&G, 취약계층에 연탄 5만장·김치 4만㎏ 지원",
+   "link": "http://www.4th.kr/news/articleView.html?idxno=2124027",
+   "published_at": "2026-12-11T18:34:00+09:00",
+   "queries": [
+    "올리브영 한정판",
+    "뷰티 한정판 출시",
+    "LG생활건강 출시",
+    "신메뉴 출시",
+    "한정 메뉴 출시",
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-11T19:39:05+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "해브어웨일, 성수 넘어 더현대…성장 보폭 확대",
+   "link": "http://www.ktnews.com/news/articleView.html?idxno=150883",
+   "published_at": "2026-12-11T18:32:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T19:39:05+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[네이버페이] 대구 지역 소상공인에 100억원 규모 금융지원 外",
+   "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93658",
+   "published_at": "2026-12-11T18:28:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-11T19:39:05+09:00",
+   "event_start": "2027-01-13",
+   "event_end": null
+  },
+  {
+   "title": "넷마블 '리니지2 레볼루션', 서비스 10주년 대규모 업데이트",
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779655",
+   "published_at": "2026-12-11T18:26:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-11T19:39:05+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[게임뉴스] 크래프톤 및 그리프라인 소식 외",
+   "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=63107",
+   "published_at": "2026-12-11T18:20:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "콜라보 출시",
+    "협업 굿즈 출시",
+    "팝업스토어 오픈 예정",
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-11T19:39:05+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "르노 매장에서 중국차 판매한다…지리자동차 국내 진출 공식화",
+   "link": "https://thedrive.co.kr/news/newsview.php?ncode=1065604471661722",
+   "published_at": "2026-12-11T18:20:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-11T19:39:05+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[신작 소개] 카카오게임즈, '패스 오브 엑자일 2' 12일 출시 소식 외",
+   "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=63140",
+   "published_at": "2026-12-11T18:14:00+09:00",
+   "queries": [
+    "디즈니 콜라보 한정",
+    "닌텐도 신작 공개",
+    "출시 예정 콜라보",
+    "콜라보 출시",
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-11T19:39:05+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "롯데면세점 서울 월드타워점에 '지미추' 매장 개점, 국내 시내면세점 최...",
+   "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454247",
+   "published_at": "2026-12-11T18:14:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-11T19:39:05+09:00",
+   "event_start": "2026-12-10",
+   "event_end": null
+  },
+  {
+   "title": "[ICT 종합] NHN벅스 및 커세어 소식 외",
+   "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=63095",
+   "published_at": "2026-12-11T18:14:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "삼성 신제품 공개",
+    "팝업스토어 오픈 예정",
+    "사전 예약 시작",
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-11T19:39:05+09:00",
+   "event_start": null,
+   "event_end": "2026-12-13"
+  },
+  {
+   "title": "CES 2027 기대감에 로봇주 강세…증시 급락에도 일부 상한가",
+   "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635573",
+   "published_at": "2026-12-11T18:14:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-11T19:39:05+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "카리나가 모델인데 3000원?…다이소 입점하자마자 난리난 '이 상품'",
+   "link": "https://www.wikitree.co.kr/articles/1181794",
+   "published_at": "2026-12-11T18:14:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시",
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-11T19:39:05+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[오늘의 식품리뷰] 빙그레·남양유업·정관장·샘표·오뚜기",
+   "link": "http://www.financialreview.co.kr/news/articleView.html?idxno=47086",
+   "published_at": "2026-12-11T18:14:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-11T19:39:05+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[똑똑한유통] 동서식품 CCM 3회 연속 지정, 빙그레 바나나맛우유 복단지...",
+   "link": "https://www.ekn.kr/web/view.php?key=20261211029312224",
+   "published_at": "2026-12-11T18:10:00+09:00",
+   "queries": [
+    "사전 예약 시작",
+    "신메뉴 출시",
+    "한정 메뉴 출시",
+    "커피 신메뉴",
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-11T19:39:05+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[게임 앤 플랫폼] 스마일게이트·엔씨·넥슨 신작 공개…연말 게임 출시...",
+   "link": "https://www.seoultimes.news/news/article.html?no=2000103408",
+   "published_at": "2026-12-11T18:07:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-11T19:39:05+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "이럴 거면 기증하지…길바닥에 버려진 햄버거, 왜?[이슈]",
+   "link": "https://www.munhwa.com/article/11638127?ref=naver",
+   "published_at": "2026-12-11T18:07:00+09:00",
+   "queries": [
+    "해피밀 출시"
+   ],
+   "collected_at": "2026-12-11T19:39:05+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"장난감만 쏙 빼고 햄버거는 그 자리에\" '치이카와' 해피밀 논란",
+   "link": "https://view.asiae.co.kr/article/2026121118021881579",
+   "published_at": "2026-12-11T18:06:00+09:00",
+   "queries": [
+    "해피밀 출시"
+   ],
+   "collected_at": "2026-12-11T19:39:05+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "현관 보안부터 냉난방까지…애플이 집 안에 눈 돌리는 이유",
+   "link": "https://www.ddaily.co.kr/page/view/2026121116544782844",
+   "published_at": "2026-12-11T18:03:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-11T19:39:05+09:00",
+   "event_start": "2026-12-09",
+   "event_end": null
+  },
+  {
+   "title": "유재석에 필요한 건 '성형'?..하하는 MZ 선정 '영포티 금지 목록'에 발끈...",
+   "link": "https://www.starnewskorea.com/star/2026/12/11/2026121117534181425",
+   "published_at": "2026-12-11T18:01:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-11T19:39:05+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'런닝맨' 유재석·하하, '영포티 금지 목록'에 발끈…\"후드티도 안 되나...",
+   "link": "http://www.tvdaily.co.kr/read.php3?aid=17969791521813266019",
+   "published_at": "2026-12-11T18:01:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-11T19:39:05+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "피규어만 '쏙' 햄버거는 버리고…치이카와 품절 대란의 이면",
+   "link": "https://www.newsis.com/view/NISX20261211_0003905354",
+   "published_at": "2026-12-11T18:00:00+09:00",
+   "queries": [
+    "해피밀 출시"
+   ],
+   "collected_at": "2026-12-11T19:39:05+09:00",
+   "event_start": "2026-12-10",
+   "event_end": null
+  },
+  {
+   "title": "빙그레, 서울빛초롱축제에 '바나나맛우유' 한지등 전시...복단지 에디션...",
+   "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55851",
+   "published_at": "2026-12-11T17:58:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-11T19:39:05+09:00",
+   "event_start": "2026-12-11",
+   "event_end": "2026-12-20"
+  },
+  {
+   "title": "컴투스, '도원암귀 크림슨 인페르노' 일본 출시 임박…성장세 이어간다",
+   "link": "http://www.lkp.news/news/articleView.html?idxno=87040",
+   "published_at": "2026-12-11T17:56:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-11T19:39:05+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "젠틀몬스터, 'AI 아이웨어'로 한국·미국 동시 공략…\"제미나이로 일상...",
    "link": "http://www.bizwnews.com/news/articleView.html?idxno=154915",
@@ -842,6 +1261,17 @@
     "신메뉴 출시"
    ],
    "collected_at": "2026-12-11T17:54:26+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "교문 앞 경찰관···달라진 세종시 학교 안전 관리",
+   "link": "https://www.ktv.go.kr/content/view?content_id=765450",
+   "published_at": "2026-12-11T16:30:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-11T19:39:05+09:00",
    "event_start": null,
    "event_end": null
   },
@@ -5565,7 +5995,8 @@
    "link": "http://www.4th.kr/news/articleView.html?idxno=2123968",
    "published_at": "2026-12-11T10:52:00+09:00",
    "queries": [
-    "화장품 신제품 출시"
+    "화장품 신제품 출시",
+    "다이소 뷰티 한정"
    ],
    "collected_at": "2026-12-11T11:47:54+09:00",
    "event_start": null,
@@ -20668,7 +21099,9 @@
    "queries": [
     "LG전자 신제품 공개"
    ],
-   "collected_at": "2026-12-08T10:10:21+09:00"
+   "collected_at": "2026-12-08T10:10:21+09:00",
+   "event_start": null,
+   "event_end": null
   },
   {
    "title": "LG전자, 더 작고 풍성해진 '사운드 스위트'…CES 2027서 공개",

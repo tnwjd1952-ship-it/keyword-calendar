@@ -1,10 +1,102 @@
 {
- "updated_at": "2026-12-11T17:55:52+09:00",
+ "updated_at": "2026-12-11T19:40:37+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
  "ongoing": [],
  "watch": [],
+ "trending": [
+  {
+   "rank": 1,
+   "keyword": "맥도날드×치이카와",
+   "change": "new",
+   "diff": 0,
+   "articles": 41,
+   "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990170.html",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A5%EB%8F%84%EB%82%A0%EB%93%9C%20%EC%B9%98%EC%9D%B4%EC%B9%B4%EC%99%80"
+  },
+  {
+   "rank": 2,
+   "keyword": "세븐일레븐×헬로키티",
+   "change": "new",
+   "diff": 0,
+   "articles": 22,
+   "link": "https://zdnet.co.kr/view/?no=20261209085157",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90%20%ED%97%AC%EB%A1%9C%ED%82%A4%ED%8B%B0"
+  },
+  {
+   "rank": 3,
+   "keyword": "BBQ 쏘이뿜",
+   "change": "new",
+   "diff": 0,
+   "articles": 13,
+   "link": "https://www.newsis.com/view/NISX20261211_0003904843",
+   "search": "https://search.naver.com/search.naver?where=news&query=BBQ%20%EC%8F%98%EC%9D%B4%EB%BF%9C"
+  },
+  {
+   "rank": 4,
+   "keyword": "젠틀몬스터 AI 안경",
+   "change": "new",
+   "diff": 0,
+   "articles": 7,
+   "link": "https://www.jasm.co.kr/news/view/328008/?sc=Naver",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%A0%ED%8B%80%EB%AA%AC%EC%8A%A4%ED%84%B0%20AI%20%EC%95%88%EA%B2%BD"
+  },
+  {
+   "rank": 5,
+   "keyword": "메가커피 겨울 신메뉴",
+   "change": "new",
+   "diff": 0,
+   "articles": 5,
+   "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142013",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A9%94%EA%B0%80%EC%BB%A4%ED%94%BC%20%EA%B2%A8%EC%9A%B8%20%EC%8B%A0%EB%A9%94%EB%89%B4"
+  },
+  {
+   "rank": 6,
+   "keyword": "닌텐도 스위치 가이더스 제로",
+   "change": "new",
+   "diff": 0,
+   "articles": 5,
+   "link": "https://view.asiae.co.kr/article/2026121110475520758",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%8B%8C%ED%85%90%EB%8F%84%20%EC%8A%A4%EC%9C%84%EC%B9%98%20%EA%B0%80%EC%9D%B4%EB%8D%94%EC%8A%A4%20%EC%A0%9C%EB%A1%9C"
+  },
+  {
+   "rank": 7,
+   "keyword": "빙그레 바나나맛우유 에디션",
+   "change": "new",
+   "diff": 0,
+   "articles": 4,
+   "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142071",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%B9%99%EA%B7%B8%EB%A0%88%20%EB%B0%94%EB%82%98%EB%82%98%EB%A7%9B%EC%9A%B0%EC%9C%A0%20%EC%97%90%EB%94%94%EC%85%98"
+  },
+  {
+   "rank": 8,
+   "keyword": "롯데리아 오늘만큼은 울어도 떼",
+   "change": "new",
+   "diff": 0,
+   "articles": 4,
+   "link": "https://www.etnews.com/20261210000121",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A1%AF%EB%8D%B0%EB%A6%AC%EC%95%84%20%EC%98%A4%EB%8A%98%EB%A7%8C%ED%81%BC%EC%9D%80%20%EC%9A%B8%EC%96%B4%EB%8F%84%20%EB%96%BC"
+  },
+  {
+   "rank": 9,
+   "keyword": "아모레퍼시픽 에이피 클렌저",
+   "change": "new",
+   "diff": 0,
+   "articles": 4,
+   "link": "https://hbnpress.com/news/view/1065573795055534",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%95%84%EB%AA%A8%EB%A0%88%ED%8D%BC%EC%8B%9C%ED%94%BD%20%EC%97%90%EC%9D%B4%ED%94%BC%20%ED%81%B4%EB%A0%8C%EC%A0%80"
+  },
+  {
+   "rank": 10,
+   "keyword": "신세계 콩제슬래드 센텀시티점",
+   "change": "new",
+   "diff": 0,
+   "articles": 3,
+   "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028821",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%8B%A0%EC%84%B8%EA%B3%84%20%EC%BD%A9%EC%A0%9C%EC%8A%AC%EB%9E%98%EB%93%9C%20%EC%84%BC%ED%85%80%EC%8B%9C%ED%8B%B0%EC%A0%90"
+  }
+ ],
  "events": [
   {
    "id": "080d2a9a2a",
@@ -47,6 +139,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
+   "recent_articles": 13,
    "signal": 50,
    "spread": true,
    "score": 88,
@@ -98,6 +191,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
+   "recent_articles": 0,
    "signal": 25,
    "spread": false,
    "score": 65,
@@ -148,6 +242,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
+   "recent_articles": 0,
    "signal": 15,
    "spread": false,
    "score": 53,
@@ -204,6 +299,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
+   "recent_articles": 0,
    "signal": 10,
    "spread": false,
    "score": 59,
@@ -260,6 +356,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
+   "recent_articles": 0,
    "signal": 45,
    "spread": false,
    "score": 95,
@@ -318,6 +415,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
+   "recent_articles": 0,
    "signal": 15,
    "spread": false,
    "score": 65,
@@ -370,6 +468,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
+   "recent_articles": 0,
    "signal": 40,
    "spread": false,
    "score": 63,
@@ -414,6 +513,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
+   "recent_articles": 1,
    "signal": 10,
    "spread": false,
    "score": 30,
@@ -456,6 +556,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
+   "recent_articles": 0,
    "signal": 0,
    "spread": false,
    "score": 30,
@@ -503,6 +604,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
+   "recent_articles": 0,
    "signal": 0,
    "spread": false,
    "score": 30,
@@ -558,6 +660,7 @@
    "verified": true,
    "collab": true,
    "label_ok": true,
+   "recent_articles": 22,
    "signal": 95,
    "spread": true,
    "score": 145,
@@ -614,6 +717,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
+   "recent_articles": 4,
    "signal": 15,
    "spread": false,
    "score": 48,
@@ -670,6 +774,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
+   "recent_articles": 0,
    "signal": 40,
    "spread": false,
    "score": 89,
@@ -723,6 +828,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
+   "recent_articles": 5,
    "signal": 40,
    "spread": true,
    "score": 66,
@@ -769,6 +875,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
+   "recent_articles": 4,
    "signal": 25,
    "spread": false,
    "score": 48,
@@ -820,6 +927,7 @@
    "verified": true,
    "collab": true,
    "label_ok": true,
+   "recent_articles": 0,
    "signal": 95,
    "spread": true,
    "score": 145,
@@ -849,9 +957,17 @@
    "last_seen": "2026-12-11",
    "limited": "상시",
    "has_date": false,
-   "article_count": 45,
+   "article_count": 47,
    "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990170.html",
    "articles": [
+    {
+     "title": "한국맥도날드, 치이카와 해피밀 첫날 품절·재판매 논란",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092547"
+    },
+    {
+     "title": "새벽 3시부터 '해피밀' 대기줄…맥도날드 '치이카와' 마케팅 통했다",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906465"
+    },
     {
      "title": "맥도날드 '치이카와' 장난감 4개 4만원…첫날부터 중고 매물",
      "link": "http://www.newsprime.co.kr/news/article.html?no=758904"
@@ -863,26 +979,19 @@
     {
      "title": "'치이카와'가 뭐길래…새벽 4시 오픈런에 맥도날드 품절 대란",
      "link": "https://www.sisajournal.com/news/articleView.html?idxno=397288"
-    },
-    {
-     "title": "맥도날드 치이카와 해피밀 토이 1차 출시 제품 품절",
-     "link": "https://www.newsis.com/view/NISI20261211_0021564970"
-    },
-    {
-     "title": "'오픈런도 못산다' 맥도날드 치이카와 토이 품절",
-     "link": "https://www.newsis.com/view/NISI20261211_0021564968"
     }
    ],
    "verified": true,
    "collab": true,
    "label_ok": false,
+   "recent_articles": 41,
    "signal": 40,
    "spread": true,
    "score": 110,
    "reasons": [
     "확산",
     "캐릭터",
-    "기사 45건",
+    "기사 47건",
     "검색 80.74배"
    ],
    "trend": {
@@ -933,6 +1042,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
+   "recent_articles": 0,
    "signal": 40,
    "spread": false,
    "score": 70,
@@ -982,6 +1092,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
+   "recent_articles": 0,
    "signal": 25,
    "spread": false,
    "score": 58,
@@ -1039,6 +1150,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
+   "recent_articles": 0,
    "signal": 55,
    "spread": false,
    "score": 105,
