@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T01:00:55+09:00",
+ "updated_at": "2026-12-12T02:32:17+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -62,21 +62,21 @@
   },
   {
    "rank": 7,
-   "keyword": "더보이즈 더보이즈 영훈",
+   "keyword": "영훈 더보이즈 영훈",
    "change": "new",
    "diff": 0,
    "articles": 6,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298629",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%8D%94%EB%B3%B4%EC%9D%B4%EC%A6%88%20%EB%8D%94%EB%B3%B4%EC%9D%B4%EC%A6%88%20%EC%98%81%ED%9B%88"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%98%81%ED%9B%88%20%EB%8D%94%EB%B3%B4%EC%9D%B4%EC%A6%88%20%EC%98%81%ED%9B%88"
   },
   {
    "rank": 8,
-   "keyword": "소극장 소극장 홍이삭",
-   "change": "same",
+   "keyword": "홍이삭 홍이삭 소극장",
+   "change": "new",
    "diff": 0,
    "articles": 5,
    "link": "https://www.newsis.com/view/NISX20261211_0003906034",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%86%8C%EA%B7%B9%EC%9E%A5%20%EC%86%8C%EA%B7%B9%EC%9E%A5%20%ED%99%8D%EC%9D%B4%EC%82%AD"
+   "search": "https://search.naver.com/search.naver?where=news&query=%ED%99%8D%EC%9D%B4%EC%82%AD%20%ED%99%8D%EC%9D%B4%EC%82%AD%20%EC%86%8C%EA%B7%B9%EC%9E%A5"
   },
   {
    "rank": 9,
@@ -90,7 +90,7 @@
   {
    "rank": 10,
    "keyword": "홍콩 문별 홍콩",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 5,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296909",
@@ -850,13 +850,13 @@
    "important": true
   },
   {
-   "id": "417e28639e",
-   "brand": "소극장",
+   "id": "d2eb389a71",
+   "brand": "홍이삭",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[소극장] 홍이삭, 연말 소극장 콘서트 '결' 오늘 개막……",
+   "title": "[홍이삭] 연말 소극장 콘서트 '결' 오늘 개막……",
    "date": "2026-12-11",
    "end": null,
    "first_seen": "2026-12-11",
@@ -1160,13 +1160,13 @@
    "important": false
   },
   {
-   "id": "3a255ae5de",
-   "brand": "더보이즈",
+   "id": "c251075697",
+   "brand": "영훈",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[더보이즈] 영훈, 한중일 단독 팬미팅 연다",
+   "title": "[영훈] 더보이즈 영훈, 한중일 단독 팬미팅 연다",
    "date": "2026-12-18",
    "end": null,
    "first_seen": "2026-12-11",
@@ -1212,13 +1212,13 @@
    "important": false
   },
   {
-   "id": "0bdf79c375",
-   "brand": "크리스마스",
+   "id": "662ff202fe",
+   "brand": "양준일",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
+   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
    "date": "2026-12-25",
    "end": null,
    "first_seen": "2026-11-17",
