@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T11:48:58+09:00",
+ "updated_at": "2026-12-11T13:38:05+09:00",
  "days_ahead": 30,
  "min_score": 30,
  "ongoing": [
@@ -207,9 +207,17 @@
    "last_seen": "2026-12-11",
    "limited": "상시",
    "has_date": true,
-   "article_count": 63,
+   "article_count": 65,
    "link": "https://www.ceoscoredaily.com/page/view/2026120412380411909",
    "articles": [
+    {
+     "title": "AI가 재편한 파운드리 시장…삼성 점유율은 왜 줄었나",
+     "link": "https://www.dailian.co.kr/news/view/1726234/?sc=Naver"
+    },
+    {
+     "title": "[이번주 소비노트] 삼성 AI 안경부터 100만원 여행상품권까지…신제품·...",
+     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5068952"
+    },
     {
      "title": "中 반도체, 삼성 턱밑까지…HBM 수율 40%보다 무서운 '물량'",
      "link": "https://www.ajunews.com/view/20261211111510493"
@@ -221,14 +229,6 @@
     {
      "title": "39g 안경에 제미나이 탑재…삼성·구글 협업한 AI안경 출시",
      "link": "https://www.fnnews.com/news/202612110955193066"
-    },
-    {
-     "title": "시높시스, 반도체 개발 시간 단축하는 시뮬레이터 공개…삼성전자와 협...",
-     "link": "https://biz.chosun.com/it-science/ict/2026/12/11/K3JU3A4MSND7TNCGZMNGAC37SQ/?utm_source=naver&utm_medium=original&utm_campaign=biz"
-    },
-    {
-     "title": "[기업이슈] 삼성 휴머노이드 예고에 로봇주 '들썩'",
-     "link": "https://biz.sbs.co.kr/article_hub/20000352122?division=NAVER"
     }
    ],
    "signal": 80,
@@ -240,7 +240,7 @@
     "대형 IP·유통",
     "테크",
     "일정 확정",
-    "기사 63건"
+    "기사 65건"
    ],
    "trend": {
     "latest": 60.45,
@@ -315,12 +315,16 @@
    "date": "2026-12-01",
    "end": "2026-12-16",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "limited": "기간한정",
    "has_date": false,
-   "article_count": 10,
+   "article_count": 11,
    "link": "https://www.ajunews.com/view/20261209160426543",
    "articles": [
+    {
+     "title": "[취재후일담] 해리포터·헬로키티·포켓몬…유통가가 '팬심'에 베팅하는...",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261211010004686"
+    },
     {
      "title": "[캐릭터 협업의 경제학] 키티에 오픈런, 치이카와에 떠들썩.. '영업사원...",
      "link": "https://www.ajunews.com/view/20261209160426543"
@@ -336,21 +340,17 @@
     {
      "title": "크리스탈·라인스톤 더한 헬로키티 온다…케이스티파이, 신규 테크 액세...",
      "link": "https://www.cnet.co.kr/view/?no=20261207144848"
-    },
-    {
-     "title": "티머니, 헬로키티·한교동 '쉐이커키링' 선봬…16일까지 사전예약",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092076"
     }
    ],
    "signal": 70,
    "spread": true,
-   "score": 115,
+   "score": 116,
    "reasons": [
     "확산",
     "콜라보",
     "대형 IP·유통",
     "캐릭터",
-    "기사 10건"
+    "기사 11건"
    ],
    "trend": {
     "latest": 0.87,
@@ -410,60 +410,6 @@
     "latest": 21.5,
     "baseline": 20.95,
     "ratio": 1.03
-   },
-   "important": true
-  },
-  {
-   "id": "6c22453a5b",
-   "brand": "현대자동차",
-   "ip": null,
-   "round": null,
-   "group": "발표",
-   "category": "테크",
-   "title": "[현대자동차] 공개 발표회",
-   "date": "2026-12-03",
-   "end": null,
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-10",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 99,
-   "link": "https://www.viva100.com/article/20261206500025",
-   "articles": [
-    {
-     "title": "현대차 '싼타페' 두 번 실패는 없다, 디자인 반전 호평에 호세 무뇨스도...",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454195"
-    },
-    {
-     "title": "[코리아 테크 페스티벌] 레고처럼 조립하는 차체…현대차·기아 PBV 기술...",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306103"
-    },
-    {
-     "title": "[코리아 테크 페스티벌] 현대차·기아, PBV 기술 공개",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306109"
-    },
-    {
-     "title": "[단독] 현대차, BYD 배터리까지 뜯어본다…정의선의 中 전기차 승부수",
-     "link": "https://www.dailian.co.kr/news/view/1725673/?sc=Naver"
-    },
-    {
-     "title": "현대차그룹, 기술·디자인·ESG 삼박자 성과… 수소차 기네스 경신에 신...",
-     "link": "http://www.popcornnews.net/news/articleView.html?idxno=143432"
-    }
-   ],
-   "signal": 55,
-   "spread": true,
-   "score": 105,
-   "reasons": [
-    "확산",
-    "한정",
-    "테크",
-    "기사 99건"
-   ],
-   "trend": {
-    "latest": 38.62,
-    "baseline": 27.62,
-    "ratio": 1.4
    },
    "important": true
   },
@@ -681,6 +627,61 @@
     "ratio": 0.75
    },
    "important": false
+  },
+  {
+   "id": "6af56a1dfe",
+   "brand": "아모레퍼시픽",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "뷰티",
+   "title": "[아모레퍼시픽] 신상 출시",
+   "date": "2026-11-30",
+   "end": "2026-12-22",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-12-11",
+   "limited": "수량한정",
+   "has_date": false,
+   "article_count": 101,
+   "link": "https://www.mk.co.kr/article/12212543",
+   "articles": [
+    {
+     "title": "아모레퍼시픽 2035 뷰티 혁신 청사진 'AI·디바이스·바이오'",
+     "link": "https://www.thebk.co.kr/news/articleView.html?idxno=313201"
+    },
+    {
+     "title": "아모레퍼시픽, '2026 Winter 아모레 세일 페스타'로 연말 혜택 강화…헌...",
+     "link": "http://www.bizwnews.com/news/articleView.html?idxno=154415"
+    },
+    {
+     "title": "아모레퍼시픽, 에이피 뷰티 '프라임 리저브 리트리니티 오일 인 젤 클렌...",
+     "link": "https://www.wsobi.com/news/articleView.html?idxno=400336"
+    },
+    {
+     "title": "아모레퍼시픽, 에이피 뷰티 클렌징…\"세 번의 럭셔리 세안\"",
+     "link": "https://www.metroseoul.co.kr/article/20261209501028"
+    },
+    {
+     "title": "아모레퍼시픽 에이피 뷰티, 프라임 리저브 클렌저 출시",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512616"
+    }
+   ],
+   "signal": 45,
+   "spread": false,
+   "score": 95,
+   "reasons": [
+    "콜라보",
+    "한정",
+    "대형 IP·유통",
+    "뷰티",
+    "기사 101건"
+   ],
+   "trend": {
+    "latest": 4.48,
+    "baseline": 3.12,
+    "ratio": 1.43
+   },
+   "important": true
   }
  ],
  "watch": [
@@ -775,9 +776,13 @@
    "last_seen": "2026-12-11",
    "limited": "상시",
    "has_date": false,
-   "article_count": 3,
+   "article_count": 4,
    "link": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255869",
    "articles": [
+    {
+     "title": "[똑똑한소비] CJ올리브영, 신세계V, LG생건 오휘, 무신사 뷰티, 믹순, GS...",
+     "link": "https://www.ekn.kr/web/view.php?key=20261211022261917"
+    },
     {
      "title": "CJ올리브영, 제주에 '체류형 매장' 조성..유통업계 '제주특화 경쟁' 가열",
      "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173968"
@@ -793,11 +798,11 @@
    ],
    "signal": 15,
    "spread": false,
-   "score": 45,
+   "score": 48,
    "reasons": [
     "대형 IP·유통",
     "뷰티",
-    "기사 3건"
+    "기사 4건"
    ],
    "trend": {
     "latest": 7.49,
@@ -965,28 +970,28 @@
    "last_seen": "2026-12-11",
    "limited": "상시",
    "has_date": false,
-   "article_count": 32,
+   "article_count": 40,
    "link": "https://www.slist.kr/news/articleView.html?idxno=788983",
    "articles": [
     {
-     "title": "스타벅스, 네이버페이 QR 결제 도입…연말 맞아 포인트·음료 할인",
-     "link": "https://www.etnews.com/20261211000170"
+     "title": "스타벅스, 네이버페이 손잡고 오프라인 고객 접점 확대",
+     "link": "https://www.meconomynews.com/news/articleView.html?idxno=204768"
     },
     {
-     "title": "스타벅스, 오늘부터 네이버페이 QR 결제 가능",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3456692"
+     "title": "[민주 식품가] 스타벅스·맥도날드·BBQ",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=173990"
     },
     {
-     "title": "스타벅스, 네이버페이 QR 결제 도입…매장 결제 수단 확대",
-     "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/11/2026121180078.html"
+     "title": "스타벅스, 네이버페이와 손잡았다…결제 편의에 연말 혜택까지",
+     "link": "https://wemakenews.co.kr/news/view.php?no=27067"
     },
     {
-     "title": "스타벅스, 네이버페이 QR 결제 도입…연말까지 결제액 20% 적립",
-     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91334"
+     "title": "스타벅스, 네이버페이 QR 결제 도입… 간편결제 확대해 고객 접점 넓힌...",
+     "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=6712"
     },
     {
-     "title": "[똑똑한한끼] 샤브올데이, 스타벅스, 맥도날드, 풀무원, 정관장 이너제...",
-     "link": "https://www.ekn.kr/web/view.php?key=20261211022061895"
+     "title": "LG유플러스, 연말 멤버십 혜택 확대…스타벅스·다이소 등 닷새간 할인",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=570454"
     }
    ],
    "signal": 40,
@@ -995,7 +1000,7 @@
    "reasons": [
     "이벤트·발표",
     "대형 IP·유통",
-    "기사 32건"
+    "기사 40건"
    ],
    "trend": {
     "latest": 21.5,
