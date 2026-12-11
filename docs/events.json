@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T23:17:12+09:00",
+ "updated_at": "2026-12-12T01:00:55+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -54,7 +54,7 @@
   {
    "rank": 6,
    "keyword": "빙그레 바나나맛우유",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 7,
    "link": "https://www.ngonews.kr/news/articleView.html?idxno=245743",
@@ -62,12 +62,12 @@
   },
   {
    "rank": 7,
-   "keyword": "한중일 더보이즈 영훈",
+   "keyword": "더보이즈 더보이즈 영훈",
    "change": "new",
    "diff": 0,
    "articles": 6,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298629",
-   "search": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EC%A4%91%EC%9D%BC%20%EB%8D%94%EB%B3%B4%EC%9D%B4%EC%A6%88%20%EC%98%81%ED%9B%88"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%8D%94%EB%B3%B4%EC%9D%B4%EC%A6%88%20%EB%8D%94%EB%B3%B4%EC%9D%B4%EC%A6%88%20%EC%98%81%ED%9B%88"
   },
   {
    "rank": 8,
@@ -89,175 +89,15 @@
   },
   {
    "rank": 10,
-   "keyword": "문별 문별 홍콩",
+   "keyword": "홍콩 문별 홍콩",
    "change": "new",
    "diff": 0,
    "articles": 5,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296909",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%AC%B8%EB%B3%84%20%EB%AC%B8%EB%B3%84%20%ED%99%8D%EC%BD%A9"
+   "search": "https://search.naver.com/search.naver?where=news&query=%ED%99%8D%EC%BD%A9%20%EB%AC%B8%EB%B3%84%20%ED%99%8D%EC%BD%A9"
   }
  ],
  "events": [
-  {
-   "id": "080d2a9a2a",
-   "brand": "BBQ",
-   "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "유통·식음료",
-   "title": "[BBQ] 쏘이뿜",
-   "date": "2026-12-04",
-   "end": "2026-12-10",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
-   "limited": "기간한정",
-   "has_date": true,
-   "article_count": 13,
-   "link": "https://www.newsis.com/view/NISX20261211_0003904843",
-   "articles": [
-    {
-     "title": "BBQ 간장치킨 '쏘이뿜', 출시 일주일 만에 15만 마리 판매...11월 '간장' ...",
-     "link": "https://www.thebigdata.co.kr/view.php?ud=202612111605264620d0a8833aad_23"
-    },
-    {
-     "title": "BBQ, 간장치킨 '쏘이뿜' 흥행…일주일 만에 15만 마리 판매 돌파",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216225"
-    },
-    {
-     "title": "BBQ 간장치킨 신메뉴 '쏘이뿜', 출시 일주일 만에 15만마리 돌파",
-     "link": "http://www.finomy.com/news/articleView.html?idxno=269699"
-    },
-    {
-     "title": "BBQ, 간장치킨 신메뉴 '쏘이뿜' 출시…특제 소이소스 차별화",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093924"
-    },
-    {
-     "title": "BBQ '쏘이뿜' 출시 일주일 만에 15만 마리 판매... 민통선에선 나눔 활동",
-     "link": "https://www.greened.kr/news/articleView.html?idxno=357218"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 13,
-   "signal": 50,
-   "spread": true,
-   "score": 88,
-   "reasons": [
-    "확산",
-    "일정 확정",
-    "기사 13건"
-   ],
-   "important": true
-  },
-  {
-   "id": "13e4e82a09",
-   "brand": "신세계",
-   "ip": null,
-   "round": null,
-   "group": "팝업",
-   "category": "유통·식음료",
-   "title": "[신세계] 뷰티레스트 팝업스토어",
-   "date": "2026-12-04",
-   "end": "2026-12-17",
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-06",
-   "limited": "기간한정",
-   "has_date": false,
-   "article_count": 15,
-   "link": "http://www.ikld.kr/news/articleView.html?idxno=345422",
-   "articles": [
-    {
-     "title": "시몬스, 신세계百 강남점에 ‘뷰티레스트 팝업스토어’ 오픈",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612041516192800038"
-    },
-    {
-     "title": "시몬스, 신세계百 강남점에 뷰티레스트 팝업…프리미엄 매트리스 판매 ...",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=329978"
-    },
-    {
-     "title": "시몬스·에몬스, 신세계백화점 강남점에 '뷰티레스트 팝업스토어' 오픈...",
-     "link": "https://www.wsobi.com/news/articleView.html?idxno=400165"
-    },
-    {
-     "title": "시몬스, 신세계백화점 강남점에 뷰티레스트 팝업스토어 오픈",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245149"
-    },
-    {
-     "title": "시몬스, 신세계百 강남점에 ‘뷰티레스트 팝업스토어’ 문 열어",
-     "link": "https://www.seoultimes.news/news/article.html?no=2000103103"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 25,
-   "spread": false,
-   "score": 65,
-   "reasons": [
-    "이벤트·발표",
-    "기사 15건"
-   ],
-   "important": true
-  },
-  {
-   "id": "73d71930c3",
-   "brand": "LG생활건강",
-   "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "뷰티",
-   "title": "[LG생활건강] 닥터노비드",
-   "date": "2026-12-04",
-   "end": null,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 6,
-   "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=722835",
-   "articles": [
-    {
-     "title": "LG생활건강, '닥터노비드' 출시 7개월 만에 20만 개 판매",
-     "link": "https://www.kpinews.kr/newsView/1065605325931450"
-    },
-    {
-     "title": "LG생활건강 닥터노비드, 출시 7개월 만에 20만개 판매",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305117"
-    },
-    {
-     "title": "LG생활건강 '닥터노비드', 출시 7개월 만에 20만개 판매",
-     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126269"
-    },
-    {
-     "title": "LG생활건강 닥터노비드, 출시 7개월 만에 누적 판매 20만개 돌파",
-     "link": "https://www.ezyeconomy.com/news/articleView.html?idxno=242512"
-    },
-    {
-     "title": "LG생활건강 ‘닥터노비드’, 출시 7개월 만에 누적 판매량 20만 개 돌파",
-     "link": "https://www.fntimes.com/html/view.php?ud=20261204112206515b5b890e35c_18"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 15,
-   "spread": false,
-   "score": 53,
-   "reasons": [
-    "대형 IP·유통",
-    "뷰티",
-    "기사 6건"
-   ],
-   "trend": {
-    "latest": 0.92,
-    "baseline": 0.95,
-    "ratio": 0.96
-   },
-   "important": false
-  },
   {
    "id": "61c2a7390b",
    "brand": "LG전자",
@@ -481,13 +321,13 @@
    "important": false
   },
   {
-   "id": "4a9e38159f",
-   "brand": "완주",
+   "id": "877795f2d4",
+   "brand": "몬스타엑스",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[완주] 몬스타엑스, 2026 월드투어 완주",
+   "title": "[몬스타엑스] 2026 월드투어 완주",
    "date": "2026-12-08",
    "end": "2026-12-09",
    "first_seen": "2026-12-11",
@@ -891,50 +731,50 @@
    "important": false
   },
   {
-   "id": "8cd53db338",
+   "id": "a684531254",
    "brand": "스타벅스",
    "ip": "헬로키티",
    "round": null,
    "group": "출시",
    "category": "캐릭터",
    "title": "[스타벅스×헬로키티] MD 출시",
-   "date": "2026-11-19",
-   "end": "2026-12-31",
-   "first_seen": "2026-11-16",
-   "last_seen": "2026-11-25",
-   "limited": "기간한정",
+   "date": "2026-12-11",
+   "end": null,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-10",
+   "limited": "수량한정",
    "has_date": true,
-   "article_count": 23,
-   "link": "https://www.insight.co.kr/news/582211",
+   "article_count": 13,
+   "link": "https://www.viva100.com/article/20261201500454",
    "articles": [
     {
-     "title": "헬로키티와 손잡은 스타벅스 … \"연말 한정음료·굿즈 즐기세요\"",
-     "link": "https://www.mk.co.kr/article/12218224"
+     "title": "“크리스마스에도 헬로키티”…스타벅스, 홀케이크 사전 예약 내일 마감",
+     "link": "https://economist.co.kr/article/view/ecn202612100025"
     },
     {
-     "title": "스타벅스, 헬로키티와 만났다... 크리스마스 한정 라인업은?",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1193418"
+     "title": "'탱크데이' 논란 잊었나?... 스타벅스 '헬로키티 컵 2차' 행사 언제까지...",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1198010"
     },
     {
-     "title": "\"1분 만에 품절\"...스타벅스 헬로키티 굿즈, 오픈런에 리셀까지",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=321956"
+     "title": "[위클리비즈] \"헬로키티 컵에 담아드려요\"…스타벅스 연말 승부수",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612020221"
     },
     {
-     "title": "스타벅스-헬로키티 협업, 품절대란과 '리셀' 열풍으로 뜨겁다",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=886452"
+     "title": "“스타벅스 안 간다더니” 키티 굿즈는 8분 만에 품절…결제액도 올해 ...",
+     "link": "https://www.sedaily.com/article/20123159?ref=naver"
     },
     {
-     "title": "인기 되찾은 스타벅스 굿즈...'헬로키티 굿즈'에 오픈런",
-     "link": "https://www.livebiz.today/news/articleView.html?idxno=206688"
+     "title": "“이 컵 뭐길래, 공짜로 주던 컵이 4만원”…스타벅스 헬로키티 컵 ‘웃...",
+     "link": "https://www.mk.co.kr/article/12226912"
     }
    ],
    "verified": true,
    "collab": true,
-   "label_ok": true,
-   "recent_articles": 0,
+   "label_ok": false,
+   "recent_articles": 1,
    "signal": 95,
    "spread": true,
-   "score": 145,
+   "score": 143,
    "reasons": [
     "확산",
     "콜라보",
@@ -942,10 +782,14 @@
     "대형 IP·유통",
     "캐릭터",
     "일정 확정",
-    "기사 23건"
+    "기사 13건"
    ],
-   "important": true,
-   "ongoing": true
+   "trend": {
+    "latest": 2.0,
+    "baseline": 1.53,
+    "ratio": 1.31
+   },
+   "important": true
   },
   {
    "id": "c9469e39b4",
@@ -1058,13 +902,176 @@
    "important": false
   },
   {
-   "id": "e8ae87d6e0",
-   "brand": "문별",
+   "id": "8cd53db338",
+   "brand": "스타벅스",
+   "ip": "헬로키티",
+   "round": null,
+   "group": "출시",
+   "category": "캐릭터",
+   "title": "[스타벅스×헬로키티] MD 출시",
+   "date": "2026-11-19",
+   "end": "2026-12-31",
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-25",
+   "limited": "기간한정",
+   "has_date": true,
+   "article_count": 23,
+   "link": "https://www.insight.co.kr/news/582211",
+   "articles": [
+    {
+     "title": "헬로키티와 손잡은 스타벅스 … \"연말 한정음료·굿즈 즐기세요\"",
+     "link": "https://www.mk.co.kr/article/12218224"
+    },
+    {
+     "title": "스타벅스, 헬로키티와 만났다... 크리스마스 한정 라인업은?",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1193418"
+    },
+    {
+     "title": "\"1분 만에 품절\"...스타벅스 헬로키티 굿즈, 오픈런에 리셀까지",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=321956"
+    },
+    {
+     "title": "스타벅스-헬로키티 협업, 품절대란과 '리셀' 열풍으로 뜨겁다",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=886452"
+    },
+    {
+     "title": "인기 되찾은 스타벅스 굿즈...'헬로키티 굿즈'에 오픈런",
+     "link": "https://www.livebiz.today/news/articleView.html?idxno=206688"
+    }
+   ],
+   "verified": true,
+   "collab": true,
+   "label_ok": true,
+   "recent_articles": 0,
+   "signal": 95,
+   "spread": true,
+   "score": 145,
+   "reasons": [
+    "확산",
+    "콜라보",
+    "한정",
+    "대형 IP·유통",
+    "캐릭터",
+    "일정 확정",
+    "기사 23건"
+   ],
+   "important": true,
+   "ongoing": true
+  },
+  {
+   "id": "0cf90e1ad1",
+   "brand": "맘스터치",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "유통·식음료",
+   "title": "[맘스터치] 블루 아카이브",
+   "date": "2026-12-01",
+   "end": "2026-12-27",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "limited": "수량한정",
+   "has_date": true,
+   "article_count": 7,
+   "link": "https://theviewers.co.kr/View.aspx?No=4337086",
+   "articles": [
+    {
+     "title": "맘스터치, 블루 아카이브와 네 번째 협업…크리스마스 한정 굿즈 선보여",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065615871653912"
+    },
+    {
+     "title": "게임 팬심 잡는 맘스터치…블루 아카이브와 네 번째 협업",
+     "link": "https://www.sportsseoul.com/news/read/1653472?ref=naver"
+    },
+    {
+     "title": "아크릴 스탠드·LED 무드등·코롯토까지…맘스터치 블루 아카이브 협업...",
+     "link": "https://www.wikitree.co.kr/articles/1179302"
+    },
+    {
+     "title": "맘스터치, '블루 아카이브'와 네 번째 협업…크리스마스 한정판 굿즈 출...",
+     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90548"
+    },
+    {
+     "title": "맘스터치, 블루 아카이브 네 번째 협업…캐릭터 굿즈 4종 선보여",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141127"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 0,
+   "signal": 40,
+   "spread": false,
+   "score": 70,
+   "reasons": [
+    "콜라보",
+    "한정",
+    "일정 확정",
+    "기사 7건"
+   ],
+   "important": false,
+   "ongoing": true
+  },
+  {
+   "id": "13e4e82a09",
+   "brand": "신세계",
+   "ip": null,
+   "round": null,
+   "group": "팝업",
+   "category": "유통·식음료",
+   "title": "[신세계] 뷰티레스트 팝업스토어",
+   "date": "2026-12-04",
+   "end": "2026-12-17",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-06",
+   "limited": "기간한정",
+   "has_date": false,
+   "article_count": 15,
+   "link": "http://www.ikld.kr/news/articleView.html?idxno=345422",
+   "articles": [
+    {
+     "title": "시몬스, 신세계百 강남점에 ‘뷰티레스트 팝업스토어’ 오픈",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612041516192800038"
+    },
+    {
+     "title": "시몬스, 신세계百 강남점에 뷰티레스트 팝업…프리미엄 매트리스 판매 ...",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=329978"
+    },
+    {
+     "title": "시몬스·에몬스, 신세계백화점 강남점에 '뷰티레스트 팝업스토어' 오픈...",
+     "link": "https://www.wsobi.com/news/articleView.html?idxno=400165"
+    },
+    {
+     "title": "시몬스, 신세계백화점 강남점에 뷰티레스트 팝업스토어 오픈",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245149"
+    },
+    {
+     "title": "시몬스, 신세계百 강남점에 ‘뷰티레스트 팝업스토어’ 문 열어",
+     "link": "https://www.seoultimes.news/news/article.html?no=2000103103"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 0,
+   "signal": 25,
+   "spread": false,
+   "score": 65,
+   "reasons": [
+    "이벤트·발표",
+    "기사 15건"
+   ],
+   "important": true,
+   "ongoing": true
+  },
+  {
+   "id": "f4c8927e8c",
+   "brand": "홍콩",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[문별] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
+   "title": "[홍콩] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
    "date": "2026-12-14",
    "end": null,
    "first_seen": "2026-12-09",
@@ -1153,13 +1160,13 @@
    "important": false
   },
   {
-   "id": "44d5684991",
-   "brand": "한중일",
+   "id": "3a255ae5de",
+   "brand": "더보이즈",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[한중일] 더보이즈 영훈, 한중일 단독 팬미팅 연다",
+   "title": "[더보이즈] 영훈, 한중일 단독 팬미팅 연다",
    "date": "2026-12-18",
    "end": null,
    "first_seen": "2026-12-11",
@@ -1459,11 +1466,6 @@
     "일정 확정",
     "기사 16건"
    ],
-   "trend": {
-    "latest": 60.45,
-    "baseline": 58.77,
-    "ratio": 1.03
-   },
    "important": true
   }
  ]
