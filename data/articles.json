@@ -1,7 +1,51 @@
 {
- "updated_at": "2026-12-12T02:30:34+09:00",
- "count": 7517,
+ "updated_at": "2026-12-12T04:11:46+09:00",
+ "count": 7522,
  "articles": [
+  {
+   "title": "장원영, 배그에서도 '럭키비키'…제대로 걷지도 못하는데 1등 [MD★스타...",
+   "link": "https://www.mydaily.co.kr/page/view/2026120517073867450",
+   "published_at": "2026-12-12T03:45:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-12T04:11:46+09:00",
+   "event_start": "2027-01-29",
+   "event_end": null
+  },
+  {
+   "title": "\"5억짜리 차 타면서 인성은 싸구려\"…주차장 3칸 차지한 벤틀리에 '공분...",
+   "link": "https://www.news1.kr/society/general-society/6383950",
+   "published_at": "2026-12-12T03:30:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-12T04:11:46+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"믿을 수 있겠는가\" 안세영 탈락에 전 세계가 놀랐다! BWF도 佛·中·日·...",
+   "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024866",
+   "published_at": "2026-12-12T03:30:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-12T04:11:46+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "홍대에 모습을 드러낼 탐정들? 엘리멘타 '실버 팰리스' 필오프 이벤트에...",
+   "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=228944",
+   "published_at": "2026-12-12T03:28:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-12T04:11:46+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "서울 성수 가볼만한곳 디즈니 연말 특별 팝업스토어, 점등식부터 레고 ...",
    "link": "https://www.ftimes.kr/news/articleView.html?idxno=41650",
@@ -28893,7 +28937,9 @@
    "queries": [
     "LG전자 신제품 공개"
    ],
-   "collected_at": "2026-12-08T10:10:21+09:00"
+   "collected_at": "2026-12-08T10:10:21+09:00",
+   "event_start": null,
+   "event_end": null
   },
   {
    "title": "[CES 2027] 사운드바 한 대로 시작..방에 맞춰 입체음향 확장",
@@ -67264,6 +67310,17 @@
     "출시 예정 콜라보"
    ],
    "collected_at": "2026-12-11T17:54:26+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"두 남자의 특별한 만남\" 진해성·안성훈, 12월 12일 '투맨쇼' 개최…팬...",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16273828",
+   "published_at": "2026-11-11T15:18:00+09:00",
+   "queries": [
+    "콘서트 티켓팅"
+   ],
+   "collected_at": "2026-12-12T04:11:46+09:00",
    "event_start": null,
    "event_end": null
   },

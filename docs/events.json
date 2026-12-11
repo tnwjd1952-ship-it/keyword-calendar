@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T02:32:17+09:00",
+ "updated_at": "2026-12-12T04:13:40+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -62,17 +62,17 @@
   },
   {
    "rank": 7,
-   "keyword": "영훈 더보이즈 영훈",
+   "keyword": "더보이즈 더보이즈 한중일",
    "change": "new",
    "diff": 0,
    "articles": 6,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298629",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%98%81%ED%9B%88%20%EB%8D%94%EB%B3%B4%EC%9D%B4%EC%A6%88%20%EC%98%81%ED%9B%88"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%8D%94%EB%B3%B4%EC%9D%B4%EC%A6%88%20%EB%8D%94%EB%B3%B4%EC%9D%B4%EC%A6%88%20%ED%95%9C%EC%A4%91%EC%9D%BC"
   },
   {
    "rank": 8,
    "keyword": "홍이삭 홍이삭 소극장",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 5,
    "link": "https://www.newsis.com/view/NISX20261211_0003906034",
@@ -89,12 +89,12 @@
   },
   {
    "rank": 10,
-   "keyword": "홍콩 문별 홍콩",
-   "change": "same",
+   "keyword": "문별 문별 홍콩",
+   "change": "new",
    "diff": 0,
    "articles": 5,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296909",
-   "search": "https://search.naver.com/search.naver?where=news&query=%ED%99%8D%EC%BD%A9%20%EB%AC%B8%EB%B3%84%20%ED%99%8D%EC%BD%A9"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%AC%B8%EB%B3%84%20%EB%AC%B8%EB%B3%84%20%ED%99%8D%EC%BD%A9"
   }
  ],
  "events": [
@@ -321,13 +321,13 @@
    "important": false
   },
   {
-   "id": "877795f2d4",
-   "brand": "몬스타엑스",
+   "id": "4a9e38159f",
+   "brand": "완주",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[몬스타엑스] 2026 월드투어 완주",
+   "title": "[완주] 몬스타엑스, 2026 월드투어 완주",
    "date": "2026-12-08",
    "end": "2026-12-09",
    "first_seen": "2026-12-11",
@@ -1065,13 +1065,13 @@
    "ongoing": true
   },
   {
-   "id": "f4c8927e8c",
-   "brand": "홍콩",
+   "id": "e8ae87d6e0",
+   "brand": "문별",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[홍콩] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
+   "title": "[문별] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
    "date": "2026-12-14",
    "end": null,
    "first_seen": "2026-12-09",
@@ -1117,13 +1117,13 @@
    "important": false
   },
   {
-   "id": "dc5479908d",
-   "brand": "KSPO",
+   "id": "c219ed0b05",
+   "brand": "아이브",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[KSPO] 아이브, 2027년 KSPO 돔 앙코르 콘서트…",
+   "title": "[아이브] 2027년 KSPO 돔 앙코르 콘서트…",
    "date": "2026-12-16",
    "end": "2026-12-31",
    "first_seen": "2026-12-11",
@@ -1160,13 +1160,13 @@
    "important": false
   },
   {
-   "id": "c251075697",
-   "brand": "영훈",
+   "id": "3a255ae5de",
+   "brand": "더보이즈",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[영훈] 더보이즈 영훈, 한중일 단독 팬미팅 연다",
+   "title": "[더보이즈] 영훈, 한중일 단독 팬미팅 연다",
    "date": "2026-12-18",
    "end": null,
    "first_seen": "2026-12-11",
@@ -1212,13 +1212,13 @@
    "important": false
   },
   {
-   "id": "662ff202fe",
-   "brand": "양준일",
+   "id": "0bdf79c375",
+   "brand": "크리스마스",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
+   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
    "date": "2026-12-25",
    "end": null,
    "first_seen": "2026-11-17",
