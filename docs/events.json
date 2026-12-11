@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T19:40:37+09:00",
+ "updated_at": "2026-12-11T21:23:13+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -9,7 +9,7 @@
   {
    "rank": 1,
    "keyword": "맥도날드×치이카와",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 41,
    "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990170.html",
@@ -18,7 +18,7 @@
   {
    "rank": 2,
    "keyword": "세븐일레븐×헬로키티",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 22,
    "link": "https://zdnet.co.kr/view/?no=20261209085157",
@@ -27,7 +27,7 @@
   {
    "rank": 3,
    "keyword": "BBQ 쏘이뿜",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 13,
    "link": "https://www.newsis.com/view/NISX20261211_0003904843",
@@ -35,66 +35,66 @@
   },
   {
    "rank": 4,
-   "keyword": "젠틀몬스터 AI 안경",
+   "keyword": "전석 전석 매진",
    "change": "new",
    "diff": 0,
+   "articles": 8,
+   "link": "https://www.slist.kr/news/articleView.html?idxno=788087",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EC%84%9D%20%EC%A0%84%EC%84%9D%20%EB%A7%A4%EC%A7%84"
+  },
+  {
+   "rank": 5,
+   "keyword": "젠틀몬스터 AI 안경",
+   "change": "down",
+   "diff": 1,
    "articles": 7,
    "link": "https://www.jasm.co.kr/news/view/328008/?sc=Naver",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%A0%ED%8B%80%EB%AA%AC%EC%8A%A4%ED%84%B0%20AI%20%EC%95%88%EA%B2%BD"
   },
   {
-   "rank": 5,
-   "keyword": "메가커피 겨울 신메뉴",
+   "rank": 6,
+   "keyword": "더보이즈 더보이즈 영훈",
    "change": "new",
    "diff": 0,
+   "articles": 6,
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298629",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%8D%94%EB%B3%B4%EC%9D%B4%EC%A6%88%20%EB%8D%94%EB%B3%B4%EC%9D%B4%EC%A6%88%20%EC%98%81%ED%9B%88"
+  },
+  {
+   "rank": 7,
+   "keyword": "빙그레 복단지 에디션",
+   "change": "new",
+   "diff": 0,
+   "articles": 6,
+   "link": "https://www.ngonews.kr/news/articleView.html?idxno=245743",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%B9%99%EA%B7%B8%EB%A0%88%20%EB%B3%B5%EB%8B%A8%EC%A7%80%20%EC%97%90%EB%94%94%EC%85%98"
+  },
+  {
+   "rank": 8,
+   "keyword": "소극장 소극장 홍이삭",
+   "change": "new",
+   "diff": 0,
+   "articles": 5,
+   "link": "https://www.newsis.com/view/NISX20261211_0003906034",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%86%8C%EA%B7%B9%EC%9E%A5%20%EC%86%8C%EA%B7%B9%EC%9E%A5%20%ED%99%8D%EC%9D%B4%EC%82%AD"
+  },
+  {
+   "rank": 9,
+   "keyword": "메가커피 겨울 신메뉴",
+   "change": "down",
+   "diff": 4,
    "articles": 5,
    "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142013",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%A9%94%EA%B0%80%EC%BB%A4%ED%94%BC%20%EA%B2%A8%EC%9A%B8%20%EC%8B%A0%EB%A9%94%EB%89%B4"
   },
   {
-   "rank": 6,
-   "keyword": "닌텐도 스위치 가이더스 제로",
+   "rank": 10,
+   "keyword": "홍콩 문별 홍콩",
    "change": "new",
    "diff": 0,
    "articles": 5,
-   "link": "https://view.asiae.co.kr/article/2026121110475520758",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%8B%8C%ED%85%90%EB%8F%84%20%EC%8A%A4%EC%9C%84%EC%B9%98%20%EA%B0%80%EC%9D%B4%EB%8D%94%EC%8A%A4%20%EC%A0%9C%EB%A1%9C"
-  },
-  {
-   "rank": 7,
-   "keyword": "빙그레 바나나맛우유 에디션",
-   "change": "new",
-   "diff": 0,
-   "articles": 4,
-   "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142071",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%B9%99%EA%B7%B8%EB%A0%88%20%EB%B0%94%EB%82%98%EB%82%98%EB%A7%9B%EC%9A%B0%EC%9C%A0%20%EC%97%90%EB%94%94%EC%85%98"
-  },
-  {
-   "rank": 8,
-   "keyword": "롯데리아 오늘만큼은 울어도 떼",
-   "change": "new",
-   "diff": 0,
-   "articles": 4,
-   "link": "https://www.etnews.com/20261210000121",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A1%AF%EB%8D%B0%EB%A6%AC%EC%95%84%20%EC%98%A4%EB%8A%98%EB%A7%8C%ED%81%BC%EC%9D%80%20%EC%9A%B8%EC%96%B4%EB%8F%84%20%EB%96%BC"
-  },
-  {
-   "rank": 9,
-   "keyword": "아모레퍼시픽 에이피 클렌저",
-   "change": "new",
-   "diff": 0,
-   "articles": 4,
-   "link": "https://hbnpress.com/news/view/1065573795055534",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%95%84%EB%AA%A8%EB%A0%88%ED%8D%BC%EC%8B%9C%ED%94%BD%20%EC%97%90%EC%9D%B4%ED%94%BC%20%ED%81%B4%EB%A0%8C%EC%A0%80"
-  },
-  {
-   "rank": 10,
-   "keyword": "신세계 콩제슬래드 센텀시티점",
-   "change": "new",
-   "diff": 0,
-   "articles": 3,
-   "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028821",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%8B%A0%EC%84%B8%EA%B3%84%20%EC%BD%A9%EC%A0%9C%EC%8A%AC%EB%9E%98%EB%93%9C%20%EC%84%BC%ED%85%80%EC%8B%9C%ED%8B%B0%EC%A0%90"
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296909",
+   "search": "https://search.naver.com/search.naver?where=news&query=%ED%99%8D%EC%BD%A9%20%EB%AC%B8%EB%B3%84%20%ED%99%8D%EC%BD%A9"
   }
  ],
  "events": [
@@ -272,7 +272,7 @@
    "last_seen": "2026-12-08",
    "limited": "상시",
    "has_date": true,
-   "article_count": 14,
+   "article_count": 16,
    "link": "https://thetracker.co.kr/View.aspx?No=4347783",
    "articles": [
     {
@@ -302,11 +302,11 @@
    "recent_articles": 0,
    "signal": 10,
    "spread": false,
-   "score": 59,
+   "score": 60,
    "reasons": [
     "테크",
     "일정 확정",
-    "기사 14건"
+    "기사 16건"
    ],
    "trend": {
     "latest": 54.81,
@@ -316,56 +316,56 @@
    "important": true
   },
   {
-   "id": "45c5d799e6",
+   "id": "a40f56b4e2",
    "brand": "아모레퍼시픽",
    "ip": null,
    "round": null,
-   "group": "출시",
-   "category": "뷰티",
-   "title": "[아모레퍼시픽] 아세페",
+   "group": "세일",
+   "category": "쇼핑·세일",
+   "title": "[아모레퍼시픽] 아모레 세일 페스타",
    "date": "2026-12-07",
    "end": "2026-12-22",
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-07",
-   "limited": "수량한정",
-   "has_date": false,
-   "article_count": 21,
+   "limited": "기간한정",
+   "has_date": true,
+   "article_count": 26,
    "link": "https://view.asiae.co.kr/article/2026120709092957014",
    "articles": [
     {
-     "title": "아모레몰, 헌터 협업 상품부터 주 7일 배송까지…온라인 경쟁력 강화",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215766"
-    },
-    {
      "title": "아모레몰, 겨울 할인 행사 '아세페' 개최…헌터 협업 굿즈·단독 상품 8...",
      "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141691"
+    },
+    {
+     "title": "아모레몰, '세일 페스타' 개최…SSG닷컴, 멤버십 감사제 진행 [유통 PICK...",
+     "link": "https://www.newspost.kr/news/articleView.html?idxno=228169"
     },
     {
      "title": "아모레몰, 겨울 '아모레 세일 페스타' 개최…헌터 협업·주7일 배송",
      "link": "https://www.news2day.co.kr/article/20261207500213"
     },
     {
-     "title": "헌터 한정판부터 단독 상품 84종까지… 아모레몰, 연말 쇼핑 수요 공략",
-     "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=6401"
+     "title": "아모레몰, 겨울 할인 행사 '아세페' 개최…주 7일 배송",
+     "link": "https://www.cnbizm.com/news/articleView.html?idxno=323973"
     },
     {
-     "title": "아모레몰, '2026 Winter 아모레 세일 페스타' 개최... 헌터 협업 컬렉션...",
-     "link": "https://www.insight.co.kr/news/585138"
+     "title": "아모레몰, '2026 윈터 아모레 세일 페스타' 개최",
+     "link": "http://www.techholic.co.kr/news/articleView.html?idxno=223968"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
    "recent_articles": 0,
-   "signal": 45,
+   "signal": 55,
    "spread": false,
    "score": 95,
    "reasons": [
     "콜라보",
     "한정",
     "대형 IP·유통",
-    "뷰티",
-    "기사 21건"
+    "일정 확정",
+    "기사 26건"
    ],
    "trend": {
     "latest": 4.48,
@@ -375,20 +375,20 @@
    "important": true
   },
   {
-   "id": "cd49e92b71",
+   "id": "247bb0acbf",
    "brand": "LG전자",
    "ip": null,
    "round": null,
    "group": "발표",
    "category": "테크",
-   "title": "[LG전자] 더 프리뷰",
+   "title": "[LG전자] 에이전틱 AI",
    "date": "2026-12-07",
-   "end": null,
+   "end": "2026-12-08",
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-07",
    "limited": "상시",
    "has_date": false,
-   "article_count": 15,
+   "article_count": 13,
    "link": "http://www.popcornnews.net/news/articleView.html?idxno=142971",
    "articles": [
     {
@@ -408,8 +408,8 @@
      "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269507"
     },
     {
-     "title": "LG전자, CES 2027 개막 전 단독 행사 '더 프리뷰' 첫 개최",
-     "link": "https://www.hankookilbo.com/news/article/A2026120710320005953?did=NA"
+     "title": "LG전자, CES 2027 앞서 단독 행사 개최...에이전틱 AI·마이크로 RGB TV 공...",
+     "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=274708"
     }
    ],
    "verified": true,
@@ -418,11 +418,11 @@
    "recent_articles": 0,
    "signal": 15,
    "spread": false,
-   "score": 65,
+   "score": 63,
    "reasons": [
     "한정",
     "테크",
-    "기사 15건"
+    "기사 13건"
    ],
    "trend": {
     "latest": 54.81,
@@ -481,45 +481,49 @@
    "important": false
   },
   {
-   "id": "1802edbdfa",
-   "brand": "GS25",
+   "id": "877795f2d4",
+   "brand": "몬스타엑스",
    "ip": null,
    "round": null,
-   "group": "출시",
-   "category": "유통·식음료",
-   "title": "[GS25] 겨울 제철 딸기 디저트 출시",
+   "group": "공연",
+   "category": "공연·티켓",
+   "title": "[몬스타엑스] 2026 월드투어 완주",
    "date": "2026-12-08",
-   "end": null,
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
-   "limited": "상시",
+   "end": "2026-12-09",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "limited": "기간한정",
    "has_date": true,
-   "article_count": 3,
-   "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=6409",
+   "article_count": 4,
+   "link": "http://www.atstar1.com/news/articleView.html?idxno=6041806",
    "articles": [
     {
-     "title": "GS25, '딸기 디저트 페스티벌' 개막…신상 딸기 디저트 라인업 '눈길'",
-     "link": "http://www.bizwnews.com/news/articleView.html?idxno=154417"
+     "title": "몬스타엑스, 2026 월드투어 완주",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612110166"
     },
     {
-     "title": "[유통소식] GS25, 겨울 제철 딸기 디저트 출시",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2123683"
+     "title": "몬스타엑스, 월드투어 ‘더 엑스 : 넥서스’ 앙코르까지 완주..“무대 오...",
+     "link": "http://www.breaknews.com/1259168"
     },
     {
-     "title": "GS25, 딸기 디저트 잇달아 출시…샌드위치·아이스크림 선보여",
-     "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=6409"
+     "title": "몬스타엑스, 약 1년간 월드투어 완주…전 세계 몬베베 만났다",
+     "link": "https://www.sidae.com/article/2026121115331041831"
+    },
+    {
+     "title": "몬스타엑스, 군백기도 못 막은 화력…월드투어 완주",
+     "link": "http://www.atstar1.com/news/articleView.html?idxno=6041806"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 1,
+   "recent_articles": 4,
    "signal": 10,
    "spread": false,
-   "score": 30,
+   "score": 33,
    "reasons": [
     "일정 확정",
-    "기사 3건"
+    "기사 4건"
    ],
    "important": false
   },
@@ -839,37 +843,37 @@
    "important": false
   },
   {
-   "id": "9fc7b8c06b",
-   "brand": "젠틀몬스터",
+   "id": "fcae05f73f",
+   "brand": "롯데리아",
    "ip": null,
    "round": null,
    "group": "출시",
    "category": "유통·식음료",
-   "title": "[젠틀몬스터] 구글·삼성전자와 만든 'AI 안경'…",
+   "title": "[롯데리아] 오늘만큼은 울어도 떼",
    "date": "2026-12-10",
    "end": null,
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
-   "limited": "상시",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "limited": "기간한정",
    "has_date": true,
    "article_count": 4,
-   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16297031",
+   "link": "https://www.etnews.com/20261210000121",
    "articles": [
     {
-     "title": "젠틀몬스터, 구글·삼성전자와 만든 'AI 안경' 공식 출시",
-     "link": "http://www.breaknews.com/1259004"
+     "title": "롯데리아, 크리스마스 앞두고 이색 감자튀김 공개…한정 메뉴로 연말 공...",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065603697466493"
     },
     {
-     "title": "젠틀몬스터, 구글·삼성과 만든 AI 안경 출시...음성으로 제미나이 호출...",
-     "link": "https://www.thebigdata.co.kr/view.php?ud=202612110926103230ecbf9426b_23"
+     "title": "‘오늘만큼은 울어도 떼’…롯데리아, 크리스마스 감튀 패키지 출시",
+     "link": "https://www.sportsseoul.com/news/read/1655753?ref=naver"
     },
     {
-     "title": "스마트폰 꺼내지 않고 번역·촬영까지⋯젠틀몬스터 AI 안경 출시",
-     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602953"
+     "title": "롯데리아, '오늘만큼은 울어도 떼'…크리스마스 시즌 한정 메뉴 출시",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142005"
     },
     {
-     "title": "젠틀몬스터 AI 안경 10일 출시…삼성전자·구글 협업, 구매 전 확인할 5...",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16297031"
+     "title": "감자튀김에 소프트콘 조합…롯데리아, 크리스마스 한정 메뉴 출시",
+     "link": "https://www.etnews.com/20261210000121"
     }
    ],
    "verified": true,
@@ -880,7 +884,7 @@
    "spread": false,
    "score": 48,
    "reasons": [
-    "콜라보",
+    "한정",
     "일정 확정",
     "기사 4건"
    ],
@@ -1002,58 +1006,351 @@
    "important": true
   },
   {
-   "id": "0cf90e1ad1",
-   "brand": "맘스터치",
+   "id": "417e28639e",
+   "brand": "소극장",
    "ip": null,
    "round": null,
-   "group": "출시",
-   "category": "유통·식음료",
-   "title": "[맘스터치] 블루 아카이브",
-   "date": "2026-12-01",
-   "end": "2026-12-27",
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
-   "limited": "수량한정",
+   "group": "공연",
+   "category": "공연·티켓",
+   "title": "[소극장] 홍이삭, 연말 소극장 콘서트 '결' 오늘 개막……",
+   "date": "2026-12-11",
+   "end": null,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "limited": "상시",
    "has_date": true,
-   "article_count": 7,
-   "link": "https://theviewers.co.kr/View.aspx?No=4337086",
+   "article_count": 5,
+   "link": "https://www.newsis.com/view/NISX20261211_0003906034",
    "articles": [
     {
-     "title": "맘스터치, 블루 아카이브와 네 번째 협업…크리스마스 한정 굿즈 선보여",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065615871653912"
+     "title": "'2026 하성운 팬미팅', 3분 만 전석 매진 '기염'",
+     "link": "http://www.tvdaily.co.kr/read.php3?aid=17969892801813270010"
     },
     {
-     "title": "게임 팬심 잡는 맘스터치…블루 아카이브와 네 번째 협업",
-     "link": "https://www.sportsseoul.com/news/read/1653472?ref=naver"
+     "title": "홍이삭, 연말 소극장 콘서트 '결' 오늘 개막…9회 전석 매진",
+     "link": "https://www.newsis.com/view/NISX20261211_0003906034"
     },
     {
-     "title": "아크릴 스탠드·LED 무드등·코롯토까지…맘스터치 블루 아카이브 협업...",
-     "link": "https://www.wikitree.co.kr/articles/1179302"
+     "title": "홍이삭, 소극장 콘서트 '결' 개막",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893248"
     },
     {
-     "title": "맘스터치, '블루 아카이브'와 네 번째 협업…크리스마스 한정판 굿즈 출...",
-     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90548"
+     "title": "홍이삭, 소극장 콘서트 '결' 오늘 개막",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298590"
     },
     {
-     "title": "맘스터치, 블루 아카이브 네 번째 협업…캐릭터 굿즈 4종 선보여",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141127"
+     "title": "홍이삭, 소극장 콘서트 오늘 개막",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612110092"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 5,
+   "signal": 50,
+   "spread": true,
+   "score": 76,
+   "reasons": [
+    "확산",
+    "일정 확정",
+    "기사 5건"
+   ],
+   "important": false
+  },
+  {
+   "id": "f4c8927e8c",
+   "brand": "홍콩",
+   "ip": null,
+   "round": null,
+   "group": "공연",
+   "category": "공연·티켓",
+   "title": "[홍콩] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
+   "date": "2026-12-14",
+   "end": null,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 5,
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296909",
+   "articles": [
+    {
+     "title": "마마무 문별, 내년 1월 16일 홍콩 팬들과 재회한다..단독 팬미팅 확정",
+     "link": "http://www.osen.co.kr/article/G1112921120"
+    },
+    {
+     "title": "마마무 문별, 홍콩 팬미팅으로 새해 연다…1월 16일 개최",
+     "link": "http://www.celuvmedia.com/article.php?aid=1796769825532283007"
+    },
+    {
+     "title": "문별, 내년 1월 홍콩 팬미팅",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612090022"
+    },
+    {
+     "title": "문별, 홍콩 단독 팬미팅 개최…'약 9개월 만' 현지 팬들과 재회",
+     "link": "https://mhnse.com/news/articleView.html?idxno=1729953"
+    },
+    {
+     "title": "문별, 2027년 홍콩 단독 팬미팅 연다",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296909"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 5,
+   "signal": 25,
+   "spread": false,
+   "score": 51,
+   "reasons": [
+    "한정",
+    "일정 확정",
+    "기사 5건"
+   ],
+   "important": false
+  },
+  {
+   "id": "dc5479908d",
+   "brand": "KSPO",
+   "ip": null,
+   "round": null,
+   "group": "공연",
+   "category": "공연·티켓",
+   "title": "[KSPO] 아이브, 2027년 KSPO 돔 앙코르 콘서트…",
+   "date": "2026-12-16",
+   "end": "2026-12-31",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "limited": "기간한정",
+   "has_date": true,
+   "article_count": 3,
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298833",
+   "articles": [
+    {
+     "title": "아이브, KSPO DOME서 월드투어 피날레…앙코르 공연 개최",
+     "link": "https://enter.etoday.co.kr/news/view/306531"
+    },
+    {
+     "title": "아이브, 내년 1월 KSPO DOME 재입성…월드투어 앙코르 3일간 개최",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789085"
+    },
+    {
+     "title": "아이브, 2027년 KSPO 돔 앙코르 콘서트 연다",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298833"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 3,
+   "signal": 10,
+   "spread": false,
+   "score": 30,
+   "reasons": [
+    "일정 확정",
+    "기사 3건"
+   ],
+   "important": false
+  },
+  {
+   "id": "3a255ae5de",
+   "brand": "더보이즈",
+   "ip": null,
+   "round": null,
+   "group": "공연",
+   "category": "공연·티켓",
+   "title": "[더보이즈] 영훈, 한중일 단독 팬미팅 연다",
+   "date": "2026-12-18",
+   "end": null,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 6,
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298629",
+   "articles": [
+    {
+     "title": "더보이즈 영훈, 데뷔 9주년 이어 반가운 소식…한중일 팬미팅 개최",
+     "link": "http://www.atstar1.com/news/articleView.html?idxno=6041791"
+    },
+    {
+     "title": "더보이즈 영훈, 2027년 시작을 팬들과 함께…한중일 단독 팬미팅 개최",
+     "link": "https://star.ytn.co.kr/_sn/0117_202612111028241139"
+    },
+    {
+     "title": "더보이즈 영훈, 5개월 만에 ♥더비 또 만난다…새해 한중일 단독 팬미팅...",
+     "link": "https://www.heraldmuse.com/article/10966506?ref=naver"
+    },
+    {
+     "title": "더보이즈 영훈, 2027년 한중일 단독 팬미팅 개최",
+     "link": "https://sports.donga.com/ent/article/all/20261211/135182240/1"
+    },
+    {
+     "title": "더보이즈 영훈, 내년 한중일 단독 팬미팅 개최",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612110124"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 6,
+   "signal": 25,
+   "spread": false,
+   "score": 53,
+   "reasons": [
+    "한정",
+    "일정 확정",
+    "기사 6건"
+   ],
+   "important": false
+  },
+  {
+   "id": "0bdf79c375",
+   "brand": "크리스마스",
+   "ip": null,
+   "round": null,
+   "group": "공연",
+   "category": "공연·티켓",
+   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
+   "date": "2026-12-25",
+   "end": null,
+   "first_seen": "2026-11-17",
+   "last_seen": "2026-11-18",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 3,
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16278886",
+   "articles": [
+    {
+     "title": "크리스마스 콘서트 예고한 양준일, 팬들과 특별한 연말 약속에 스타트렌...",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=564809"
+    },
+    {
+     "title": "양준일, 스타트렌드 투표 1위에 '약속된 크리스마스' 콘서트 소식까지…...",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=564455"
+    },
+    {
+     "title": "양준일 4주 연속 1위, 팬들이 기다린 크리스마스 콘서트도 확정…성리·...",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16278886"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
    "recent_articles": 0,
-   "signal": 40,
+   "signal": 10,
    "spread": false,
-   "score": 70,
+   "score": 30,
    "reasons": [
-    "콜라보",
+    "일정 확정",
+    "기사 3건"
+   ],
+   "important": false
+  },
+  {
+   "id": "dd952c837d",
+   "brand": "전석",
+   "ip": null,
+   "round": null,
+   "group": "공연",
+   "category": "공연·티켓",
+   "title": "[전석] 변우석, 서울 앵콜 팬미팅도 전석 매진…5개월…",
+   "date": "2026-12-30",
+   "end": null,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-11",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 23,
+   "link": "https://www.slist.kr/news/articleView.html?idxno=788087",
+   "articles": [
+    {
+     "title": "김재원 1년 만에 국내 팬미팅… 전석 매진",
+     "link": "https://sports.donga.com/ent/article/all/20261211/135187220/1"
+    },
+    {
+     "title": "김재원, 12월 30일 연말 팬미팅 전석 매진...티켓 파워 입증",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789086"
+    },
+    {
+     "title": "김재원 연말 팬미팅 'Party' 전석 매진",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298817"
+    },
+    {
+     "title": "태민, 월드투어 ‘리미널’ 카자흐스탄 알마티 공연 전석 매진",
+     "link": "https://sports.khan.co.kr/article/202612100535013?pt=nv"
+    },
+    {
+     "title": "'新 한류 아이콘' 박시우, 첫 단독 아시아 팬미팅 투어 전석 매진",
+     "link": "http://www.osen.co.kr/article/G1112921259"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 8,
+   "signal": 65,
+   "spread": true,
+   "score": 105,
+   "reasons": [
+    "확산",
     "한정",
     "일정 확정",
-    "기사 7건"
+    "기사 23건"
    ],
-   "important": false,
-   "ongoing": true
+   "important": true
+  },
+  {
+   "id": "5a67ae7e29",
+   "brand": "매진",
+   "ip": null,
+   "round": null,
+   "group": "티켓팅",
+   "category": "공연·티켓",
+   "title": "[매진] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
+   "date": "2026-12-30",
+   "end": null,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-11",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 6,
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296372",
+   "articles": [
+    {
+     "title": "김재원, 연말 팬미팅 예매 오픈 직후 전석 매진",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612110192"
+    },
+    {
+     "title": "박시우 홍콩 팬미팅, 예매 시작과 동시에 전석 매진",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296985"
+    },
+    {
+     "title": "변우석, 서울서 앵콜 팬미팅…선예매 전석 매진",
+     "link": "https://www.xportsnews.com/article/2227097"
+    },
+    {
+     "title": "변우석, 서울 앵콜 팬미팅 선예매 전석 매진",
+     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5066804"
+    },
+    {
+     "title": "변우석, 아시아 팬미팅 투어 서울 앵콜 팬미팅 전석 매진…선예매만으...",
+     "link": "https://star.ytn.co.kr/_sn/0117_202612081120010837"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 2,
+   "signal": 50,
+   "spread": true,
+   "score": 78,
+   "reasons": [
+    "확산",
+    "일정 확정",
+    "기사 6건"
+   ],
+   "important": false
   },
   {
    "id": "81c976b9c4",
@@ -1110,41 +1407,41 @@
    "important": false
   },
   {
-   "id": "9cf7c37c67",
+   "id": "f225becdc7",
    "brand": "삼성전자",
    "ip": null,
    "round": null,
    "group": "발표",
    "category": "테크",
-   "title": "[삼성전자] 더 퍼스트 룩",
-   "date": "2027-01-04",
+   "title": "[삼성전자] 더 퍼스트룩",
+   "date": "2027-01-05",
    "end": null,
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-04",
    "limited": "상시",
    "has_date": true,
-   "article_count": 17,
-   "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720217",
+   "article_count": 16,
+   "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733780",
    "articles": [
     {
-     "title": "삼성전자, 내년 1월 4일 '더 퍼스트 룩 2027' 개최… AI 신제품 공개",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363814"
+     "title": "삼성전자, CES 2027서 AI 신제품 공개…노태문 사장 비전 발표",
+     "link": "http://www.kjdaily.com/article.php?aid=1796311727694259276"
     },
     {
-     "title": "삼성전자, CES 2027 앞두고 단독 행사 '더 퍼스트 룩 2027' 개최",
-     "link": "https://www.betanews.net/article/view/beta202612030057"
+     "title": "삼성전자, CES 2027 앞서 AI TV 신제품 공개…한국시간 1월 5일 정오 생중...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849593"
     },
     {
-     "title": "삼성전자, CES 2027 앞서 '더 퍼스트 룩' 개최…AI 신제품 공개",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=202612031629121761de3f0aa1be_7"
+     "title": "삼성전자, CES 2027 앞서 DX 사업 방향·AI 신제품 공개",
+     "link": "https://www.discoverynews.kr/news/articleView.html?idxno=1108706"
     },
     {
-     "title": "60주년 맞는 CES…삼성, 개막 이틀 전 AI 신제품 공개",
-     "link": "https://www.hani.co.kr/arti/economy/marketing/1290391.html"
+     "title": "삼성전자, CES 앞서 단독 행사…차세대 AI TV 공개",
+     "link": "http://www.metroseoul.co.kr/article/20261203500351"
     },
     {
-     "title": "[CES 2027] 삼성전자, 美서 '더 퍼스트 룩' 개최…AI 기반 신제품 공개",
-     "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134513"
+     "title": "삼성전자, CES 앞서 '더 퍼스트룩' 열고 AI TV 등 신제품 공개 예정",
+     "link": "http://www.paxetv.com/news/articleView.html?idxno=288582"
     }
    ],
    "verified": true,
@@ -1160,7 +1457,7 @@
     "대형 발표회",
     "테크",
     "일정 확정",
-    "기사 17건"
+    "기사 16건"
    ],
    "trend": {
     "latest": 60.45,
