@@ -1,7 +1,29 @@
 {
- "updated_at": "2026-12-13T01:06:52+09:00",
- "count": 7728,
+ "updated_at": "2026-12-13T02:31:30+09:00",
+ "count": 7730,
  "articles": [
+  {
+   "title": "갤럭시 워치, 아이폰과 무료로 연결…알림·음악은 되지만 ECG·혈압은 빠...",
+   "link": "https://www.wikitree.co.kr/articles/1182747",
+   "published_at": "2026-12-13T02:10:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-13T02:31:30+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "KCS 커뮤니티 서비스 OC, 12월 12일 부에나파크서 시민권 신청 무료 지원...",
+   "link": "https://www.radiokorea.com/news/article.php?uid=510189",
+   "published_at": "2026-12-13T01:36:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-13T02:31:30+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "테슬라 사이버캡, 오스틴선 취재진 없이 조용히 데뷔…마이애미선 200대...",
    "link": "https://www.wikitree.co.kr/articles/1182739",

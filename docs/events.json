@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T01:08:35+09:00",
+ "updated_at": "2026-12-13T02:33:21+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -53,12 +53,12 @@
   },
   {
    "rank": 6,
-   "keyword": "한중일 더보이즈 한중일",
+   "keyword": "영훈 더보이즈 한중일",
    "change": "new",
    "diff": 0,
    "articles": 6,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298629",
-   "search": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EC%A4%91%EC%9D%BC%20%EB%8D%94%EB%B3%B4%EC%9D%B4%EC%A6%88%20%ED%95%9C%EC%A4%91%EC%9D%BC"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%98%81%ED%9B%88%20%EB%8D%94%EB%B3%B4%EC%9D%B4%EC%A6%88%20%ED%95%9C%EC%A4%91%EC%9D%BC"
   },
   {
    "rank": 7,
@@ -81,7 +81,7 @@
   {
    "rank": 9,
    "keyword": "아이브 쇼 왓 아이 엠",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 5,
    "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=604401",
@@ -1185,13 +1185,13 @@
    "important": false
   },
   {
-   "id": "44d5684991",
-   "brand": "한중일",
+   "id": "c251075697",
+   "brand": "영훈",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[한중일] 더보이즈 영훈, 한중일 단독 팬미팅 연다",
+   "title": "[영훈] 더보이즈 영훈, 한중일 단독 팬미팅 연다",
    "date": "2026-12-18",
    "end": null,
    "first_seen": "2026-12-11",
@@ -1234,21 +1234,16 @@
     "일정 확정",
     "기사 6건"
    ],
-   "trend": {
-    "latest": 0.08,
-    "baseline": 0.08,
-    "ratio": 0.15
-   },
    "important": false
   },
   {
-   "id": "662ff202fe",
-   "brand": "양준일",
+   "id": "0bdf79c375",
+   "brand": "크리스마스",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
+   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
    "date": "2026-12-25",
    "end": null,
    "first_seen": "2026-11-17",
