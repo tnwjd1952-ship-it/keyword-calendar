@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T17:22:15+09:00",
+ "updated_at": "2026-12-12T18:54:56+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -44,27 +44,27 @@
   },
   {
    "rank": 5,
-   "keyword": "소극장 매진 소극장",
-   "change": "same",
+   "keyword": "홍이삭 매진 홍이삭",
+   "change": "new",
    "diff": 0,
    "articles": 6,
    "link": "https://www.newsis.com/view/NISX20261211_0003906034",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%86%8C%EA%B7%B9%EC%9E%A5%20%EB%A7%A4%EC%A7%84%20%EC%86%8C%EA%B7%B9%EC%9E%A5"
+   "search": "https://search.naver.com/search.naver?where=news&query=%ED%99%8D%EC%9D%B4%EC%82%AD%20%EB%A7%A4%EC%A7%84%20%ED%99%8D%EC%9D%B4%EC%82%AD"
   },
   {
    "rank": 6,
-   "keyword": "더보이즈 더보이즈 영훈",
+   "keyword": "한중일 더보이즈 영훈",
    "change": "new",
    "diff": 0,
    "articles": 6,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298629",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%8D%94%EB%B3%B4%EC%9D%B4%EC%A6%88%20%EB%8D%94%EB%B3%B4%EC%9D%B4%EC%A6%88%20%EC%98%81%ED%9B%88"
+   "search": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EC%A4%91%EC%9D%BC%20%EB%8D%94%EB%B3%B4%EC%9D%B4%EC%A6%88%20%EC%98%81%ED%9B%88"
   },
   {
    "rank": 7,
    "keyword": "메가커피 겨울 신메뉴",
-   "change": "up",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 5,
    "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142013",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%A9%94%EA%B0%80%EC%BB%A4%ED%94%BC%20%EA%B2%A8%EC%9A%B8%20%EC%8B%A0%EB%A9%94%EB%89%B4"
@@ -72,8 +72,8 @@
   {
    "rank": 8,
    "keyword": "닌텐도 스위치 가이더스 제로",
-   "change": "up",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 5,
    "link": "https://view.asiae.co.kr/article/2026121110475520758",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%8B%8C%ED%85%90%EB%8F%84%20%EC%8A%A4%EC%9C%84%EC%B9%98%20%EA%B0%80%EC%9D%B4%EB%8D%94%EC%8A%A4%20%EC%A0%9C%EB%A1%9C"
@@ -81,8 +81,8 @@
   {
    "rank": 9,
    "keyword": "아이브 쇼 왓 아이 엠",
-   "change": "up",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 5,
    "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=604401",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%95%84%EC%9D%B4%EB%B8%8C%20%EC%87%BC%20%EC%99%93%20%EC%95%84%EC%9D%B4%20%EC%97%A0"
@@ -90,8 +90,8 @@
   {
    "rank": 10,
    "keyword": "전석 전석 매진",
-   "change": "down",
-   "diff": 3,
+   "change": "same",
+   "diff": 0,
    "articles": 4,
    "link": "https://www.slist.kr/news/articleView.html?idxno=788087",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EC%84%9D%20%EC%A0%84%EC%84%9D%20%EB%A7%A4%EC%A7%84"
@@ -509,7 +509,7 @@
    "verified": true,
    "collab": true,
    "label_ok": true,
-   "recent_articles": 2,
+   "recent_articles": 0,
    "signal": 95,
    "spread": true,
    "score": 145,
@@ -865,13 +865,13 @@
    "important": true
   },
   {
-   "id": "417e28639e",
-   "brand": "소극장",
+   "id": "d2eb389a71",
+   "brand": "홍이삭",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[소극장] 홍이삭, 연말 소극장 콘서트 '결' 오늘 개막……",
+   "title": "[홍이삭] 연말 소극장 콘서트 '결' 오늘 개막……",
    "date": "2026-12-11",
    "end": null,
    "first_seen": "2026-12-11",
@@ -914,11 +914,6 @@
     "일정 확정",
     "기사 6건"
    ],
-   "trend": {
-    "latest": 0.02,
-    "baseline": 0.02,
-    "ratio": 0.04
-   },
    "important": false
   },
   {
@@ -1185,13 +1180,13 @@
    "important": false
   },
   {
-   "id": "3a255ae5de",
-   "brand": "더보이즈",
+   "id": "44d5684991",
+   "brand": "한중일",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[더보이즈] 영훈, 한중일 단독 팬미팅 연다",
+   "title": "[한중일] 더보이즈 영훈, 한중일 단독 팬미팅 연다",
    "date": "2026-12-18",
    "end": null,
    "first_seen": "2026-12-11",
@@ -1234,6 +1229,11 @@
     "일정 확정",
     "기사 6건"
    ],
+   "trend": {
+    "latest": 0.08,
+    "baseline": 0.08,
+    "ratio": 0.15
+   },
    "important": false
   },
   {
