@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T10:22:51+09:00",
+ "updated_at": "2026-12-12T12:08:21+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -18,43 +18,43 @@
   {
    "rank": 2,
    "keyword": "BBQ 쏘이뿜",
-   "change": "up",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 14,
    "link": "https://www.newsis.com/view/NISX20261211_0003904843",
    "search": "https://search.naver.com/search.naver?where=news&query=BBQ%20%EC%8F%98%EC%9D%B4%EB%BF%9C"
   },
   {
    "rank": 3,
-   "keyword": "세븐일레븐×헬로키티",
-   "change": "down",
-   "diff": 1,
-   "articles": 8,
-   "link": "https://zdnet.co.kr/view/?no=20261209085157",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90%20%ED%97%AC%EB%A1%9C%ED%82%A4%ED%8B%B0"
-  },
-  {
-   "rank": 4,
    "keyword": "젠틀몬스터 AI 안경",
-   "change": "same",
-   "diff": 0,
+   "change": "up",
+   "diff": 1,
    "articles": 7,
    "link": "https://www.jasm.co.kr/news/view/328008/?sc=Naver",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%A0%ED%8B%80%EB%AA%AC%EC%8A%A4%ED%84%B0%20AI%20%EC%95%88%EA%B2%BD"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "keyword": "빙그레 바나나맛우유",
-   "change": "same",
-   "diff": 0,
+   "change": "up",
+   "diff": 1,
    "articles": 7,
    "link": "https://www.ngonews.kr/news/articleView.html?idxno=245743",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%B9%99%EA%B7%B8%EB%A0%88%20%EB%B0%94%EB%82%98%EB%82%98%EB%A7%9B%EC%9A%B0%EC%9C%A0"
   },
   {
+   "rank": 5,
+   "keyword": "세븐일레븐×헬로키티",
+   "change": "down",
+   "diff": 2,
+   "articles": 6,
+   "link": "https://zdnet.co.kr/view/?no=20261209085157",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90%20%ED%97%AC%EB%A1%9C%ED%82%A4%ED%8B%B0"
+  },
+  {
    "rank": 6,
    "keyword": "소극장 매진 소극장",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 6,
    "link": "https://www.newsis.com/view/NISX20261211_0003906034",
@@ -62,18 +62,18 @@
   },
   {
    "rank": 7,
-   "keyword": "한중일 영훈 한중일",
+   "keyword": "영훈 영훈 한중일",
    "change": "new",
    "diff": 0,
    "articles": 6,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298629",
-   "search": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EC%A4%91%EC%9D%BC%20%EC%98%81%ED%9B%88%20%ED%95%9C%EC%A4%91%EC%9D%BC"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%98%81%ED%9B%88%20%EC%98%81%ED%9B%88%20%ED%95%9C%EC%A4%91%EC%9D%BC"
   },
   {
    "rank": 8,
    "keyword": "전석 전석 매진",
-   "change": "down",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 5,
    "link": "https://www.slist.kr/news/articleView.html?idxno=788087",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EC%84%9D%20%EC%A0%84%EC%84%9D%20%EB%A7%A4%EC%A7%84"
@@ -326,13 +326,13 @@
    "important": false
   },
   {
-   "id": "4a9e38159f",
-   "brand": "완주",
+   "id": "877795f2d4",
+   "brand": "몬스타엑스",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[완주] 몬스타엑스, 2026 월드투어 완주",
+   "title": "[몬스타엑스] 2026 월드투어 완주",
    "date": "2026-12-08",
    "end": "2026-12-09",
    "first_seen": "2026-12-11",
@@ -509,7 +509,7 @@
    "verified": true,
    "collab": true,
    "label_ok": true,
-   "recent_articles": 8,
+   "recent_articles": 6,
    "signal": 95,
    "spread": true,
    "score": 145,
@@ -1090,13 +1090,13 @@
    "ongoing": true
   },
   {
-   "id": "e8ae87d6e0",
-   "brand": "문별",
+   "id": "f4c8927e8c",
+   "brand": "홍콩",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[문별] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
+   "title": "[홍콩] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
    "date": "2026-12-14",
    "end": null,
    "first_seen": "2026-12-09",
@@ -1130,7 +1130,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 1,
+   "recent_articles": 0,
    "signal": 25,
    "spread": false,
    "score": 51,
@@ -1139,11 +1139,6 @@
     "일정 확정",
     "기사 5건"
    ],
-   "trend": {
-    "latest": 0.21,
-    "baseline": 0.16,
-    "ratio": 0.42
-   },
    "important": false
   },
   {
@@ -1190,13 +1185,13 @@
    "important": false
   },
   {
-   "id": "44d5684991",
-   "brand": "한중일",
+   "id": "c251075697",
+   "brand": "영훈",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[한중일] 더보이즈 영훈, 한중일 단독 팬미팅 연다",
+   "title": "[영훈] 더보이즈 영훈, 한중일 단독 팬미팅 연다",
    "date": "2026-12-18",
    "end": null,
    "first_seen": "2026-12-11",
@@ -1239,11 +1234,6 @@
     "일정 확정",
     "기사 6건"
    ],
-   "trend": {
-    "latest": 0.08,
-    "baseline": 0.08,
-    "ratio": 0.15
-   },
    "important": false
   },
   {
@@ -1348,22 +1338,26 @@
    "important": true
   },
   {
-   "id": "5a67ae7e29",
-   "brand": "매진",
+   "id": "3890018b54",
+   "brand": "전석",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[매진] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
+   "title": "[전석] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
    "date": "2026-12-30",
    "end": null,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "limited": "상시",
    "has_date": true,
-   "article_count": 6,
+   "article_count": 7,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296372",
    "articles": [
+    {
+     "title": "몬스타엑스 기현, 너무 겸손했네…팬미팅 선예매로 ‘전석 매진’ [종합...",
+     "link": "https://sports.donga.com/ent/article/all/20261212/135188007/1"
+    },
     {
      "title": "김재원, 연말 팬미팅 예매 오픈 직후 전석 매진",
      "link": "https://www.bntnews.co.kr/article/view/bnt202612110192"
@@ -1379,28 +1373,24 @@
     {
      "title": "변우석, 서울 앵콜 팬미팅 선예매 전석 매진",
      "link": "https://www.newsinside.kr/news/articleView.html?idxno=5066804"
-    },
-    {
-     "title": "변우석, 아시아 팬미팅 투어 서울 앵콜 팬미팅 전석 매진…선예매만으...",
-     "link": "https://star.ytn.co.kr/_sn/0117_202612081120010837"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 1,
+   "recent_articles": 2,
    "signal": 50,
    "spread": true,
-   "score": 78,
+   "score": 80,
    "reasons": [
     "확산",
     "일정 확정",
-    "기사 6건"
+    "기사 7건"
    ],
    "trend": {
     "latest": 0.02,
     "baseline": 0.02,
-    "ratio": 0.05
+    "ratio": 0.04
    },
    "important": false
   },
