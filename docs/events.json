@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T15:31:04+09:00",
+ "updated_at": "2026-12-12T17:22:15+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -20,7 +20,7 @@
    "keyword": "BBQ 쏘이뿜",
    "change": "same",
    "diff": 0,
-   "articles": 14,
+   "articles": 15,
    "link": "https://www.newsis.com/view/NISX20261211_0003904843",
    "search": "https://search.naver.com/search.naver?where=news&query=BBQ%20%EC%8F%98%EC%9D%B4%EB%BF%9C"
   },
@@ -45,7 +45,7 @@
   {
    "rank": 5,
    "keyword": "소극장 매진 소극장",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 6,
    "link": "https://www.newsis.com/view/NISX20261211_0003906034",
@@ -53,24 +53,15 @@
   },
   {
    "rank": 6,
-   "keyword": "한중일 영훈 한중일",
+   "keyword": "더보이즈 더보이즈 영훈",
    "change": "new",
    "diff": 0,
    "articles": 6,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298629",
-   "search": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EC%A4%91%EC%9D%BC%20%EC%98%81%ED%9B%88%20%ED%95%9C%EC%A4%91%EC%9D%BC"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%8D%94%EB%B3%B4%EC%9D%B4%EC%A6%88%20%EB%8D%94%EB%B3%B4%EC%9D%B4%EC%A6%88%20%EC%98%81%ED%9B%88"
   },
   {
    "rank": 7,
-   "keyword": "전석 전석 매진",
-   "change": "up",
-   "diff": 1,
-   "articles": 5,
-   "link": "https://www.slist.kr/news/articleView.html?idxno=788087",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EC%84%9D%20%EC%A0%84%EC%84%9D%20%EB%A7%A4%EC%A7%84"
-  },
-  {
-   "rank": 8,
    "keyword": "메가커피 겨울 신메뉴",
    "change": "up",
    "diff": 1,
@@ -79,7 +70,7 @@
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%A9%94%EA%B0%80%EC%BB%A4%ED%94%BC%20%EA%B2%A8%EC%9A%B8%20%EC%8B%A0%EB%A9%94%EB%89%B4"
   },
   {
-   "rank": 9,
+   "rank": 8,
    "keyword": "닌텐도 스위치 가이더스 제로",
    "change": "up",
    "diff": 1,
@@ -88,13 +79,22 @@
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%8B%8C%ED%85%90%EB%8F%84%20%EC%8A%A4%EC%9C%84%EC%B9%98%20%EA%B0%80%EC%9D%B4%EB%8D%94%EC%8A%A4%20%EC%A0%9C%EB%A1%9C"
   },
   {
-   "rank": 10,
+   "rank": 9,
    "keyword": "아이브 쇼 왓 아이 엠",
-   "change": "new",
-   "diff": 0,
+   "change": "up",
+   "diff": 1,
    "articles": 5,
    "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=604401",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%95%84%EC%9D%B4%EB%B8%8C%20%EC%87%BC%20%EC%99%93%20%EC%95%84%EC%9D%B4%20%EC%97%A0"
+  },
+  {
+   "rank": 10,
+   "keyword": "전석 전석 매진",
+   "change": "down",
+   "diff": 3,
+   "articles": 4,
+   "link": "https://www.slist.kr/news/articleView.html?idxno=788087",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EC%84%9D%20%EC%A0%84%EC%84%9D%20%EB%A7%A4%EC%A7%84"
   }
  ],
  "events": [
@@ -509,7 +509,7 @@
    "verified": true,
    "collab": true,
    "label_ok": true,
-   "recent_articles": 3,
+   "recent_articles": 2,
    "signal": 95,
    "spread": true,
    "score": 145,
@@ -566,7 +566,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 1,
+   "recent_articles": 0,
    "signal": 15,
    "spread": false,
    "score": 48,
@@ -1090,13 +1090,13 @@
    "ongoing": true
   },
   {
-   "id": "e8ae87d6e0",
-   "brand": "문별",
+   "id": "f4c8927e8c",
+   "brand": "홍콩",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[문별] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
+   "title": "[홍콩] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
    "date": "2026-12-14",
    "end": null,
    "first_seen": "2026-12-09",
@@ -1139,11 +1139,6 @@
     "일정 확정",
     "기사 5건"
    ],
-   "trend": {
-    "latest": 0.21,
-    "baseline": 0.16,
-    "ratio": 0.42
-   },
    "important": false
   },
   {
@@ -1190,13 +1185,13 @@
    "important": false
   },
   {
-   "id": "44d5684991",
-   "brand": "한중일",
+   "id": "3a255ae5de",
+   "brand": "더보이즈",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[한중일] 더보이즈 영훈, 한중일 단독 팬미팅 연다",
+   "title": "[더보이즈] 영훈, 한중일 단독 팬미팅 연다",
    "date": "2026-12-18",
    "end": null,
    "first_seen": "2026-12-11",
@@ -1239,11 +1234,6 @@
     "일정 확정",
     "기사 6건"
    ],
-   "trend": {
-    "latest": 0.08,
-    "baseline": 0.08,
-    "ratio": 0.15
-   },
    "important": false
   },
   {
@@ -1330,7 +1320,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 5,
+   "recent_articles": 4,
    "signal": 65,
    "spread": true,
    "score": 105,
