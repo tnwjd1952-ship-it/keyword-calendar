@@ -1,7 +1,120 @@
 {
- "updated_at": "2026-12-12T13:57:57+09:00",
- "count": 7666,
+ "updated_at": "2026-12-12T15:29:16+09:00",
+ "count": 7676,
  "articles": [
+  {
+   "title": "내가 새벽 4시 맥도날드 앞에 줄을 설 줄이야",
+   "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293628&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+   "published_at": "2026-12-12T15:21:00+09:00",
+   "queries": [
+    "해피밀 출시"
+   ],
+   "collected_at": "2026-12-12T15:29:16+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[리테일 위클리] \"동물복지 유정란부터 딸기 케이크까지\"…유통가 연말...",
+   "link": "https://www.seoultimes.news/news/article.html?no=2000103425",
+   "published_at": "2026-12-12T15:21:00+09:00",
+   "queries": [
+    "사전 예약 시작",
+    "신메뉴 출시",
+    "한정 메뉴 출시",
+    "커피 신메뉴"
+   ],
+   "collected_at": "2026-12-12T15:29:16+09:00",
+   "event_start": null,
+   "event_end": "2026-12-19"
+  },
+  {
+   "title": "패션과 빅테크의 만남…삼성 AI 안경 한·미 동시 출시",
+   "link": "https://news.bizwatch.co.kr/article/industry/2026/12/11/0010",
+   "published_at": "2026-12-12T15:00:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-12T15:29:16+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "마세라티, 2028년 E-세그먼트 복귀···성장 전략 가동",
+   "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2503746",
+   "published_at": "2026-12-12T14:57:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-12T15:29:16+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "청계천에 포켓몬이 떴다, 서울 윈터 페스티벌 개막[제철축제]",
+   "link": "https://www.mk.co.kr/article/12232628",
+   "published_at": "2026-12-12T14:47:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-12T15:29:16+09:00",
+   "event_start": null,
+   "event_end": "2026-12-30"
+  },
+  {
+   "title": "'어벤져스: 둠스데이' 사전 예매 103만 연말 극장가 흥행 돌풍",
+   "link": "https://www.gpkorea.com/news/articleView.html?idxno=149572",
+   "published_at": "2026-12-12T14:46:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-12T15:29:16+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "아이브, '펍지 유나이티드 2026' 개막 무대…협업곡 '레니게이드' 첫선",
+   "link": "https://www.newsis.com/view/NISX20261212_0003906385",
+   "published_at": "2026-12-12T14:43:00+09:00",
+   "queries": [
+    "페스티벌 라인업"
+   ],
+   "collected_at": "2026-12-12T15:29:16+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[재계 인사이드] 2027 CES의 삼성전자 로봇 얼굴은 여성일까",
+   "link": "https://www.news2day.co.kr/article/20261212500047",
+   "published_at": "2026-12-12T14:28:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-12T15:29:16+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "이재용 회장 장녀 이원주씨, 구글 본사 입사",
+   "link": "https://zdnet.co.kr/view/?no=20261212141355",
+   "published_at": "2026-12-12T14:14:00+09:00",
+   "queries": [
+    "갤럭시 언팩"
+   ],
+   "collected_at": "2026-12-12T15:29:16+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "‘서든어택’, ‘2026 파이널시즌’ 업데이트… 2024~2026년 시즌 무기 ...",
+   "link": "http://www.osen.co.kr/article/G1112922524",
+   "published_at": "2026-12-12T14:01:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-12T15:29:16+09:00",
+   "event_start": null,
+   "event_end": "2026-12-23"
+  },
   {
    "title": "POE 2 정식 오픈, 군대를 몰아 레이클라스트를 정복할 때",
    "link": "https://www.gamemeca.com/mv.php?inflow=naver&gid=1785464",
