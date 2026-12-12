@@ -1,7 +1,189 @@
 {
- "updated_at": "2026-12-13T05:23:31+09:00",
- "count": 7736,
+ "updated_at": "2026-12-13T06:40:34+09:00",
+ "count": 7751,
  "articles": [
+  {
+   "title": "“VR기기 쓰고 피싱 조직 잡아볼까”…신나게 놀았는데 금융지식이 ‘쑥...",
+   "link": "https://www.mk.co.kr/article/12232741",
+   "published_at": "2026-12-13T06:32:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-13T06:40:34+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "K뷰티 다음 주자는 '헤어케어'…11월 누적 두발용 제품 수출 증가율 1위",
+   "link": "https://www.news1.kr/industry/general-industry/6383797",
+   "published_at": "2026-12-13T06:30:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시",
+    "LG생활건강 출시",
+    "블랙프라이데이"
+   ],
+   "collected_at": "2026-12-13T06:40:34+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "김재원, 변우석 바통 받았다…MBC 금토극 주연 맡았다더니 같은 날 팬들...",
+   "link": "https://www.tenasia.co.kr/article/2026121143254",
+   "published_at": "2026-12-13T06:30:00+09:00",
+   "queries": [
+    "티켓 오픈",
+    "팬미팅 예매"
+   ],
+   "collected_at": "2026-12-13T06:40:34+09:00",
+   "event_start": "2026-12-10",
+   "event_end": null
+  },
+  {
+   "title": "아이폰 듀오 참전에도 갈길 먼 폴더블 대중화…\"200만원의 벽\"",
+   "link": "https://www.yna.co.kr/view/AKR20261212036200017?input=1195m",
+   "published_at": "2026-12-13T06:15:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-13T06:40:34+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'피자헛 샐러드바'부터 '스타벅스 샌드위치'까지, 문동준 엠디에스코리...",
+   "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454204",
+   "published_at": "2026-12-13T06:02:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T06:40:34+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[비즈톡톡] 한달 한 번꼴로 신메뉴… 치열해진 저가 뷔페 ‘단골 확보’...",
+   "link": "https://biz.chosun.com/distribution/channel/2026/12/13/DDYTUT3YERBWLJTRA22KFNAMNY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "published_at": "2026-12-13T06:01:00+09:00",
+   "queries": [
+    "신메뉴 출시",
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-13T06:40:34+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "외식부터 스키장·해외여행까지…통신 3사, 12월 멤버십 혜택 총출동",
+   "link": "https://www.dailian.co.kr/news/view/1726126/?sc=Naver",
+   "published_at": "2026-12-13T06:00:00+09:00",
+   "queries": [
+    "스타벅스 증정",
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T06:40:34+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "메모리값 폭등에 삼성·애플 비상…갤럭시 사양 줄이고 아이폰 출시 연...",
+   "link": "https://www.dt.co.kr/article/12100112?ref=naver",
+   "published_at": "2026-12-13T06:00:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-13T06:40:34+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[성유창 CAR썰] 주행거리 늘리고 충전 부담 줄이고…진화하는 'PHEV'",
+   "link": "https://www.ziksir.com/news/articleView.html?idxno=156675",
+   "published_at": "2026-12-13T06:00:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-13T06:40:34+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "신세계百, 크리스마스 선물 수요 공략...취향별 추천부터 이색 팝업까지",
+   "link": "http://www.popcornnews.net/news/articleView.html?idxno=143842",
+   "published_at": "2026-12-13T06:00:00+09:00",
+   "queries": [
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-13T06:40:34+09:00",
+   "event_start": "2026-12-18",
+   "event_end": "2027-01-03"
+  },
+  {
+   "title": "20년 전 메뉴까지 소환…패밀리레스토랑 '연말 격돌'",
+   "link": "http://www.inews24.com/view/2036299",
+   "published_at": "2026-12-13T06:00:00+09:00",
+   "queries": [
+    "신메뉴 출시",
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-13T06:40:34+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[Weekly 호텔·리조트] 파라다이스 호텔 부산ㆍ더그랜드롯데ㆍ포포인츠...",
+   "link": "https://www.startuptoday.co.kr/news/articleView.html?idxno=821746",
+   "published_at": "2026-12-13T06:00:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-13T06:40:34+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'백지영♥' 정석원 맞아? 수염 깎더니 딴사람 됐다..\"브래드피트 같아\"",
+   "link": "https://www.sportschosun.com/entertainment/2026-12-13/202612130100074670005763",
+   "published_at": "2026-12-13T06:00:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-13T06:40:34+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "이마트·홈플러스·롯데마트·코스트코 휴무일, 12월 13일(일) 대형마트...",
+   "link": "https://www.lecturernews.com/news/articleView.html?idxno=215283",
+   "published_at": "2026-12-13T06:00:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-13T06:40:34+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "하나은행, 2027년 미성년자 적금 출시 '사전 알림 이벤트' 전개",
+   "link": "http://www.bizwnews.com/news/articleView.html?idxno=154711",
+   "published_at": "2026-12-13T05:36:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-13T06:40:34+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "정석원, ♥백지영 호랑이 보컬 레슨에 기죽었다...\"자신감 떨어지고 서...",
+   "link": "https://www.insight.co.kr/news/585924",
+   "published_at": "2026-12-13T05:30:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-13T06:40:34+09:00",
+   "event_start": "2026-12-13",
+   "event_end": null
+  },
   {
    "title": "\"노 재팬 한다더니 대체 뭐 하는 짓?\"…韓 치이카와 품절 대란에 日 누리...",
    "link": "https://www.news1.kr/society/general-society/6384677",
@@ -82484,20 +82666,6 @@
    "published_at": "2026-09-14T07:20:00+09:00",
    "queries": [
     "산리오 콜라보"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00",
-   "event_start": null,
-   "event_end": null
-  },
-  {
-   "title": "17년 차 마케터가 말하는 캐릭터 비즈니스의 '9가지' 원칙",
-   "link": "https://www.news1.kr/life-culture/book/6289013",
-   "published_at": "2026-09-14T06:06:00+09:00",
-   "queries": [
-    "산리오 콜라보",
-    "디즈니 콜라보 한정",
-    "잔망루피 콜라보",
-    "편의점 콜라보 한정"
    ],
    "collected_at": "2026-12-03T21:51:14+09:00",
    "event_start": null,

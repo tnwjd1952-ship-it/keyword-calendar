@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T05:25:24+09:00",
+ "updated_at": "2026-12-13T06:42:17+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -45,7 +45,7 @@
   {
    "rank": 5,
    "keyword": "홍이삭 매진 홍이삭",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 6,
    "link": "https://www.newsis.com/view/NISX20261211_0003906034",
@@ -53,12 +53,12 @@
   },
   {
    "rank": 6,
-   "keyword": "더보이즈 더보이즈 영훈",
+   "keyword": "더보이즈 더보이즈 한중일",
    "change": "new",
    "diff": 0,
    "articles": 6,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298629",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%8D%94%EB%B3%B4%EC%9D%B4%EC%A6%88%20%EB%8D%94%EB%B3%B4%EC%9D%B4%EC%A6%88%20%EC%98%81%ED%9B%88"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%8D%94%EB%B3%B4%EC%9D%B4%EC%A6%88%20%EB%8D%94%EB%B3%B4%EC%9D%B4%EC%A6%88%20%ED%95%9C%EC%A4%91%EC%9D%BC"
   },
   {
    "rank": 7,
@@ -80,21 +80,21 @@
   },
   {
    "rank": 9,
-   "keyword": "아이브 쇼 왓 아이 엠",
-   "change": "same",
+   "keyword": "포스터 쇼 왓 아이 엠",
+   "change": "new",
    "diff": 0,
    "articles": 5,
    "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=604401",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%95%84%EC%9D%B4%EB%B8%8C%20%EC%87%BC%20%EC%99%93%20%EC%95%84%EC%9D%B4%20%EC%97%A0"
+   "search": "https://search.naver.com/search.naver?where=news&query=%ED%8F%AC%EC%8A%A4%ED%84%B0%20%EC%87%BC%20%EC%99%93%20%EC%95%84%EC%9D%B4%20%EC%97%A0"
   },
   {
    "rank": 10,
-   "keyword": "전석 전석 매진",
-   "change": "same",
+   "keyword": "누에라 누에라 월드",
+   "change": "new",
    "diff": 0,
    "articles": 4,
-   "link": "https://www.slist.kr/news/articleView.html?idxno=788087",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EC%84%9D%20%EC%A0%84%EC%84%9D%20%EB%A7%A4%EC%A7%84"
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612100031",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%88%84%EC%97%90%EB%9D%BC%20%EB%88%84%EC%97%90%EB%9D%BC%20%EC%9B%94%EB%93%9C"
   }
  ],
  "events": [
@@ -326,13 +326,13 @@
    "important": false
   },
   {
-   "id": "877795f2d4",
-   "brand": "몬스타엑스",
+   "id": "4a9e38159f",
+   "brand": "완주",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[몬스타엑스] 2026 월드투어 완주",
+   "title": "[완주] 몬스타엑스, 2026 월드투어 완주",
    "date": "2026-12-08",
    "end": "2026-12-09",
    "first_seen": "2026-12-11",
@@ -1142,13 +1142,13 @@
    "important": false
   },
   {
-   "id": "c219ed0b05",
-   "brand": "아이브",
+   "id": "dc5479908d",
+   "brand": "KSPO",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아이브] 2027년 KSPO 돔 앙코르 콘서트…",
+   "title": "[KSPO] 아이브, 2027년 KSPO 돔 앙코르 콘서트…",
    "date": "2026-12-16",
    "end": "2026-12-31",
    "first_seen": "2026-12-11",
@@ -1182,6 +1182,63 @@
     "일정 확정",
     "기사 3건"
    ],
+   "important": false
+  },
+  {
+   "id": "16297affa5",
+   "brand": "신세계",
+   "ip": null,
+   "round": null,
+   "group": "팝업",
+   "category": "유통·식음료",
+   "title": "[신세계] 뿔바투",
+   "date": "2026-12-18",
+   "end": "2027-01-03",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-13",
+   "limited": "기간한정",
+   "has_date": true,
+   "article_count": 5,
+   "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889542",
+   "articles": [
+    {
+     "title": "신세계百, 크리스마스 선물 수요 공략...취향별 추천부터 이색 팝업까지",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=143842"
+    },
+    {
+     "title": "[캐릭터 성지순례] \"귀여움이 세상을 지배한다\"…신세계百 '뿔바투' 팝업...",
+     "link": "https://www.cnbizm.com/news/articleView.html?idxno=324212"
+    },
+    {
+     "title": "\"미리 만나는 크리스마스 선물\"… '레일큐브', 신세계 대구점 팝업 운영",
+     "link": "https://www.kizmom.com/news/articleView.html?idxno=114489"
+    },
+    {
+     "title": "[유통24시] 신세계百 강남점, '뿔바투' 팝업 운영 外",
+     "link": "https://news.dealsitetv.com/articles/179643"
+    },
+    {
+     "title": "[유통단신] 신세계 강남점, 투바투 캐릭터 '뿔바투' 팝업 오픈 外 이마트...",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889542"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 1,
+   "signal": 35,
+   "spread": false,
+   "score": 61,
+   "reasons": [
+    "이벤트·발표",
+    "일정 확정",
+    "기사 5건"
+   ],
+   "trend": {
+    "latest": 4.06,
+    "baseline": 4.57,
+    "ratio": 0.89
+   },
    "important": false
   },
   {
@@ -1320,7 +1377,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 4,
+   "recent_articles": 3,
    "signal": 65,
    "spread": true,
    "score": 105,
@@ -1338,13 +1395,13 @@
    "important": true
   },
   {
-   "id": "3890018b54",
-   "brand": "전석",
+   "id": "5a67ae7e29",
+   "brand": "매진",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[전석] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
+   "title": "[매진] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
    "date": "2026-12-30",
    "end": null,
    "first_seen": "2026-12-08",
@@ -1390,7 +1447,7 @@
    "trend": {
     "latest": 0.02,
     "baseline": 0.02,
-    "ratio": 0.04
+    "ratio": 0.05
    },
    "important": false
   },
