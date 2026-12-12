@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T08:36:13+09:00",
+ "updated_at": "2026-12-12T10:22:51+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -11,33 +11,33 @@
    "keyword": "맥도날드×치이카와",
    "change": "same",
    "diff": 0,
-   "articles": 42,
+   "articles": 43,
    "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990170.html",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A5%EB%8F%84%EB%82%A0%EB%93%9C%20%EC%B9%98%EC%9D%B4%EC%B9%B4%EC%99%80"
   },
   {
    "rank": 2,
-   "keyword": "세븐일레븐×헬로키티",
-   "change": "same",
-   "diff": 0,
-   "articles": 19,
-   "link": "https://zdnet.co.kr/view/?no=20261209085157",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90%20%ED%97%AC%EB%A1%9C%ED%82%A4%ED%8B%B0"
-  },
-  {
-   "rank": 3,
    "keyword": "BBQ 쏘이뿜",
-   "change": "same",
-   "diff": 0,
+   "change": "up",
+   "diff": 1,
    "articles": 14,
    "link": "https://www.newsis.com/view/NISX20261211_0003904843",
    "search": "https://search.naver.com/search.naver?where=news&query=BBQ%20%EC%8F%98%EC%9D%B4%EB%BF%9C"
   },
   {
+   "rank": 3,
+   "keyword": "세븐일레븐×헬로키티",
+   "change": "down",
+   "diff": 1,
+   "articles": 8,
+   "link": "https://zdnet.co.kr/view/?no=20261209085157",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90%20%ED%97%AC%EB%A1%9C%ED%82%A4%ED%8B%B0"
+  },
+  {
    "rank": 4,
    "keyword": "젠틀몬스터 AI 안경",
-   "change": "up",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 7,
    "link": "https://www.jasm.co.kr/news/view/328008/?sc=Naver",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%A0%ED%8B%80%EB%AA%AC%EC%8A%A4%ED%84%B0%20AI%20%EC%95%88%EA%B2%BD"
@@ -45,38 +45,38 @@
   {
    "rank": 5,
    "keyword": "빙그레 바나나맛우유",
-   "change": "up",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 7,
    "link": "https://www.ngonews.kr/news/articleView.html?idxno=245743",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%B9%99%EA%B7%B8%EB%A0%88%20%EB%B0%94%EB%82%98%EB%82%98%EB%A7%9B%EC%9A%B0%EC%9C%A0"
   },
   {
    "rank": 6,
-   "keyword": "더보이즈 더보이즈 한중일",
+   "keyword": "소극장 매진 소극장",
+   "change": "new",
+   "diff": 0,
+   "articles": 6,
+   "link": "https://www.newsis.com/view/NISX20261211_0003906034",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%86%8C%EA%B7%B9%EC%9E%A5%20%EB%A7%A4%EC%A7%84%20%EC%86%8C%EA%B7%B9%EC%9E%A5"
+  },
+  {
+   "rank": 7,
+   "keyword": "한중일 영훈 한중일",
    "change": "new",
    "diff": 0,
    "articles": 6,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298629",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%8D%94%EB%B3%B4%EC%9D%B4%EC%A6%88%20%EB%8D%94%EB%B3%B4%EC%9D%B4%EC%A6%88%20%ED%95%9C%EC%A4%91%EC%9D%BC"
-  },
-  {
-   "rank": 7,
-   "keyword": "전석 전석 매진",
-   "change": "down",
-   "diff": 3,
-   "articles": 5,
-   "link": "https://www.slist.kr/news/articleView.html?idxno=788087",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EC%84%9D%20%EC%A0%84%EC%84%9D%20%EB%A7%A4%EC%A7%84"
+   "search": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EC%A4%91%EC%9D%BC%20%EC%98%81%ED%9B%88%20%ED%95%9C%EC%A4%91%EC%9D%BC"
   },
   {
    "rank": 8,
-   "keyword": "소극장 소극장 홍이삭",
-   "change": "new",
-   "diff": 0,
+   "keyword": "전석 전석 매진",
+   "change": "down",
+   "diff": 1,
    "articles": 5,
-   "link": "https://www.newsis.com/view/NISX20261211_0003906034",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%86%8C%EA%B7%B9%EC%9E%A5%20%EC%86%8C%EA%B7%B9%EC%9E%A5%20%ED%99%8D%EC%9D%B4%EC%82%AD"
+   "link": "https://www.slist.kr/news/articleView.html?idxno=788087",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EC%84%9D%20%EC%A0%84%EC%84%9D%20%EB%A7%A4%EC%A7%84"
   },
   {
    "rank": 9,
@@ -149,9 +149,9 @@
     "기사 16건"
    ],
    "trend": {
-    "latest": 54.81,
-    "baseline": 47.17,
-    "ratio": 1.16
+    "latest": 27.36,
+    "baseline": 23.44,
+    "ratio": 1.17
    },
    "important": true
   },
@@ -208,9 +208,9 @@
     "기사 26건"
    ],
    "trend": {
-    "latest": 4.48,
-    "baseline": 3.12,
-    "ratio": 1.43
+    "latest": 8.62,
+    "baseline": 7.07,
+    "ratio": 1.22
    },
    "important": true
   },
@@ -265,9 +265,9 @@
     "기사 13건"
    ],
    "trend": {
-    "latest": 54.81,
-    "baseline": 47.17,
-    "ratio": 1.16
+    "latest": 27.36,
+    "baseline": 23.44,
+    "ratio": 1.17
    },
    "important": true
   },
@@ -318,6 +318,11 @@
     "일정 확정",
     "기사 4건"
    ],
+   "trend": {
+    "latest": 64.32,
+    "baseline": 67.06,
+    "ratio": 0.96
+   },
    "important": false
   },
   {
@@ -409,9 +414,9 @@
     "기사 3건"
    ],
    "trend": {
-    "latest": 54.81,
-    "baseline": 47.17,
-    "ratio": 1.16
+    "latest": 27.36,
+    "baseline": 23.44,
+    "ratio": 1.17
    },
    "important": false
   },
@@ -457,9 +462,9 @@
     "기사 3건"
    ],
    "trend": {
-    "latest": 54.81,
-    "baseline": 47.17,
-    "ratio": 1.16
+    "latest": 27.36,
+    "baseline": 23.44,
+    "ratio": 1.17
    },
    "important": false
   },
@@ -504,7 +509,7 @@
    "verified": true,
    "collab": true,
    "label_ok": true,
-   "recent_articles": 19,
+   "recent_articles": 8,
    "signal": 95,
    "spread": true,
    "score": 145,
@@ -518,9 +523,9 @@
     "기사 23건"
    ],
    "trend": {
-    "latest": 0.08,
-    "baseline": 0.04,
-    "ratio": 0.17
+    "latest": 1.03,
+    "baseline": 0.33,
+    "ratio": 2.05
    },
    "important": true
   },
@@ -561,7 +566,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 4,
+   "recent_articles": 2,
    "signal": 15,
    "spread": false,
    "score": 48,
@@ -571,9 +576,9 @@
     "기사 4건"
    ],
    "trend": {
-    "latest": 4.48,
-    "baseline": 3.12,
-    "ratio": 1.43
+    "latest": 8.62,
+    "baseline": 7.07,
+    "ratio": 1.22
    },
    "important": false
   },
@@ -680,6 +685,11 @@
     "확산",
     "기사 5건"
    ],
+   "trend": {
+    "latest": 27.24,
+    "baseline": 21.56,
+    "ratio": 1.26
+   },
    "important": false
   },
   {
@@ -728,6 +738,11 @@
     "일정 확정",
     "기사 4건"
    ],
+   "trend": {
+    "latest": 19.9,
+    "baseline": 18.77,
+    "ratio": 1.06
+   },
    "important": false
   },
   {
@@ -785,9 +800,9 @@
     "기사 13건"
    ],
    "trend": {
-    "latest": 2.0,
-    "baseline": 1.53,
-    "ratio": 1.31
+    "latest": 15.86,
+    "baseline": 14.15,
+    "ratio": 1.12
    },
    "important": true
   },
@@ -805,9 +820,13 @@
    "last_seen": "2026-12-12",
    "limited": "상시",
    "has_date": false,
-   "article_count": 48,
+   "article_count": 49,
    "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990170.html",
    "articles": [
+    {
+     "title": "치이카와 피규어만 쏙 빼갔다... 길거리에 버려진 맥도날드 햄버거",
+     "link": "https://www.insight.co.kr/news/585872"
+    },
     {
      "title": "치이카와가 뭐길래…맥도날드 해피밀 열풍, 지친 어른들의 작은 위로",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299338"
@@ -823,29 +842,25 @@
     {
      "title": "맥도날드 '치이카와' 장난감 4개 4만원…첫날부터 중고 매물",
      "link": "http://www.newsprime.co.kr/news/article.html?no=758904"
-    },
-    {
-     "title": "17일 맥도날드 ‘치이카와 해피밀’ 또 온다",
-     "link": "https://cooknchefnews.com/news/view/1065589254533922"
     }
    ],
    "verified": true,
    "collab": true,
    "label_ok": false,
-   "recent_articles": 42,
+   "recent_articles": 43,
    "signal": 40,
    "spread": true,
    "score": 110,
    "reasons": [
     "확산",
     "캐릭터",
-    "기사 48건",
-    "검색 80.74배"
+    "기사 49건",
+    "검색 47.46배"
    ],
    "trend": {
     "latest": 100.0,
-    "baseline": 1.24,
-    "ratio": 80.74
+    "baseline": 2.11,
+    "ratio": 47.46
    },
    "important": true
   },
@@ -860,12 +875,16 @@
    "date": "2026-12-11",
    "end": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "limited": "상시",
    "has_date": true,
-   "article_count": 5,
+   "article_count": 6,
    "link": "https://www.newsis.com/view/NISX20261211_0003906034",
    "articles": [
+    {
+     "title": "하성운, 팬미팅 3분 만에 매진…\"하늘과 우주여행, 기대해\"",
+     "link": "http://www.dispatch.co.kr/2352163"
+    },
     {
      "title": "'2026 하성운 팬미팅', 3분 만 전석 매진 '기염'",
      "link": "http://www.tvdaily.co.kr/read.php3?aid=17969892801813270010"
@@ -881,24 +900,25 @@
     {
      "title": "홍이삭, 소극장 콘서트 '결' 오늘 개막",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298590"
-    },
-    {
-     "title": "홍이삭, 소극장 콘서트 오늘 개막",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612110092"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 5,
+   "recent_articles": 6,
    "signal": 50,
    "spread": true,
-   "score": 76,
+   "score": 78,
    "reasons": [
     "확산",
     "일정 확정",
-    "기사 5건"
+    "기사 6건"
    ],
+   "trend": {
+    "latest": 0.02,
+    "baseline": 0.02,
+    "ratio": 0.04
+   },
    "important": false
   },
   {
@@ -1061,17 +1081,22 @@
     "이벤트·발표",
     "기사 15건"
    ],
+   "trend": {
+    "latest": 4.06,
+    "baseline": 4.57,
+    "ratio": 0.89
+   },
    "important": true,
    "ongoing": true
   },
   {
-   "id": "f4c8927e8c",
-   "brand": "홍콩",
+   "id": "e8ae87d6e0",
+   "brand": "문별",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[홍콩] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
+   "title": "[문별] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
    "date": "2026-12-14",
    "end": null,
    "first_seen": "2026-12-09",
@@ -1114,6 +1139,11 @@
     "일정 확정",
     "기사 5건"
    ],
+   "trend": {
+    "latest": 0.21,
+    "baseline": 0.16,
+    "ratio": 0.42
+   },
    "important": false
   },
   {
@@ -1160,13 +1190,13 @@
    "important": false
   },
   {
-   "id": "3a255ae5de",
-   "brand": "더보이즈",
+   "id": "44d5684991",
+   "brand": "한중일",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[더보이즈] 영훈, 한중일 단독 팬미팅 연다",
+   "title": "[한중일] 더보이즈 영훈, 한중일 단독 팬미팅 연다",
    "date": "2026-12-18",
    "end": null,
    "first_seen": "2026-12-11",
@@ -1209,16 +1239,21 @@
     "일정 확정",
     "기사 6건"
    ],
+   "trend": {
+    "latest": 0.08,
+    "baseline": 0.08,
+    "ratio": 0.15
+   },
    "important": false
   },
   {
-   "id": "0bdf79c375",
-   "brand": "크리스마스",
+   "id": "662ff202fe",
+   "brand": "양준일",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
+   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
    "date": "2026-12-25",
    "end": null,
    "first_seen": "2026-11-17",
@@ -1305,6 +1340,11 @@
     "일정 확정",
     "기사 23건"
    ],
+   "trend": {
+    "latest": 0.02,
+    "baseline": 0.02,
+    "ratio": 0.04
+   },
    "important": true
   },
   {
@@ -1357,6 +1397,11 @@
     "일정 확정",
     "기사 6건"
    ],
+   "trend": {
+    "latest": 0.02,
+    "baseline": 0.02,
+    "ratio": 0.05
+   },
    "important": false
   },
   {
@@ -1407,8 +1452,8 @@
     "기사 4건"
    ],
    "trend": {
-    "latest": 0.87,
-    "baseline": 0.84,
+    "latest": 6.78,
+    "baseline": 6.56,
     "ratio": 1.03
    },
    "important": false

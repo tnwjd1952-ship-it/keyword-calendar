@@ -1,7 +1,497 @@
 {
- "updated_at": "2026-12-12T08:34:32+09:00",
- "count": 7584,
+ "updated_at": "2026-12-12T10:20:59+09:00",
+ "count": 7629,
  "articles": [
+  {
+   "title": "한국풍 판타지가 무대, 모바일 힐링 신작 스타리프 출시",
+   "link": "https://www.gamemeca.com/mv.php?inflow=naver&gid=1785450",
+   "published_at": "2026-12-12T10:19:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": null,
+   "event_end": "2027-01-10"
+  },
+  {
+   "title": "[영상] 송강, 눈부신 미소에 심쿵",
+   "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635725",
+   "published_at": "2026-12-12T10:18:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": "2026-12-12",
+   "event_end": null
+  },
+  {
+   "title": "아이브, '펍지 유나이티드 2026' 결승 무대...원리퍼블릭·알렌 워커와 ...",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=789235",
+   "published_at": "2026-12-12T10:10:00+09:00",
+   "queries": [
+    "페스티벌 라인업"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "메타 AI 에이전트 '뮤즈', 출시 사흘 만에 EU 27개국 앱스토어 1위",
+   "link": "https://www.sentv.co.kr/article/view/sentv202612120013",
+   "published_at": "2026-12-12T10:08:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "아이브, 펍지 유나이티드서 '레니게이드' 첫 무대",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299415",
+   "published_at": "2026-12-12T10:08:00+09:00",
+   "queries": [
+    "페스티벌 라인업"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "아이들 장난감까지 싹쓸이…어른들의 씁쓸한 '해피밀 쟁탈전' [권용훈의...",
+   "link": "https://www.hankyung.com/article/202612114005i",
+   "published_at": "2026-12-12T10:01:00+09:00",
+   "queries": [
+    "해피밀 출시"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "송강, 퇴장 인사도 화보[포토엔HD]",
+   "link": "https://www.newsen.com/news_view.php?uid=202612120959269410",
+   "published_at": "2026-12-12T10:00:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": "2026-12-12",
+   "event_end": null
+  },
+  {
+   "title": "연말 고객 접점 강화에 올리브영·스타벅스·배민, 공간·결제 제휴 확대",
+   "link": "https://www.globale.co.kr/news/articleView.html?idxno=42209",
+   "published_at": "2026-12-12T09:58:00+09:00",
+   "queries": [
+    "스타벅스 굿즈"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": null,
+   "event_end": "2026-12-31"
+  },
+  {
+   "title": "송강, 손인사도 남달라[포토엔HD]",
+   "link": "https://www.newsen.com/news_view.php?uid=202612120958009410",
+   "published_at": "2026-12-12T09:58:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": "2026-12-12",
+   "event_end": null
+  },
+  {
+   "title": "송강, 손키스 투척[포토엔HD]",
+   "link": "https://www.newsen.com/news_view.php?uid=202612120957039410",
+   "published_at": "2026-12-12T09:57:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": "2026-12-12",
+   "event_end": null
+  },
+  {
+   "title": "송강, 왕자님 볼 콕[포토엔HD]",
+   "link": "https://www.newsen.com/news_view.php?uid=202612120955569410",
+   "published_at": "2026-12-12T09:56:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": "2026-12-12",
+   "event_end": null
+  },
+  {
+   "title": "닛산, 美 3개 공장에 14억 달러 승부수…HV·SUV 증산",
+   "link": "https://www.g-enews.com/view.php?ud=202612120503169735e7e8286d56_1",
+   "published_at": "2026-12-12T09:56:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'어벤져스: 둠스데이' 예매 103만장 폭주…'엔드게임' 이후 가장 빠르다",
+   "link": "https://www.maxmovie.com/news/articleView.html?idxno=503436",
+   "published_at": "2026-12-12T09:56:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "송강, 심쿵 비주얼[포토엔HD]",
+   "link": "https://www.newsen.com/news_view.php?uid=202612120954589410",
+   "published_at": "2026-12-12T09:55:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": "2026-12-12",
+   "event_end": null
+  },
+  {
+   "title": "송강, 꽃이 활짝[포토엔HD]",
+   "link": "https://www.newsen.com/news_view.php?uid=202612120953399410",
+   "published_at": "2026-12-12T09:54:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": "2026-12-12",
+   "event_end": null
+  },
+  {
+   "title": "르메르디앙 서울 명동, 일리와 겨울 한정 커피 출시",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=789230",
+   "published_at": "2026-12-12T09:54:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "송강, 클로즈업 부르는 볼하트[포토엔HD]",
+   "link": "https://www.newsen.com/news_view.php?uid=202612120952399410",
+   "published_at": "2026-12-12T09:53:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": "2026-12-12",
+   "event_end": null
+  },
+  {
+   "title": "치이카와 피규어만 쏙 빼갔다... 길거리에 버려진 맥도날드 햄버거",
+   "link": "https://www.insight.co.kr/news/585872",
+   "published_at": "2026-12-12T09:52:00+09:00",
+   "queries": [
+    "해피밀 출시"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "송강, 순백색 하트[포토엔HD]",
+   "link": "https://www.newsen.com/news_view.php?uid=202612120950349410",
+   "published_at": "2026-12-12T09:51:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": "2026-12-12",
+   "event_end": null
+  },
+  {
+   "title": "송강, 여심 흔드는 하트[포토엔HD]",
+   "link": "https://www.newsen.com/news_view.php?uid=202612120949229410",
+   "published_at": "2026-12-12T09:50:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": "2026-12-12",
+   "event_end": null
+  },
+  {
+   "title": "송강, 숨 막히는 하트[포토엔HD]",
+   "link": "https://www.newsen.com/news_view.php?uid=202612120948049410",
+   "published_at": "2026-12-12T09:49:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": "2026-12-12",
+   "event_end": null
+  },
+  {
+   "title": "송가인, 유튜브 동치미 영상 50만뷰 육박…고향 밥상 인기",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299408",
+   "published_at": "2026-12-12T09:48:00+09:00",
+   "queries": [
+    "팬미팅 예매"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": "2027-01-07",
+   "event_end": null
+  },
+  {
+   "title": "송강, 퍼펙트 비주얼[포토엔HD]",
+   "link": "https://www.newsen.com/news_view.php?uid=202612120946559410",
+   "published_at": "2026-12-12T09:47:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": "2026-12-12",
+   "event_end": null
+  },
+  {
+   "title": "송강, 아침부터 청량함[포토엔HD]",
+   "link": "https://www.newsen.com/news_view.php?uid=202612120945549410",
+   "published_at": "2026-12-12T09:46:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": "2026-12-12",
+   "event_end": null
+  },
+  {
+   "title": "송강, 백화점 오픈전 자체발광 입장[포토엔HD]",
+   "link": "https://www.newsen.com/news_view.php?uid=202612120944279410",
+   "published_at": "2026-12-12T09:45:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": "2026-12-12",
+   "event_end": null
+  },
+  {
+   "title": "스타벅스, 네이버페이 QR 결제 도입…연말 고객 혜택 확대",
+   "link": "https://www.thepublic.kr/news/articleView.html?idxno=331038",
+   "published_at": "2026-12-12T09:44:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": null,
+   "event_end": "2026-12-31"
+  },
+  {
+   "title": "넷마블 '리니지2 레볼루션' 서비스 10주년…신규 서버·클래스 추가",
+   "link": "https://www.thepublic.kr/news/articleView.html?idxno=331076",
+   "published_at": "2026-12-12T09:44:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "스타벅스, 네이버페이 QR 결제 도입…간편결제 제휴 확대",
+   "link": "https://www.thepublic.kr/news/articleView.html?idxno=331002",
+   "published_at": "2026-12-12T09:42:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": null,
+   "event_end": "2026-12-31"
+  },
+  {
+   "title": "포토카드 넣었더니 도시락 100만개 팔렸다…팬심에 웃는 유통업계",
+   "link": "https://www.segye.com/newsView/20261212502547?OutUrl=naver",
+   "published_at": "2026-12-12T09:42:00+09:00",
+   "queries": [
+    "협업 굿즈 출시",
+    "신메뉴 출시",
+    "한정 메뉴 출시",
+    "커피 신메뉴",
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성 예고만 했을 뿐인데 '상한가' 대열…벌써 들썩이는 주가",
+   "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612120013&t=NN",
+   "published_at": "2026-12-12T09:40:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"비싸다 했는데\"…50만원 넘는 순금 장식 케이크, 크리스마스 사전예약...",
+   "link": "https://view.asiae.co.kr/article/2026120815575041219",
+   "published_at": "2026-12-12T09:35:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"AI와 대화하며 게임 만든다\"…넥슨, '메이플스토리 월드' 창작 기능 '휙...",
+   "link": "https://www.youthdaily.co.kr/news/article.html?no=231146",
+   "published_at": "2026-12-12T09:32:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "정의선 '아틀라스' 숨은 주역…\"주가 2배 뛴다\" 파격 전망 [강경주의 테...",
+   "link": "https://www.hankyung.com/article/2026121144446",
+   "published_at": "2026-12-12T09:31:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "챗GPT GPT-6.3·메타 뮤즈…AI가 사람 대신 일하는 시대 열렸다",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299400",
+   "published_at": "2026-12-12T09:30:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "당 줄인 케이크부터 두유 도넛까지…유통업계 연말 신제품 경쟁",
+   "link": "https://www.segye.com/newsView/20261212502534?OutUrl=naver",
+   "published_at": "2026-12-12T09:21:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "짧은대본, 연극 예매율 1위",
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612120079",
+   "published_at": "2026-12-12T09:12:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "하성운, 팬미팅 3분 만에 매진…\"하늘과 우주여행, 기대해\"",
+   "link": "http://www.dispatch.co.kr/2352163",
+   "published_at": "2026-12-12T09:11:00+09:00",
+   "queries": [
+    "티켓 오픈",
+    "팬미팅 예매"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": "2026-12-11",
+   "event_end": null
+  },
+  {
+   "title": "게임업계, 겨울방학 앞두고 흥행작 앞세워 이용자 확보 총력",
+   "link": "https://www.thebigdata.co.kr/view.php?ud=2026121114075022160a47484cf8_23",
+   "published_at": "2026-12-12T09:02:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[AFTER 8 SPECIAL] \"돈 안 받고 더 일할게\" 주 35시간 깨졌다…독일차 노...",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887156&plink=ORI&cooper=NAVER",
+   "published_at": "2026-12-12T09:01:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "아웃백, '랍스테이크' 3종 인기...지난해 겨울 시즌대비 판매량 28%↑",
+   "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=275733",
+   "published_at": "2026-12-12T09:00:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"당신의 일상을 맡겨주세요\"…불붙은 AI 비서 쟁탈전",
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893325",
+   "published_at": "2026-12-12T08:52:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "팝업스토어 오픈 예정"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": "2026-12-17",
+   "event_end": "2026-12-20"
+  },
+  {
+   "title": "리비안, 차세대 전기차 ‘R5S’ 상표 등록…보급형 SUV 나오나",
+   "link": "https://www.theguru.co.kr/news/article.html?no=110982",
+   "published_at": "2026-12-12T08:52:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[게임리뷰] 카카오게임즈 우마무스메 4.5주년 캠페인 제2탄 개최 예고(1...",
+   "link": "https://www.theguru.co.kr/news/article.html?no=110979",
+   "published_at": "2026-12-12T08:50:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "코르티스, 日 연말 ‘연간 뮤직 어워드’·‘일본 레코드 대상’ 출격....",
+   "link": "http://www.breaknews.com/1259361",
+   "published_at": "2026-12-12T08:44:00+09:00",
+   "queries": [
+    "페스티벌 라인업"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "[1인가구 필수템] 편리한 일상 채우는 소형가전 4픽",
    "link": "https://www.slist.kr/news/articleView.html?idxno=789200",
@@ -3971,6 +4461,17 @@
    ],
    "collected_at": "2026-12-11T17:54:26+09:00",
    "event_start": "2026-12-12",
+   "event_end": null
+  },
+  {
+   "title": "농심, UAE 쇼핑몰·호텔서 '신라면 분식' 운영...중동 시장 공략",
+   "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131600",
+   "published_at": "2026-12-11T15:36:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-12T10:20:59+09:00",
+   "event_start": null,
    "event_end": null
   },
   {
