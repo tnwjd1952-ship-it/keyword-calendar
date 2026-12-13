@@ -1,7 +1,73 @@
 {
- "updated_at": "2026-12-14T03:23:07+09:00",
- "count": 8074,
+ "updated_at": "2026-12-14T04:46:48+09:00",
+ "count": 8082,
  "articles": [
+  {
+   "title": "화웨이 워치 D3, 3년 다듬은 밴드 에어백으로 손목 혈압 잰다",
+   "link": "https://www.g-enews.com/view.php?ud=202612131709476116fbbec65dfb_1",
+   "published_at": "2026-12-14T03:50:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-14T04:46:48+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "마세라티 신형 르반떼 실내 첫 공개…화웨이 하모니OS 탑재 가능성 제기",
+   "link": "https://www.g-enews.com/view.php?ud=2026121319285397592bd56fbc3c_1",
+   "published_at": "2026-12-14T03:50:00+09:00",
+   "queries": [
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-14T04:46:48+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성 갤럭시 워치9 골프 에디션, 풍향·풍속·나침반 담은 전용 워치페...",
+   "link": "https://www.wikitree.co.kr/articles/1182919",
+   "published_at": "2026-12-14T03:40:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-14T04:46:48+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "실버 팰리스 보상 받는 법…사전예약은 우편, 웹 행사 수령은 29일까지",
+   "link": "https://www.jemin.com/news/articleView.html?idxno=851749",
+   "published_at": "2026-12-14T03:36:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-14T04:46:48+09:00",
+   "event_start": "2026-12-14",
+   "event_end": null
+  },
+  {
+   "title": "[글로벌 주간 브리핑] AI가 빨아들인 반도체, 이젠 자동차가 비상",
+   "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322071",
+   "published_at": "2026-12-14T03:32:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-14T04:46:48+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "고전 휴대게임기가 스팀에 통째로, '원더풀 핸드헬즈' 출시",
+   "link": "https://www.gamemeca.com/mv.php?inflow=naver&gid=1785497",
+   "published_at": "2026-12-14T03:26:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-14T04:46:48+09:00",
+   "event_start": "2026-12-13",
+   "event_end": null
+  },
   {
    "title": "LG전자, 580리터 4도어 스마트 냉장고 'Fit&Max' 인도네시아 공개",
    "link": "https://www.g-enews.com/view.php?ud=2026121322462814878c1ed9d56c_1",
@@ -1679,6 +1745,17 @@
    "event_end": null
   },
   {
+   "title": "[단독] 세계 스마트폰 시장 침체에도 한국은 8% 성장…내년 전망은 흐림",
+   "link": "https://www.mt.co.kr/tech/2026/12/14/2026121310570588157",
+   "published_at": "2026-12-13T14:10:00+09:00",
+   "queries": [
+    "애플 신제품 발표"
+   ],
+   "collected_at": "2026-12-14T04:46:48+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
    "title": "삼성전자 DX, 칩플레이션 뚫고 에이전틱 AI로 반등 노린다…16일 전략협...",
    "link": "https://www.wikitree.co.kr/articles/1182833",
    "published_at": "2026-12-13T14:08:00+09:00",
@@ -2551,6 +2628,17 @@
     "삼성 신제품 공개"
    ],
    "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "용량 더 키웠다…삼성전자, CES서 키친핏 냉장고 신제품 첫선",
+   "link": "https://www.mt.co.kr/industry/2026/12/14/2026121310234579929",
+   "published_at": "2026-12-13T10:39:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-14T04:46:48+09:00",
    "event_start": null,
    "event_end": null
   },
