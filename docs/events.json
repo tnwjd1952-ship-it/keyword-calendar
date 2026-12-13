@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T19:26:57+09:00",
+ "updated_at": "2026-12-13T20:46:33+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -45,7 +45,7 @@
   {
    "rank": 5,
    "keyword": "소극장 매진 소극장",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 6,
    "link": "https://www.newsis.com/view/NISX20261211_0003906034",
@@ -53,12 +53,12 @@
   },
   {
    "rank": 6,
-   "keyword": "한중일 더보이즈 한중일",
+   "keyword": "한중일 영훈 한중일",
    "change": "new",
    "diff": 0,
    "articles": 6,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298629",
-   "search": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EC%A4%91%EC%9D%BC%20%EB%8D%94%EB%B3%B4%EC%9D%B4%EC%A6%88%20%ED%95%9C%EC%A4%91%EC%9D%BC"
+   "search": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EC%A4%91%EC%9D%BC%20%EC%98%81%ED%9B%88%20%ED%95%9C%EC%A4%91%EC%9D%BC"
   },
   {
    "rank": 7,
@@ -71,21 +71,21 @@
   },
   {
    "rank": 8,
-   "keyword": "포스터 쇼 왓 아이 엠",
-   "change": "same",
+   "keyword": "아이브 쇼 왓 아이 엠",
+   "change": "new",
    "diff": 0,
    "articles": 5,
    "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=604401",
-   "search": "https://search.naver.com/search.naver?where=news&query=%ED%8F%AC%EC%8A%A4%ED%84%B0%20%EC%87%BC%20%EC%99%93%20%EC%95%84%EC%9D%B4%20%EC%97%A0"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%95%84%EC%9D%B4%EB%B8%8C%20%EC%87%BC%20%EC%99%93%20%EC%95%84%EC%9D%B4%20%EC%97%A0"
   },
   {
    "rank": 9,
-   "keyword": "몬스타엑스 몬스타엑스 완주",
-   "change": "same",
+   "keyword": "완주 몬스타엑스 완주",
+   "change": "new",
    "diff": 0,
    "articles": 4,
    "link": "http://www.atstar1.com/news/articleView.html?idxno=6041806",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%AA%AC%EC%8A%A4%ED%83%80%EC%97%91%EC%8A%A4%20%EB%AA%AC%EC%8A%A4%ED%83%80%EC%97%91%EC%8A%A4%20%EC%99%84%EC%A3%BC"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%99%84%EC%A3%BC%20%EB%AA%AC%EC%8A%A4%ED%83%80%EC%97%91%EC%8A%A4%20%EC%99%84%EC%A3%BC"
   },
   {
    "rank": 10,
@@ -326,13 +326,13 @@
    "important": false
   },
   {
-   "id": "877795f2d4",
-   "brand": "몬스타엑스",
+   "id": "4a9e38159f",
+   "brand": "완주",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[몬스타엑스] 2026 월드투어 완주",
+   "title": "[완주] 몬스타엑스, 2026 월드투어 완주",
    "date": "2026-12-08",
    "end": "2026-12-09",
    "first_seen": "2026-12-11",

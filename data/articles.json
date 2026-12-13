@@ -1,7 +1,118 @@
 {
- "updated_at": "2026-12-13T19:25:02+09:00",
- "count": 8022,
+ "updated_at": "2026-12-13T20:44:52+09:00",
+ "count": 8031,
  "articles": [
+  {
+   "title": "'오픈런'에 주말 완판 예상…소외된 고령층",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890750&plink=ORI&cooper=NAVER",
+   "published_at": "2026-12-13T20:42:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-13T20:44:52+09:00",
+   "event_start": "2026-12-10",
+   "event_end": null
+  },
+  {
+   "title": "한국마사회, '건전화 전문 협의체' 개최… 실명구매 확대 성과",
+   "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46289",
+   "published_at": "2026-12-13T20:38:00+09:00",
+   "queries": [
+    "굿즈 오픈런"
+   ],
+   "collected_at": "2026-12-13T20:44:52+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'AI아닌 이순채의 기적' 이삭토스트 매출 급증에 점주들 \"고마워요\"",
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893438",
+   "published_at": "2026-12-13T20:30:00+09:00",
+   "queries": [
+    "신메뉴 출시"
+   ],
+   "collected_at": "2026-12-13T20:44:52+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "한 조각에 1만원 넘는데 “부서진 것이라도 좋으니 주세요”…편의점까...",
+   "link": "https://www.sedaily.com/article/20126159?ref=naver",
+   "published_at": "2026-12-13T20:26:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "팝업스토어 오픈 예정"
+   ],
+   "collected_at": "2026-12-13T20:44:52+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "DX “부진 해소” DS “파운드리 확대”…삼성전자, 16일부터 글로벌전...",
+   "link": "https://www.khan.co.kr/article/202612132021005",
+   "published_at": "2026-12-13T20:21:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T20:44:52+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "“로컬 아이디어상품, 따로 매장 없어도 판로 개척 가능해”",
+   "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261214.22006003152",
+   "published_at": "2026-12-13T19:47:00+09:00",
+   "queries": [
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-13T20:44:52+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "금산군, 베트남 남부 금산인삼 판로 넓힌다",
+   "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2456197",
+   "published_at": "2026-12-13T19:46:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-13T20:44:52+09:00",
+   "event_start": "2026-12-11",
+   "event_end": "2026-12-12"
+  },
+  {
+   "title": "[Opinion] 다 같이 모여 '언더테일' 엔딩까지 클리어한 밤 [게임]",
+   "link": "https://www.artinsight.co.kr/news/view.php?no=83721",
+   "published_at": "2026-12-13T19:32:00+09:00",
+   "queries": [
+    "콘서트 티켓팅"
+   ],
+   "collected_at": "2026-12-13T20:44:52+09:00",
+   "event_start": "2026-10-09",
+   "event_end": null
+  },
+  {
+   "title": "한국마사회, 국민 참여로 2026년 우수 혁신사례 선정…포니랜드 재탄생...",
+   "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216303",
+   "published_at": "2026-12-13T19:28:00+09:00",
+   "queries": [
+    "굿즈 오픈런"
+   ],
+   "collected_at": "2026-12-13T20:44:52+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "준스이, 겨울 신메뉴 3종 출시…인천 영종도점 출점 예정",
+   "link": "http://www.hortitimes.com/news/articleView.html?idxno=34556",
+   "published_at": "2026-12-13T19:28:00+09:00",
+   "queries": [
+    "신메뉴 출시"
+   ],
+   "collected_at": "2026-12-13T20:44:52+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "토스트 알바생에 빵집 사위까지 ‘예상 밖 활약’…요즘 뜨는 ‘날 것’...",
    "link": "https://www.mk.co.kr/article/12233127",
@@ -85713,17 +85824,6 @@
    ],
    "collected_at": "2026-12-03T22:22:48+09:00",
    "event_start": null,
-   "event_end": null
-  },
-  {
-   "title": "브루노 마스 티켓 얼마나 몰렸길래...내한공연 또 늘려 '6회'",
-   "link": "https://www.ppss.kr/news/articleView.html?idxno=310625",
-   "published_at": "2026-09-14T20:00:00+09:00",
-   "queries": [
-    "내한 공연 확정"
-   ],
-   "collected_at": "2026-12-11T21:21:25+09:00",
-   "event_start": "2026-09-29",
    "event_end": null
   }
  ]
