@@ -1,7 +1,65 @@
 {
- "updated_at": "2026-12-14T04:46:48+09:00",
- "count": 8082,
+ "updated_at": "2026-12-14T05:51:12+09:00",
+ "count": 8087,
  "articles": [
+  {
+   "title": "[단독] 헝가리 보조금 310억 포린트, 자동차에 56%…한국 기업은 삼성 하...",
+   "link": "https://www.the-today.com/news/articleView.html?idxno=95040",
+   "published_at": "2026-12-14T05:36:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-14T05:51:12+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"'노재팬'의 나라 맞냐?\"...'치이카와 해피밀' 품절 사태에 日 누리꾼 조...",
+   "link": "https://www.fnnews.com/news/202612131232586970",
+   "published_at": "2026-12-14T05:30:00+09:00",
+   "queries": [
+    "굿즈 오픈런",
+    "굿즈 품절 대란",
+    "협업 굿즈 출시",
+    "해피밀 출시"
+   ],
+   "collected_at": "2026-12-14T05:51:12+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "두 분기 적자 삼성 DX… 반등 카드는 ‘에이전틱 AI’",
+   "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612131116258850045",
+   "published_at": "2026-12-14T05:20:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-14T05:51:12+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
+  {
+   "title": "알아서 실행 ‘에이전틱 AI’ 꺼낸 삼성… 로봇·공조·메드텍 육성",
+   "link": "https://www.seoul.co.kr/news/economy/industry/2026/12/14/20261214031001?wlog_tag3=naver",
+   "published_at": "2026-12-14T05:04:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-14T05:51:12+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "AI 서버 전력 공급 54V→800V…K부품·전력기기 새 시장 열린다",
+   "link": "https://www.etoday.co.kr/news/view/2659892",
+   "published_at": "2026-12-14T05:02:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-14T05:51:12+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "화웨이 워치 D3, 3년 다듬은 밴드 에어백으로 손목 혈압 잰다",
    "link": "https://www.g-enews.com/view.php?ud=202612131709476116fbbec65dfb_1",
