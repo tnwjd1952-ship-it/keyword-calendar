@@ -1,7 +1,1103 @@
 {
- "updated_at": "2026-12-13T09:03:19+09:00",
- "count": 7788,
+ "updated_at": "2026-12-13T11:16:45+09:00",
+ "count": 7883,
  "articles": [
+  {
+   "title": "삼성전자, CES 2027서 최대용량 702L '비스포크 AI 키친핏 냉장고' 공개",
+   "link": "https://www.public25.com/news/articleView.html?idxno=60153",
+   "published_at": "2026-12-13T11:14:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES 2027서 '비스포크 AI 키친핏 냉장고' 공개",
+   "link": "https://www.ziksir.com/news/articleView.html?idxno=156772",
+   "published_at": "2026-12-13T11:10:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 16일부터 글로벌 전략협의회…'에이전틱 AI'로 실적 반등 노린...",
+   "link": "https://www.ddaily.co.kr/page/view/2026121310154449720",
+   "published_at": "2026-12-13T11:10:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자 16일부터 글로벌 전략협의회…내년 DX부문 수익성 제고 모색",
+   "link": "https://www.hani.co.kr/arti/economy/marketing/1291746.html",
+   "published_at": "2026-12-13T11:08:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "아이폰 듀오 329만원·갤럭시 Z 폴드8 228만원…구매 희망가와 격차",
+   "link": "https://www.jemin.com/news/articleView.html?idxno=851531",
+   "published_at": "2026-12-13T11:06:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 702L 최대용량 '비스포크 AI 키친핏 냉장고' CSE서 공개",
+   "link": "https://www.fnnews.com/news/202612131035191177",
+   "published_at": "2026-12-13T11:02:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "제로베이스원, 다시 뭉쳐 새해 연다…'5人 완전체' 시너지 기대[초점S]",
+   "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024678",
+   "published_at": "2026-12-13T11:01:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "자체 브랜드 키우고 뷰티로 넓히고…진화하는 무신사 성장 공식 [판 키...",
+   "link": "https://economist.co.kr/article/view/ecn202612100011",
+   "published_at": "2026-12-13T11:01:00+09:00",
+   "queries": [
+    "블랙프라이데이"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[위클리 생활금융] 연말 소비 잡아라… 카드업계, 할인·적립 혜택 강화",
+   "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=733281",
+   "published_at": "2026-12-13T11:00:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES 2027서 최대용량 '비스포크 AI 키친핏 냉장고' 공개",
+   "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043909",
+   "published_at": "2026-12-13T10:58:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 16일 글로벌 전략협의회…'에이전틱 AI'로 반등 모색",
+   "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003247",
+   "published_at": "2026-12-13T10:58:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "“히데오, 너 때문에” 얼굴 비췄더니 판매량 난리났다…식품업계가 광...",
+   "link": "https://www.sedaily.com/article/20125973?ref=naver",
+   "published_at": "2026-12-13T10:53:00+09:00",
+   "queries": [
+    "협업 굿즈 출시",
+    "한정 메뉴 출시",
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 내년 실적 반등 해법 모색…AI·로봇·반도체 전략 재점검",
+   "link": "https://www.g-enews.com/view.php?ud=202612131045574951112616b072_1",
+   "published_at": "2026-12-13T10:52:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 16일부터 글로벌 전략회의…내년 AI 사업 청사진",
+   "link": "https://www.newspim.com/news/view/20261213000020",
+   "published_at": "2026-12-13T10:52:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
+  {
+   "title": "[티조챗] 새벽 4시부터 어른들이 줄 섰다…대한민국 흔든 '먼작귀' 뭐길...",
+   "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/13/2026121390033.html",
+   "published_at": "2026-12-13T10:51:00+09:00",
+   "queries": [
+    "굿즈 오픈런",
+    "굿즈 품절 대란",
+    "협업 굿즈 출시",
+    "해피밀 출시"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 16일부터 글로벌 전략협의회…수익성 개선·신사업 육성 논의",
+   "link": "https://www.etoday.co.kr/news/view/2660125",
+   "published_at": "2026-12-13T10:48:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES서 '비스포크 AI 키친핏 냉장고' 공개…국내 최대 용량",
+   "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005982750",
+   "published_at": "2026-12-13T10:48:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES서 최대용량 '비스포크 AI 키친핏 냉장고' 공개",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=789399",
+   "published_at": "2026-12-13T10:48:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"요즘 뜨는 디저트, 편의점에 다 있네\"…CU 머랭롤·세븐일레븐 딸기 생...",
+   "link": "https://www.kizmom.com/news/articleView.html?idxno=114589",
+   "published_at": "2026-12-13T10:48:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "펄어비스 주가 전망 [금주 주목할 게임 IT 주식]",
+   "link": "https://www.khgames.co.kr/news/articleView.html?idxno=311346",
+   "published_at": "2026-12-13T10:44:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES2027에서 비스포크 AI 키친핏 냉장고 공개",
+   "link": "https://m.skyedaily.com/news_view.html?ID=316117",
+   "published_at": "2026-12-13T10:40:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "용량 더 키웠다…삼성전자, CES서 키친핏 냉장고 신제품 첫선",
+   "link": "https://www.mt.co.kr/industry/2026/12/13/2026121310234579929",
+   "published_at": "2026-12-13T10:39:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 하반기 글로벌 전략 회의 연다",
+   "link": "https://m.skyedaily.com/news_view.html?ID=316116",
+   "published_at": "2026-12-13T10:38:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 702ℓ 키친핏 냉장고 공개…국내 최대 용량 구현",
+   "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906497",
+   "published_at": "2026-12-13T10:38:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 16일부터 글로벌 전략회의…\"AI·공조 신사업 육성책\"",
+   "link": "https://www.newsway.co.kr/news/view?ud=2026121310064328487",
+   "published_at": "2026-12-13T10:32:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": "2026-12-16",
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 16일 글로벌 전략회의… 내년 전략·수익성 재편 모색",
+   "link": "https://www.newscj.com/news/articleView.html?idxno=3457028",
+   "published_at": "2026-12-13T10:30:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES 2027서 '비스포크 AI 키친핏 냉장고' 공개",
+   "link": "https://www.yna.co.kr/view/PYH20261213024400003?input=1196m",
+   "published_at": "2026-12-13T10:30:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "외형 그대로 용량은 62L↑⋯삼성전자, 702L 키친핏 냉장고 공개",
+   "link": "http://www.inews24.com/view/2036752",
+   "published_at": "2026-12-13T10:30:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
+  {
+   "title": "냉장고 벽 얇게 해 700리터대…가구장 맞춤 경쟁",
+   "link": "http://www.4th.kr/news/articleView.html?idxno=2124051",
+   "published_at": "2026-12-13T10:28:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "오픈AI, 첫 AI 기기 공개 내년으로 연기...\"디자인은 이미 확정\"",
+   "link": "https://www.aitimes.com/news/articleView.html?idxno=218383",
+   "published_at": "2026-12-13T10:26:00+09:00",
+   "queries": [
+    "애플 신제품 발표",
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 다음달 CES서 최대용량 '비스포크 AI 키친핏' 냉장고 공개한...",
+   "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/13/2026121390026.html",
+   "published_at": "2026-12-13T10:25:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 16일부터 글로벌 전략회의…'칩플레이션' 해법 모색",
+   "link": "https://www.mt.co.kr/industry/2026/12/13/2026121309224583046",
+   "published_at": "2026-12-13T10:24:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 국내 키친핏 최대 702L ‘비스포크 AI 냉장고’ 공개…CES 2027...",
+   "link": "https://www.sportsseoul.com/news/read/1656167?ref=naver",
+   "published_at": "2026-12-13T10:24:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 최대 702L 용량 '비스포크 AI 키친핏 냉장고' 신형 선보인다",
+   "link": "https://www.ajunews.com/view/20261213101352070",
+   "published_at": "2026-12-13T10:22:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 2027년형 키친핏 냉장고 공개 … 국내 최대 702L 구현",
+   "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93688",
+   "published_at": "2026-12-13T10:22:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES 2027서 국내 최대 용량 ‘키친핏 냉장고’ 공개",
+   "link": "https://biz.chosun.com/it-science/ict/2026/12/13/BSHTH3OYCNE6TMJQRVPLUIE7PE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "published_at": "2026-12-13T10:21:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
+  {
+   "title": "새벽부터 줄 선 한국인 보더니…日 누리꾼 \"노 재팬?\" 조롱",
+   "link": "https://www.hankyung.com/article/2026121362817",
+   "published_at": "2026-12-13T10:21:00+09:00",
+   "queries": [
+    "해피밀 출시"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 글로벌 전략회의 돌입…내년 사업 밑그림 그린다",
+   "link": "https://www.asiatime.co.kr/article/20261213500034",
+   "published_at": "2026-12-13T10:20:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "맥도날드 ‘치이카와’ 품절 대란…일본·홍콩은 구매 수량 제한도",
+   "link": "https://www.ekn.kr/web/view.php?key=20261213027232365",
+   "published_at": "2026-12-13T10:20:00+09:00",
+   "queries": [
+    "해피밀 출시",
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 16일 글로벌 전략회의…'에이전틱 AI'로 실적 반등 모색",
+   "link": "https://www.news1.kr/industry/general-industry/6384955",
+   "published_at": "2026-12-13T10:19:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES 2027서 '비스포크 AI 냉장고' 신제품 공개…용량 더 커진...",
+   "link": "https://view.asiae.co.kr/article/2026121310191547755",
+   "published_at": "2026-12-13T10:19:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자 DX, 16일부터 글로벌 전략협의회···내년 '에이전틱 AI'로 실...",
+   "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=410180",
+   "published_at": "2026-12-13T10:18:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성, 국내 최대 702L 키친핏 냉장고 CES서 공개",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01331686645678192&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "published_at": "2026-12-13T10:18:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 16일 글로벌 전략협의회…‘에이전틱 AI’로 DX 실적 반등 노...",
+   "link": "https://www.ekn.kr/web/view.php?key=20261213027062468",
+   "published_at": "2026-12-13T10:14:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, ‘비상 경영’ 글로벌 전략회의 돌입… 수익성 회복·미래 먹...",
+   "link": "https://www.mediapen.com/news/view/1144415",
+   "published_at": "2026-12-13T10:14:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "아이브 안유진·장원영 우정 이상無…‘안녕즈’ 비주얼+우정 빛나",
+   "link": "https://sports.donga.com/ent/article/all/20261213/135189202/1",
+   "published_at": "2026-12-13T10:14:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": "2027-01-29",
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES 2027서 702L ‘비스포크 AI 키친핏 냉장고’ 공개",
+   "link": "https://www.ddaily.co.kr/page/view/2026121309492019585",
+   "published_at": "2026-12-13T10:13:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 16일 전략협의회…'에이전틱 AI'로 실적 반등 모색",
+   "link": "http://www.inews24.com/view/2036745",
+   "published_at": "2026-12-13T10:12:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES 2027서 국내 키친핏 최대 용량 702L '비스포크 AI 키친핏 ...",
+   "link": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255954",
+   "published_at": "2026-12-13T10:12:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES 2027서 702L ‘비스포크 AI 키친핏’ 공개…기존보다 최대...",
+   "link": "https://www.socialvalue.kr/news/view/1065575327224128",
+   "published_at": "2026-12-13T10:10:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "3년 만에 돌아온 고양시 명물 '고양고양이' 굿즈 출시…구매 방법은?",
+   "link": "https://www.wikitree.co.kr/articles/1182021",
+   "published_at": "2026-12-13T10:08:00+09:00",
+   "queries": [
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": "2026-08-31",
+   "event_end": null
+  },
+  {
+   "title": "\"산천어 낚고 얼음길 걷고\"…추울수록 즐거운 겨울축제",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01308726645678192&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "published_at": "2026-12-13T10:07:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": "2027-01-08",
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES 2027서 702L '비스포크 AI 키친핏 냉장고' 공개",
+   "link": "https://www.gpkorea.com/news/articleView.html?idxno=149578",
+   "published_at": "2026-12-13T10:06:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"일상 경계 허물고, 문화까지 입었다\"... 연말 패션 차별화 눈길 [최기자...",
+   "link": "https://www.meconomynews.com/news/articleView.html?idxno=204818",
+   "published_at": "2026-12-13T10:06:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자 DX, 내년 ‘AI 신제품’으로 실적 반등 꾀한다",
+   "link": "https://www.sedaily.com/article/20125963?ref=naver",
+   "published_at": "2026-12-13T10:04:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 내년 성장전략 구체화…16일부터 글로벌 전략회의",
+   "link": "https://view.asiae.co.kr/article/2026121310042433080",
+   "published_at": "2026-12-13T10:04:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 반도체 쏠린 이익 구조 바꾼다..16일부터 글로벌 전략협의회",
+   "link": "https://kpenews.com/View.aspx?No=4355763",
+   "published_at": "2026-12-13T10:02:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 702L '비스포크 AI 키친핏 냉장고' 공개…수납 공간 확대",
+   "link": "http://www.srtimes.kr/news/articleView.html?idxno=220162",
+   "published_at": "2026-12-13T10:02:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 냉장고 벽면 얇게 만들어 대용량 702L 구현…CES 공개",
+   "link": "https://www.news1.kr/industry/general-industry/6384889",
+   "published_at": "2026-12-13T10:02:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, ‘CES 2027’서 702L ‘비스포크 AI 키친핏 냉장고’ 공개",
+   "link": "https://www.viva100.com/article/20261213500126",
+   "published_at": "2026-12-13T10:02:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 키친핏 냉장고 공간 한계 개선…최대 702L 구현",
+   "link": "http://www.press9.kr/news/articleView.html?idxno=88237",
+   "published_at": "2026-12-13T10:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 키친핏 냉장고 국내 최대 702L 구현…CES서 공개한다",
+   "link": "https://www.apnews.kr/news/articleView.html?idxno=3054120",
+   "published_at": "2026-12-13T10:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES 2027서 '비스포크 AI 키친핏 냉장고' 신제품 공개",
+   "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=275743",
+   "published_at": "2026-12-13T10:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 702L 최대 용량 '비스포크 AI 키친핏 냉장고' 공개…CES 2027서...",
+   "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448565",
+   "published_at": "2026-12-13T10:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES 2027서 702ℓ ‘비스포크 AI 키친핏 냉장고’ 공개",
+   "link": "https://www.dailian.co.kr/news/view/1726643/?sc=Naver",
+   "published_at": "2026-12-13T10:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "키친핏인데 용량 최대로 크게…삼성전자, 비스포크 신제품 공개",
+   "link": "https://www.yna.co.kr/view/AKR20261213013000003?input=1195m",
+   "published_at": "2026-12-13T10:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 단열 기술 진화 앞세워 '702L급 키친핏 냉장고' 신제품 공개",
+   "link": "http://www.popcornnews.net/news/articleView.html?idxno=143875",
+   "published_at": "2026-12-13T10:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 키친핏 냉장고 702L 시대 열어… CES 2027에 공개",
+   "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317577",
+   "published_at": "2026-12-13T10:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 702L 키친핏 냉장고 CES 출격",
+   "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734462",
+   "published_at": "2026-12-13T10:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES 2027서 최대용량 ‘비스포크 AI 키친핏 냉장고’ 공개",
+   "link": "https://www.etoday.co.kr/news/view/2660103",
+   "published_at": "2026-12-13T10:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES 2027서 국내 최대 702L 키친핏 냉장고 공개",
+   "link": "https://www.g-enews.com/view.php?ud=20261213094648361112616b072_1",
+   "published_at": "2026-12-13T10:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 국내 키친핏 냉장고 최대 702L 벽 뚫었다…'CES 2027'서 2027년형...",
+   "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97446",
+   "published_at": "2026-12-13T10:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES 2027서 '비스포크 AI 키친핏 냉장고' 공개...최대 용량 구...",
+   "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322052",
+   "published_at": "2026-12-13T10:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 국내 최대용량 키친핏 냉장고 CES서 공개",
+   "link": "https://zdnet.co.kr/view/?no=20261213082911",
+   "published_at": "2026-12-13T10:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"포켓몬부터 젤라또까지\" 취향껏 골라보는 크리스마스 케이크[이거 먹어...",
+   "link": "https://www.newsis.com/view/NISX20261211_0003906142",
+   "published_at": "2026-12-13T10:00:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": "2026-12-19"
+  },
+  {
+   "title": "신진 브랜드 키운 무신사…해외서도 성장 공식 통할까 [판 키우는 무신...",
+   "link": "https://economist.co.kr/article/view/ecn202612090018",
+   "published_at": "2026-12-13T10:00:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[D테일] 무드등 되는 케이크에 어묵탕까지…카페업계의 겨울나기",
+   "link": "https://www.ddaily.co.kr/page/view/2026121223530095958",
+   "published_at": "2026-12-13T09:55:00+09:00",
+   "queries": [
+    "스타벅스 굿즈",
+    "협업 굿즈 출시",
+    "신메뉴 출시",
+    "한정 메뉴 출시",
+    "커피 신메뉴"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "올더뮤, 딥글로우 5000만포 돌파…정관장, 레드써클 토탈케어 출시",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=789388",
+   "published_at": "2026-12-13T09:50:00+09:00",
+   "queries": [
+    "화장품 신제품 출시",
+    "올영세일"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "반차 쓰고 오픈런 하던 그 디저트…반값에 편의점 뜬다",
+   "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612130013&t=NN",
+   "published_at": "2026-12-13T09:49:00+09:00",
+   "queries": [
+    "신메뉴 출시",
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 16일부터 글로벌 전략협의회…'에이전틱 AI'로 반등 모색",
+   "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449320",
+   "published_at": "2026-12-13T09:48:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 16일 글로벌 전략협의회 돌입…\"AI 신제품·공조 신사업으로...",
+   "link": "https://www.newsis.com/view/NISX20261213_0003906619",
+   "published_at": "2026-12-13T09:48:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 16일부터 글로벌 전략협의회…AI로 돌파구 찾는 DX",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01275926645678192&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "published_at": "2026-12-13T09:45:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[AI 모닝브리핑] 오픈AI 첫 기기 2027년으로…상하이 법인은 가동",
+   "link": "http://coinreaders.com/278317",
+   "published_at": "2026-12-13T09:44:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"안경의 한계를 허물다\"... AI부터 장인정신까지, 진화된 아이웨어 [최기...",
+   "link": "https://www.meconomynews.com/news/articleView.html?idxno=204816",
+   "published_at": "2026-12-13T09:42:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "“DX도 AI붐 올라탄다”…삼성전자, 글로벌 전략협의회 개최",
+   "link": "https://www.dt.co.kr/article/12100279?ref=naver",
+   "published_at": "2026-12-13T09:36:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "우여곡절 딛고 5억5000만명 발길…'10돌' 롯데월드타워의 진화",
+   "link": "https://www.mediapen.com/news/view/1144376",
+   "published_at": "2026-12-13T09:34:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[공식]코르티스, 日 연말 음악방송 잇달아 접수…데뷔 2년 차의 저력",
+   "link": "https://www.sportschosun.com/entertainment/2026-12-13/202612130100075240005824",
+   "published_at": "2026-12-13T09:33:00+09:00",
+   "queries": [
+    "페스티벌 라인업"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "반다이남코, '테일즈 오브 디 어비스: 리프라이즈' 2027년 발매 확정",
+   "link": "https://www.khgames.co.kr/news/articleView.html?idxno=311290",
+   "published_at": "2026-12-13T09:32:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "딸기에 초콜릿·말차까지…유통업계 달아오른 겨울 딸기 전쟁",
+   "link": "https://www.segye.com/newsView/20261213502091?OutUrl=naver",
+   "published_at": "2026-12-13T09:32:00+09:00",
+   "queries": [
+    "신메뉴 출시",
+    "커피 신메뉴"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "첫 한정 5성은 신데렐라! 엘리멘타 '실버 팰리스', 출시 버전 캐릭터·동...",
+   "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=228963",
+   "published_at": "2026-12-13T09:26:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": "2026-12-11",
+   "event_end": null
+  },
+  {
+   "title": "[공식]아이브, 美 빌보드 '올해 최고의 K팝 앨범' 선정…5년째 이어가는...",
+   "link": "https://www.sportschosun.com/entertainment/2026-12-13/202612130100075130005818",
+   "published_at": "2026-12-13T09:23:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": "2027-01-29",
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 반도체 호황 넘어 완제품 반등 전략 짠다",
+   "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317583",
+   "published_at": "2026-12-13T09:20:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 16일부터 글로벌 전략협의회… ‘에이전틱 AI’로 실적 반등...",
+   "link": "https://biz.chosun.com/it-science/ict/2026/12/13/UIVYUN3K5JGH3LJ7G6MMDOV3XY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "published_at": "2026-12-13T09:18:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "단종된 라면 다시 팔아달랬더니…농심, 150만개 조기 완판 전망에 정식...",
+   "link": "https://www.segye.com/newsView/20261213502088?OutUrl=naver",
+   "published_at": "2026-12-13T09:12:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "LG유플러스, 연말 멤버십 혜택 확대…14일부터 '플러스 위크' 운영",
+   "link": "https://www.thepublic.kr/news/articleView.html?idxno=331124",
+   "published_at": "2026-12-13T09:06:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "젠틀몬스터, 구글·삼성 손잡고 AI 아이웨어 출시…국내 판매 확대",
+   "link": "https://www.thepublic.kr/news/articleView.html?idxno=331118",
+   "published_at": "2026-12-13T09:04:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "닌텐도, '더 더스크블러드' 내년 3월 18일 출시…다운로드 예약 판매 시...",
+   "link": "https://www.thepublic.kr/news/articleView.html?idxno=331113",
+   "published_at": "2026-12-13T09:04:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "남양유업 테이크핏, 액상 단백질 시장 3년 연속 1위…1+1 행사 진행",
+   "link": "https://www.thepublic.kr/news/articleView.html?idxno=331120",
+   "published_at": "2026-12-13T09:04:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-13T11:16:45+09:00",
+   "event_start": null,
+   "event_end": "2026-12-16"
+  },
   {
    "title": "아렌시아, UAE 르투알 ‘블루 프라이데이’ 참여…‘비타민 C 부스터 샷...",
    "link": "http://www.segyebiz.com/newsView/20261211509044?OutUrl=naver",
@@ -83068,35 +84164,6 @@
    "published_at": "2026-09-14T11:58:00+09:00",
    "queries": [
     "포켓몬 콜라보"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00",
-   "event_start": null,
-   "event_end": null
-  },
-  {
-   "title": "누적 관람객 4만 명 돌파... 게임문화축제 'GXG 2026' 마무리",
-   "link": "https://gamefocus.co.kr/detail.php?number=179023",
-   "published_at": "2026-09-14T10:50:00+09:00",
-   "queries": [
-    "포켓몬 콜라보"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00"
-  },
-  {
-   "title": "성남 판교 'GXG 2026' 성료…이틀간 4만3000여명 방문",
-   "link": "https://www.m-i.kr/news/articleView.html?idxno=1413330",
-   "published_at": "2026-09-14T10:00:00+09:00",
-   "queries": [
-    "포켓몬 콜라보"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00"
-  },
-  {
-   "title": "[유통갤러리] 롯데백화점, 'NO 손질' 선물세트로 新식문화 공략 外",
-   "link": "https://theviewers.co.kr/View.aspx?No=4225103",
-   "published_at": "2026-09-14T09:34:00+09:00",
-   "queries": [
-    "편의점 콜라보 한정"
    ],
    "collected_at": "2026-12-03T21:51:14+09:00",
    "event_start": null,
