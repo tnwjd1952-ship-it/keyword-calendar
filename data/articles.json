@@ -1,7 +1,29 @@
 {
- "updated_at": "2026-12-14T02:10:35+09:00",
- "count": 8072,
+ "updated_at": "2026-12-14T03:23:07+09:00",
+ "count": 8074,
  "articles": [
+  {
+   "title": "LG전자, 580리터 4도어 스마트 냉장고 'Fit&Max' 인도네시아 공개",
+   "link": "https://www.g-enews.com/view.php?ud=2026121322462814878c1ed9d56c_1",
+   "published_at": "2026-12-14T02:50:00+09:00",
+   "queries": [
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-14T03:23:07+09:00",
+   "event_start": "2026-12-13",
+   "event_end": null
+  },
+  {
+   "title": "엔비디아, AI칩 ‘판매→ 임대’ 전환… K메모리 ‘대형 변수’",
+   "link": "https://www.kmib.co.kr/article/20261213501449",
+   "published_at": "2026-12-14T02:30:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-14T03:23:07+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "[2026 강원창조경제혁신센터 투자기업 스타트업 CEO] 수소 연소엔진과 수...",
    "link": "https://magazine.hankyung.com/job-joy/article/202612147043d",
