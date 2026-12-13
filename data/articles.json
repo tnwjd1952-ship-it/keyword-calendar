@@ -1,7 +1,235 @@
 {
- "updated_at": "2026-12-14T05:51:12+09:00",
- "count": 8087,
+ "updated_at": "2026-12-14T06:58:01+09:00",
+ "count": 8107,
  "articles": [
+  {
+   "title": "하정우 '마키키 와인' 팝업...세븐일레븐, 성수서 결혼축하 2종 등 선봬",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=789490",
+   "published_at": "2026-12-14T06:54:00+09:00",
+   "queries": [
+    "편의점 콜라보 한정",
+    "한정판 콜라보"
+   ],
+   "collected_at": "2026-12-14T06:58:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "연말 가족파티 가성비로 몰린다…성탄절 패밀리 레스토랑 '풀북'",
+   "link": "https://view.asiae.co.kr/article/2026121110242659630",
+   "published_at": "2026-12-14T06:52:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-14T06:58:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "기아, 2027년 유럽 시장서 K4 풀하이브리드와 대형 전기밴 PV7 공세 본격...",
+   "link": "https://www.g-enews.com/view.php?ud=2026121406375436232bd56fbc3c_1",
+   "published_at": "2026-12-14T06:46:00+09:00",
+   "queries": [
+    "신차 공개",
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-14T06:58:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "HBM4로 1위탈환 노리는 삼성…‘절치부심’ DX 비장의 무기는",
+   "link": "https://www.mk.co.kr/article/12233243",
+   "published_at": "2026-12-14T06:44:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-14T06:58:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자 글로벌 전략회의…HBM4·테일러와 에이전틱 AI·로봇·공조 투...",
+   "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306552",
+   "published_at": "2026-12-14T06:40:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-14T06:58:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "반도체가 살리고 유가가 흔든 뉴욕증시 [미증시 특징주 ]",
+   "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612140011&t=NN",
+   "published_at": "2026-12-14T06:38:00+09:00",
+   "queries": [
+    "애플 신제품 발표"
+   ],
+   "collected_at": "2026-12-14T06:58:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[중국 특징주] 레이네오, 4세대 컬러 광학 기술 공개…스마트 안경 차별...",
+   "link": "https://www.newspim.com/news/view/20261214000022",
+   "published_at": "2026-12-14T06:37:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-14T06:58:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[와글와글] \"차는 비싼데 인성은 싸구려\"?‥경차 자리 3칸 차지한 '얌체...",
+   "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/10000263_37012.html",
+   "published_at": "2026-12-14T06:37:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-14T06:58:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[일문일답] 닥터지, 美 남성 공략·日 오프라인 확대…글로벌 승부수",
+   "link": "https://www.news1.kr/industry/distribution/6385034",
+   "published_at": "2026-12-14T06:30:00+09:00",
+   "queries": [
+    "올리브영 단독 출시"
+   ],
+   "collected_at": "2026-12-14T06:58:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "“멕시코서 차 몰고 왔다” 美 줄 세운 정호영 우동…다음 행선지는",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01203766645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "published_at": "2026-12-14T06:24:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-14T06:58:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "“카페 알바인지 분식집 알바인지”…어묵탕·계란빵·호떡까지 등장",
+   "link": "https://www.mk.co.kr/article/12233238",
+   "published_at": "2026-12-14T06:16:00+09:00",
+   "queries": [
+    "신메뉴 출시",
+    "커피 신메뉴"
+   ],
+   "collected_at": "2026-12-14T06:58:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "기아 EV3 500마일 시승기 \"쓸 만하다\"…\"수상이 미국 성공 보장하지 않는...",
+   "link": "https://www.the-today.com/news/articleView.html?idxno=95042",
+   "published_at": "2026-12-14T06:12:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-14T06:58:01+09:00",
+   "event_start": "2026-09-30",
+   "event_end": null
+  },
+  {
+   "title": "동화약품, 브랜드·채널 확대 전략화…수익성 확대 폭 키운다",
+   "link": "https://www.medipana.com/news/articleView.html?idxno=424002",
+   "published_at": "2026-12-14T06:06:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-14T06:58:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[현장] 지도에 없던 길, 발 아닌 ‘손’으로 개척… 아이디어스 ‘핸드...",
+   "link": "https://www.sportsworldi.com/newsView/20261213510158",
+   "published_at": "2026-12-14T06:04:00+09:00",
+   "queries": [
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-14T06:58:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "뷰익은 위하준⋯ 스타 뺀 KGM 렉스턴은 ‘전기 141km’ 자신감",
+   "link": "https://www.viva100.com/article/20261213500499",
+   "published_at": "2026-12-14T06:02:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-14T06:58:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "벤츠 전기차 3종 시승기…경쾌·정숙·안정, 3색 매력 내달리다",
+   "link": "https://www.segye.com/newsView/20261213507880?OutUrl=naver",
+   "published_at": "2026-12-14T06:02:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-14T06:58:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "공릉 도깨비시장 레고 커피그라인더전 15일 개막…해설 무료, 체험비 2만...",
+   "link": "https://www.jemin.com/news/articleView.html?idxno=851769",
+   "published_at": "2026-12-14T06:02:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-14T06:58:01+09:00",
+   "event_start": "2026-12-23",
+   "event_end": null
+  },
+  {
+   "title": "[기자의 눈] 테슬라, 없앤다고 모두 혁신인가",
+   "link": "https://www.ekn.kr/web/view.php?key=20261213028482497",
+   "published_at": "2026-12-14T06:00:00+09:00",
+   "queries": [
+    "테슬라 공개 행사",
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-14T06:58:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "홍콩반점, 여섯 번째 지역 강원 낙점…철판향 담은 '춘천식 닭갈비 볶음...",
+   "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329766",
+   "published_at": "2026-12-14T06:00:00+09:00",
+   "queries": [
+    "신메뉴 출시",
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-14T06:58:01+09:00",
+   "event_start": null,
+   "event_end": "2026-12-23"
+  },
+  {
+   "title": "[김한재의 디지털인사이트] 우린 왜 치이카와에 열광하는가",
+   "link": "https://www.khgames.co.kr/news/articleView.html?idxno=311353",
+   "published_at": "2026-12-14T05:52:00+09:00",
+   "queries": [
+    "굿즈 오픈런",
+    "협업 굿즈 출시",
+    "해피밀 출시"
+   ],
+   "collected_at": "2026-12-14T06:58:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "[단독] 헝가리 보조금 310억 포린트, 자동차에 56%…한국 기업은 삼성 하...",
    "link": "https://www.the-today.com/news/articleView.html?idxno=95040",
