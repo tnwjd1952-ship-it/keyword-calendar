@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T08:00:19+09:00",
+ "updated_at": "2026-12-13T09:05:00+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -11,7 +11,7 @@
    "keyword": "맥도날드×치이카와",
    "change": "same",
    "diff": 0,
-   "articles": 34,
+   "articles": 33,
    "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990170.html",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A5%EB%8F%84%EB%82%A0%EB%93%9C%20%EC%B9%98%EC%9D%B4%EC%B9%B4%EC%99%80"
   },
@@ -44,53 +44,53 @@
   },
   {
    "rank": 5,
-   "keyword": "소극장 매진 소극장",
+   "keyword": "홍이삭 매진 홍이삭",
    "change": "new",
    "diff": 0,
    "articles": 6,
    "link": "https://www.newsis.com/view/NISX20261211_0003906034",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%86%8C%EA%B7%B9%EC%9E%A5%20%EB%A7%A4%EC%A7%84%20%EC%86%8C%EA%B7%B9%EC%9E%A5"
+   "search": "https://search.naver.com/search.naver?where=news&query=%ED%99%8D%EC%9D%B4%EC%82%AD%20%EB%A7%A4%EC%A7%84%20%ED%99%8D%EC%9D%B4%EC%82%AD"
   },
   {
    "rank": 6,
-   "keyword": "한중일 영훈 한중일",
+   "keyword": "영훈 영훈 한중일",
    "change": "new",
    "diff": 0,
    "articles": 6,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298629",
-   "search": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EC%A4%91%EC%9D%BC%20%EC%98%81%ED%9B%88%20%ED%95%9C%EC%A4%91%EC%9D%BC"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%98%81%ED%9B%88%20%EC%98%81%ED%9B%88%20%ED%95%9C%EC%A4%91%EC%9D%BC"
   },
   {
    "rank": 7,
-   "keyword": "메가커피 겨울 신메뉴",
-   "change": "same",
-   "diff": 0,
-   "articles": 5,
-   "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142013",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A9%94%EA%B0%80%EC%BB%A4%ED%94%BC%20%EA%B2%A8%EC%9A%B8%20%EC%8B%A0%EB%A9%94%EB%89%B4"
-  },
-  {
-   "rank": 8,
    "keyword": "닌텐도 스위치 가이더스 제로",
-   "change": "same",
-   "diff": 0,
+   "change": "up",
+   "diff": 1,
    "articles": 5,
    "link": "https://view.asiae.co.kr/article/2026121110475520758",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%8B%8C%ED%85%90%EB%8F%84%20%EC%8A%A4%EC%9C%84%EC%B9%98%20%EA%B0%80%EC%9D%B4%EB%8D%94%EC%8A%A4%20%EC%A0%9C%EB%A1%9C"
   },
   {
-   "rank": 9,
-   "keyword": "아이브 쇼 왓 아이 엠",
+   "rank": 8,
+   "keyword": "포스터 쇼 왓 아이 엠",
    "change": "new",
    "diff": 0,
    "articles": 5,
    "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=604401",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%95%84%EC%9D%B4%EB%B8%8C%20%EC%87%BC%20%EC%99%93%20%EC%95%84%EC%9D%B4%20%EC%97%A0"
+   "search": "https://search.naver.com/search.naver?where=news&query=%ED%8F%AC%EC%8A%A4%ED%84%B0%20%EC%87%BC%20%EC%99%93%20%EC%95%84%EC%9D%B4%20%EC%97%A0"
+  },
+  {
+   "rank": 9,
+   "keyword": "메가커피 겨울 신메뉴",
+   "change": "down",
+   "diff": 2,
+   "articles": 4,
+   "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142013",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A9%94%EA%B0%80%EC%BB%A4%ED%94%BC%20%EA%B2%A8%EC%9A%B8%20%EC%8B%A0%EB%A9%94%EB%89%B4"
   },
   {
    "rank": 10,
    "keyword": "롯데리아 오늘만큼은 울어도 떼",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 4,
    "link": "https://www.etnews.com/20261210000121",
@@ -149,9 +149,9 @@
     "기사 16건"
    ],
    "trend": {
-    "latest": 27.36,
-    "baseline": 23.44,
-    "ratio": 1.17
+    "latest": 43.81,
+    "baseline": 47.03,
+    "ratio": 0.93
    },
    "important": true
   },
@@ -208,9 +208,9 @@
     "기사 26건"
    ],
    "trend": {
-    "latest": 8.62,
-    "baseline": 7.07,
-    "ratio": 1.22
+    "latest": 6.77,
+    "baseline": 7.11,
+    "ratio": 0.95
    },
    "important": true
   },
@@ -265,9 +265,9 @@
     "기사 13건"
    ],
    "trend": {
-    "latest": 27.36,
-    "baseline": 23.44,
-    "ratio": 1.17
+    "latest": 43.81,
+    "baseline": 47.03,
+    "ratio": 0.93
    },
    "important": true
   },
@@ -319,20 +319,20 @@
     "기사 4건"
    ],
    "trend": {
-    "latest": 64.32,
-    "baseline": 67.06,
-    "ratio": 0.96
+    "latest": 22.82,
+    "baseline": 21.73,
+    "ratio": 1.05
    },
    "important": false
   },
   {
-   "id": "4a9e38159f",
-   "brand": "완주",
+   "id": "877795f2d4",
+   "brand": "몬스타엑스",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[완주] 몬스타엑스, 2026 월드투어 완주",
+   "title": "[몬스타엑스] 2026 월드투어 완주",
    "date": "2026-12-08",
    "end": "2026-12-09",
    "first_seen": "2026-12-11",
@@ -414,9 +414,9 @@
     "기사 3건"
    ],
    "trend": {
-    "latest": 27.36,
-    "baseline": 23.44,
-    "ratio": 1.17
+    "latest": 43.81,
+    "baseline": 47.03,
+    "ratio": 0.93
    },
    "important": false
   },
@@ -462,9 +462,9 @@
     "기사 3건"
    ],
    "trend": {
-    "latest": 27.36,
-    "baseline": 23.44,
-    "ratio": 1.17
+    "latest": 43.81,
+    "baseline": 47.03,
+    "ratio": 0.93
    },
    "important": false
   },
@@ -523,9 +523,9 @@
     "기사 23건"
    ],
    "trend": {
-    "latest": 1.03,
-    "baseline": 0.33,
-    "ratio": 2.05
+    "latest": 2.0,
+    "baseline": 0.35,
+    "ratio": 3.99
    },
    "important": true
   },
@@ -576,9 +576,9 @@
     "기사 4건"
    ],
    "trend": {
-    "latest": 8.62,
-    "baseline": 7.07,
-    "ratio": 1.22
+    "latest": 6.77,
+    "baseline": 7.11,
+    "ratio": 0.95
    },
    "important": false
   },
@@ -677,7 +677,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 5,
+   "recent_articles": 4,
    "signal": 40,
    "spread": true,
    "score": 66,
@@ -686,9 +686,9 @@
     "기사 5건"
    ],
    "trend": {
-    "latest": 27.24,
-    "baseline": 21.56,
-    "ratio": 1.26
+    "latest": 67.49,
+    "baseline": 43.43,
+    "ratio": 1.55
    },
    "important": false
   },
@@ -739,9 +739,9 @@
     "기사 4건"
    ],
    "trend": {
-    "latest": 19.9,
-    "baseline": 18.77,
-    "ratio": 1.06
+    "latest": 22.25,
+    "baseline": 18.82,
+    "ratio": 1.18
    },
    "important": false
   },
@@ -800,9 +800,9 @@
     "기사 13건"
    ],
    "trend": {
-    "latest": 15.86,
-    "baseline": 14.15,
-    "ratio": 1.12
+    "latest": 8.9,
+    "baseline": 14.48,
+    "ratio": 0.61
    },
    "important": true
   },
@@ -847,7 +847,7 @@
    "verified": true,
    "collab": true,
    "label_ok": false,
-   "recent_articles": 34,
+   "recent_articles": 33,
    "signal": 40,
    "spread": true,
    "score": 110,
@@ -855,23 +855,23 @@
     "확산",
     "캐릭터",
     "기사 49건",
-    "검색 47.46배"
+    "검색 4.68배"
    ],
    "trend": {
-    "latest": 100.0,
-    "baseline": 2.11,
-    "ratio": 47.46
+    "latest": 26.54,
+    "baseline": 5.68,
+    "ratio": 4.68
    },
    "important": true
   },
   {
-   "id": "417e28639e",
-   "brand": "소극장",
+   "id": "d2eb389a71",
+   "brand": "홍이삭",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[소극장] 홍이삭, 연말 소극장 콘서트 '결' 오늘 개막……",
+   "title": "[홍이삭] 연말 소극장 콘서트 '결' 오늘 개막……",
    "date": "2026-12-11",
    "end": null,
    "first_seen": "2026-12-11",
@@ -915,9 +915,9 @@
     "기사 6건"
    ],
    "trend": {
-    "latest": 0.02,
-    "baseline": 0.02,
-    "ratio": 0.04
+    "latest": 0.37,
+    "baseline": 0.61,
+    "ratio": 0.6
    },
    "important": false
   },
@@ -1082,21 +1082,21 @@
     "기사 15건"
    ],
    "trend": {
-    "latest": 4.06,
-    "baseline": 4.57,
-    "ratio": 0.89
+    "latest": 7.48,
+    "baseline": 9.13,
+    "ratio": 0.82
    },
    "important": true,
    "ongoing": true
   },
   {
-   "id": "f4c8927e8c",
-   "brand": "홍콩",
+   "id": "e8ae87d6e0",
+   "brand": "문별",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[홍콩] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
+   "title": "[문별] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
    "date": "2026-12-14",
    "end": null,
    "first_seen": "2026-12-09",
@@ -1139,16 +1139,21 @@
     "일정 확정",
     "기사 5건"
    ],
+   "trend": {
+    "latest": 5.63,
+    "baseline": 4.16,
+    "ratio": 1.35
+   },
    "important": false
   },
   {
-   "id": "c219ed0b05",
-   "brand": "아이브",
+   "id": "dc5479908d",
+   "brand": "KSPO",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아이브] 2027년 KSPO 돔 앙코르 콘서트…",
+   "title": "[KSPO] 아이브, 2027년 KSPO 돔 앙코르 콘서트…",
    "date": "2026-12-16",
    "end": "2026-12-31",
    "first_seen": "2026-12-11",
@@ -1235,20 +1240,20 @@
     "기사 5건"
    ],
    "trend": {
-    "latest": 4.06,
-    "baseline": 4.57,
-    "ratio": 0.89
+    "latest": 7.48,
+    "baseline": 9.13,
+    "ratio": 0.82
    },
    "important": false
   },
   {
-   "id": "44d5684991",
-   "brand": "한중일",
+   "id": "c251075697",
+   "brand": "영훈",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[한중일] 더보이즈 영훈, 한중일 단독 팬미팅 연다",
+   "title": "[영훈] 더보이즈 영훈, 한중일 단독 팬미팅 연다",
    "date": "2026-12-18",
    "end": null,
    "first_seen": "2026-12-11",
@@ -1292,9 +1297,9 @@
     "기사 6건"
    ],
    "trend": {
-    "latest": 0.08,
-    "baseline": 0.08,
-    "ratio": 0.15
+    "latest": 14.42,
+    "baseline": 19.13,
+    "ratio": 0.75
    },
    "important": false
   },
@@ -1400,13 +1405,13 @@
    "important": true
   },
   {
-   "id": "5a67ae7e29",
-   "brand": "매진",
+   "id": "3890018b54",
+   "brand": "전석",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[매진] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
+   "title": "[전석] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
    "date": "2026-12-30",
    "end": null,
    "first_seen": "2026-12-08",
@@ -1452,7 +1457,7 @@
    "trend": {
     "latest": 0.02,
     "baseline": 0.02,
-    "ratio": 0.05
+    "ratio": 0.04
    },
    "important": false
   },
@@ -1504,9 +1509,9 @@
     "기사 4건"
    ],
    "trend": {
-    "latest": 6.78,
-    "baseline": 6.56,
-    "ratio": 1.03
+    "latest": 56.65,
+    "baseline": 58.61,
+    "ratio": 0.97
    },
    "important": false
   },
