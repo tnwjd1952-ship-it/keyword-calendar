@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T23:45:41+09:00",
+ "updated_at": "2026-12-14T01:01:25+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -53,12 +53,12 @@
   },
   {
    "rank": 6,
-   "keyword": "영훈 더보이즈 한중일",
+   "keyword": "한중일 더보이즈 한중일",
    "change": "new",
    "diff": 0,
    "articles": 6,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298629",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%98%81%ED%9B%88%20%EB%8D%94%EB%B3%B4%EC%9D%B4%EC%A6%88%20%ED%95%9C%EC%A4%91%EC%9D%BC"
+   "search": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EC%A4%91%EC%9D%BC%20%EB%8D%94%EB%B3%B4%EC%9D%B4%EC%A6%88%20%ED%95%9C%EC%A4%91%EC%9D%BC"
   },
   {
    "rank": 7,
@@ -72,7 +72,7 @@
   {
    "rank": 8,
    "keyword": "아이브 쇼 왓 아이 엠",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 5,
    "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=604401",
@@ -81,7 +81,7 @@
   {
    "rank": 9,
    "keyword": "몬스타엑스 몬스타엑스 완주",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 4,
    "link": "http://www.atstar1.com/news/articleView.html?idxno=6041806",
@@ -98,63 +98,6 @@
   }
  ],
  "events": [
-  {
-   "id": "61c2a7390b",
-   "brand": "LG전자",
-   "ip": null,
-   "round": null,
-   "group": "발표",
-   "category": "테크",
-   "title": "[LG전자] 사운드 스위트",
-   "date": "2026-12-06",
-   "end": null,
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
-   "limited": "상시",
-   "has_date": true,
-   "article_count": 16,
-   "link": "https://thetracker.co.kr/View.aspx?No=4347783",
-   "articles": [
-    {
-     "title": "[Tech 뷰] LG전자, CES 2027서 ‘사운드 스위트’ 신제품 공개",
-     "link": "https://theviewers.co.kr/View.aspx?No=4348968"
-    },
-    {
-     "title": "LG전자, CES 2027서 콤팩트형 홈 오디오 신제품 공개",
-     "link": "https://www.dizzotv.com/site/data/html_dir/2026/12/08/2026120880055.html"
-    },
-    {
-     "title": "LG전자, CES 2027서 프리미엄 홈 오디오 '사운드 스위트' 신제품 공개",
-     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602848"
-    },
-    {
-     "title": "LG전자, ‘사운드 스위트’ 제품군 확대…CES 2027서 소형 신제품 공개",
-     "link": "https://www.seoultimes.news/news/article.html?no=2000103239"
-    },
-    {
-     "title": "LG전자, CES 2027서 사운드바 신제품 공개...컴팩트 제품군 추가",
-     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=141969"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 10,
-   "spread": false,
-   "score": 60,
-   "reasons": [
-    "테크",
-    "일정 확정",
-    "기사 16건"
-   ],
-   "trend": {
-    "latest": 43.81,
-    "baseline": 47.03,
-    "ratio": 0.93
-   },
-   "important": true
-  },
   {
    "id": "a40f56b4e2",
    "brand": "아모레퍼시픽",
@@ -1076,74 +1019,17 @@
     "이벤트·발표",
     "기사 15건"
    ],
-   "trend": {
-    "latest": 7.48,
-    "baseline": 9.13,
-    "ratio": 0.82
-   },
    "important": true,
    "ongoing": true
   },
   {
-   "id": "f4c8927e8c",
-   "brand": "홍콩",
+   "id": "c219ed0b05",
+   "brand": "아이브",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[홍콩] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
-   "date": "2026-12-14",
-   "end": null,
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
-   "limited": "상시",
-   "has_date": true,
-   "article_count": 5,
-   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296909",
-   "articles": [
-    {
-     "title": "마마무 문별, 내년 1월 16일 홍콩 팬들과 재회한다..단독 팬미팅 확정",
-     "link": "http://www.osen.co.kr/article/G1112921120"
-    },
-    {
-     "title": "마마무 문별, 홍콩 팬미팅으로 새해 연다…1월 16일 개최",
-     "link": "http://www.celuvmedia.com/article.php?aid=1796769825532283007"
-    },
-    {
-     "title": "문별, 내년 1월 홍콩 팬미팅",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612090022"
-    },
-    {
-     "title": "문별, 홍콩 단독 팬미팅 개최…'약 9개월 만' 현지 팬들과 재회",
-     "link": "https://mhnse.com/news/articleView.html?idxno=1729953"
-    },
-    {
-     "title": "문별, 2027년 홍콩 단독 팬미팅 연다",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296909"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 25,
-   "spread": false,
-   "score": 51,
-   "reasons": [
-    "한정",
-    "일정 확정",
-    "기사 5건"
-   ],
-   "important": false
-  },
-  {
-   "id": "dc5479908d",
-   "brand": "KSPO",
-   "ip": null,
-   "round": null,
-   "group": "공연",
-   "category": "공연·티켓",
-   "title": "[KSPO] 아이브, 2027년 KSPO 돔 앙코르 콘서트…",
+   "title": "[아이브] 2027년 KSPO 돔 앙코르 콘서트…",
    "date": "2026-12-16",
    "end": "2026-12-31",
    "first_seen": "2026-12-11",
@@ -1237,13 +1123,13 @@
    "important": false
   },
   {
-   "id": "c251075697",
-   "brand": "영훈",
+   "id": "44d5684991",
+   "brand": "한중일",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[영훈] 더보이즈 영훈, 한중일 단독 팬미팅 연다",
+   "title": "[한중일] 더보이즈 영훈, 한중일 단독 팬미팅 연다",
    "date": "2026-12-18",
    "end": null,
    "first_seen": "2026-12-11",
@@ -1286,21 +1172,16 @@
     "일정 확정",
     "기사 6건"
    ],
-   "trend": {
-    "latest": 14.42,
-    "baseline": 19.13,
-    "ratio": 0.75
-   },
    "important": false
   },
   {
-   "id": "662ff202fe",
-   "brand": "양준일",
+   "id": "0bdf79c375",
+   "brand": "크리스마스",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
+   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
    "date": "2026-12-25",
    "end": null,
    "first_seen": "2026-11-17",
