@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T20:52:46+09:00",
+ "updated_at": "2026-12-14T22:50:12+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -18,7 +18,7 @@
   {
    "rank": 2,
    "keyword": "세븐일레븐 하정우 마키키 와인 팝…",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 11,
    "link": "https://www.slist.kr/news/articleView.html?idxno=789490",
@@ -27,9 +27,9 @@
   {
    "rank": 3,
    "keyword": "전석 리센느 매진",
-   "change": "new",
+   "change": "same",
    "diff": 0,
-   "articles": 9,
+   "articles": 8,
    "link": "https://www.slist.kr/news/articleView.html?idxno=788087",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EC%84%9D%20%EB%A6%AC%EC%84%BC%EB%8A%90%20%EB%A7%A4%EC%A7%84"
   },
@@ -44,12 +44,12 @@
   },
   {
    "rank": 5,
-   "keyword": "만에 리센느 매진",
+   "keyword": "만에 리센느 만에",
    "change": "new",
    "diff": 0,
    "articles": 4,
    "link": "http://www.stoo.com/article.php?aid=110334144485",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%8C%EC%97%90%20%EB%A6%AC%EC%84%BC%EB%8A%90%20%EB%A7%A4%EC%A7%84"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%8C%EC%97%90%20%EB%A6%AC%EC%84%BC%EB%8A%90%20%EB%A7%8C%EC%97%90"
   },
   {
    "rank": 6,
@@ -62,30 +62,30 @@
   },
   {
    "rank": 7,
-   "keyword": "삼성전자 비스포크 키친핏",
+   "keyword": "이적 이적 데뷔",
+   "change": "new",
+   "diff": 0,
+   "articles": 4,
+   "link": "https://www.news1.kr/entertain/music/6385350",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EC%A0%81%20%EC%9D%B4%EC%A0%81%20%EB%8D%B0%EB%B7%94"
+  },
+  {
+   "rank": 8,
+   "keyword": "삼성전자 AI 키친핏",
    "change": "new",
    "diff": 0,
    "articles": 3,
    "link": "https://www.ajunews.com/view/20261213101352070",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%B9%84%EC%8A%A4%ED%8F%AC%ED%81%AC%20%ED%82%A4%EC%B9%9C%ED%95%8F"
-  },
-  {
-   "rank": 8,
-   "keyword": "호주 이적 호주",
-   "change": "new",
-   "diff": 0,
-   "articles": 3,
-   "link": "https://www.news1.kr/entertain/music/6385350",
-   "search": "https://search.naver.com/search.naver?where=news&query=%ED%98%B8%EC%A3%BC%20%EC%9D%B4%EC%A0%81%20%ED%98%B8%EC%A3%BC"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20AI%20%ED%82%A4%EC%B9%9C%ED%95%8F"
   },
   {
    "rank": 9,
-   "keyword": "마지막 겨울왕국",
-   "change": "same",
+   "keyword": "겨울왕국 겨울왕국",
+   "change": "new",
    "diff": 0,
    "articles": 3,
    "link": "https://www.bntnews.co.kr/article/view/bnt202612140123",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%88%EC%A7%80%EB%A7%89%20%EA%B2%A8%EC%9A%B8%EC%99%95%EA%B5%AD"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EA%B2%A8%EC%9A%B8%EC%99%95%EA%B5%AD%20%EA%B2%A8%EC%9A%B8%EC%99%95%EA%B5%AD"
   },
   {
    "rank": 10,
@@ -269,13 +269,13 @@
    "important": false
   },
   {
-   "id": "4a9e38159f",
-   "brand": "완주",
+   "id": "877795f2d4",
+   "brand": "몬스타엑스",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[완주] 몬스타엑스, 2026 월드투어 완주",
+   "title": "[몬스타엑스] 2026 월드투어 완주",
    "date": "2026-12-08",
    "end": "2026-12-09",
    "first_seen": "2026-12-11",
@@ -1173,13 +1173,13 @@
    "important": false
   },
   {
-   "id": "c251075697",
-   "brand": "영훈",
+   "id": "3a255ae5de",
+   "brand": "더보이즈",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[영훈] 더보이즈 영훈, 한중일 단독 팬미팅 연다",
+   "title": "[더보이즈] 영훈, 한중일 단독 팬미팅 연다",
    "date": "2026-12-18",
    "end": null,
    "first_seen": "2026-12-11",
@@ -1222,21 +1222,16 @@
     "일정 확정",
     "기사 6건"
    ],
-   "trend": {
-    "latest": 0.54,
-    "baseline": 0.72,
-    "ratio": 0.75
-   },
    "important": false
   },
   {
-   "id": "9576c4aa9b",
-   "brand": "마지막",
+   "id": "41fdd06916",
+   "brand": "겨울왕국",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[마지막] 겨울왕국",
+   "title": "[겨울왕국] 겨울왕국",
    "date": "2026-12-23",
    "end": "2027-03-01",
    "first_seen": "2026-12-14",
@@ -1273,13 +1268,13 @@
    "important": false
   },
   {
-   "id": "0bdf79c375",
-   "brand": "크리스마스",
+   "id": "662ff202fe",
+   "brand": "양준일",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
+   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
    "date": "2026-12-25",
    "end": null,
    "first_seen": "2026-11-17",
@@ -1356,7 +1351,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 9,
+   "recent_articles": 8,
    "signal": 65,
    "spread": true,
    "score": 105,
