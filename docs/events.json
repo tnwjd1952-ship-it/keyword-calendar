@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T05:51:57+09:00",
+ "updated_at": "2026-12-15T06:59:24+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -27,7 +27,7 @@
   {
    "rank": 3,
    "keyword": "전석 리센느 매진",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 8,
    "link": "https://www.slist.kr/news/articleView.html?idxno=788087",
@@ -44,68 +44,68 @@
   },
   {
    "rank": 5,
-   "keyword": "만에 리센느 만에",
-   "change": "same",
+   "keyword": "구글 AI 에이전트",
+   "change": "new",
    "diff": 0,
-   "articles": 4,
-   "link": "http://www.stoo.com/article.php?aid=110334144485",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%8C%EC%97%90%20%EB%A6%AC%EC%84%BC%EB%8A%90%20%EB%A7%8C%EC%97%90"
+   "articles": 5,
+   "link": "https://www.yna.co.kr/view/AKR20261214110700091?input=1195m",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EA%B5%AC%EA%B8%80%20AI%20%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8"
   },
   {
    "rank": 6,
-   "keyword": "맥도날드×치이카와",
-   "change": "same",
+   "keyword": "만에 만에 매진",
+   "change": "new",
    "diff": 0,
+   "articles": 4,
+   "link": "http://www.stoo.com/article.php?aid=110334144485",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%8C%EC%97%90%20%EB%A7%8C%EC%97%90%20%EB%A7%A4%EC%A7%84"
+  },
+  {
+   "rank": 7,
+   "keyword": "맥도날드×치이카와",
+   "change": "down",
+   "diff": 1,
    "articles": 4,
    "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990170.html",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A5%EB%8F%84%EB%82%A0%EB%93%9C%20%EC%B9%98%EC%9D%B4%EC%B9%B4%EC%99%80"
   },
   {
-   "rank": 7,
-   "keyword": "이적 이적 데뷔",
+   "rank": 8,
+   "keyword": "이적 이적 만에",
    "change": "new",
    "diff": 0,
    "articles": 4,
    "link": "https://www.news1.kr/entertain/music/6385350",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EC%A0%81%20%EC%9D%B4%EC%A0%81%20%EB%8D%B0%EB%B7%94"
-  },
-  {
-   "rank": 8,
-   "keyword": "삼성전자 AI 키친핏",
-   "change": "same",
-   "diff": 0,
-   "articles": 3,
-   "link": "https://www.ajunews.com/view/20261213101352070",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20AI%20%ED%82%A4%EC%B9%9C%ED%95%8F"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EC%A0%81%20%EC%9D%B4%EC%A0%81%20%EB%A7%8C%EC%97%90"
   },
   {
    "rank": 9,
-   "keyword": "구글 AI 무료",
+   "keyword": "이마트 선물세트 사전예약",
    "change": "new",
    "diff": 0,
-   "articles": 3,
-   "link": "https://www.yna.co.kr/view/AKR20261214110700091?input=1195m",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EA%B5%AC%EA%B8%80%20AI%20%EB%AC%B4%EB%A3%8C"
+   "articles": 4,
+   "link": "https://news.ifm.kr/news/articleView.html?idxno=487266",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%A7%88%ED%8A%B8%20%EC%84%A0%EB%AC%BC%EC%84%B8%ED%8A%B8%20%EC%82%AC%EC%A0%84%EC%98%88%EC%95%BD"
   },
   {
    "rank": 10,
-   "keyword": "마지막 겨울왕국",
-   "change": "new",
-   "diff": 0,
+   "keyword": "삼성전자 AI 키친핏",
+   "change": "down",
+   "diff": 2,
    "articles": 3,
-   "link": "https://www.bntnews.co.kr/article/view/bnt202612140123",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%88%EC%A7%80%EB%A7%89%20%EA%B2%A8%EC%9A%B8%EC%99%95%EA%B5%AD"
+   "link": "https://www.ajunews.com/view/20261213101352070",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20AI%20%ED%82%A4%EC%B9%9C%ED%95%8F"
   }
  ],
  "events": [
   {
-   "id": "877795f2d4",
-   "brand": "몬스타엑스",
+   "id": "4a9e38159f",
+   "brand": "완주",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[몬스타엑스] 2026 월드투어 완주",
+   "title": "[완주] 몬스타엑스, 2026 월드투어 완주",
    "date": "2026-12-08",
    "end": "2026-12-09",
    "first_seen": "2026-12-11",
@@ -1057,6 +1057,96 @@
    "important": false
   },
   {
+   "id": "3b68dfde5e",
+   "brand": "이마트",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "유통·식음료",
+   "title": "[이마트] 2027년 설 선물세트 사전예약 시작",
+   "date": "2026-12-17",
+   "end": "2027-01-27",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "limited": "기간한정",
+   "has_date": true,
+   "article_count": 4,
+   "link": "https://news.ifm.kr/news/articleView.html?idxno=487266",
+   "articles": [
+    {
+     "title": "이마트, 17일부터 설 선물세트 사전예약… 최대 50% 할인",
+     "link": "https://biz.chosun.com/distribution/channel/2026/12/15/LDHRSZPQFNFFDJOM3EQQADQLNM/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+    },
+    {
+     "title": "이마트, 17일부터 '2027 설 선물세트' 사전예약…최대 50% 할인",
+     "link": "https://news.ifm.kr/news/articleView.html?idxno=487266"
+    },
+    {
+     "title": "이마트, 설 선물세트 사전예약 시작…42일간 운영",
+     "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=213070"
+    },
+    {
+     "title": "이마트, 2027년 설 선물세트 사전예약 시작",
+     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82627"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 4,
+   "signal": 10,
+   "spread": false,
+   "score": 33,
+   "reasons": [
+    "일정 확정",
+    "기사 4건"
+   ],
+   "important": false
+  },
+  {
+   "id": "cb6214812b",
+   "brand": "이마트",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "유통·식음료",
+   "title": "[이마트] “미리 사면 혜택 더 크다” 이마트, 17일부터…",
+   "date": "2026-12-17",
+   "end": null,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 3,
+   "link": "https://www.etoday.co.kr/news/view/2660734",
+   "articles": [
+    {
+     "title": "[유통소식] 이마트 설 선물 사전예약 돌입..42일간 최대 '반값' 할인",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2124146"
+    },
+    {
+     "title": "“미리 사면 혜택 더 크다” 이마트, 17일부터 설 선물 사전예약",
+     "link": "https://www.etoday.co.kr/news/view/2660734"
+    },
+    {
+     "title": "이마트, 설 선물 사전예약 승부수…최대 50% 할인·상품권 600만원",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=331437"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 3,
+   "signal": 10,
+   "spread": false,
+   "score": 30,
+   "reasons": [
+    "일정 확정",
+    "기사 3건"
+   ],
+   "important": false
+  },
+  {
    "id": "712582fd20",
    "brand": "세븐일레븐",
    "ip": null,
@@ -1172,13 +1262,13 @@
    "important": false
   },
   {
-   "id": "44d5684991",
-   "brand": "한중일",
+   "id": "c251075697",
+   "brand": "영훈",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[한중일] 더보이즈 영훈, 한중일 단독 팬미팅 연다",
+   "title": "[영훈] 더보이즈 영훈, 한중일 단독 팬미팅 연다",
    "date": "2026-12-18",
    "end": null,
    "first_seen": "2026-12-11",
@@ -1221,6 +1311,11 @@
     "일정 확정",
     "기사 6건"
    ],
+   "trend": {
+    "latest": 0.54,
+    "baseline": 0.72,
+    "ratio": 0.75
+   },
    "important": false
   },
   {
