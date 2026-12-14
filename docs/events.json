@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T22:50:12+09:00",
+ "updated_at": "2026-12-15T00:53:29+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -26,12 +26,12 @@
   },
   {
    "rank": 3,
-   "keyword": "전석 리센느 매진",
-   "change": "same",
+   "keyword": "전석 리센느 전석",
+   "change": "new",
    "diff": 0,
    "articles": 8,
    "link": "https://www.slist.kr/news/articleView.html?idxno=788087",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EC%84%9D%20%EB%A6%AC%EC%84%BC%EB%8A%90%20%EB%A7%A4%EC%A7%84"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EC%84%9D%20%EB%A6%AC%EC%84%BC%EB%8A%90%20%EC%A0%84%EC%84%9D"
   },
   {
    "rank": 4,
@@ -44,12 +44,12 @@
   },
   {
    "rank": 5,
-   "keyword": "만에 리센느 만에",
+   "keyword": "만에 리센느 매진",
    "change": "new",
    "diff": 0,
    "articles": 4,
    "link": "http://www.stoo.com/article.php?aid=110334144485",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%8C%EC%97%90%20%EB%A6%AC%EC%84%BC%EB%8A%90%20%EB%A7%8C%EC%97%90"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%8C%EC%97%90%20%EB%A6%AC%EC%84%BC%EB%8A%90%20%EB%A7%A4%EC%A7%84"
   },
   {
    "rank": 6,
@@ -62,17 +62,17 @@
   },
   {
    "rank": 7,
-   "keyword": "이적 이적 데뷔",
+   "keyword": "이적 이적 만에",
    "change": "new",
    "diff": 0,
    "articles": 4,
    "link": "https://www.news1.kr/entertain/music/6385350",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EC%A0%81%20%EC%9D%B4%EC%A0%81%20%EB%8D%B0%EB%B7%94"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EC%A0%81%20%EC%9D%B4%EC%A0%81%20%EB%A7%8C%EC%97%90"
   },
   {
    "rank": 8,
    "keyword": "삼성전자 AI 키친핏",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 3,
    "link": "https://www.ajunews.com/view/20261213101352070",
@@ -81,7 +81,7 @@
   {
    "rank": 9,
    "keyword": "겨울왕국 겨울왕국",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 3,
    "link": "https://www.bntnews.co.kr/article/view/bnt202612140123",
@@ -98,176 +98,6 @@
   }
  ],
  "events": [
-  {
-   "id": "a40f56b4e2",
-   "brand": "아모레퍼시픽",
-   "ip": null,
-   "round": null,
-   "group": "세일",
-   "category": "쇼핑·세일",
-   "title": "[아모레퍼시픽] 아모레 세일 페스타",
-   "date": "2026-12-07",
-   "end": "2026-12-22",
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07",
-   "limited": "기간한정",
-   "has_date": true,
-   "article_count": 26,
-   "link": "https://view.asiae.co.kr/article/2026120709092957014",
-   "articles": [
-    {
-     "title": "아모레몰, 겨울 할인 행사 '아세페' 개최…헌터 협업 굿즈·단독 상품 8...",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141691"
-    },
-    {
-     "title": "아모레몰, '세일 페스타' 개최…SSG닷컴, 멤버십 감사제 진행 [유통 PICK...",
-     "link": "https://www.newspost.kr/news/articleView.html?idxno=228169"
-    },
-    {
-     "title": "아모레몰, 겨울 '아모레 세일 페스타' 개최…헌터 협업·주7일 배송",
-     "link": "https://www.news2day.co.kr/article/20261207500213"
-    },
-    {
-     "title": "아모레몰, 겨울 할인 행사 '아세페' 개최…주 7일 배송",
-     "link": "https://www.cnbizm.com/news/articleView.html?idxno=323973"
-    },
-    {
-     "title": "아모레몰, '2026 윈터 아모레 세일 페스타' 개최",
-     "link": "http://www.techholic.co.kr/news/articleView.html?idxno=223968"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 55,
-   "spread": false,
-   "score": 95,
-   "reasons": [
-    "콜라보",
-    "한정",
-    "대형 IP·유통",
-    "일정 확정",
-    "기사 26건"
-   ],
-   "trend": {
-    "latest": 5.31,
-    "baseline": 7.17,
-    "ratio": 0.74
-   },
-   "important": true
-  },
-  {
-   "id": "247bb0acbf",
-   "brand": "LG전자",
-   "ip": null,
-   "round": null,
-   "group": "발표",
-   "category": "테크",
-   "title": "[LG전자] 에이전틱 AI",
-   "date": "2026-12-07",
-   "end": "2026-12-08",
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 13,
-   "link": "http://www.popcornnews.net/news/articleView.html?idxno=142971",
-   "articles": [
-    {
-     "title": "LG전자, CES 2027서 AI 입은 TV·오디오 신제품 공개",
-     "link": "https://www.thebigdata.co.kr/view.php?ud=2026120709353159450ecbf9426b_23"
-    },
-    {
-     "title": "LG전자, 에이전틱 AI로 TV의 진화…CES 2027서 신제품 공개",
-     "link": "https://www.thedailypost.kr/news/articleView.html?idxno=117705"
-    },
-    {
-     "title": "LG전자, CES 2027서 '에이전틱 AI' TV 첫 공개",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/07/2026120790195.html"
-    },
-    {
-     "title": "LG전자, CES 2027서 '에이전틱 AI 적용' TV 첫 공개",
-     "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269507"
-    },
-    {
-     "title": "LG전자, CES 2027 앞서 단독 행사 개최...에이전틱 AI·마이크로 RGB TV 공...",
-     "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=274708"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 15,
-   "spread": false,
-   "score": 63,
-   "reasons": [
-    "한정",
-    "테크",
-    "기사 13건"
-   ],
-   "trend": {
-    "latest": 17.3,
-    "baseline": 46.83,
-    "ratio": 0.37
-   },
-   "important": true
-  },
-  {
-   "id": "d4b405c002",
-   "brand": "버거킹",
-   "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "유통·식음료",
-   "title": "[버거킹] \"와퍼로 해장하세요\"…버거킹, 최자와 협업한 신…",
-   "date": "2026-12-07",
-   "end": "2027-01-05",
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-08",
-   "limited": "기간한정",
-   "has_date": true,
-   "article_count": 4,
-   "link": "http://www.newsdream.kr/news/articleView.html?idxno=123647",
-   "articles": [
-    {
-     "title": "커플 데이트 성지 된 버거킹 '불맛 연구소'... 신메뉴 산실 '익선동 플레...",
-     "link": "https://www.insight.co.kr/news/585314"
-    },
-    {
-     "title": "\"내가 만든 와퍼가 신메뉴로?\"…버거킹 연구소 가보니 [현장]",
-     "link": "http://www.inews24.com/view/2035154"
-    },
-    {
-     "title": "\"와퍼로 해장하세요\"…버거킹, 최자와 협업한 신메뉴 출시",
-     "link": "https://news.tf.co.kr/read/economy/2396908.htm"
-    },
-    {
-     "title": "버거킹, 가수 최자 협업 '최자의 해장 와퍼' 한정 출시",
-     "link": "http://www.newsdream.kr/news/articleView.html?idxno=123647"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 40,
-   "spread": false,
-   "score": 63,
-   "reasons": [
-    "콜라보",
-    "한정",
-    "일정 확정",
-    "기사 4건"
-   ],
-   "trend": {
-    "latest": 2.04,
-    "baseline": 1.9,
-    "ratio": 1.07
-   },
-   "important": false
-  },
   {
    "id": "877795f2d4",
    "brand": "몬스타엑스",
@@ -580,13 +410,13 @@
    "important": true
   },
   {
-   "id": "e5af5a9eb4",
-   "brand": "방민아",
+   "id": "c6d67e93be",
+   "brand": "데뷔",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[방민아] 데뷔 첫 단독 팬미팅 개최",
+   "title": "[데뷔] 방민아, 데뷔 첫 단독 팬미팅 개최",
    "date": "2026-12-10",
    "end": null,
    "first_seen": "2026-12-08",
@@ -852,6 +682,172 @@
    "important": true
   },
   {
+   "id": "504bc3e58b",
+   "brand": "삼성전자",
+   "ip": "갤럭시",
+   "round": null,
+   "group": "공연",
+   "category": "공연·티켓",
+   "title": "[삼성전자 갤럭시] 갤럭시코퍼레이션, 도쿄 로봇 공연 전석 매진……",
+   "date": "2026-12-14",
+   "end": null,
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 11,
+   "link": "https://www.news1.kr/industry/general-industry/6385877",
+   "articles": [
+    {
+     "title": "갤럭시코퍼레이션, 도쿄 공연 전석 매진…글로벌 피지컬 AI 월드투어 확...",
+     "link": "https://www.joongang.co.kr/article/25487393"
+    },
+    {
+     "title": "갤럭시코퍼, 도쿄 로봇 공연 매진…엔터테크 확장 현실로",
+     "link": "https://www.sidae.com/article/2026121414560223891"
+    },
+    {
+     "title": "​갤럭시코퍼레이션, 인간·로봇 함께하는 도쿄 공연 전석 매진",
+     "link": "https://www.khan.co.kr/article/202612141425018"
+    },
+    {
+     "title": "갤럭시코퍼레이션, 도쿄 로봇 공연 전석 매진… 피지컬 AI 월드투어 흥행...",
+     "link": "https://www.etnews.com/20261214000292"
+    },
+    {
+     "title": "갤럭시코퍼레이션, 일본 도쿄 로봇 공연 유료 티켓 전석 매진",
+     "link": "https://www.hankyung.com/article/202612148343O"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 7,
+   "signal": 55,
+   "spread": true,
+   "score": 91,
+   "reasons": [
+    "확산",
+    "대형 IP·유통",
+    "기사 11건"
+   ],
+   "important": true
+  },
+  {
+   "id": "d91d441b4d",
+   "brand": "이디야",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "유통·식음료",
+   "title": "[이디야] 카드",
+   "date": "2026-12-14",
+   "end": null,
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 41,
+   "link": "https://www.ziksir.com/news/articleView.html?idxno=156794",
+   "articles": [
+    {
+     "title": "하나금융그룹, 발달장애인 예술가 작품 담은 '이디야카드' 출시",
+     "link": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160289804032117"
+    },
+    {
+     "title": "하나금융·이디야 협업…발달장애인 예술 작품 일상 속으로",
+     "link": "https://www.factin.co.kr/news/articleView.html?idxno=7548"
+    },
+    {
+     "title": "하나금융, 발달장애인 예술가 작품 담은 이디야카드 9종 출시",
+     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372009"
+    },
+    {
+     "title": "하나금융, 발달장애인 예술가들 작품 담은 '이디야카드' 출시",
+     "link": "https://hbnpress.com/news/view/1065598177906011"
+    },
+    {
+     "title": "하나금융그룹, 발달장애인 예술가 작품 담은 이디야 콜라보 굿즈 '이디...",
+     "link": "https://www.newstnt.com/news/articleView.html?idxno=733956"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 41,
+   "signal": 25,
+   "spread": false,
+   "score": 65,
+   "reasons": [
+    "콜라보",
+    "일정 확정",
+    "기사 41건"
+   ],
+   "trend": {
+    "latest": 6.79,
+    "baseline": 6.22,
+    "ratio": 1.09
+   },
+   "important": true
+  },
+  {
+   "id": "e8ae87d6e0",
+   "brand": "문별",
+   "ip": null,
+   "round": null,
+   "group": "공연",
+   "category": "공연·티켓",
+   "title": "[문별] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
+   "date": "2026-12-14",
+   "end": null,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 5,
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296909",
+   "articles": [
+    {
+     "title": "마마무 문별, 내년 1월 16일 홍콩 팬들과 재회한다..단독 팬미팅 확정",
+     "link": "http://www.osen.co.kr/article/G1112921120"
+    },
+    {
+     "title": "마마무 문별, 홍콩 팬미팅으로 새해 연다…1월 16일 개최",
+     "link": "http://www.celuvmedia.com/article.php?aid=1796769825532283007"
+    },
+    {
+     "title": "문별, 내년 1월 홍콩 팬미팅",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612090022"
+    },
+    {
+     "title": "문별, 홍콩 단독 팬미팅 개최…'약 9개월 만' 현지 팬들과 재회",
+     "link": "https://mhnse.com/news/articleView.html?idxno=1729953"
+    },
+    {
+     "title": "문별, 2027년 홍콩 단독 팬미팅 연다",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296909"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 0,
+   "signal": 25,
+   "spread": false,
+   "score": 51,
+   "reasons": [
+    "한정",
+    "일정 확정",
+    "기사 5건"
+   ],
+   "trend": {
+    "latest": 0.18,
+    "baseline": 0.16,
+    "ratio": 0.36
+   },
+   "important": false
+  },
+  {
    "id": "8cd53db338",
    "brand": "스타벅스",
    "ip": "헬로키티",
@@ -909,56 +905,59 @@
    "ongoing": true
   },
   {
-   "id": "504bc3e58b",
-   "brand": "삼성전자",
-   "ip": "갤럭시",
+   "id": "a40f56b4e2",
+   "brand": "아모레퍼시픽",
+   "ip": null,
    "round": null,
-   "group": "공연",
-   "category": "공연·티켓",
-   "title": "[삼성전자 갤럭시] 갤럭시코퍼레이션, 도쿄 로봇 공연 전석 매진……",
-   "date": "2026-12-14",
-   "end": null,
-   "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 11,
-   "link": "https://www.news1.kr/industry/general-industry/6385877",
+   "group": "세일",
+   "category": "쇼핑·세일",
+   "title": "[아모레퍼시픽] 아모레 세일 페스타",
+   "date": "2026-12-07",
+   "end": "2026-12-22",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "limited": "기간한정",
+   "has_date": true,
+   "article_count": 26,
+   "link": "https://view.asiae.co.kr/article/2026120709092957014",
    "articles": [
     {
-     "title": "갤럭시코퍼레이션, 도쿄 공연 전석 매진…글로벌 피지컬 AI 월드투어 확...",
-     "link": "https://www.joongang.co.kr/article/25487393"
+     "title": "아모레몰, 겨울 할인 행사 '아세페' 개최…헌터 협업 굿즈·단독 상품 8...",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141691"
     },
     {
-     "title": "갤럭시코퍼, 도쿄 로봇 공연 매진…엔터테크 확장 현실로",
-     "link": "https://www.sidae.com/article/2026121414560223891"
+     "title": "아모레몰, '세일 페스타' 개최…SSG닷컴, 멤버십 감사제 진행 [유통 PICK...",
+     "link": "https://www.newspost.kr/news/articleView.html?idxno=228169"
     },
     {
-     "title": "​갤럭시코퍼레이션, 인간·로봇 함께하는 도쿄 공연 전석 매진",
-     "link": "https://www.khan.co.kr/article/202612141425018"
+     "title": "아모레몰, 겨울 '아모레 세일 페스타' 개최…헌터 협업·주7일 배송",
+     "link": "https://www.news2day.co.kr/article/20261207500213"
     },
     {
-     "title": "갤럭시코퍼레이션, 도쿄 로봇 공연 전석 매진… 피지컬 AI 월드투어 흥행...",
-     "link": "https://www.etnews.com/20261214000292"
+     "title": "아모레몰, 겨울 할인 행사 '아세페' 개최…주 7일 배송",
+     "link": "https://www.cnbizm.com/news/articleView.html?idxno=323973"
     },
     {
-     "title": "갤럭시코퍼레이션, 일본 도쿄 로봇 공연 유료 티켓 전석 매진",
-     "link": "https://www.hankyung.com/article/202612148343O"
+     "title": "아모레몰, '2026 윈터 아모레 세일 페스타' 개최",
+     "link": "http://www.techholic.co.kr/news/articleView.html?idxno=223968"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 7,
+   "recent_articles": 0,
    "signal": 55,
-   "spread": true,
-   "score": 91,
+   "spread": false,
+   "score": 95,
    "reasons": [
-    "확산",
+    "콜라보",
+    "한정",
     "대형 IP·유통",
-    "기사 11건"
+    "일정 확정",
+    "기사 26건"
    ],
-   "important": true
+   "important": true,
+   "ongoing": true
   },
   {
    "id": "0cf90e1ad1",
@@ -1369,13 +1368,13 @@
    "important": true
   },
   {
-   "id": "5a67ae7e29",
-   "brand": "매진",
+   "id": "3890018b54",
+   "brand": "전석",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[매진] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
+   "title": "[전석] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
    "date": "2026-12-30",
    "end": null,
    "first_seen": "2026-12-08",
@@ -1419,9 +1418,9 @@
     "기사 7건"
    ],
    "trend": {
-    "latest": 0.02,
+    "latest": 0.01,
     "baseline": 0.02,
-    "ratio": 0.03
+    "ratio": 0.01
    },
    "important": false
   },
@@ -1472,11 +1471,6 @@
     "일정 확정",
     "기사 4건"
    ],
-   "trend": {
-    "latest": 0.19,
-    "baseline": 0.19,
-    "ratio": 0.37
-   },
    "important": false
   },
   {

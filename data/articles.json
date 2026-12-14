@@ -1,7 +1,160 @@
 {
- "updated_at": "2026-12-14T22:48:32+09:00",
- "count": 9057,
+ "updated_at": "2026-12-15T00:51:35+09:00",
+ "count": 9070,
  "articles": [
+  {
+   "title": "[이번 주 뭐 볼까] 이호재 배우가 생의 끝까지 출연한 연극… 다시 막 올...",
+   "link": "https://www.chosun.com/culture-life/culture_general/2026/12/15/3RN7Y46HQZCJJJDBOKAVERURQA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "published_at": "2026-12-15T00:43:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-15T00:51:35+09:00",
+   "event_start": null,
+   "event_end": "2027-01-16"
+  },
+  {
+   "title": "[덕질의 두 얼굴②] 웨이팅 3시간·품절 대란…팝업스토어 가보니",
+   "link": "https://news.tf.co.kr/read/entertain/2400943.htm",
+   "published_at": "2026-12-15T00:01:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "굿즈 오픈런",
+    "굿즈 품절 대란",
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-15T00:51:35+09:00",
+   "event_start": "2026-12-20",
+   "event_end": null
+  },
+  {
+   "title": "[중국 특징주] 창청자동차, 해외 보조금 8300억 확보…올해 실적 개선 기...",
+   "link": "https://www.newspim.com/news/view/20261214001346",
+   "published_at": "2026-12-15T00:01:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-15T00:51:35+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"없어서 못 산다\"…헬로키티부터 치이카와까지, 성인 홀린 '귀여움의 경...",
+   "link": "https://www.newsis.com/view/NISX20261214_0003907666",
+   "published_at": "2026-12-15T00:00:00+09:00",
+   "queries": [
+    "헬로키티 한정",
+    "스타벅스 증정",
+    "리유저블컵 증정",
+    "해피밀 출시"
+   ],
+   "collected_at": "2026-12-15T00:51:35+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "레이즈 네트워크, 시즌제 적용한 무협 MMO '천마: 복수자들' 오는 24일 출...",
+   "link": "https://www.thedailypost.kr/news/articleView.html?idxno=117958",
+   "published_at": "2026-12-14T23:36:00+09:00",
+   "queries": [
+    "아이폰 공개",
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-15T00:51:35+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "경남농협, 겨울철 가축전염병 차단 총력…산란계 농장 생석회 벨트 구축",
+   "link": "https://www.kukinews.com/article/view/kuk202612140241?mtm_campaign=naver",
+   "published_at": "2026-12-14T23:30:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-15T00:51:35+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 702L '비스포크 AI 키친핏 냉장고' 공개… 국내 키친핏 최대 ...",
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3781889",
+   "published_at": "2026-12-14T23:22:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-15T00:51:35+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "스마일게이트, '이클립스: 더 어웨이크닝' 100일 기념 김장 나눔 캠페인...",
+   "link": "http://www.ttlnews.com/news/articleView.html?idxno=3172291",
+   "published_at": "2026-12-14T23:20:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-15T00:51:35+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[오뚜기] 푸드 에세이 공모전 5000편 접수·88편 수상…동대문식 닭한마...",
+   "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2414858",
+   "published_at": "2026-12-14T23:16:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-15T00:51:35+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "인천시, 19~20일 상상플랫폼서 '제5회 제물포웨이브 마켓' 개최",
+   "link": "https://www.cstimes.com/news/articleView.html?idxno=731884",
+   "published_at": "2026-12-14T23:12:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-15T00:51:35+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "18년만에 돌아온 ‘양파튀김’은 아웃백을 결국 웃게 할까",
+   "link": "https://www.segye.com/newsView/20261214519178?OutUrl=naver",
+   "published_at": "2026-12-14T23:02:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-15T00:51:35+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "골프존, 총상금 약 40억원 '2026 골프존 차이나 오픈' 결선 개최",
+   "link": "http://www.ttlnews.com/news/articleView.html?idxno=3172131",
+   "published_at": "2026-12-14T23:00:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-15T00:51:35+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[식품·외식] 동원F&B·풀무원다논, 건강관리 제품군 강화…하이트진로...",
+   "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2414947",
+   "published_at": "2026-12-14T22:50:00+09:00",
+   "queries": [
+    "뷰티 한정판 출시",
+    "신메뉴 출시",
+    "한정 메뉴 출시",
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-15T00:51:35+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "[글로벌 특징주] AI 거품 붕괴부터 대만해협 전운까지… 2027년 세계 경제...",
    "link": "https://www.newspim.com/news/view/20261214001369",
