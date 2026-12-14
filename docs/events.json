@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T09:29:11+09:00",
+ "updated_at": "2026-12-14T11:27:19+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -8,42 +8,51 @@
  "trending": [
   {
    "rank": 1,
-   "keyword": "맥도날드×치이카와",
-   "change": "same",
-   "diff": 0,
-   "articles": 18,
-   "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990170.html",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A5%EB%8F%84%EB%82%A0%EB%93%9C%20%EC%B9%98%EC%9D%B4%EC%B9%B4%EC%99%80"
-  },
-  {
-   "rank": 2,
    "keyword": "이디야 이디야카드",
-   "change": "new",
-   "diff": 0,
-   "articles": 12,
+   "change": "up",
+   "diff": 1,
+   "articles": 28,
    "link": "https://www.ziksir.com/news/articleView.html?idxno=156794",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%94%94%EC%95%BC%20%EC%9D%B4%EB%94%94%EC%95%BC%EC%B9%B4%EB%93%9C"
   },
   {
-   "rank": 3,
-   "keyword": "BBQ 쏘이뿜",
+   "rank": 2,
+   "keyword": "맥도날드×치이카와",
    "change": "down",
    "diff": 1,
-   "articles": 11,
+   "articles": 16,
+   "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990170.html",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A5%EB%8F%84%EB%82%A0%EB%93%9C%20%EC%B9%98%EC%9D%B4%EC%B9%B4%EC%99%80"
+  },
+  {
+   "rank": 3,
+   "keyword": "전석 리센느 매진",
+   "change": "new",
+   "diff": 0,
+   "articles": 9,
+   "link": "https://www.slist.kr/news/articleView.html?idxno=788087",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EC%84%9D%20%EB%A6%AC%EC%84%BC%EB%8A%90%20%EB%A7%A4%EC%A7%84"
+  },
+  {
+   "rank": 4,
+   "keyword": "세븐일레븐 하정우 와인",
+   "change": "new",
+   "diff": 0,
+   "articles": 9,
+   "link": "https://www.slist.kr/news/articleView.html?idxno=789490",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90%20%ED%95%98%EC%A0%95%EC%9A%B0%20%EC%99%80%EC%9D%B8"
+  },
+  {
+   "rank": 5,
+   "keyword": "BBQ 쏘이뿜",
+   "change": "down",
+   "diff": 2,
+   "articles": 8,
    "link": "https://www.newsis.com/view/NISX20261211_0003904843",
    "search": "https://search.naver.com/search.naver?where=news&query=BBQ%20%EC%8F%98%EC%9D%B4%EB%BF%9C"
   },
   {
-   "rank": 4,
-   "keyword": "젠틀몬스터 안경 AI",
-   "change": "down",
-   "diff": 1,
-   "articles": 6,
-   "link": "https://www.jasm.co.kr/news/view/328008/?sc=Naver",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%A0%ED%8B%80%EB%AA%AC%EC%8A%A4%ED%84%B0%20%EC%95%88%EA%B2%BD%20AI"
-  },
-  {
-   "rank": 5,
+   "rank": 6,
    "keyword": "빙그레 바나나맛우유",
    "change": "down",
    "diff": 1,
@@ -52,49 +61,40 @@
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%B9%99%EA%B7%B8%EB%A0%88%20%EB%B0%94%EB%82%98%EB%82%98%EB%A7%9B%EC%9A%B0%EC%9C%A0"
   },
   {
-   "rank": 6,
-   "keyword": "전석 전석 매진",
-   "change": "up",
-   "diff": 4,
-   "articles": 5,
-   "link": "https://www.slist.kr/news/articleView.html?idxno=788087",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EC%84%9D%20%EC%A0%84%EC%84%9D%20%EB%A7%A4%EC%A7%84"
-  },
-  {
    "rank": 7,
-   "keyword": "세븐일레븐 마키키 와인",
+   "keyword": "포스터 쇼 왓 아이 엠",
    "change": "new",
    "diff": 0,
    "articles": 5,
-   "link": "https://www.slist.kr/news/articleView.html?idxno=789490",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90%20%EB%A7%88%ED%82%A4%ED%82%A4%20%EC%99%80%EC%9D%B8"
+   "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=604401",
+   "search": "https://search.naver.com/search.naver?where=news&query=%ED%8F%AC%EC%8A%A4%ED%84%B0%20%EC%87%BC%20%EC%99%93%20%EC%95%84%EC%9D%B4%20%EC%97%A0"
   },
   {
    "rank": 8,
-   "keyword": "닌텐도 스위치 가이더스 제로",
-   "change": "down",
-   "diff": 1,
-   "articles": 5,
-   "link": "https://view.asiae.co.kr/article/2026121110475520758",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%8B%8C%ED%85%90%EB%8F%84%20%EC%8A%A4%EC%9C%84%EC%B9%98%20%EA%B0%80%EC%9D%B4%EB%8D%94%EC%8A%A4%20%EC%A0%9C%EB%A1%9C"
-  },
-  {
-   "rank": 9,
-   "keyword": "아이브 쇼 왓 아이 엠",
-   "change": "down",
-   "diff": 1,
-   "articles": 5,
-   "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=604401",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%95%84%EC%9D%B4%EB%B8%8C%20%EC%87%BC%20%EC%99%93%20%EC%95%84%EC%9D%B4%20%EC%97%A0"
-  },
-  {
-   "rank": 10,
-   "keyword": "소극장 매진 소극장",
+   "keyword": "매진 매진 만에",
    "change": "new",
    "diff": 0,
    "articles": 4,
+   "link": "http://www.stoo.com/article.php?aid=110334144485",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20%EB%A7%A4%EC%A7%84%20%EB%A7%8C%EC%97%90"
+  },
+  {
+   "rank": 9,
+   "keyword": "소극장 매진 소극장",
+   "change": "up",
+   "diff": 1,
+   "articles": 4,
    "link": "https://www.newsis.com/view/NISX20261211_0003906034",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%86%8C%EA%B7%B9%EC%9E%A5%20%EB%A7%A4%EC%A7%84%20%EC%86%8C%EA%B7%B9%EC%9E%A5"
+  },
+  {
+   "rank": 10,
+   "keyword": "닌텐도 스위치 가이더스 제로",
+   "change": "down",
+   "diff": 2,
+   "articles": 4,
+   "link": "https://view.asiae.co.kr/article/2026121110475520758",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%8B%8C%ED%85%90%EB%8F%84%20%EC%8A%A4%EC%9C%84%EC%B9%98%20%EA%B0%80%EC%9D%B4%EB%8D%94%EC%8A%A4%20%EC%A0%9C%EB%A1%9C"
   }
  ],
  "events": [
@@ -785,7 +785,7 @@
    "verified": true,
    "collab": true,
    "label_ok": false,
-   "recent_articles": 18,
+   "recent_articles": 16,
    "signal": 40,
    "spread": true,
    "score": 90,
@@ -802,59 +802,56 @@
    "important": true
   },
   {
-   "id": "417e28639e",
-   "brand": "소극장",
+   "id": "c67797c8a6",
+   "brand": "매진",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[소극장] 홍이삭, 연말 소극장 콘서트 '결' 오늘 개막……",
+   "title": "[매진] 리센느, 첫 단독 콘서트 5분 만에 매진 \"추가…",
    "date": "2026-12-11",
    "end": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-14",
    "limited": "상시",
    "has_date": true,
-   "article_count": 6,
-   "link": "https://www.newsis.com/view/NISX20261211_0003906034",
+   "article_count": 4,
+   "link": "http://www.stoo.com/article.php?aid=110334144485",
    "articles": [
     {
-     "title": "하성운, 팬미팅 3분 만에 매진…\"하늘과 우주여행, 기대해\"",
-     "link": "http://www.dispatch.co.kr/2352163"
+     "title": "[공식] 리센느 콘서트, 매진까지 걸린 시간 '단 5분'",
+     "link": "https://www.mydaily.co.kr/page/view/2026121409311745082"
     },
     {
-     "title": "'2026 하성운 팬미팅', 3분 만 전석 매진 '기염'",
-     "link": "http://www.tvdaily.co.kr/read.php3?aid=17969892801813270010"
+     "title": "리센느, 첫 단독 콘서트 5분 만에 매진 \"추가 공연 확정\" [공식]",
+     "link": "http://enews.imbc.com/News/RetrieveNewsInfo/528047"
     },
     {
-     "title": "홍이삭, 연말 소극장 콘서트 '결' 오늘 개막…9회 전석 매진",
-     "link": "https://www.newsis.com/view/NISX20261211_0003906034"
+     "title": "\"특별한 우주 여행\"…하성운, 팬미팅 예매 3분 만에 초고속 매진",
+     "link": "http://www.celuvmedia.com/article.php?aid=1796988853532482007"
     },
     {
-     "title": "홍이삭, 소극장 콘서트 '결' 개막",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893248"
-    },
-    {
-     "title": "홍이삭, 소극장 콘서트 '결' 오늘 개막",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298590"
+     "title": "하성운, 팬미팅 열기 뜨겁다…'See you Again' 예매 3분 만에 매진",
+     "link": "http://www.stoo.com/article.php?aid=110334144485"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
    "recent_articles": 4,
-   "signal": 50,
+   "signal": 65,
    "spread": true,
-   "score": 78,
+   "score": 88,
    "reasons": [
     "확산",
+    "한정",
     "일정 확정",
-    "기사 6건"
+    "기사 4건"
    ],
    "trend": {
-    "latest": 0.07,
-    "baseline": 0.06,
-    "ratio": 0.13
+    "latest": 0.02,
+    "baseline": 0.02,
+    "ratio": 0.03
    },
    "important": false
   },
@@ -970,61 +967,61 @@
    "ongoing": true
   },
   {
-   "id": "712582fd20",
-   "brand": "세븐일레븐",
+   "id": "d91d441b4d",
+   "brand": "이디야",
    "ip": null,
    "round": null,
-   "group": "팝업",
+   "group": "출시",
    "category": "유통·식음료",
-   "title": "[세븐일레븐] 마키키 와인",
+   "title": "[이디야] 카드",
    "date": "2026-12-14",
    "end": null,
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14",
    "limited": "상시",
-   "has_date": false,
-   "article_count": 5,
-   "link": "https://www.slist.kr/news/articleView.html?idxno=789490",
+   "has_date": true,
+   "article_count": 28,
+   "link": "https://www.ziksir.com/news/articleView.html?idxno=156794",
    "articles": [
     {
-     "title": "세븐일레븐, 성수동서 하정우 와인 팝업 운영",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306585"
+     "title": "하나금융, 발달장애인 예술가 작품 담은 '이디야카드' 출시·안산 고용...",
+     "link": "https://www.wsobi.com/news/articleView.html?idxno=400454"
     },
     {
-     "title": "세븐일레븐, 하정우 '마키키 와인' 팝업 오픈…신상품 2종 공개",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=570808"
+     "title": "하나금융, 발달장애인 예술가 작품 담은 '이디야카드' 출시",
+     "link": "https://www.ezyeconomy.com/news/articleView.html?idxno=242810"
     },
     {
-     "title": "세븐일레븐, 성수동서 하정우 협업 ‘마키키 와인’ 팝업 운영",
-     "link": "https://www.lawissue.co.kr/view.php?ud=20261214084350101204ead0791_12"
+     "title": "하나금융그룹, 발달장애인 예술가 작품 담은 이디야카드 선보여",
+     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1028012"
     },
     {
-     "title": "세븐일레븐, 크리스마스 시즌 재미 선사..‘마키키 와인 팝업스토어’ ...",
-     "link": "https://kpenews.com/View.aspx?No=4356386"
+     "title": "하나금융그룹, 발달장애인 예술가 작품 담은 '이디야카드' 출시",
+     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126722"
     },
     {
-     "title": "하정우 '마키키 와인' 팝업...세븐일레븐, 성수서 결혼축하 2종 등 선봬",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=789490"
+     "title": "하나금융, 발달장애 예술가 작품 담은 '이디야카드' 출시…일상 속 예술...",
+     "link": "http://www.queen.co.kr/news/articleView.html?idxno=467866"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 5,
-   "signal": 40,
+   "recent_articles": 28,
+   "signal": 25,
    "spread": false,
-   "score": 66,
+   "score": 65,
    "reasons": [
-    "이벤트·발표",
     "콜라보",
-    "기사 5건"
+    "일정 확정",
+    "기사 28건"
    ],
    "trend": {
-    "latest": 13.04,
-    "baseline": 7.58,
-    "ratio": 1.72
+    "latest": 6.79,
+    "baseline": 6.22,
+    "ratio": 1.09
    },
-   "important": false
+   "important": true
   },
   {
    "id": "c219ed0b05",
@@ -1067,6 +1064,64 @@
     "일정 확정",
     "기사 3건"
    ],
+   "important": false
+  },
+  {
+   "id": "712582fd20",
+   "brand": "세븐일레븐",
+   "ip": null,
+   "round": null,
+   "group": "팝업",
+   "category": "유통·식음료",
+   "title": "[세븐일레븐] 마키키 와인",
+   "date": "2026-12-18",
+   "end": "2026-12-27",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "limited": "기간한정",
+   "has_date": true,
+   "article_count": 9,
+   "link": "https://www.slist.kr/news/articleView.html?idxno=789490",
+   "articles": [
+    {
+     "title": "하정우 결혼식 답례품 와인, 세븐일레븐 팝업서 만난다",
+     "link": "https://www.newsis.com/view/NISX20261214_0003907489"
+    },
+    {
+     "title": "세븐일레븐, 성수동서 하정우 와인 팝업 … 크리스마스 수요 공략",
+     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93735"
+    },
+    {
+     "title": "세븐일레븐, 성수동서 하정우 ‘마키키 와인’ 팝업스토어 운영",
+     "link": "https://www.seoultimes.news/news/article.html?no=2000103475"
+    },
+    {
+     "title": "하정우 결혼식 답례 와인, 성수동서 판다…세븐일레븐 팝업",
+     "link": "https://zdnet.co.kr/view/?no=20261214092311"
+    },
+    {
+     "title": "세븐일레븐, 성수동서 하정우 와인 팝업 운영",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306585"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 9,
+   "signal": 50,
+   "spread": false,
+   "score": 83,
+   "reasons": [
+    "이벤트·발표",
+    "콜라보",
+    "일정 확정",
+    "기사 9건"
+   ],
+   "trend": {
+    "latest": 13.04,
+    "baseline": 7.58,
+    "ratio": 1.72
+   },
    "important": false
   },
   {
@@ -1167,7 +1222,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 4,
+   "recent_articles": 0,
    "signal": 25,
    "spread": false,
    "score": 53,
@@ -1184,13 +1239,56 @@
    "important": false
   },
   {
-   "id": "662ff202fe",
-   "brand": "양준일",
+   "id": "4009bc9661",
+   "brand": "뮤지컬",
+   "ip": null,
+   "round": null,
+   "group": "티켓팅",
+   "category": "공연·티켓",
+   "title": "[뮤지컬] 겨울왕국",
+   "date": "2026-12-23",
+   "end": "2027-03-01",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "limited": "기간한정",
+   "has_date": true,
+   "article_count": 3,
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612140123",
+   "articles": [
+    {
+     "title": "뮤지컬 '겨울왕국' 서울 마지막 티켓 오픈…12월 23일 오후 2시",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780870"
+    },
+    {
+     "title": "뮤지컬 '겨울왕국', 23일 서울 마지막 티켓 오픈",
+     "link": "http://www.stoo.com/article.php?aid=110355438675"
+    },
+    {
+     "title": "뮤지컬 겨울왕국, 마지막 티켓 오픈",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612140123"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 3,
+   "signal": 10,
+   "spread": false,
+   "score": 30,
+   "reasons": [
+    "일정 확정",
+    "기사 3건"
+   ],
+   "important": false
+  },
+  {
+   "id": "0bdf79c375",
+   "brand": "크리스마스",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
+   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
    "date": "2026-12-25",
    "end": null,
    "first_seen": "2026-11-17",
@@ -1240,34 +1338,34 @@
    "last_seen": "2026-12-14",
    "limited": "상시",
    "has_date": true,
-   "article_count": 25,
+   "article_count": 29,
    "link": "https://www.slist.kr/news/articleView.html?idxno=788087",
    "articles": [
     {
+     "title": "쿠팡플레이, 리센느 단독 콘서트 5분 만에 전석 매진",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893554"
+    },
+    {
+     "title": "리센느 첫 단독 콘서트 서울 공연 전석 매진…대전·광주·부산 추가 개...",
+     "link": "https://www.dailian.co.kr/news/view/1726880/?sc=Naver"
+    },
+    {
+     "title": "‘5분 만에 끝났다’…리센느, 첫 단독 콘서트 전석 매진에 추가 공연 ...",
+     "link": "https://biz.heraldcorp.com/article/10968350?ref=naver"
+    },
+    {
+     "title": "리센느, 첫 단독 콘서트 5분 만에 전석 매진",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612140140"
+    },
+    {
      "title": "[공식] “5분 만에 동났다”…리센느, 첫 단독 콘서트 전석 매진, 추가 ...",
      "link": "https://sports.khan.co.kr/article/202612140920003?pt=nv"
-    },
-    {
-     "title": "'AAA 휩쓴' 리센느 겹경사 터졌다..단독 콘서트 전석 매진+추가 공연",
-     "link": "https://www.starnewskorea.com/star/2026/12/14/2026121409132151390"
-    },
-    {
-     "title": "김재원 1년 만에 국내 팬미팅… 전석 매진",
-     "link": "https://sports.donga.com/ent/article/all/20261211/135187220/1"
-    },
-    {
-     "title": "김재원, 12월 30일 연말 팬미팅 전석 매진...티켓 파워 입증",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=789086"
-    },
-    {
-     "title": "김재원 연말 팬미팅 'Party' 전석 매진",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298817"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 5,
+   "recent_articles": 9,
    "signal": 65,
    "spread": true,
    "score": 105,
@@ -1275,7 +1373,7 @@
     "확산",
     "한정",
     "일정 확정",
-    "기사 25건"
+    "기사 29건"
    ],
    "trend": {
     "latest": 0.01,
