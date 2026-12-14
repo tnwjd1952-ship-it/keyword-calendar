@@ -1,7 +1,151 @@
 {
- "updated_at": "2026-12-15T04:19:01+09:00",
- "count": 9082,
+ "updated_at": "2026-12-15T05:50:15+09:00",
+ "count": 9095,
  "articles": [
+  {
+   "title": "구글, 개인용 AI 에이전트 무료 출시...한국 등 4개국 우선 제공",
+   "link": "https://www.aitimes.com/news/articleView.html?idxno=218445",
+   "published_at": "2026-12-15T05:50:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-15T05:50:15+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "클로드 아이폰 위젯, 말로 만들지만 앱 닫아도 사용량 차감…하루 30회...",
+   "link": "https://www.wikitree.co.kr/articles/1183240",
+   "published_at": "2026-12-15T05:08:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-15T05:50:15+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "지드래곤 소속사, 로봇 걸그룹 내놓는다…“1년에 1000번 공연도 가능”...",
+   "link": "https://www.segye.com/newsView/20261215500422?OutUrl=naver",
+   "published_at": "2026-12-15T05:04:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-15T05:50:15+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[이코노 브리핑] 우리금융, 2026년 생산적·포용금융 37.8조 외",
+   "link": "https://www.segye.com/newsView/20261214515068?OutUrl=naver",
+   "published_at": "2026-12-15T05:02:00+09:00",
+   "queries": [
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-15T05:50:15+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"깜빡한 일까지 알아서 챙긴다\"…구글, 새 AI비서 韓 출시",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01226726645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "published_at": "2026-12-15T05:02:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-15T05:50:15+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "애플워치 AI 기능 출시 무기한 연기…특허소송도 최종 패배",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01203766645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "published_at": "2026-12-15T05:01:00+09:00",
+   "queries": [
+    "아이폰 공개",
+    "애플 신제품 공개 행사"
+   ],
+   "collected_at": "2026-12-15T05:50:15+09:00",
+   "event_start": "2026-09-09",
+   "event_end": null
+  },
+  {
+   "title": "‘공짜 AI비서’ 푸는 구글…“보안에 집중” 시리 키우는 애플 [팩플]",
+   "link": "https://www.joongang.co.kr/article/25487564",
+   "published_at": "2026-12-15T05:00:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-15T05:50:15+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "“배터리 교체” 충전 3분컷 중국…한국은 “기기 먹통” 입구컷 [르포...",
+   "link": "https://www.joongang.co.kr/article/25487562",
+   "published_at": "2026-12-15T05:00:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-15T05:50:15+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[단독] 아홉 “KGMA서 인정받은 우리 음악…팀명처럼 명예로운 그룹 될...",
+   "link": "https://isplus.com/article/view/isp202612140079",
+   "published_at": "2026-12-15T05:00:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-15T05:50:15+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "한강서 사우나, DDP서 겨울잠… 서울의 겨울이 특별해진다",
+   "link": "https://www.donga.com/news/Society/article/all/20261214/135178460/2",
+   "published_at": "2026-12-15T04:33:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-15T05:50:15+09:00",
+   "event_start": "2027-01-11",
+   "event_end": "2027-01-31"
+  },
+  {
+   "title": "한국을 첫 출시국에 넣은 구글…국내 AI·반도체주 기회 열리나",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514048",
+   "published_at": "2026-12-15T04:32:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-15T05:50:15+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[글로벌 비즈 브리핑] 모건스탠리 \"절호의 매수 기회\" 外",
+   "link": "https://biz.sbs.co.kr/article_hub/20000352733?division=NAVER",
+   "published_at": "2026-12-15T04:28:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-15T05:50:15+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "구글, 개인용 AI 에이전트 무료 공개...韓도 1차 출시국 포함",
+   "link": "https://biz.sbs.co.kr/article_hub/20000352729?division=NAVER",
+   "published_at": "2026-12-15T04:20:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-15T05:50:15+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "하나금융그룹, 발달장애인 예술가 작품 담은 ‘이디야카드’ 출시",
    "link": "https://www.livesnews.com/news/article.html?no=67064",

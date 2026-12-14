@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T04:20:54+09:00",
+ "updated_at": "2026-12-15T05:51:57+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -26,12 +26,12 @@
   },
   {
    "rank": 3,
-   "keyword": "전석 리센느 전석",
-   "change": "same",
+   "keyword": "전석 리센느 매진",
+   "change": "new",
    "diff": 0,
    "articles": 8,
    "link": "https://www.slist.kr/news/articleView.html?idxno=788087",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EC%84%9D%20%EB%A6%AC%EC%84%BC%EB%8A%90%20%EC%A0%84%EC%84%9D"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EC%84%9D%20%EB%A6%AC%EC%84%BC%EB%8A%90%20%EB%A7%A4%EC%A7%84"
   },
   {
    "rank": 4,
@@ -45,7 +45,7 @@
   {
    "rank": 5,
    "keyword": "만에 리센느 만에",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 4,
    "link": "http://www.stoo.com/article.php?aid=110334144485",
@@ -62,17 +62,17 @@
   },
   {
    "rank": 7,
-   "keyword": "이적 이적 만에",
+   "keyword": "이적 이적 데뷔",
    "change": "new",
    "diff": 0,
    "articles": 4,
    "link": "https://www.news1.kr/entertain/music/6385350",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EC%A0%81%20%EC%9D%B4%EC%A0%81%20%EB%A7%8C%EC%97%90"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EC%A0%81%20%EC%9D%B4%EC%A0%81%20%EB%8D%B0%EB%B7%94"
   },
   {
    "rank": 8,
    "keyword": "삼성전자 AI 키친핏",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 3,
    "link": "https://www.ajunews.com/view/20261213101352070",
@@ -80,32 +80,32 @@
   },
   {
    "rank": 9,
-   "keyword": "뮤지컬 겨울왕국",
+   "keyword": "구글 AI 무료",
+   "change": "new",
+   "diff": 0,
+   "articles": 3,
+   "link": "https://www.yna.co.kr/view/AKR20261214110700091?input=1195m",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EA%B5%AC%EA%B8%80%20AI%20%EB%AC%B4%EB%A3%8C"
+  },
+  {
+   "rank": 10,
+   "keyword": "마지막 겨울왕국",
    "change": "new",
    "diff": 0,
    "articles": 3,
    "link": "https://www.bntnews.co.kr/article/view/bnt202612140123",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%AE%A4%EC%A7%80%EC%BB%AC%20%EA%B2%A8%EC%9A%B8%EC%99%95%EA%B5%AD"
-  },
-  {
-   "rank": 10,
-   "keyword": "신세계 2026 뷰티 어워즈",
-   "change": "same",
-   "diff": 0,
-   "articles": 3,
-   "link": "https://www.news1.kr/industry/distribution/6385379",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%8B%A0%EC%84%B8%EA%B3%84%202026%20%EB%B7%B0%ED%8B%B0%20%EC%96%B4%EC%9B%8C%EC%A6%88"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%88%EC%A7%80%EB%A7%89%20%EA%B2%A8%EC%9A%B8%EC%99%95%EA%B5%AD"
   }
  ],
  "events": [
   {
-   "id": "4a9e38159f",
-   "brand": "완주",
+   "id": "877795f2d4",
+   "brand": "몬스타엑스",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[완주] 몬스타엑스, 2026 월드투어 완주",
+   "title": "[몬스타엑스] 2026 월드투어 완주",
    "date": "2026-12-08",
    "end": "2026-12-09",
    "first_seen": "2026-12-11",
@@ -410,13 +410,13 @@
    "important": true
   },
   {
-   "id": "c6d67e93be",
-   "brand": "데뷔",
+   "id": "e5af5a9eb4",
+   "brand": "방민아",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[데뷔] 방민아, 데뷔 첫 단독 팬미팅 개최",
+   "title": "[방민아] 데뷔 첫 단독 팬미팅 개최",
    "date": "2026-12-10",
    "end": null,
    "first_seen": "2026-12-08",
@@ -791,13 +791,13 @@
    "important": true
   },
   {
-   "id": "f4c8927e8c",
-   "brand": "홍콩",
+   "id": "e8ae87d6e0",
+   "brand": "문별",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[홍콩] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
+   "title": "[문별] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
    "date": "2026-12-14",
    "end": null,
    "first_seen": "2026-12-09",
@@ -840,6 +840,11 @@
     "일정 확정",
     "기사 5건"
    ],
+   "trend": {
+    "latest": 0.18,
+    "baseline": 0.16,
+    "ratio": 0.36
+   },
    "important": false
   },
   {
@@ -1219,13 +1224,13 @@
    "important": false
   },
   {
-   "id": "4009bc9661",
-   "brand": "뮤지컬",
+   "id": "9576c4aa9b",
+   "brand": "마지막",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[뮤지컬] 겨울왕국",
+   "title": "[마지막] 겨울왕국",
    "date": "2026-12-23",
    "end": "2027-03-01",
    "first_seen": "2026-12-14",
@@ -1363,13 +1368,13 @@
    "important": true
   },
   {
-   "id": "3890018b54",
-   "brand": "전석",
+   "id": "5a67ae7e29",
+   "brand": "매진",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[전석] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
+   "title": "[매진] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
    "date": "2026-12-30",
    "end": null,
    "first_seen": "2026-12-08",
@@ -1413,9 +1418,9 @@
     "기사 7건"
    ],
    "trend": {
-    "latest": 0.01,
+    "latest": 0.02,
     "baseline": 0.02,
-    "ratio": 0.01
+    "ratio": 0.03
    },
    "important": false
   },
