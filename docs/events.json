@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T06:59:24+09:00",
+ "updated_at": "2026-12-15T08:22:51+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -26,12 +26,12 @@
   },
   {
    "rank": 3,
-   "keyword": "전석 리센느 매진",
-   "change": "same",
+   "keyword": "전석 전석 매진",
+   "change": "new",
    "diff": 0,
    "articles": 8,
    "link": "https://www.slist.kr/news/articleView.html?idxno=788087",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EC%84%9D%20%EB%A6%AC%EC%84%BC%EB%8A%90%20%EB%A7%A4%EC%A7%84"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EC%84%9D%20%EC%A0%84%EC%84%9D%20%EB%A7%A4%EC%A7%84"
   },
   {
    "rank": 4,
@@ -44,44 +44,44 @@
   },
   {
    "rank": 5,
-   "keyword": "구글 AI 에이전트",
+   "keyword": "구글 개인용 에이전트",
    "change": "new",
    "diff": 0,
    "articles": 5,
    "link": "https://www.yna.co.kr/view/AKR20261214110700091?input=1195m",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EA%B5%AC%EA%B8%80%20AI%20%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EA%B5%AC%EA%B8%80%20%EA%B0%9C%EC%9D%B8%EC%9A%A9%20%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8"
   },
   {
    "rank": 6,
-   "keyword": "만에 만에 매진",
+   "keyword": "매진 만에 매진",
    "change": "new",
    "diff": 0,
    "articles": 4,
    "link": "http://www.stoo.com/article.php?aid=110334144485",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%8C%EC%97%90%20%EB%A7%8C%EC%97%90%20%EB%A7%A4%EC%A7%84"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20%EB%A7%8C%EC%97%90%20%EB%A7%A4%EC%A7%84"
   },
   {
    "rank": 7,
-   "keyword": "맥도날드×치이카와",
-   "change": "down",
-   "diff": 1,
+   "keyword": "삼성전자 냉장고 CES",
+   "change": "new",
+   "diff": 0,
    "articles": 4,
-   "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990170.html",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A5%EB%8F%84%EB%82%A0%EB%93%9C%20%EC%B9%98%EC%9D%B4%EC%B9%B4%EC%99%80"
+   "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=275743",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%83%89%EC%9E%A5%EA%B3%A0%20CES"
   },
   {
    "rank": 8,
-   "keyword": "이적 이적 만에",
+   "keyword": "이적 이적 데뷔",
    "change": "new",
    "diff": 0,
    "articles": 4,
    "link": "https://www.news1.kr/entertain/music/6385350",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EC%A0%81%20%EC%9D%B4%EC%A0%81%20%EB%A7%8C%EC%97%90"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EC%A0%81%20%EC%9D%B4%EC%A0%81%20%EB%8D%B0%EB%B7%94"
   },
   {
    "rank": 9,
    "keyword": "이마트 선물세트 사전예약",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 4,
    "link": "https://news.ifm.kr/news/articleView.html?idxno=487266",
@@ -89,12 +89,12 @@
   },
   {
    "rank": 10,
-   "keyword": "삼성전자 AI 키친핏",
+   "keyword": "맥도날드×치이카와",
    "change": "down",
-   "diff": 2,
+   "diff": 3,
    "articles": 3,
-   "link": "https://www.ajunews.com/view/20261213101352070",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20AI%20%ED%82%A4%EC%B9%9C%ED%95%8F"
+   "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990170.html",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A5%EB%8F%84%EB%82%A0%EB%93%9C%20%EC%B9%98%EC%9D%B4%EC%B9%B4%EC%99%80"
   }
  ],
  "events": [
@@ -410,13 +410,13 @@
    "important": true
   },
   {
-   "id": "e5af5a9eb4",
-   "brand": "방민아",
+   "id": "c6d67e93be",
+   "brand": "데뷔",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[방민아] 데뷔 첫 단독 팬미팅 개최",
+   "title": "[데뷔] 방민아, 데뷔 첫 단독 팬미팅 개최",
    "date": "2026-12-10",
    "end": null,
    "first_seen": "2026-12-08",
@@ -572,13 +572,13 @@
    "important": true
   },
   {
-   "id": "085311e66e",
-   "brand": "만에",
+   "id": "c67797c8a6",
+   "brand": "매진",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[만에] 리센느, 첫 단독 콘서트 5분 만에 매진 \"추가…",
+   "title": "[매진] 리센느, 첫 단독 콘서트 5분 만에 매진 \"추가…",
    "date": "2026-12-11",
    "end": null,
    "first_seen": "2026-12-11",
@@ -622,6 +622,11 @@
     "일정 확정",
     "기사 6건"
    ],
+   "trend": {
+    "latest": 0.02,
+    "baseline": 0.02,
+    "ratio": 0.03
+   },
    "important": false
   },
   {
@@ -665,7 +670,7 @@
    "verified": true,
    "collab": true,
    "label_ok": false,
-   "recent_articles": 4,
+   "recent_articles": 3,
    "signal": 40,
    "spread": true,
    "score": 90,
@@ -680,6 +685,60 @@
     "ratio": 2.05
    },
    "important": true
+  },
+  {
+   "id": "7e978f205d",
+   "brand": "삼성전자",
+   "ip": null,
+   "round": null,
+   "group": "발표",
+   "category": "테크",
+   "title": "[삼성전자] CES 2027서 '비스포크 AI 키…",
+   "date": "2026-12-13",
+   "end": null,
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 7,
+   "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=275743",
+   "articles": [
+    {
+     "title": "삼성 702L 냉장고·LG 로봇 얼굴…CES 신제품 공개",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=731856"
+    },
+    {
+     "title": "삼성전자, CES 2027서 '비스포크 AI 냉장고' 신제품 공개…용량 더 커진...",
+     "link": "https://view.asiae.co.kr/article/2026121310191547755"
+    },
+    {
+     "title": "삼성전자, CES 2027서 '비스포크 AI 키친핏 냉장고' 신제품 공개",
+     "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=275743"
+    },
+    {
+     "title": "삼성전자, 단열 기술 진화 앞세워 '702L급 키친핏 냉장고' 신제품 공개",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=143875"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 4,
+   "signal": 30,
+   "spread": false,
+   "score": 70,
+   "reasons": [
+    "대형 IP·유통",
+    "대형 발표회",
+    "테크",
+    "기사 7건"
+   ],
+   "trend": {
+    "latest": 9.53,
+    "baseline": 56.59,
+    "ratio": 0.17
+   },
+   "important": false
   },
   {
    "id": "504bc3e58b",
@@ -1319,13 +1378,13 @@
    "important": false
   },
   {
-   "id": "9576c4aa9b",
-   "brand": "마지막",
+   "id": "4009bc9661",
+   "brand": "뮤지컬",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[마지막] 겨울왕국",
+   "title": "[뮤지컬] 겨울왕국",
    "date": "2026-12-23",
    "end": "2027-03-01",
    "first_seen": "2026-12-14",
@@ -1463,13 +1522,13 @@
    "important": true
   },
   {
-   "id": "5a67ae7e29",
-   "brand": "매진",
+   "id": "3890018b54",
+   "brand": "전석",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[매진] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
+   "title": "[전석] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
    "date": "2026-12-30",
    "end": null,
    "first_seen": "2026-12-08",
@@ -1513,9 +1572,9 @@
     "기사 7건"
    ],
    "trend": {
-    "latest": 0.02,
+    "latest": 0.01,
     "baseline": 0.02,
-    "ratio": 0.03
+    "ratio": 0.01
    },
    "important": false
   },
@@ -1566,56 +1625,6 @@
     "일정 확정",
     "기사 4건"
    ],
-   "important": false
-  },
-  {
-   "id": "e8ad3c6ff0",
-   "brand": "삼성전자",
-   "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "테크",
-   "title": "[삼성전자] 최대 702L 용량 '비스포크 AI…",
-   "date": "2027-01-04",
-   "end": null,
-   "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13",
-   "limited": "상시",
-   "has_date": true,
-   "article_count": 6,
-   "link": "https://www.ajunews.com/view/20261213101352070",
-   "articles": [
-    {
-     "title": "단열재 줄여 62L 더…삼성전자 '비스포크 AI 키친핏' 선보인다",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=760612"
-    },
-    {
-     "title": "삼성전자, 702L 키친핏 냉장고 공개…CES 2027서 선보인다",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889068"
-    },
-    {
-     "title": "삼성전자, 최대 702L 용량 '비스포크 AI 키친핏 냉장고' 신형 선보인다",
-     "link": "https://www.ajunews.com/view/20261213101352070"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 3,
-   "signal": 25,
-   "spread": false,
-   "score": 63,
-   "reasons": [
-    "대형 IP·유통",
-    "테크",
-    "일정 확정",
-    "기사 6건"
-   ],
-   "trend": {
-    "latest": 9.53,
-    "baseline": 56.59,
-    "ratio": 0.17
-   },
    "important": false
   },
   {
