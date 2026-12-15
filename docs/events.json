@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T07:09:25+09:00",
+ "updated_at": "2026-12-16T08:48:11+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -56,7 +56,7 @@
    "keyword": "스타벅스 럭키 쉽 케이크",
    "change": "same",
    "diff": 0,
-   "articles": 10,
+   "articles": 11,
    "link": "https://www.yna.co.kr/view/AKR20261215032500030?input=1195m",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%8A%A4%ED%83%80%EB%B2%85%EC%8A%A4%20%EB%9F%AD%ED%82%A4%20%EC%89%BD%20%EC%BC%80%EC%9D%B4%ED%81%AC"
   },
@@ -71,30 +71,30 @@
   },
   {
    "rank": 8,
-   "keyword": "삼성전자 갤럭시 갤럭시코퍼레이션 매진",
-   "change": "same",
+   "keyword": "삼성전자 갤럭시 갤럭시코퍼레이션 로봇",
+   "change": "new",
    "diff": 0,
    "articles": 9,
    "link": "https://www.news1.kr/industry/general-industry/6385877",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%EC%BD%94%ED%8D%BC%EB%A0%88%EC%9D%B4%EC%85%98%20%EB%A7%A4%EC%A7%84"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%EC%BD%94%ED%8D%BC%EB%A0%88%EC%9D%B4%EC%85%98%20%EB%A1%9C%EB%B4%87"
   },
   {
    "rank": 9,
-   "keyword": "전석 리센느 전석",
+   "keyword": "전석 리센느 매진",
    "change": "new",
    "diff": 0,
    "articles": 8,
    "link": "https://www.slist.kr/news/articleView.html?idxno=788087",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EC%84%9D%20%EB%A6%AC%EC%84%BC%EB%8A%90%20%EC%A0%84%EC%84%9D"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EC%84%9D%20%EB%A6%AC%EC%84%BC%EB%8A%90%20%EB%A7%A4%EC%A7%84"
   },
   {
    "rank": 10,
-   "keyword": "이디야 이디야커피 홀리데이",
+   "keyword": "이디야 홀리데이 음료",
    "change": "new",
    "diff": 0,
    "articles": 8,
    "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283705",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%94%94%EC%95%BC%20%EC%9D%B4%EB%94%94%EC%95%BC%EC%BB%A4%ED%94%BC%20%ED%99%80%EB%A6%AC%EB%8D%B0%EC%9D%B4"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%94%94%EC%95%BC%20%ED%99%80%EB%A6%AC%EB%8D%B0%EC%9D%B4%20%EC%9D%8C%EB%A3%8C"
   }
  ],
  "events": [
@@ -313,13 +313,13 @@
    "important": true
   },
   {
-   "id": "e5af5a9eb4",
-   "brand": "방민아",
+   "id": "c6d67e93be",
+   "brand": "데뷔",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[방민아] 데뷔 첫 단독 팬미팅 개최",
+   "title": "[데뷔] 방민아, 데뷔 첫 단독 팬미팅 개최",
    "date": "2026-12-10",
    "end": null,
    "first_seen": "2026-12-08",
@@ -355,11 +355,6 @@
     "일정 확정",
     "기사 3건"
    ],
-   "trend": {
-    "latest": 0.27,
-    "baseline": 0.28,
-    "ratio": 0.53
-   },
    "important": false
   },
   {
@@ -707,13 +702,13 @@
    "important": true
   },
   {
-   "id": "e8ae87d6e0",
-   "brand": "문별",
+   "id": "f4c8927e8c",
+   "brand": "홍콩",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[문별] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
+   "title": "[홍콩] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
    "date": "2026-12-14",
    "end": null,
    "first_seen": "2026-12-09",
@@ -756,6 +751,11 @@
     "일정 확정",
     "기사 5건"
    ],
+   "trend": {
+    "latest": 25.78,
+    "baseline": 25.5,
+    "ratio": 1.01
+   },
    "important": false
   },
   {
@@ -877,12 +877,16 @@
    "date": "2026-12-15",
    "end": "2026-12-23",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "limited": "기간한정",
    "has_date": false,
-   "article_count": 13,
+   "article_count": 14,
    "link": "https://www.yna.co.kr/view/AKR20261215032500030?input=1195m",
    "articles": [
+    {
+     "title": "스벅코리아, 붉은 양의 해 기념 신년 '럭키 쉽 케이크' 출시",
+     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42280"
+    },
     {
      "title": "스타벅스, 신년 홀케이크 출시",
      "link": "https://cooknchefnews.com/news/view/1065576362439919"
@@ -898,22 +902,18 @@
     {
      "title": "스타벅스, 첫 신년 홀케이크 ‘럭키 쉽 케이크’ 출시",
      "link": "https://www.segye.com/newsView/20261215506814?OutUrl=naver"
-    },
-    {
-     "title": "스타벅스, 정미년 기념 '럭키 쉽 케이크' 출시…23일까지 예약판매",
-     "link": "https://www.livebiz.today/news/articleView.html?idxno=207627"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 10,
+   "recent_articles": 11,
    "signal": 15,
    "spread": false,
-   "score": 53,
+   "score": 54,
    "reasons": [
     "대형 IP·유통",
-    "기사 13건"
+    "기사 14건"
    ],
    "important": true
   },
@@ -1250,13 +1250,13 @@
    "important": false
   },
   {
-   "id": "c251075697",
-   "brand": "영훈",
+   "id": "44d5684991",
+   "brand": "한중일",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[영훈] 더보이즈 영훈, 한중일 단독 팬미팅 연다",
+   "title": "[한중일] 더보이즈 영훈, 한중일 단독 팬미팅 연다",
    "date": "2026-12-18",
    "end": null,
    "first_seen": "2026-12-11",
@@ -1299,16 +1299,21 @@
     "일정 확정",
     "기사 6건"
    ],
+   "trend": {
+    "latest": 0.08,
+    "baseline": 0.16,
+    "ratio": 0.16
+   },
    "important": false
   },
   {
-   "id": "13cbc21576",
-   "brand": "제19회",
+   "id": "d99de07a76",
+   "brand": "서울재즈페스티벌",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[제19회] 서울재즈페스티벌 2027",
+   "title": "[서울재즈페스티벌] 제19회 서울재즈페스티벌 2027",
    "date": "2026-12-21",
    "end": "2026-12-23",
    "first_seen": "2026-12-15",
@@ -1349,13 +1354,13 @@
    "important": false
   },
   {
-   "id": "4009bc9661",
-   "brand": "뮤지컬",
+   "id": "41fdd06916",
+   "brand": "겨울왕국",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[뮤지컬] 겨울왕국",
+   "title": "[겨울왕국] 겨울왕국",
    "date": "2026-12-23",
    "end": "2027-03-01",
    "first_seen": "2026-12-14",
@@ -1392,13 +1397,13 @@
    "important": false
   },
   {
-   "id": "0bdf79c375",
-   "brand": "크리스마스",
+   "id": "662ff202fe",
+   "brand": "양준일",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
+   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
    "date": "2026-12-25",
    "end": null,
    "first_seen": "2026-11-17",
@@ -1493,13 +1498,13 @@
    "important": true
   },
   {
-   "id": "3890018b54",
-   "brand": "전석",
+   "id": "5a67ae7e29",
+   "brand": "매진",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[전석] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
+   "title": "[매진] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
    "date": "2026-12-30",
    "end": null,
    "first_seen": "2026-12-08",
@@ -1543,9 +1548,9 @@
     "기사 7건"
    ],
    "trend": {
-    "latest": 0.02,
-    "baseline": 0.02,
-    "ratio": 0.05
+    "latest": 0.03,
+    "baseline": 0.04,
+    "ratio": 0.07
    },
    "important": false
   },
