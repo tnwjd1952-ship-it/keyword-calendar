@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T08:22:51+09:00",
+ "updated_at": "2026-12-15T09:43:57+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -27,7 +27,7 @@
   {
    "rank": 3,
    "keyword": "전석 전석 매진",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 8,
    "link": "https://www.slist.kr/news/articleView.html?idxno=788087",
@@ -35,66 +35,66 @@
   },
   {
    "rank": 4,
-   "keyword": "삼성전자 갤럭시 도쿄 매진",
-   "change": "same",
+   "keyword": "구글 AI 한국",
+   "change": "new",
    "diff": 0,
+   "articles": 8,
+   "link": "https://www.yna.co.kr/view/AKR20261214110700091?input=1195m",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EA%B5%AC%EA%B8%80%20AI%20%ED%95%9C%EA%B5%AD"
+  },
+  {
+   "rank": 5,
+   "keyword": "삼성전자 갤럭시 도쿄 매진",
+   "change": "down",
+   "diff": 1,
    "articles": 7,
    "link": "https://www.news1.kr/industry/general-industry/6385877",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%20%EB%8F%84%EC%BF%84%20%EB%A7%A4%EC%A7%84"
   },
   {
-   "rank": 5,
-   "keyword": "구글 개인용 에이전트",
+   "rank": 6,
+   "keyword": "이마트 선물세트 사전예약",
+   "change": "up",
+   "diff": 3,
+   "articles": 7,
+   "link": "https://news.ifm.kr/news/articleView.html?idxno=487266",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%A7%88%ED%8A%B8%20%EC%84%A0%EB%AC%BC%EC%84%B8%ED%8A%B8%20%EC%82%AC%EC%A0%84%EC%98%88%EC%95%BD"
+  },
+  {
+   "rank": 7,
+   "keyword": "세븐일레븐 대만 일본",
    "change": "new",
    "diff": 0,
    "articles": 5,
-   "link": "https://www.yna.co.kr/view/AKR20261214110700091?input=1195m",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EA%B5%AC%EA%B8%80%20%EA%B0%9C%EC%9D%B8%EC%9A%A9%20%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8"
+   "link": "http://www.popcornnews.net/news/articleView.html?idxno=144092",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90%20%EB%8C%80%EB%A7%8C%20%EC%9D%BC%EB%B3%B8"
   },
   {
-   "rank": 6,
+   "rank": 8,
    "keyword": "매진 만에 매진",
-   "change": "new",
-   "diff": 0,
+   "change": "down",
+   "diff": 2,
    "articles": 4,
    "link": "http://www.stoo.com/article.php?aid=110334144485",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20%EB%A7%8C%EC%97%90%20%EB%A7%A4%EC%A7%84"
   },
   {
-   "rank": 7,
+   "rank": 9,
    "keyword": "삼성전자 냉장고 CES",
-   "change": "new",
-   "diff": 0,
+   "change": "down",
+   "diff": 2,
    "articles": 4,
    "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=275743",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%83%89%EC%9E%A5%EA%B3%A0%20CES"
   },
   {
-   "rank": 8,
+   "rank": 10,
    "keyword": "이적 이적 데뷔",
-   "change": "new",
-   "diff": 0,
+   "change": "down",
+   "diff": 2,
    "articles": 4,
    "link": "https://www.news1.kr/entertain/music/6385350",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EC%A0%81%20%EC%9D%B4%EC%A0%81%20%EB%8D%B0%EB%B7%94"
-  },
-  {
-   "rank": 9,
-   "keyword": "이마트 선물세트 사전예약",
-   "change": "same",
-   "diff": 0,
-   "articles": 4,
-   "link": "https://news.ifm.kr/news/articleView.html?idxno=487266",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%A7%88%ED%8A%B8%20%EC%84%A0%EB%AC%BC%EC%84%B8%ED%8A%B8%20%EC%82%AC%EC%A0%84%EC%98%88%EC%95%BD"
-  },
-  {
-   "rank": 10,
-   "keyword": "맥도날드×치이카와",
-   "change": "down",
-   "diff": 3,
-   "articles": 3,
-   "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990170.html",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A5%EB%8F%84%EB%82%A0%EB%93%9C%20%EC%B9%98%EC%9D%B4%EC%B9%B4%EC%99%80"
   }
  ],
  "events": [
@@ -187,9 +187,9 @@
     "기사 3건"
    ],
    "trend": {
-    "latest": 17.3,
-    "baseline": 46.83,
-    "ratio": 0.37
+    "latest": 4.78,
+    "baseline": 4.18,
+    "ratio": 1.14
    },
    "important": false
   },
@@ -235,9 +235,9 @@
     "기사 3건"
    ],
    "trend": {
-    "latest": 17.3,
-    "baseline": 46.83,
-    "ratio": 0.37
+    "latest": 4.78,
+    "baseline": 4.18,
+    "ratio": 1.14
    },
    "important": false
   },
@@ -296,9 +296,9 @@
     "기사 23건"
    ],
    "trend": {
-    "latest": 2.0,
-    "baseline": 0.38,
-    "ratio": 3.99
+    "latest": 1.0,
+    "baseline": 0.45,
+    "ratio": 2.0
    },
    "important": true
   },
@@ -349,9 +349,9 @@
     "기사 4건"
    ],
    "trend": {
-    "latest": 5.31,
-    "baseline": 7.17,
-    "ratio": 0.74
+    "latest": 64.11,
+    "baseline": 54.55,
+    "ratio": 1.18
    },
    "important": false
   },
@@ -410,13 +410,13 @@
    "important": true
   },
   {
-   "id": "c6d67e93be",
-   "brand": "데뷔",
+   "id": "e5af5a9eb4",
+   "brand": "방민아",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[데뷔] 방민아, 데뷔 첫 단독 팬미팅 개최",
+   "title": "[방민아] 데뷔 첫 단독 팬미팅 개최",
    "date": "2026-12-10",
    "end": null,
    "first_seen": "2026-12-08",
@@ -452,6 +452,11 @@
     "일정 확정",
     "기사 3건"
    ],
+   "trend": {
+    "latest": 0.27,
+    "baseline": 0.28,
+    "ratio": 0.53
+   },
    "important": false
   },
   {
@@ -504,9 +509,9 @@
     "기사 5건"
    ],
    "trend": {
-    "latest": 67.49,
-    "baseline": 43.84,
-    "ratio": 1.54
+    "latest": 5.26,
+    "baseline": 3.98,
+    "ratio": 1.32
    },
    "important": false
   },
@@ -565,9 +570,9 @@
     "기사 13건"
    ],
    "trend": {
-    "latest": 5.87,
-    "baseline": 14.59,
-    "ratio": 0.4
+    "latest": 4.33,
+    "baseline": 14.68,
+    "ratio": 0.29
    },
    "important": true
   },
@@ -623,9 +628,9 @@
     "기사 6건"
    ],
    "trend": {
-    "latest": 0.02,
-    "baseline": 0.02,
-    "ratio": 0.03
+    "latest": 0.03,
+    "baseline": 0.04,
+    "ratio": 0.07
    },
    "important": false
   },
@@ -680,9 +685,9 @@
     "기사 51건"
    ],
    "trend": {
-    "latest": 13.56,
-    "baseline": 6.62,
-    "ratio": 2.05
+    "latest": 7.91,
+    "baseline": 7.1,
+    "ratio": 1.11
    },
    "important": true
   },
@@ -734,9 +739,9 @@
     "기사 7건"
    ],
    "trend": {
-    "latest": 9.53,
-    "baseline": 56.59,
-    "ratio": 0.17
+    "latest": 61.36,
+    "baseline": 56.41,
+    "ratio": 1.09
    },
    "important": false
   },
@@ -790,6 +795,11 @@
     "대형 IP·유통",
     "기사 11건"
    ],
+   "trend": {
+    "latest": 2.27,
+    "baseline": 1.52,
+    "ratio": 1.5
+   },
    "important": true
   },
   {
@@ -843,20 +853,20 @@
     "기사 42건"
    ],
    "trend": {
-    "latest": 6.79,
-    "baseline": 6.22,
-    "ratio": 1.09
+    "latest": 3.01,
+    "baseline": 3.13,
+    "ratio": 0.96
    },
    "important": true
   },
   {
-   "id": "e8ae87d6e0",
-   "brand": "문별",
+   "id": "f4c8927e8c",
+   "brand": "홍콩",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[문별] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
+   "title": "[홍콩] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
    "date": "2026-12-14",
    "end": null,
    "first_seen": "2026-12-09",
@@ -900,9 +910,9 @@
     "기사 5건"
    ],
    "trend": {
-    "latest": 0.18,
-    "baseline": 0.16,
-    "ratio": 0.36
+    "latest": 25.78,
+    "baseline": 25.5,
+    "ratio": 1.01
    },
    "important": false
   },
@@ -1019,58 +1029,62 @@
    "ongoing": true
   },
   {
-   "id": "0cf90e1ad1",
-   "brand": "맘스터치",
+   "id": "2e5170bb5a",
+   "brand": "이디야",
    "ip": null,
    "round": null,
    "group": "출시",
    "category": "유통·식음료",
-   "title": "[맘스터치] 블루 아카이브",
-   "date": "2026-12-01",
-   "end": "2026-12-27",
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
+   "title": "[이디야] 데못죽",
+   "date": "2026-12-15",
+   "end": null,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-15",
    "limited": "수량한정",
    "has_date": true,
-   "article_count": 7,
-   "link": "https://theviewers.co.kr/View.aspx?No=4337086",
+   "article_count": 16,
+   "link": "http://www.newsdream.kr/news/articleView.html?idxno=123539",
    "articles": [
     {
-     "title": "맘스터치, 블루 아카이브와 네 번째 협업…크리스마스 한정 굿즈 선보여",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065615871653912"
+     "title": "이디야커피, 크리스마스 겨냥 '메리베리 말차·애플뱅쇼' 출시",
+     "link": "http://www.newsdream.kr/news/articleView.html?idxno=124371"
     },
     {
-     "title": "게임 팬심 잡는 맘스터치…블루 아카이브와 네 번째 협업",
-     "link": "https://www.sportsseoul.com/news/read/1653472?ref=naver"
+     "title": "이디야커피, '데못죽' 두 번째 협업…청려 합류·크리스마스 굿즈 4종 출...",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092752"
     },
     {
-     "title": "아크릴 스탠드·LED 무드등·코롯토까지…맘스터치 블루 아카이브 협업...",
-     "link": "https://www.wikitree.co.kr/articles/1179302"
+     "title": "이디야커피, '데못죽'과 협업 시즌2…크리스마스 감성 더한 한정판 굿즈...",
+     "link": "https://www.updownnews.co.kr/news/articleView.html?idxno=319864"
     },
     {
-     "title": "맘스터치, '블루 아카이브'와 네 번째 협업…크리스마스 한정판 굿즈 출...",
-     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90548"
+     "title": "이디야커피, 데못죽과 두 번째 협업..한정판 포토카드·굿즈 선보여",
+     "link": "https://www.hg-times.com/news/articleView.html?idxno=307582"
     },
     {
-     "title": "맘스터치, 블루 아카이브 네 번째 협업…캐릭터 굿즈 4종 선보여",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141127"
+     "title": "이디야커피, 인기 IP '데못죽'과 두 번째 협업…연말 크리스마스 감성 ...",
+     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328588"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 0,
+   "recent_articles": 1,
    "signal": 40,
    "spread": false,
-   "score": 70,
+   "score": 80,
    "reasons": [
     "콜라보",
     "한정",
     "일정 확정",
-    "기사 7건"
+    "기사 16건"
    ],
-   "important": false,
-   "ongoing": true
+   "trend": {
+    "latest": 3.01,
+    "baseline": 3.13,
+    "ratio": 0.96
+   },
+   "important": true
   },
   {
    "id": "dc5479908d",
@@ -1116,22 +1130,34 @@
    "important": false
   },
   {
-   "id": "3b68dfde5e",
+   "id": "76648d9398",
    "brand": "이마트",
    "ip": null,
    "round": null,
    "group": "출시",
    "category": "유통·식음료",
-   "title": "[이마트] 2027년 설 선물세트 사전예약 시작",
+   "title": "[이마트] 설 선물세트 사전예약 돌입…최대 50%…",
    "date": "2026-12-17",
    "end": "2027-01-27",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-15",
    "limited": "기간한정",
    "has_date": true,
-   "article_count": 4,
+   "article_count": 7,
    "link": "https://news.ifm.kr/news/articleView.html?idxno=487266",
    "articles": [
+    {
+     "title": "이마트, 설 선물세트 사전예약 돌입…실속형 상품 늘려 명절 수요 선점",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216411"
+    },
+    {
+     "title": "이마트, 2027년 설 선물세트 사전예약 42일간 진행...최대 50% 할인·상품...",
+     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55927"
+    },
+    {
+     "title": "이마트, 설 선물세트 사전예약 돌입…최대 50% 할인",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=571086"
+    },
     {
      "title": "이마트, 17일부터 설 선물세트 사전예약… 최대 50% 할인",
      "link": "https://biz.chosun.com/distribution/channel/2026/12/15/LDHRSZPQFNFFDJOM3EQQADQLNM/?utm_source=naver&utm_medium=original&utm_campaign=biz"
@@ -1139,46 +1165,42 @@
     {
      "title": "이마트, 17일부터 '2027 설 선물세트' 사전예약…최대 50% 할인",
      "link": "https://news.ifm.kr/news/articleView.html?idxno=487266"
-    },
-    {
-     "title": "이마트, 설 선물세트 사전예약 시작…42일간 운영",
-     "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=213070"
-    },
-    {
-     "title": "이마트, 2027년 설 선물세트 사전예약 시작",
-     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82627"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 4,
+   "recent_articles": 7,
    "signal": 10,
    "spread": false,
-   "score": 33,
+   "score": 40,
    "reasons": [
     "일정 확정",
-    "기사 4건"
+    "기사 7건"
    ],
    "important": false
   },
   {
-   "id": "cb6214812b",
+   "id": "e688616820",
    "brand": "이마트",
    "ip": null,
    "round": null,
    "group": "출시",
    "category": "유통·식음료",
-   "title": "[이마트] “미리 사면 혜택 더 크다” 이마트, 17일부터…",
+   "title": "[이마트] 설 선물도 일찍 살수록 혜택…이마트, 17일 사…",
    "date": "2026-12-17",
-   "end": null,
+   "end": "2027-01-27",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-15",
-   "limited": "상시",
+   "limited": "기간한정",
    "has_date": true,
-   "article_count": 3,
+   "article_count": 4,
    "link": "https://www.etoday.co.kr/news/view/2660734",
    "articles": [
+    {
+     "title": "설 선물도 일찍 살수록 혜택…이마트, 17일 사전예약 시작",
+     "link": "https://zdnet.co.kr/view/?no=20261215090115"
+    },
     {
      "title": "[유통소식] 이마트 설 선물 사전예약 돌입..42일간 최대 '반값' 할인",
      "link": "http://www.4th.kr/news/articleView.html?idxno=2124146"
@@ -1195,13 +1217,13 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 3,
+   "recent_articles": 4,
    "signal": 10,
    "spread": false,
-   "score": 30,
+   "score": 33,
    "reasons": [
     "일정 확정",
-    "기사 3건"
+    "기사 4건"
    ],
    "important": false
   },
@@ -1257,9 +1279,9 @@
     "기사 11건"
    ],
    "trend": {
-    "latest": 13.04,
-    "baseline": 7.58,
-    "ratio": 1.72
+    "latest": 3.52,
+    "baseline": 2.78,
+    "ratio": 1.26
    },
    "important": true
   },
@@ -1314,20 +1336,20 @@
     "기사 5건"
    ],
    "trend": {
-    "latest": 0.62,
+    "latest": 0.72,
     "baseline": 0.81,
-    "ratio": 0.77
+    "ratio": 0.89
    },
    "important": false
   },
   {
-   "id": "c251075697",
-   "brand": "영훈",
+   "id": "44d5684991",
+   "brand": "한중일",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[영훈] 더보이즈 영훈, 한중일 단독 팬미팅 연다",
+   "title": "[한중일] 더보이즈 영훈, 한중일 단독 팬미팅 연다",
    "date": "2026-12-18",
    "end": null,
    "first_seen": "2026-12-11",
@@ -1371,9 +1393,9 @@
     "기사 6건"
    ],
    "trend": {
-    "latest": 0.54,
-    "baseline": 0.72,
-    "ratio": 0.75
+    "latest": 0.08,
+    "baseline": 0.16,
+    "ratio": 0.16
    },
    "important": false
   },
@@ -1515,9 +1537,9 @@
     "기사 31건"
    ],
    "trend": {
-    "latest": 0.01,
+    "latest": 0.02,
     "baseline": 0.02,
-    "ratio": 0.01
+    "ratio": 0.05
    },
    "important": true
   },
@@ -1572,9 +1594,9 @@
     "기사 7건"
    ],
    "trend": {
-    "latest": 0.01,
+    "latest": 0.02,
     "baseline": 0.02,
-    "ratio": 0.01
+    "ratio": 0.05
    },
    "important": false
   },
