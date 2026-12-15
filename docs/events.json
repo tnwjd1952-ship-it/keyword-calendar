@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T15:35:48+09:00",
+ "updated_at": "2026-12-15T18:02:19+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -26,33 +26,42 @@
   },
   {
    "rank": 3,
-   "keyword": "이마트 선물세트 사전예약",
+   "keyword": "구글 제미나이 에이전트",
    "change": "up",
+   "diff": 2,
+   "articles": 12,
+   "link": "https://www.yna.co.kr/view/AKR20261214110700091?input=1195m",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EA%B5%AC%EA%B8%80%20%EC%A0%9C%EB%AF%B8%EB%82%98%EC%9D%B4%20%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8"
+  },
+  {
+   "rank": 4,
+   "keyword": "이마트 선물세트 사전예약",
+   "change": "down",
    "diff": 1,
    "articles": 12,
    "link": "https://news.ifm.kr/news/articleView.html?idxno=487266",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%A7%88%ED%8A%B8%20%EC%84%A0%EB%AC%BC%EC%84%B8%ED%8A%B8%20%EC%82%AC%EC%A0%84%EC%98%88%EC%95%BD"
   },
   {
-   "rank": 4,
-   "keyword": "스트레이 스트레이 키즈",
+   "rank": 5,
+   "keyword": "키즈 스트레이 키즈",
    "change": "new",
    "diff": 0,
    "articles": 12,
    "link": "https://www.slist.kr/news/articleView.html?idxno=789904",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%20%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%20%ED%82%A4%EC%A6%88"
-  },
-  {
-   "rank": 5,
-   "keyword": "구글 제미나이 에이전트",
-   "change": "down",
-   "diff": 2,
-   "articles": 11,
-   "link": "https://www.yna.co.kr/view/AKR20261214110700091?input=1195m",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EA%B5%AC%EA%B8%80%20%EC%A0%9C%EB%AF%B8%EB%82%98%EC%9D%B4%20%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8"
+   "search": "https://search.naver.com/search.naver?where=news&query=%ED%82%A4%EC%A6%88%20%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%20%ED%82%A4%EC%A6%88"
   },
   {
    "rank": 6,
+   "keyword": "삼성전자 갤럭시 갤럭시코퍼레이션 매진",
+   "change": "up",
+   "diff": 2,
+   "articles": 10,
+   "link": "https://www.news1.kr/industry/general-industry/6385877",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%EC%BD%94%ED%8D%BC%EB%A0%88%EC%9D%B4%EC%85%98%20%EB%A7%A4%EC%A7%84"
+  },
+  {
+   "rank": 7,
    "keyword": "스타벅스 럭키 쉽 케이크",
    "change": "down",
    "diff": 1,
@@ -61,51 +70,42 @@
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%8A%A4%ED%83%80%EB%B2%85%EC%8A%A4%20%EB%9F%AD%ED%82%A4%20%EC%89%BD%20%EC%BC%80%EC%9D%B4%ED%81%AC"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "세븐일레븐 간식 해외",
-   "change": "new",
-   "diff": 0,
+   "change": "down",
+   "diff": 1,
    "articles": 10,
    "link": "http://www.popcornnews.net/news/articleView.html?idxno=144092",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90%20%EA%B0%84%EC%8B%9D%20%ED%95%B4%EC%99%B8"
   },
   {
-   "rank": 8,
-   "keyword": "삼성전자 갤럭시 갤럭시코퍼레이션 매진",
-   "change": "new",
-   "diff": 0,
-   "articles": 9,
-   "link": "https://www.news1.kr/industry/general-industry/6385877",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%EC%BD%94%ED%8D%BC%EB%A0%88%EC%9D%B4%EC%85%98%20%EB%A7%A4%EC%A7%84"
-  },
-  {
    "rank": 9,
-   "keyword": "전석 리센느 전석",
+   "keyword": "전석 리센느 매진",
    "change": "new",
    "diff": 0,
    "articles": 8,
    "link": "https://www.slist.kr/news/articleView.html?idxno=788087",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EC%84%9D%20%EB%A6%AC%EC%84%BC%EB%8A%90%20%EC%A0%84%EC%84%9D"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EC%84%9D%20%EB%A6%AC%EC%84%BC%EB%8A%90%20%EB%A7%A4%EC%A7%84"
   },
   {
    "rank": 10,
-   "keyword": "이디야 이디야커피 홀리데이",
+   "keyword": "이디야 홀리데이 음료",
    "change": "new",
    "diff": 0,
    "articles": 8,
    "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283705",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%94%94%EC%95%BC%20%EC%9D%B4%EB%94%94%EC%95%BC%EC%BB%A4%ED%94%BC%20%ED%99%80%EB%A6%AC%EB%8D%B0%EC%9D%B4"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%94%94%EC%95%BC%20%ED%99%80%EB%A6%AC%EB%8D%B0%EC%9D%B4%20%EC%9D%8C%EB%A3%8C"
   }
  ],
  "events": [
   {
-   "id": "877795f2d4",
-   "brand": "몬스타엑스",
+   "id": "4a9e38159f",
+   "brand": "완주",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[몬스타엑스] 2026 월드투어 완주",
+   "title": "[완주] 몬스타엑스, 2026 월드투어 완주",
    "date": "2026-12-08",
    "end": "2026-12-09",
    "first_seen": "2026-12-11",
@@ -356,6 +356,52 @@
    "important": false
   },
   {
+   "id": "87068faf14",
+   "brand": "오뚜기",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "유통·식음료",
+   "title": "[오뚜기] 열라멘",
+   "date": "2026-12-10",
+   "end": null,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-15",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 3,
+   "link": "https://www.mhns.co.kr/news/articleView.html?idxno=772665",
+   "articles": [
+    {
+     "title": "백소정·오뚜기 협업 신메뉴 '열라멘', 초도 물량 조기 소진",
+     "link": "http://www.beyondpost.co.kr/view.php?ud=20261215091910139337600e7ec7_30"
+    },
+    {
+     "title": "백소정, 오뚜기 협업 메뉴 '열라멘' 조기 품절에 공급 정상화 나서",
+     "link": "https://www.mhns.co.kr/news/articleView.html?idxno=772665"
+    },
+    {
+     "title": "백소정, 오뚜기 열라면과 협업한 신메뉴 ‘열라멘’ 10일 출시",
+     "link": "http://www.beyondpost.co.kr/view.php?ud=2026120915234717469aeda69934_30"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 2,
+   "signal": 80,
+   "spread": true,
+   "score": 100,
+   "reasons": [
+    "확산",
+    "콜라보",
+    "한정",
+    "일정 확정",
+    "기사 3건"
+   ],
+   "important": false
+  },
+  {
    "id": "cd940706ba",
    "brand": "삼성전자",
    "ip": null,
@@ -460,62 +506,6 @@
    "important": false
   },
   {
-   "id": "0fd24b676b",
-   "brand": "메가커피",
-   "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "유통·식음료",
-   "title": "[메가커피] 메가MGC커피, 어묵탕 흥행 이어 홍삼·딸기 메…",
-   "date": "2026-12-10",
-   "end": null,
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 5,
-   "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142013",
-   "articles": [
-    {
-     "title": "메가MGC커피, 어묵탕 흥행 이어 홍삼·딸기 메뉴...겨울 라인업 다변화",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142013"
-    },
-    {
-     "title": "메가MGC커피, 홍삼 음료·겨울 신메뉴",
-     "link": "https://cooknchefnews.com/news/view/1065576984451755"
-    },
-    {
-     "title": "[커피·음료 트렌드] 메가MGC커피, 겨울 신메뉴 출시…어묵탕 이어 꿀홍...",
-     "link": "https://www.ibabynews.com/news/articleView.html?idxno=158073"
-    },
-    {
-     "title": "메가MGC커피, 겨울 메뉴 확대…홍삼차·호떡모찌 베이글 등 선보여",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612101305309780204ead0791_12"
-    },
-    {
-     "title": "메가MGC커피, '호떡모찌 베이글' 등 겨울 신메뉴 출시",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=788651"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 40,
-   "spread": true,
-   "score": 66,
-   "reasons": [
-    "확산",
-    "기사 5건"
-   ],
-   "trend": {
-    "latest": 5.26,
-    "baseline": 3.98,
-    "ratio": 1.32
-   },
-   "important": false
-  },
-  {
    "id": "a684531254",
    "brand": "스타벅스",
    "ip": "헬로키티",
@@ -577,13 +567,13 @@
    "important": true
   },
   {
-   "id": "085311e66e",
-   "brand": "만에",
+   "id": "c67797c8a6",
+   "brand": "매진",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[만에] 리센느, 첫 단독 콘서트 5분 만에 매진 \"추가…",
+   "title": "[매진] 리센느, 첫 단독 콘서트 5분 만에 매진 \"추가…",
    "date": "2026-12-11",
    "end": null,
    "first_seen": "2026-12-11",
@@ -627,6 +617,11 @@
     "일정 확정",
     "기사 6건"
    ],
+   "trend": {
+    "latest": 0.03,
+    "baseline": 0.04,
+    "ratio": 0.07
+   },
    "important": false
   },
   {
@@ -754,9 +749,13 @@
    "last_seen": "2026-12-15",
    "limited": "상시",
    "has_date": false,
-   "article_count": 13,
+   "article_count": 14,
    "link": "https://www.news1.kr/industry/general-industry/6385877",
    "articles": [
+    {
+     "title": "갤럭시코퍼레이션, 日 도쿄 로봇 공연 전석 매진…내년 로봇 아이돌 데...",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=571144"
+    },
     {
      "title": "갤럭시코퍼레이션, ‘로봇 아레나: 재팬’ 전석 매진..와다이코·K팝 무...",
      "link": "http://www.breaknews.com/1260200"
@@ -772,23 +771,19 @@
     {
      "title": "갤럭시코퍼, 도쿄 로봇 공연 매진…엔터테크 확장 현실로",
      "link": "https://www.sidae.com/article/2026121414560223891"
-    },
-    {
-     "title": "​갤럭시코퍼레이션, 인간·로봇 함께하는 도쿄 공연 전석 매진",
-     "link": "https://www.khan.co.kr/article/202612141425018"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 9,
+   "recent_articles": 10,
    "signal": 55,
    "spread": true,
-   "score": 93,
+   "score": 94,
    "reasons": [
     "확산",
     "대형 IP·유통",
-    "기사 13건"
+    "기사 14건"
    ],
    "trend": {
     "latest": 2.27,
@@ -1019,62 +1014,54 @@
    "ongoing": true
   },
   {
-   "id": "2e5170bb5a",
-   "brand": "이디야",
-   "ip": null,
+   "id": "d24677adfb",
+   "brand": null,
+   "ip": "헬로키티",
    "round": null,
    "group": "출시",
-   "category": "유통·식음료",
-   "title": "[이디야] 데못죽",
+   "category": "캐릭터",
+   "title": "[헬로키티] 챠미키티",
    "date": "2026-12-15",
    "end": null,
-   "first_seen": "2026-12-03",
+   "first_seen": "2026-12-15",
    "last_seen": "2026-12-15",
    "limited": "수량한정",
-   "has_date": true,
-   "article_count": 16,
-   "link": "http://www.newsdream.kr/news/articleView.html?idxno=123539",
+   "has_date": false,
+   "article_count": 6,
+   "link": "https://www.insight.co.kr/news/586157",
    "articles": [
     {
-     "title": "이디야커피, 크리스마스 겨냥 '메리베리 말차·애플뱅쇼' 출시",
-     "link": "http://www.newsdream.kr/news/articleView.html?idxno=124371"
+     "title": "\"곰손도 금손처럼\" 포레스트 서울, 챠미키티 한정판에 꾸미기 굿즈 얹었...",
+     "link": "https://www.catchnews.kr/news/articleView.html?idxno=131727"
     },
     {
-     "title": "이디야커피, '데못죽' 두 번째 협업…청려 합류·크리스마스 굿즈 4종 출...",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092752"
+     "title": "유한킴벌리 포레스트 서울, '챠미키티' 한정판 출시…스킨케어·선케어...",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142338"
     },
     {
-     "title": "이디야커피, '데못죽'과 협업 시즌2…크리스마스 감성 더한 한정판 굿즈...",
-     "link": "https://www.updownnews.co.kr/news/articleView.html?idxno=319864"
+     "title": "유한킴벌리 '포레스트 서울', '챠미키티' 협업 한정판 출시",
+     "link": "https://www.yna.co.kr/view/AKR20261215045600030?input=1195m"
     },
     {
-     "title": "이디야커피, 데못죽과 두 번째 협업..한정판 포토카드·굿즈 선보여",
-     "link": "https://www.hg-times.com/news/articleView.html?idxno=307582"
-    },
-    {
-     "title": "이디야커피, 인기 IP '데못죽'과 두 번째 협업…연말 크리스마스 감성 ...",
-     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328588"
+     "title": "챠미키티 덕후 위한 한정판... 유한킴벌리, 선크림부터 세럼까지 화장품...",
+     "link": "https://www.insight.co.kr/news/586157"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 1,
-   "signal": 40,
+   "recent_articles": 4,
+   "signal": 45,
    "spread": false,
-   "score": 80,
+   "score": 83,
    "reasons": [
     "콜라보",
     "한정",
-    "일정 확정",
-    "기사 16건"
+    "대형 IP·유통",
+    "캐릭터",
+    "기사 6건"
    ],
-   "trend": {
-    "latest": 3.01,
-    "baseline": 3.13,
-    "ratio": 0.96
-   },
-   "important": true
+   "important": false
   },
   {
    "id": "c219ed0b05",
@@ -1337,13 +1324,13 @@
    "important": false
   },
   {
-   "id": "44d5684991",
-   "brand": "한중일",
+   "id": "3a255ae5de",
+   "brand": "더보이즈",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[한중일] 더보이즈 영훈, 한중일 단독 팬미팅 연다",
+   "title": "[더보이즈] 영훈, 한중일 단독 팬미팅 연다",
    "date": "2026-12-18",
    "end": null,
    "first_seen": "2026-12-11",
@@ -1386,11 +1373,6 @@
     "일정 확정",
     "기사 6건"
    ],
-   "trend": {
-    "latest": 0.08,
-    "baseline": 0.16,
-    "ratio": 0.16
-   },
    "important": false
   },
   {
@@ -1437,13 +1419,13 @@
    "important": false
   },
   {
-   "id": "662ff202fe",
-   "brand": "양준일",
+   "id": "0bdf79c375",
+   "brand": "크리스마스",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
+   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
    "date": "2026-12-25",
    "end": null,
    "first_seen": "2026-11-17",
@@ -1538,13 +1520,13 @@
    "important": true
   },
   {
-   "id": "3890018b54",
-   "brand": "전석",
+   "id": "5a67ae7e29",
+   "brand": "매진",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[전석] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
+   "title": "[매진] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
    "date": "2026-12-30",
    "end": null,
    "first_seen": "2026-12-08",
@@ -1588,9 +1570,9 @@
     "기사 7건"
    ],
    "trend": {
-    "latest": 0.02,
-    "baseline": 0.02,
-    "ratio": 0.05
+    "latest": 0.03,
+    "baseline": 0.04,
+    "ratio": 0.07
    },
    "important": false
   },
@@ -1644,13 +1626,13 @@
    "important": false
   },
   {
-   "id": "3ab239d41d",
-   "brand": "스트레이",
+   "id": "dacee9bb02",
+   "brand": "키즈",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-15",
@@ -1750,13 +1732,13 @@
    "important": true
   },
   {
-   "id": "1a86c59c5b",
-   "brand": "상파울루",
+   "id": "20302924d6",
+   "brand": "베이비몬스터",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[상파울루] 베이비몬스터, 브라질 상파울루 첫 단독 공연 전…",
+   "title": "[베이비몬스터] 브라질 상파울루 첫 단독 공연 전…",
    "date": "2027-01-11",
    "end": null,
    "first_seen": "2026-12-15",
