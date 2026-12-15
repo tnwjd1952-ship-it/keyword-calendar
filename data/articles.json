@@ -1,7 +1,108 @@
 {
- "updated_at": "2026-12-16T02:55:35+09:00",
- "count": 10282,
+ "updated_at": "2026-12-16T04:17:07+09:00",
+ "count": 10292,
  "articles": [
+  {
+   "title": "표결중 접속 끊길라… 첫 안건도 '통신장애 대비'로 바꿨다",
+   "link": "https://www.mt.co.kr/stock/2026/12/16/2026121520025127772",
+   "published_at": "2026-12-16T04:03:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-16T04:17:07+09:00",
+   "event_start": "2027-01-01",
+   "event_end": null
+  },
+  {
+   "title": "비야디, 운전자 보조 탑재 441만대 돌파…시속 120km 레벨3 주행 시험 가...",
+   "link": "https://www.g-enews.com/view.php?ud=202612152052263372bd56fbc3c_1",
+   "published_at": "2026-12-16T04:00:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-16T04:17:07+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "“딸기 신메뉴 먹고 박지훈 팬밋업 참여하자!”…더벤티 50명 초청",
+   "link": "https://sports.khan.co.kr/article/202612160357003?pt=nv",
+   "published_at": "2026-12-16T03:58:00+09:00",
+   "queries": [
+    "신메뉴 출시",
+    "커피 신메뉴"
+   ],
+   "collected_at": "2026-12-16T04:17:07+09:00",
+   "event_start": "2026-12-16",
+   "event_end": "2027-01-05"
+  },
+  {
+   "title": "“극장부터 면세점까지” 더핑크퐁컴퍼니, 연말·크리스마스 맞아 오프...",
+   "link": "https://sports.khan.co.kr/article/202612160321003?pt=nv",
+   "published_at": "2026-12-16T03:22:00+09:00",
+   "queries": [
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-16T04:17:07+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "AI 투자금 수혜 기업 주목…연준 추가 인상 땐 경기 침체 우려",
+   "link": "https://www.tokenpost.kr/news/cryptocurrency/455825",
+   "published_at": "2026-12-16T03:16:00+09:00",
+   "queries": [
+    "블랙프라이데이"
+   ],
+   "collected_at": "2026-12-16T04:17:07+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "애플, '메이드 인 USA' 맥 미니 출하 개시",
+   "link": "https://www.bloter.net/news/articleView.html?idxno=681484",
+   "published_at": "2026-12-16T03:11:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-16T04:17:07+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"아이폰 왜 쓰냐\" 가스레인지에 녹아내린 갤럭시 S26 울트라 '멀쩡'",
+   "link": "https://www.news1.kr/society/general-society/6387376",
+   "published_at": "2026-12-16T03:10:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-16T04:17:07+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "소노인터내셔널, 연말 시즌 한정 케이크 5종 출시…특선 석식 뷔페도 운...",
+   "link": "https://www.livesnews.com/news/article.html?no=67114",
+   "published_at": "2026-12-16T03:04:00+09:00",
+   "queries": [
+    "신메뉴 출시",
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-16T04:17:07+09:00",
+   "event_start": "2026-12-18",
+   "event_end": "2027-01-03"
+  },
+  {
+   "title": "도쿄·런던 이어 서울 상륙…'우마무스메 프리티 더비', 골드 쉽 성우 등...",
+   "link": "https://www.xportsnews.com/article/2229190",
+   "published_at": "2026-12-16T03:00:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-16T04:17:07+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "신라면세점, 연말 감사 프로모션 새해 1월10일까지 진행한다",
    "link": "http://www.newsbrite.net/news/articleView.html?idxno=202155",
@@ -9551,6 +9652,17 @@
     "애플 신제품 발표"
    ],
    "collected_at": "2026-12-15T11:40:16+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "애플 AI 경쟁력 또 시험대…애플워치 'AI 듣기' 출시 무기한 연기",
+   "link": "https://www.mt.co.kr/world/2026/12/16/2026121509352388374",
+   "published_at": "2026-12-15T10:23:00+09:00",
+   "queries": [
+    "애플 신제품 발표"
+   ],
+   "collected_at": "2026-12-16T04:17:07+09:00",
    "event_start": null,
    "event_end": null
   },

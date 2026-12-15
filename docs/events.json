@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T02:57:25+09:00",
+ "updated_at": "2026-12-16T04:18:57+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -44,12 +44,12 @@
   },
   {
    "rank": 5,
-   "keyword": "키즈 스트레이 키즈",
-   "change": "same",
+   "keyword": "스트레이 스트레이 키즈",
+   "change": "new",
    "diff": 0,
    "articles": 12,
    "link": "https://www.slist.kr/news/articleView.html?idxno=789904",
-   "search": "https://search.naver.com/search.naver?where=news&query=%ED%82%A4%EC%A6%88%20%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%20%ED%82%A4%EC%A6%88"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%20%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%20%ED%82%A4%EC%A6%88"
   },
   {
    "rank": 6,
@@ -72,7 +72,7 @@
   {
    "rank": 8,
    "keyword": "삼성전자 갤럭시 로봇 매진",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 9,
    "link": "https://www.news1.kr/industry/general-industry/6385877",
@@ -80,21 +80,21 @@
   },
   {
    "rank": 9,
-   "keyword": "전석 전석 매진",
-   "change": "same",
+   "keyword": "전석 리센느 매진",
+   "change": "new",
    "diff": 0,
    "articles": 8,
    "link": "https://www.slist.kr/news/articleView.html?idxno=788087",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EC%84%9D%20%EC%A0%84%EC%84%9D%20%EB%A7%A4%EC%A7%84"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EC%84%9D%20%EB%A6%AC%EC%84%BC%EB%8A%90%20%EB%A7%A4%EC%A7%84"
   },
   {
    "rank": 10,
-   "keyword": "이디야 이디야커피 홀리데이",
+   "keyword": "이디야 이디야커피 음료",
    "change": "new",
    "diff": 0,
    "articles": 8,
    "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283705",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%94%94%EC%95%BC%20%EC%9D%B4%EB%94%94%EC%95%BC%EC%BB%A4%ED%94%BC%20%ED%99%80%EB%A6%AC%EB%8D%B0%EC%9D%B4"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%94%94%EC%95%BC%20%EC%9D%B4%EB%94%94%EC%95%BC%EC%BB%A4%ED%94%BC%20%EC%9D%8C%EB%A3%8C"
   }
  ],
  "events": [
@@ -1387,13 +1387,13 @@
    "important": false
   },
   {
-   "id": "0bdf79c375",
-   "brand": "크리스마스",
+   "id": "662ff202fe",
+   "brand": "양준일",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
+   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
    "date": "2026-12-25",
    "end": null,
    "first_seen": "2026-11-17",
@@ -1594,13 +1594,13 @@
    "important": false
   },
   {
-   "id": "dacee9bb02",
-   "brand": "키즈",
+   "id": "3ab239d41d",
+   "brand": "스트레이",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-15",
@@ -1700,13 +1700,13 @@
    "important": true
   },
   {
-   "id": "1a86c59c5b",
-   "brand": "상파울루",
+   "id": "20302924d6",
+   "brand": "베이비몬스터",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[상파울루] 베이비몬스터, 브라질 상파울루 첫 단독 공연 전…",
+   "title": "[베이비몬스터] 브라질 상파울루 첫 단독 공연 전…",
    "date": "2027-01-11",
    "end": null,
    "first_seen": "2026-12-15",
