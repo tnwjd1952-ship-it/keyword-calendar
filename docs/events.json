@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T11:42:10+09:00",
+ "updated_at": "2026-12-15T13:34:20+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -27,7 +27,7 @@
   {
    "rank": 3,
    "keyword": "구글 제미나이 에이전트",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 11,
    "link": "https://www.yna.co.kr/view/AKR20261214110700091?input=1195m",
@@ -36,8 +36,8 @@
   {
    "rank": 4,
    "keyword": "이마트 선물세트 사전예약",
-   "change": "up",
-   "diff": 2,
+   "change": "same",
+   "diff": 0,
    "articles": 10,
    "link": "https://news.ifm.kr/news/articleView.html?idxno=487266",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%A7%88%ED%8A%B8%20%EC%84%A0%EB%AC%BC%EC%84%B8%ED%8A%B8%20%EC%82%AC%EC%A0%84%EC%98%88%EC%95%BD"
@@ -45,7 +45,7 @@
   {
    "rank": 5,
    "keyword": "스타벅스 럭키 쉽 케이크",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 9,
    "link": "https://www.yna.co.kr/view/AKR20261215032500030?input=1195m",
@@ -53,17 +53,17 @@
   },
   {
    "rank": 6,
-   "keyword": "전석 전석 매진",
-   "change": "down",
-   "diff": 3,
+   "keyword": "전석 리센느 매진",
+   "change": "new",
+   "diff": 0,
    "articles": 8,
    "link": "https://www.slist.kr/news/articleView.html?idxno=788087",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EC%84%9D%20%EC%A0%84%EC%84%9D%20%EB%A7%A4%EC%A7%84"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EC%84%9D%20%EB%A6%AC%EC%84%BC%EB%8A%90%20%EB%A7%A4%EC%A7%84"
   },
   {
    "rank": 7,
    "keyword": "삼성전자 갤럭시 갤럭시코퍼레이션 로봇",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 8,
    "link": "https://www.news1.kr/industry/general-industry/6385877",
@@ -71,30 +71,30 @@
   },
   {
    "rank": 8,
-   "keyword": "세븐일레븐 해외 간식",
+   "keyword": "키즈 스트레이 키즈",
    "change": "new",
    "diff": 0,
+   "articles": 8,
+   "link": "https://www.slist.kr/news/articleView.html?idxno=789904",
+   "search": "https://search.naver.com/search.naver?where=news&query=%ED%82%A4%EC%A6%88%20%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%20%ED%82%A4%EC%A6%88"
+  },
+  {
+   "rank": 9,
+   "keyword": "세븐일레븐 해외 간식",
+   "change": "down",
+   "diff": 1,
    "articles": 7,
    "link": "http://www.popcornnews.net/news/articleView.html?idxno=144092",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90%20%ED%95%B4%EC%99%B8%20%EA%B0%84%EC%8B%9D"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "keyword": "이디야 홀리데이 음료",
-   "change": "new",
-   "diff": 0,
-   "articles": 5,
+   "change": "down",
+   "diff": 1,
+   "articles": 6,
    "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283705",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%94%94%EC%95%BC%20%ED%99%80%EB%A6%AC%EB%8D%B0%EC%9D%B4%20%EC%9D%8C%EB%A3%8C"
-  },
-  {
-   "rank": 10,
-   "keyword": "쿠팡플레이 키즈 쿠팡플레이",
-   "change": "new",
-   "diff": 0,
-   "articles": 5,
-   "link": "https://www.slist.kr/news/articleView.html?idxno=789904",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%BF%A0%ED%8C%A1%ED%94%8C%EB%A0%88%EC%9D%B4%20%ED%82%A4%EC%A6%88%20%EC%BF%A0%ED%8C%A1%ED%94%8C%EB%A0%88%EC%9D%B4"
   }
  ],
  "events": [
@@ -410,13 +410,13 @@
    "important": true
   },
   {
-   "id": "e5af5a9eb4",
-   "brand": "방민아",
+   "id": "c6d67e93be",
+   "brand": "데뷔",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[방민아] 데뷔 첫 단독 팬미팅 개최",
+   "title": "[데뷔] 방민아, 데뷔 첫 단독 팬미팅 개최",
    "date": "2026-12-10",
    "end": null,
    "first_seen": "2026-12-08",
@@ -452,11 +452,6 @@
     "일정 확정",
     "기사 3건"
    ],
-   "trend": {
-    "latest": 0.27,
-    "baseline": 0.28,
-    "ratio": 0.53
-   },
    "important": false
   },
   {
@@ -860,13 +855,13 @@
    "important": true
   },
   {
-   "id": "e8ae87d6e0",
-   "brand": "문별",
+   "id": "f4c8927e8c",
+   "brand": "홍콩",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[문별] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
+   "title": "[홍콩] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
    "date": "2026-12-14",
    "end": null,
    "first_seen": "2026-12-09",
@@ -909,6 +904,11 @@
     "일정 확정",
     "기사 5건"
    ],
+   "trend": {
+    "latest": 25.78,
+    "baseline": 25.5,
+    "ratio": 1.01
+   },
    "important": false
   },
   {
@@ -1342,13 +1342,13 @@
    "important": false
   },
   {
-   "id": "c251075697",
-   "brand": "영훈",
+   "id": "44d5684991",
+   "brand": "한중일",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[영훈] 더보이즈 영훈, 한중일 단독 팬미팅 연다",
+   "title": "[한중일] 더보이즈 영훈, 한중일 단독 팬미팅 연다",
    "date": "2026-12-18",
    "end": null,
    "first_seen": "2026-12-11",
@@ -1391,16 +1391,21 @@
     "일정 확정",
     "기사 6건"
    ],
+   "trend": {
+    "latest": 0.08,
+    "baseline": 0.16,
+    "ratio": 0.16
+   },
    "important": false
   },
   {
-   "id": "4009bc9661",
-   "brand": "뮤지컬",
+   "id": "9576c4aa9b",
+   "brand": "마지막",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[뮤지컬] 겨울왕국",
+   "title": "[마지막] 겨울왕국",
    "date": "2026-12-23",
    "end": "2027-03-01",
    "first_seen": "2026-12-14",
@@ -1437,13 +1442,13 @@
    "important": false
   },
   {
-   "id": "0bdf79c375",
-   "brand": "크리스마스",
+   "id": "662ff202fe",
+   "brand": "양준일",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
+   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
    "date": "2026-12-25",
    "end": null,
    "first_seen": "2026-11-17",
@@ -1538,13 +1543,13 @@
    "important": true
   },
   {
-   "id": "3890018b54",
-   "brand": "전석",
+   "id": "5a67ae7e29",
+   "brand": "매진",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[전석] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
+   "title": "[매진] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
    "date": "2026-12-30",
    "end": null,
    "first_seen": "2026-12-08",
@@ -1588,9 +1593,9 @@
     "기사 7건"
    ],
    "trend": {
-    "latest": 0.02,
-    "baseline": 0.02,
-    "ratio": 0.05
+    "latest": 0.03,
+    "baseline": 0.04,
+    "ratio": 0.07
    },
    "important": false
   },
@@ -1644,22 +1649,34 @@
    "important": false
   },
   {
-   "id": "cb739245e9",
-   "brand": "쿠팡플레이",
+   "id": "dacee9bb02",
+   "brand": "키즈",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[쿠팡플레이] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-15",
    "limited": "기간한정",
    "has_date": true,
-   "article_count": 5,
+   "article_count": 8,
    "link": "https://www.slist.kr/news/articleView.html?idxno=789904",
    "articles": [
+    {
+     "title": "쿠팡플레이, 스트레이 키즈 고척돔 콘서트 생중계",
+     "link": "https://news.tf.co.kr/read/entertain/2401255.htm"
+    },
+    {
+     "title": "스트레이 키즈 콘서트, 안방 1열에서 본다…고척돔 공연 생중계 확정",
+     "link": "https://www.sportsseoul.com/news/read/1656678?ref=naver"
+    },
+    {
+     "title": "스트레이 키즈 새해 고척돔 콘서트, 쿠팡플레이 생중계…15일 시청권 판...",
+     "link": "https://www.kizmom.com/news/articleView.html?idxno=114653"
+    },
     {
      "title": "스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡플레이 독점 생중계 [...",
      "link": "https://www.mk.co.kr/article/12234461"
@@ -1667,30 +1684,18 @@
     {
      "title": "스트레이 키즈, 서울 콘서트 쿠팡플레이 생중계",
      "link": "https://www.bntnews.co.kr/article/view/bnt202612150178"
-    },
-    {
-     "title": "스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡플레이, 1월 2일 공연 ...",
-     "link": "https://www.viva100.com/article/20261215500547"
-    },
-    {
-     "title": "스키즈 새해 첫 콘서트, 안방 1열서 본다⋯쿠팡플레이 생중계",
-     "link": "http://www.joynews24.com/view/2037460"
-    },
-    {
-     "title": "스트레이 키즈, 1월 고척돔 콘서트 쿠팡플레이 생중계…오늘(15일) 시청...",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=789904"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 5,
+   "recent_articles": 8,
    "signal": 10,
    "spread": false,
-   "score": 36,
+   "score": 42,
    "reasons": [
     "일정 확정",
-    "기사 5건"
+    "기사 8건"
    ],
    "important": false
   },
@@ -1748,6 +1753,50 @@
     "기사 16건"
    ],
    "important": true
+  },
+  {
+   "id": "f7f059767c",
+   "brand": "상파울루",
+   "ip": null,
+   "round": null,
+   "group": "공연",
+   "category": "공연·티켓",
+   "title": "[상파울루] 베이비몬스터 상파울루 콘서트 전석 매진",
+   "date": "2027-01-11",
+   "end": null,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 3,
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16301083",
+   "articles": [
+    {
+     "title": "베이비몬스터, 상파울루 3월 19일 공연 추가..월드투어 26개 도시 44회",
+     "link": "http://www.breaknews.com/1260164"
+    },
+    {
+     "title": "[피플] 첫 콘서트 전석 매진, 제대로 꽃피운 리센느",
+     "link": "https://news.jtbc.co.kr/article/NB12333032?influxDiv=NAVER"
+    },
+    {
+     "title": "베이비몬스터 상파울루 콘서트 전석 매진",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16301083"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 3,
+   "signal": 50,
+   "spread": true,
+   "score": 70,
+   "reasons": [
+    "확산",
+    "일정 확정",
+    "기사 3건"
+   ],
+   "important": false
   }
  ]
 }
