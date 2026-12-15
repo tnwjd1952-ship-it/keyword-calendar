@@ -1,7 +1,192 @@
 {
- "updated_at": "2026-12-15T19:44:42+09:00",
- "count": 10225,
+ "updated_at": "2026-12-15T21:25:39+09:00",
+ "count": 10240,
  "articles": [
+  {
+   "title": "애플, 아이폰으로 건강 나이 측정한다…AI 헬스케어 시장 공략 가속",
+   "link": "https://www.jemin.com/news/articleView.html?idxno=852134",
+   "published_at": "2026-12-15T21:18:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-15T21:25:39+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "닌텐도 e숍, 2027년 1월 6일부터 모방·저품질 게임 퇴출…심사 통과작도...",
+   "link": "https://www.wikitree.co.kr/articles/1183545",
+   "published_at": "2026-12-15T21:08:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-15T21:25:39+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "마이녹셀, 맥주효모 앰플 출시…니즈테크, 탈모 완화 샴푸 출시",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=790039",
+   "published_at": "2026-12-15T21:08:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-15T21:25:39+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "CGV, 리락쿠마와 콜라보 굿즈·스낵 출시… 가격·라인업은?",
+   "link": "https://www.ggilbo.com/news/articleView.html?idxno=1199783",
+   "published_at": "2026-12-15T21:06:00+09:00",
+   "queries": [
+    "한정판 콜라보",
+    "콜라보 출시",
+    "협업 굿즈 출시",
+    "한정 메뉴 출시",
+    "콜라보 메뉴"
+   ],
+   "collected_at": "2026-12-15T21:25:39+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[리부트] 제로베이스원, 5인 체제 첫 월드 투어 'INTO THE V' 개최",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16301567",
+   "published_at": "2026-12-15T21:04:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-15T21:25:39+09:00",
+   "event_start": "2027-02-05",
+   "event_end": null
+  },
+  {
+   "title": "[메세나브리핑-12월3주] GS아트센터, 2027 기획시즌 총 11편 공개",
+   "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372142",
+   "published_at": "2026-12-15T21:04:00+09:00",
+   "queries": [
+    "페스티벌 라인업"
+   ],
+   "collected_at": "2026-12-15T21:25:39+09:00",
+   "event_start": "2027-03-19",
+   "event_end": null
+  },
+  {
+   "title": "대전문화재단 '차세대 아티스타' 하은비, 19일 피리 독주회",
+   "link": "https://cc.newdaily.co.kr/site/data/html/2026/12/15/2026121550367.html",
+   "published_at": "2026-12-15T20:52:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-15T21:25:39+09:00",
+   "event_start": null,
+   "event_end": "2026-12-16"
+  },
+  {
+   "title": "마마무 휘인, 마이크 잡고 \"커밍순\" 깜짝 예고..솔로 이어 완전체 활동...",
+   "link": "https://www.starnewskorea.com/star/2026/12/15/2026121520194836994",
+   "published_at": "2026-12-15T20:51:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-15T21:25:39+09:00",
+   "event_start": "2027-01-02",
+   "event_end": null
+  },
+  {
+   "title": "중, 미 ‘수출 통제 규정’ 비판…양국 모두 정상회담 기대치 낮춰",
+   "link": "https://www.khan.co.kr/article/202612152039015",
+   "published_at": "2026-12-15T20:39:00+09:00",
+   "queries": [
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-15T21:25:39+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "더본코리아 연돈튀김덮밥, '통새우튀김 신메뉴 4종'으로 도시락 시장 공...",
+   "link": "http://www.bizwnews.com/news/articleView.html?idxno=155215",
+   "published_at": "2026-12-15T20:22:00+09:00",
+   "queries": [
+    "신메뉴 출시"
+   ],
+   "collected_at": "2026-12-15T21:25:39+09:00",
+   "event_start": "2026-12-21",
+   "event_end": "2026-12-27"
+  },
+  {
+   "title": "도쿄 골목상권 찾은 오세훈 시장..축제장-골목가게 잇는 도보 코스 검토",
+   "link": "http://www.breaknews.com/1260450",
+   "published_at": "2026-12-15T20:20:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-15T21:25:39+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "플레이하면 마일리지, 사진 찍으면 굿즈! 엘리멘타 '실버 팰리스', 국내...",
+   "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229084",
+   "published_at": "2026-12-15T20:14:00+09:00",
+   "queries": [
+    "협업 굿즈 출시",
+    "한정 메뉴 출시",
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-15T21:25:39+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "공차, 브리또 신메뉴 3종 출시... 가격·라인업은?",
+   "link": "https://www.ggilbo.com/news/articleView.html?idxno=1199781",
+   "published_at": "2026-12-15T20:06:00+09:00",
+   "queries": [
+    "신메뉴 출시"
+   ],
+   "collected_at": "2026-12-15T21:25:39+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[유통24시] 올리브영 글로벌몰, 월 이용자 900만명 기록 外",
+   "link": "https://news.dealsitetv.com/articles/180083",
+   "published_at": "2026-12-15T20:02:00+09:00",
+   "queries": [
+    "신메뉴 출시",
+    "커피 신메뉴",
+    "출시 기념 이벤트",
+    "블랙프라이데이"
+   ],
+   "collected_at": "2026-12-15T21:25:39+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "전자주총 시범운영서 영상 지연 발생…통신장애 대응 숙제",
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=894578",
+   "published_at": "2026-12-15T20:00:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-15T21:25:39+09:00",
+   "event_start": "2027-03-01",
+   "event_end": null
+  },
+  {
+   "title": "HD현대로보틱스, '2026 R&D 성과발표회' 개최...27개 연구개발 과제 공개",
+   "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55982",
+   "published_at": "2026-12-15T19:52:00+09:00",
+   "queries": [
+    "신제품 발표회"
+   ],
+   "collected_at": "2026-12-15T21:25:39+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "'식스 더 뮤지컬', 오늘(15일) 개막…웨스트엔드와 브로드웨이가 반한 ...",
    "link": "https://ent.sbs.co.kr/news/article.do?article_id=E10010325981&plink=ORI&cooper=NAVER",
@@ -110824,17 +111009,6 @@
     "내한 공연 확정"
    ],
    "collected_at": "2026-12-11T21:21:25+09:00",
-   "event_start": null,
-   "event_end": null
-  },
-  {
-   "title": "[똑똑한유통] CJ프레시웨이 LG 컬처위크 부스, 선진 어린이 그림대회…...",
-   "link": "https://www.ekn.kr/web/view.php?key=20260916021275704",
-   "published_at": "2026-09-16T20:12:00+09:00",
-   "queries": [
-    "편의점 콜라보 한정"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00",
    "event_start": null,
    "event_end": null
   }
