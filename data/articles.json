@@ -1,7 +1,447 @@
 {
- "updated_at": "2026-12-16T05:44:01+09:00",
- "count": 10301,
+ "updated_at": "2026-12-16T07:07:43+09:00",
+ "count": 10341,
  "articles": [
+  {
+   "title": "호텔에서 덮던 그 이불, 올겨울엔 우리 집에서...소노시즌, 최대 66% 할인",
+   "link": "https://www.insight.co.kr/news/586306",
+   "published_at": "2026-12-16T07:04:00+09:00",
+   "queries": [
+    "연말 세일"
+   ],
+   "collected_at": "2026-12-16T07:07:43+09:00",
+   "event_start": "2027-01-10",
+   "event_end": null
+  },
+  {
+   "title": "[비바100] 연말 파티, 우리 집으로 초대합니다",
+   "link": "https://www.viva100.com/article/20261214501045",
+   "published_at": "2026-12-16T07:02:00+09:00",
+   "queries": [
+    "헬로키티 한정",
+    "사전 예약 시작",
+    "한정 메뉴 출시",
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-16T07:07:43+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[Who Is ?] 최진일 이마트24 대표이사",
+   "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454545",
+   "published_at": "2026-12-16T07:02:00+09:00",
+   "queries": [
+    "편의점 콜라보 한정",
+    "LG전자 신제품 공개",
+    "뷰티 콜라보",
+    "콜라보 출시"
+   ],
+   "collected_at": "2026-12-16T07:07:43+09:00",
+   "event_start": "2026-09-18",
+   "event_end": null
+  },
+  {
+   "title": "반도체 호황에도 내수 침체… 고소득층 지갑은 해외에서 열렸다",
+   "link": "https://weekly.donga.com/3/all/11/6502558/1",
+   "published_at": "2026-12-16T07:02:00+09:00",
+   "queries": [
+    "블랙프라이데이"
+   ],
+   "collected_at": "2026-12-16T07:07:43+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "매경이 전하는 세상의 지식 (매-세-지, 12월 16일)",
+   "link": "https://www.mk.co.kr/article/12234829",
+   "published_at": "2026-12-16T07:01:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-16T07:07:43+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[Who Is ?] 허희수 상미당홀딩스 사장 겸 최고비전책임자",
+   "link": "https://www.businesspost.co.kr/BP?command=article_view&num=448607",
+   "published_at": "2026-12-16T07:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-16T07:07:43+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "‘금딸기’ 오명 벗자 신메뉴 쏟아졌다…설빙·폴바셋·남양유업, 겨울...",
+   "link": "https://www.sportsseoul.com/news/read/1654753?ref=naver",
+   "published_at": "2026-12-16T07:00:00+09:00",
+   "queries": [
+    "신메뉴 출시",
+    "커피 신메뉴"
+   ],
+   "collected_at": "2026-12-16T07:07:43+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'붉은 양의 해' 다가온다…과자부터 주류까지 한정판 마케팅",
+   "link": "https://www.newsis.com/view/NISX20261215_0003910104",
+   "published_at": "2026-12-16T07:00:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-16T07:07:43+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성증권, 신규 계좌에 국내주식 투자지원금 2만 원 지급 外",
+   "link": "https://www.rcast.co.kr/news/articleView.html?idxno=32342",
+   "published_at": "2026-12-16T07:00:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-16T07:07:43+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'이수만 신인 걸그룹' A2O라이트, 정상 탈환 [스타1픽]",
+   "link": "https://www.news1.kr/entertain/celebrity-topic/6386841",
+   "published_at": "2026-12-16T07:00:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-16T07:07:43+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "UAE 신차 시장, 친환경 전동화 20% 돌파… 6대 핵심 트렌드가 판도 바꾼...",
+   "link": "https://www.g-enews.com/view.php?ud=2026121521382032550c8c1c064d_1",
+   "published_at": "2026-12-16T06:56:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-16T07:07:43+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "골프 2032년 브리즈번 올림픽서 빠지나?",
+   "link": "https://biz.heraldcorp.com/article/10970626?ref=naver",
+   "published_at": "2026-12-16T06:53:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-16T07:07:43+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[아웃백 30주년 ②] 20년 전 '레전드 메뉴' 귀환…'K-헤리티지' 재해석으...",
+   "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103230",
+   "published_at": "2026-12-16T06:50:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-16T07:07:43+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "애플, 맥미니 미국 생산 본격화…LG이노텍·비에이치 수주 다변화 변수...",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514544",
+   "published_at": "2026-12-16T06:48:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "애플 신제품 발표"
+   ],
+   "collected_at": "2026-12-16T07:07:43+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"하나의 목소리, 하나의 꿈\"… 세계판소리협회, 창립 5주년 송년음악회",
+   "link": "https://monthly.chosun.com/news/articleView.html?idxno=72283",
+   "published_at": "2026-12-16T06:48:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-16T07:07:43+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[월드 프리즘] 말레이시아를 뒤흔든 여고생 살해 사건...가해자, 정신질...",
+   "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196373",
+   "published_at": "2026-12-16T06:38:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-16T07:07:43+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "뉴욕증시 일제히 하락…엔비디아 중국 공급 중단, 오라클은 10%↑",
+   "link": "https://www.ddaily.co.kr/page/view/2026121606343610474",
+   "published_at": "2026-12-16T06:36:00+09:00",
+   "queries": [
+    "애플 신제품 발표"
+   ],
+   "collected_at": "2026-12-16T07:07:43+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[반려동물] 성탄절 특식에 '산타 랜덤박스'까지…펫업계 선물 시장 공략",
+   "link": "https://www.yna.co.kr/view/AKR20261215160600030?input=1195m",
+   "published_at": "2026-12-16T06:30:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-16T07:07:43+09:00",
+   "event_start": null,
+   "event_end": "2026-12-22"
+  },
+  {
+   "title": "애플, 텍사스주에서 맥미니 첫 출하…미국 제조업 투자 계속",
+   "link": "https://biz.sbs.co.kr/article_hub/20000353027?division=NAVER",
+   "published_at": "2026-12-16T06:29:00+09:00",
+   "queries": [
+    "애플 신제품 발표"
+   ],
+   "collected_at": "2026-12-16T07:07:43+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "애플, 텍사스주에서 맥미니 첫 출하…미국 제조업 투자 계속",
+   "link": "https://www.yna.co.kr/view/AKR20261216007100091?input=1195m",
+   "published_at": "2026-12-16T06:20:00+09:00",
+   "queries": [
+    "애플 신제품 발표"
+   ],
+   "collected_at": "2026-12-16T07:07:43+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "주문 폭주에 '비명'…이삭토스트, 알바생 2340명에 상품권 쏜다",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01351366645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "published_at": "2026-12-16T06:18:00+09:00",
+   "queries": [
+    "신메뉴 출시"
+   ],
+   "collected_at": "2026-12-16T07:07:43+09:00",
+   "event_start": "2026-12-23",
+   "event_end": null
+  },
+  {
+   "title": "‘빛으로 물드는 광화문 겨울밤’…3일 만에 100만명 찾았다",
+   "link": "https://www.sedaily.com/article/20127131?ref=naver",
+   "published_at": "2026-12-16T06:18:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-16T07:07:43+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "中, 경제 둔화 그림자… 수출·공장 생산 호조와 ‘K자형’ 괴리 심화",
+   "link": "https://www.g-enews.com/view.php?ud=2026121521124385240c8c1c064d_1",
+   "published_at": "2026-12-16T06:16:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-16T07:07:43+09:00",
+   "event_start": "2026-11-11",
+   "event_end": null
+  },
+  {
+   "title": "中 11월 휴대폰 출하 30.7% 급감… ‘광군제 특수’ 실종 속 최대 낙폭",
+   "link": "https://www.g-enews.com/view.php?ud=2026121521080636930c8c1c064d_1",
+   "published_at": "2026-12-16T06:06:00+09:00",
+   "queries": [
+    "애플 신제품 발표",
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-16T07:07:43+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "엔진 경쟁서 두뇌 경쟁으로… 완성차업계 ‘반도체 독립’ 속도",
+   "link": "https://www.segye.com/newsView/20261215516063?OutUrl=naver",
+   "published_at": "2026-12-16T06:03:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-16T07:07:43+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성 TV, 스포츠 종목 맞춰 ‘AI 중계 모드’",
+   "link": "https://www.segye.com/newsView/20261215516020?OutUrl=naver",
+   "published_at": "2026-12-16T06:02:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-16T07:07:43+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "이동욱은 보드게임·변우석은 시집…시즌그리팅 굿즈의 무한 변신[Ce:포...",
+   "link": "http://www.celuvmedia.com/article.php?aid=1797368400532478006",
+   "published_at": "2026-12-16T06:02:00+09:00",
+   "queries": [
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-16T07:07:43+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[요즘신상] 닭한마리 칼국수 400만개 판매… 간편식도 맛·원료로 승부",
+   "link": "https://www.newscj.com/news/articleView.html?idxno=3457880",
+   "published_at": "2026-12-16T06:02:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-16T07:07:43+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "이마트, 창립 33주년 맞아 대규모 할인전… 방어회 반값·양배추 3통 348...",
+   "link": "https://www.viva100.com/article/20261215501253",
+   "published_at": "2026-12-16T06:02:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-16T07:07:43+09:00",
+   "event_start": "2026-12-17",
+   "event_end": "2026-12-23"
+  },
+  {
+   "title": "JW중외제약의 새 성장 카드…인공눈물 시장 1위 ‘프렌즈’의 변신",
+   "link": "https://magazine.hankyung.com/business/article/202612090276b",
+   "published_at": "2026-12-16T06:01:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-16T07:07:43+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "LoL·해녀 물질·뜨개질…“덕질하러 한국 왔어요”",
+   "link": "https://www.sedaily.com/article/20127086?ref=naver",
+   "published_at": "2026-12-16T06:01:00+09:00",
+   "queries": [
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-16T07:07:43+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "고향사랑기부금 5배 뛰고 해피밀 품절… 2030 사로잡은 ‘치이카와’",
+   "link": "https://biz.chosun.com/topics/topics_social/2026/12/16/KVNBYG3ABFANXCZNMIQZTMO5LI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "published_at": "2026-12-16T06:01:00+09:00",
+   "queries": [
+    "협업 굿즈 출시",
+    "해피밀 출시",
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-16T07:07:43+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[Why] 이마트가 매장에서 추억의 ‘해피해피’ CM송 대신 아이돌 노래를...",
+   "link": "https://biz.chosun.com/distribution/channel/2026/12/16/SDRPRXCILJCRLCUN6WGQBDNYIM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "published_at": "2026-12-16T06:01:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-16T07:07:43+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "최대 17만원 절약…디지털온누리, 닷새만에 동났다",
+   "link": "https://www.newsis.com/view/NISX20261215_0003910159",
+   "published_at": "2026-12-16T06:01:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-16T07:07:43+09:00",
+   "event_start": "2027-01-10",
+   "event_end": null
+  },
+  {
+   "title": "[르포] 방문객 90%가 외국인…스킨1004, 명동서 글로벌 고객 잡는다",
+   "link": "https://daily.hankooki.com/news/articleView.html?idxno=1435748",
+   "published_at": "2026-12-16T06:00:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-16T07:07:43+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "﻿중고 전기차 배터리 '건강도 90%'는 누가 증명하나 ﻿[박지민의 중국...",
+   "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003301",
+   "published_at": "2026-12-16T06:00:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-16T07:07:43+09:00",
+   "event_start": "2026-12-07",
+   "event_end": null
+  },
+  {
+   "title": "방어회 반값에 양배추 3통 3480원…이마트, 창립 33주년 할인전",
+   "link": "https://www.newsis.com/view/NISX20261215_0003910252",
+   "published_at": "2026-12-16T06:00:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-16T07:07:43+09:00",
+   "event_start": "2026-12-17",
+   "event_end": "2027-01-27"
+  },
+  {
+   "title": "[유통소식] 신세계백화점, 공진원과 전통공예 일상용품 공동 기획",
+   "link": "http://www.4th.kr/news/articleView.html?idxno=2124251",
+   "published_at": "2026-12-16T06:00:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-16T07:07:43+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "中 하이곤, 차세대 AI 칩 ‘DCU-4G’·슈퍼노드 아키텍처 공개… 엔비디...",
+   "link": "https://www.g-enews.com/view.php?ud=2026121519090954410c8c1c064d_1",
+   "published_at": "2026-12-16T05:50:00+09:00",
+   "queries": [
+    "신제품 발표회"
+   ],
+   "collected_at": "2026-12-16T07:07:43+09:00",
+   "event_start": "2026-12-15",
+   "event_end": null
+  },
   {
    "title": "6회 만에 시청률 4% 찍더니… 3주 연속 '1위' 찍어버린 한국 드라마",
    "link": "https://www.wikitree.co.kr/articles/1183408",
@@ -55,6 +495,17 @@
     "사전 예약 시작"
    ],
    "collected_at": "2026-12-16T05:44:01+09:00",
+   "event_start": "2026-12-21",
+   "event_end": null
+  },
+  {
+   "title": "[르포] 의무화 코앞 전자주총, 리허설서 드러난 '매뉴얼 공백'",
+   "link": "https://www.nocutnews.co.kr/news/6622377?utm_source=naver&utm_medium=article&utm_campaign=20261216062321",
+   "published_at": "2026-12-16T05:01:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-16T07:07:43+09:00",
    "event_start": "2026-12-21",
    "event_end": null
   },
