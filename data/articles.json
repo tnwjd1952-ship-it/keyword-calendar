@@ -1,7 +1,121 @@
 {
- "updated_at": "2026-12-16T01:04:28+09:00",
- "count": 10272,
+ "updated_at": "2026-12-16T02:55:35+09:00",
+ "count": 10282,
  "articles": [
+  {
+   "title": "신라면세점, 연말 감사 프로모션 새해 1월10일까지 진행한다",
+   "link": "http://www.newsbrite.net/news/articleView.html?idxno=202155",
+   "published_at": "2026-12-16T02:42:00+09:00",
+   "queries": [
+    "연말 세일"
+   ],
+   "collected_at": "2026-12-16T02:55:35+09:00",
+   "event_start": null,
+   "event_end": "2027-01-10"
+  },
+  {
+   "title": "KT 박윤영 \"이음큐브, 국민 모두가 익숙한 방식으로 AI 활용\"",
+   "link": "https://www.apnews.kr/news/articleView.html?idxno=3054201",
+   "published_at": "2026-12-16T02:28:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-16T02:55:35+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[오늘의 신상] 풀무원·이디야·설빙·스타벅스·공차",
+   "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82663",
+   "published_at": "2026-12-16T02:26:00+09:00",
+   "queries": [
+    "스타벅스 증정",
+    "신메뉴 출시",
+    "한정 메뉴 출시",
+    "커피 신메뉴"
+   ],
+   "collected_at": "2026-12-16T02:55:35+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[별별★토크] 12월은 아이브의 달…두 번의 기념일 지나 서울 앙코르로",
+   "link": "https://www.sportsworldi.com/newsView/20261216500855",
+   "published_at": "2026-12-16T02:23:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-16T02:55:35+09:00",
+   "event_start": "2026-12-01",
+   "event_end": null
+  },
+  {
+   "title": "하늘엔 에란겔·바다엔 배그 선단… 이스탄불 달군 ‘펍지 유나이티드’",
+   "link": "https://www.kmib.co.kr/article/20261215501910",
+   "published_at": "2026-12-16T02:16:00+09:00",
+   "queries": [
+    "협업 굿즈 출시",
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-16T02:55:35+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "클로드 위젯은 건강·금융 앱 연결 불가…위치도 못 읽고 친구 공유도 ...",
+   "link": "https://www.wikitree.co.kr/articles/1183574",
+   "published_at": "2026-12-16T02:10:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-16T02:55:35+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "단국대학교 창업지원단 보육기업 ㈜클리너스트, 와디즈 뷰티 부문 펀딩...",
+   "link": "https://magazine.hankyung.com/job-joy/article/202612162277d",
+   "published_at": "2026-12-16T02:06:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-16T02:55:35+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'메트로이드 래버너스' 닌텐도 다이렉트, 1월 7일 공개",
+   "link": "https://www.inven.co.kr/webzine/news/?news=324603",
+   "published_at": "2026-12-16T01:56:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-16T02:55:35+09:00",
+   "event_start": "2027-01-07",
+   "event_end": null
+  },
+  {
+   "title": "젠지·T1, 방콕서 첫 시험대... VCT 퍼시픽 12팀 격돌",
+   "link": "https://www.stnsports.co.kr/news/articleView.html?idxno=326695",
+   "published_at": "2026-12-16T01:41:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-16T02:55:35+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "KT '모두의 AI' 이음큐브 출범…\"TV·전화로도 간단히 사용\"",
+   "link": "http://www.newswatch.kr/news/articleView.html?idxno=82368",
+   "published_at": "2026-12-16T01:20:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-16T02:55:35+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "이준호, 팬콘 'Twilight' 응원봉 출시",
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16301694",
