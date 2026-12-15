@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T09:43:57+09:00",
+ "updated_at": "2026-12-15T11:42:10+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -20,92 +20,92 @@
    "keyword": "세븐일레븐 하정우 마키키 와인 팝…",
    "change": "same",
    "diff": 0,
-   "articles": 11,
+   "articles": 12,
    "link": "https://www.slist.kr/news/articleView.html?idxno=789490",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90%20%ED%95%98%EC%A0%95%EC%9A%B0%20%EB%A7%88%ED%82%A4%ED%82%A4%20%EC%99%80%EC%9D%B8%20%ED%8C%9D%E2%80%A6"
   },
   {
    "rank": 3,
-   "keyword": "전석 전석 매진",
-   "change": "same",
+   "keyword": "구글 제미나이 에이전트",
+   "change": "new",
    "diff": 0,
+   "articles": 11,
+   "link": "https://www.yna.co.kr/view/AKR20261214110700091?input=1195m",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EA%B5%AC%EA%B8%80%20%EC%A0%9C%EB%AF%B8%EB%82%98%EC%9D%B4%20%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8"
+  },
+  {
+   "rank": 4,
+   "keyword": "이마트 선물세트 사전예약",
+   "change": "up",
+   "diff": 2,
+   "articles": 10,
+   "link": "https://news.ifm.kr/news/articleView.html?idxno=487266",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%A7%88%ED%8A%B8%20%EC%84%A0%EB%AC%BC%EC%84%B8%ED%8A%B8%20%EC%82%AC%EC%A0%84%EC%98%88%EC%95%BD"
+  },
+  {
+   "rank": 5,
+   "keyword": "스타벅스 럭키 쉽 케이크",
+   "change": "new",
+   "diff": 0,
+   "articles": 9,
+   "link": "https://www.yna.co.kr/view/AKR20261215032500030?input=1195m",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%8A%A4%ED%83%80%EB%B2%85%EC%8A%A4%20%EB%9F%AD%ED%82%A4%20%EC%89%BD%20%EC%BC%80%EC%9D%B4%ED%81%AC"
+  },
+  {
+   "rank": 6,
+   "keyword": "전석 전석 매진",
+   "change": "down",
+   "diff": 3,
    "articles": 8,
    "link": "https://www.slist.kr/news/articleView.html?idxno=788087",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EC%84%9D%20%EC%A0%84%EC%84%9D%20%EB%A7%A4%EC%A7%84"
   },
   {
-   "rank": 4,
-   "keyword": "구글 AI 한국",
+   "rank": 7,
+   "keyword": "삼성전자 갤럭시 갤럭시코퍼레이션 로봇",
    "change": "new",
    "diff": 0,
    "articles": 8,
-   "link": "https://www.yna.co.kr/view/AKR20261214110700091?input=1195m",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EA%B5%AC%EA%B8%80%20AI%20%ED%95%9C%EA%B5%AD"
-  },
-  {
-   "rank": 5,
-   "keyword": "삼성전자 갤럭시 도쿄 매진",
-   "change": "down",
-   "diff": 1,
-   "articles": 7,
    "link": "https://www.news1.kr/industry/general-industry/6385877",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%20%EB%8F%84%EC%BF%84%20%EB%A7%A4%EC%A7%84"
-  },
-  {
-   "rank": 6,
-   "keyword": "이마트 선물세트 사전예약",
-   "change": "up",
-   "diff": 3,
-   "articles": 7,
-   "link": "https://news.ifm.kr/news/articleView.html?idxno=487266",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%A7%88%ED%8A%B8%20%EC%84%A0%EB%AC%BC%EC%84%B8%ED%8A%B8%20%EC%82%AC%EC%A0%84%EC%98%88%EC%95%BD"
-  },
-  {
-   "rank": 7,
-   "keyword": "세븐일레븐 대만 일본",
-   "change": "new",
-   "diff": 0,
-   "articles": 5,
-   "link": "http://www.popcornnews.net/news/articleView.html?idxno=144092",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90%20%EB%8C%80%EB%A7%8C%20%EC%9D%BC%EB%B3%B8"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%EC%BD%94%ED%8D%BC%EB%A0%88%EC%9D%B4%EC%85%98%20%EB%A1%9C%EB%B4%87"
   },
   {
    "rank": 8,
-   "keyword": "매진 만에 매진",
-   "change": "down",
-   "diff": 2,
-   "articles": 4,
-   "link": "http://www.stoo.com/article.php?aid=110334144485",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20%EB%A7%8C%EC%97%90%20%EB%A7%A4%EC%A7%84"
+   "keyword": "세븐일레븐 해외 간식",
+   "change": "new",
+   "diff": 0,
+   "articles": 7,
+   "link": "http://www.popcornnews.net/news/articleView.html?idxno=144092",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90%20%ED%95%B4%EC%99%B8%20%EA%B0%84%EC%8B%9D"
   },
   {
    "rank": 9,
-   "keyword": "삼성전자 냉장고 CES",
-   "change": "down",
-   "diff": 2,
-   "articles": 4,
-   "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=275743",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%83%89%EC%9E%A5%EA%B3%A0%20CES"
+   "keyword": "이디야 홀리데이 음료",
+   "change": "new",
+   "diff": 0,
+   "articles": 5,
+   "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283705",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%94%94%EC%95%BC%20%ED%99%80%EB%A6%AC%EB%8D%B0%EC%9D%B4%20%EC%9D%8C%EB%A3%8C"
   },
   {
    "rank": 10,
-   "keyword": "이적 이적 데뷔",
-   "change": "down",
-   "diff": 2,
-   "articles": 4,
-   "link": "https://www.news1.kr/entertain/music/6385350",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EC%A0%81%20%EC%9D%B4%EC%A0%81%20%EB%8D%B0%EB%B7%94"
+   "keyword": "쿠팡플레이 키즈 쿠팡플레이",
+   "change": "new",
+   "diff": 0,
+   "articles": 5,
+   "link": "https://www.slist.kr/news/articleView.html?idxno=789904",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%BF%A0%ED%8C%A1%ED%94%8C%EB%A0%88%EC%9D%B4%20%ED%82%A4%EC%A6%88%20%EC%BF%A0%ED%8C%A1%ED%94%8C%EB%A0%88%EC%9D%B4"
   }
  ],
  "events": [
   {
-   "id": "4a9e38159f",
-   "brand": "완주",
+   "id": "877795f2d4",
+   "brand": "몬스타엑스",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[완주] 몬스타엑스, 2026 월드투어 완주",
+   "title": "[몬스타엑스] 2026 월드투어 완주",
    "date": "2026-12-08",
    "end": "2026-12-09",
    "first_seen": "2026-12-11",
@@ -675,7 +675,7 @@
    "verified": true,
    "collab": true,
    "label_ok": false,
-   "recent_articles": 3,
+   "recent_articles": 2,
    "signal": 40,
    "spread": true,
    "score": 90,
@@ -756,12 +756,16 @@
    "date": "2026-12-14",
    "end": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "limited": "상시",
    "has_date": false,
-   "article_count": 11,
+   "article_count": 12,
    "link": "https://www.news1.kr/industry/general-industry/6385877",
    "articles": [
+    {
+     "title": "갤럭시코퍼레이션, 일본 도쿄서 로봇 공연…내년 월드투어 추진",
+     "link": "https://view.asiae.co.kr/article/2026121510173301622"
+    },
     {
      "title": "갤럭시코퍼레이션, 도쿄 공연 전석 매진…글로벌 피지컬 AI 월드투어 확...",
      "link": "https://www.joongang.co.kr/article/25487393"
@@ -777,23 +781,19 @@
     {
      "title": "갤럭시코퍼레이션, 도쿄 로봇 공연 전석 매진… 피지컬 AI 월드투어 흥행...",
      "link": "https://www.etnews.com/20261214000292"
-    },
-    {
-     "title": "갤럭시코퍼레이션, 일본 도쿄 로봇 공연 유료 티켓 전석 매진",
-     "link": "https://www.hankyung.com/article/202612148343O"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 7,
+   "recent_articles": 8,
    "signal": 55,
    "spread": true,
-   "score": 91,
+   "score": 92,
    "reasons": [
     "확산",
     "대형 IP·유통",
-    "기사 11건"
+    "기사 12건"
    ],
    "trend": {
     "latest": 2.27,
@@ -860,13 +860,13 @@
    "important": true
   },
   {
-   "id": "f4c8927e8c",
-   "brand": "홍콩",
+   "id": "e8ae87d6e0",
+   "brand": "문별",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[홍콩] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
+   "title": "[문별] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
    "date": "2026-12-14",
    "end": null,
    "first_seen": "2026-12-09",
@@ -909,11 +909,6 @@
     "일정 확정",
     "기사 5건"
    ],
-   "trend": {
-    "latest": 25.78,
-    "baseline": 25.5,
-    "ratio": 1.01
-   },
    "important": false
   },
   {
@@ -1087,13 +1082,13 @@
    "important": true
   },
   {
-   "id": "dc5479908d",
-   "brand": "KSPO",
+   "id": "c219ed0b05",
+   "brand": "아이브",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[KSPO] 아이브, 2027년 KSPO 돔 앙코르 콘서트…",
+   "title": "[아이브] 2027년 KSPO 돔 앙코르 콘서트…",
    "date": "2026-12-16",
    "end": "2026-12-31",
    "first_seen": "2026-12-11",
@@ -1130,22 +1125,34 @@
    "important": false
   },
   {
-   "id": "76648d9398",
+   "id": "3b68dfde5e",
    "brand": "이마트",
    "ip": null,
    "round": null,
    "group": "출시",
    "category": "유통·식음료",
-   "title": "[이마트] 설 선물세트 사전예약 돌입…최대 50%…",
+   "title": "[이마트] 2027년 설 선물세트 사전예약 시작",
    "date": "2026-12-17",
    "end": "2027-01-27",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-15",
    "limited": "기간한정",
    "has_date": true,
-   "article_count": 7,
+   "article_count": 10,
    "link": "https://news.ifm.kr/news/articleView.html?idxno=487266",
    "articles": [
+    {
+     "title": "이마트, 설 선물세트 사전예약 시작…행사카드 최대 50% 할인·상품권 6...",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000093507"
+    },
+    {
+     "title": "이마트, 2027년 설 선물세트 사전예약 시작",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124795"
+    },
+    {
+     "title": "이마트·롯데마트, 17일부터 설 선물세트 사전예약…최대 50% 할인",
+     "link": "https://www.ajunews.com/view/20261215100349200"
+    },
     {
      "title": "이마트, 설 선물세트 사전예약 돌입…실속형 상품 늘려 명절 수요 선점",
      "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216411"
@@ -1153,50 +1160,42 @@
     {
      "title": "이마트, 2027년 설 선물세트 사전예약 42일간 진행...최대 50% 할인·상품...",
      "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55927"
-    },
-    {
-     "title": "이마트, 설 선물세트 사전예약 돌입…최대 50% 할인",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=571086"
-    },
-    {
-     "title": "이마트, 17일부터 설 선물세트 사전예약… 최대 50% 할인",
-     "link": "https://biz.chosun.com/distribution/channel/2026/12/15/LDHRSZPQFNFFDJOM3EQQADQLNM/?utm_source=naver&utm_medium=original&utm_campaign=biz"
-    },
-    {
-     "title": "이마트, 17일부터 '2027 설 선물세트' 사전예약…최대 50% 할인",
-     "link": "https://news.ifm.kr/news/articleView.html?idxno=487266"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 7,
+   "recent_articles": 10,
    "signal": 10,
    "spread": false,
-   "score": 40,
+   "score": 45,
    "reasons": [
     "일정 확정",
-    "기사 7건"
+    "기사 10건"
    ],
-   "important": false
+   "important": true
   },
   {
-   "id": "e688616820",
+   "id": "0ca19243d9",
    "brand": "이마트",
    "ip": null,
    "round": null,
    "group": "출시",
    "category": "유통·식음료",
-   "title": "[이마트] 설 선물도 일찍 살수록 혜택…이마트, 17일 사…",
+   "title": "[이마트] 설 선물 미리 사면 혜택 더 커진다…이마트, 사…",
    "date": "2026-12-17",
    "end": "2027-01-27",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-15",
    "limited": "기간한정",
    "has_date": true,
-   "article_count": 4,
+   "article_count": 5,
    "link": "https://www.etoday.co.kr/news/view/2660734",
    "articles": [
+    {
+     "title": "설 선물 미리 사면 혜택 더 커진다…이마트, 사전예약 시작",
+     "link": "https://www.sportsseoul.com/news/read/1656618?ref=naver"
+    },
     {
      "title": "설 선물도 일찍 살수록 혜택…이마트, 17일 사전예약 시작",
      "link": "https://zdnet.co.kr/view/?no=20261215090115"
@@ -1217,13 +1216,13 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 4,
+   "recent_articles": 5,
    "signal": 10,
    "spread": false,
-   "score": 33,
+   "score": 36,
    "reasons": [
     "일정 확정",
-    "기사 4건"
+    "기사 5건"
    ],
    "important": false
   },
@@ -1238,12 +1237,16 @@
    "date": "2026-12-18",
    "end": "2026-12-27",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "limited": "기간한정",
    "has_date": true,
-   "article_count": 11,
+   "article_count": 12,
    "link": "https://www.slist.kr/news/articleView.html?idxno=789490",
    "articles": [
+    {
+     "title": "\"연말 크리스마스 시즌\" 세븐일레븐, 팝업 메카 성수동에 '하정우 마키...",
+     "link": "https://www.sommeliertimes.com/news/articleView.html?idxno=131997"
+    },
     {
      "title": "세븐일레븐, '하정우 마키키 와인 팝업스토어' 성수동서 연말 특별 경험...",
      "link": "http://www.bizwnews.com/news/articleView.html?idxno=155079"
@@ -1259,24 +1262,20 @@
     {
      "title": "세븐일레븐, 성수동서 하정우 와인 팝업 … 크리스마스 수요 공략",
      "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93735"
-    },
-    {
-     "title": "세븐일레븐, 성수동서 하정우 ‘마키키 와인’ 팝업스토어 운영",
-     "link": "https://www.seoultimes.news/news/article.html?no=2000103475"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 11,
+   "recent_articles": 12,
    "signal": 50,
    "spread": false,
-   "score": 86,
+   "score": 87,
    "reasons": [
     "이벤트·발표",
     "콜라보",
     "일정 확정",
-    "기사 11건"
+    "기사 12건"
    ],
    "trend": {
     "latest": 3.52,
@@ -1343,13 +1342,13 @@
    "important": false
   },
   {
-   "id": "44d5684991",
-   "brand": "한중일",
+   "id": "c251075697",
+   "brand": "영훈",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[한중일] 더보이즈 영훈, 한중일 단독 팬미팅 연다",
+   "title": "[영훈] 더보이즈 영훈, 한중일 단독 팬미팅 연다",
    "date": "2026-12-18",
    "end": null,
    "first_seen": "2026-12-11",
@@ -1392,11 +1391,6 @@
     "일정 확정",
     "기사 6건"
    ],
-   "trend": {
-    "latest": 0.08,
-    "baseline": 0.16,
-    "ratio": 0.16
-   },
    "important": false
   },
   {
@@ -1584,7 +1578,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 1,
+   "recent_articles": 0,
    "signal": 50,
    "spread": true,
    "score": 80,
@@ -1646,6 +1640,57 @@
     "캐릭터",
     "일정 확정",
     "기사 4건"
+   ],
+   "important": false
+  },
+  {
+   "id": "cb739245e9",
+   "brand": "쿠팡플레이",
+   "ip": null,
+   "round": null,
+   "group": "공연",
+   "category": "공연·티켓",
+   "title": "[쿠팡플레이] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "date": "2027-01-01",
+   "end": "2027-01-02",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "limited": "기간한정",
+   "has_date": true,
+   "article_count": 5,
+   "link": "https://www.slist.kr/news/articleView.html?idxno=789904",
+   "articles": [
+    {
+     "title": "스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡플레이 독점 생중계 [...",
+     "link": "https://www.mk.co.kr/article/12234461"
+    },
+    {
+     "title": "스트레이 키즈, 서울 콘서트 쿠팡플레이 생중계",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612150178"
+    },
+    {
+     "title": "스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡플레이, 1월 2일 공연 ...",
+     "link": "https://www.viva100.com/article/20261215500547"
+    },
+    {
+     "title": "스키즈 새해 첫 콘서트, 안방 1열서 본다⋯쿠팡플레이 생중계",
+     "link": "http://www.joynews24.com/view/2037460"
+    },
+    {
+     "title": "스트레이 키즈, 1월 고척돔 콘서트 쿠팡플레이 생중계…오늘(15일) 시청...",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789904"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 5,
+   "signal": 10,
+   "spread": false,
+   "score": 36,
+   "reasons": [
+    "일정 확정",
+    "기사 5건"
    ],
    "important": false
   },
