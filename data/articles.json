@@ -1,7 +1,86 @@
 {
- "updated_at": "2026-12-17T00:36:54+09:00",
- "count": 11554,
+ "updated_at": "2026-12-17T01:32:23+09:00",
+ "count": 11561,
  "articles": [
+  {
+   "title": "[뉴스이슈&비즈] 초등 저학년 학원비까지 공제…연말정산 혜택 어디까지",
+   "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82745",
+   "published_at": "2026-12-17T01:30:00+09:00",
+   "queries": [
+    "신차 공개",
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-17T01:32:23+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성, 美 텍사스 반도체 투자 180조원으로...기존의 3.6배로 확대",
+   "link": "https://www.hankyung.com/article/202612174959i",
+   "published_at": "2026-12-17T01:22:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-17T01:32:23+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "애플, 마이크론과 85억달러 계약…美 메모리 생산 확대",
+   "link": "https://www.bloter.net/news/articleView.html?idxno=681613",
+   "published_at": "2026-12-17T01:21:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-17T01:32:23+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "맥북 웹캠 영상만으로 아이폰 암호 추측…아스트라 5개 중 4개서 10번 안...",
+   "link": "https://www.wikitree.co.kr/articles/1183898",
+   "published_at": "2026-12-17T01:12:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-17T01:32:23+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "엔씨 '러브비트' 대학생 아티스트 협업 오리지널 음원 10곡 발매",
+   "link": "https://gamefocus.co.kr/detail.php?number=181361",
+   "published_at": "2026-12-17T00:58:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-17T01:32:23+09:00",
+   "event_start": null,
+   "event_end": "2026-12-30"
+  },
+  {
+   "title": "치이카와 열풍 이어 '귀칼'도 한국 상륙할까...日 맥도날드, 한정판 굿즈...",
+   "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322265",
+   "published_at": "2026-12-17T00:56:00+09:00",
+   "queries": [
+    "협업 굿즈 출시",
+    "해피밀 출시"
+   ],
+   "collected_at": "2026-12-17T01:32:23+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "검은사막, 각성 에이전트부터 크론석 5만 개까지 연말 대공세",
+   "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=114075",
+   "published_at": "2026-12-17T00:46:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-17T01:32:23+09:00",
+   "event_start": null,
+   "event_end": "2026-12-30"
+  },
   {
    "title": "현대차 싼타페 ‘신차급 변신’… 판매 부진 뚫는다",
    "link": "https://www.chosun.com/economy/auto/2026/12/17/AGFR4V43PJF27AQQ5AO64U2E4I/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
