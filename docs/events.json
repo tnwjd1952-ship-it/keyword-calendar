@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T10:02:55+09:00",
+ "updated_at": "2026-12-16T11:20:11+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -44,12 +44,12 @@
   },
   {
    "rank": 5,
-   "keyword": "키즈 스트레이 키즈",
+   "keyword": "스트레이 스트레이 키즈",
    "change": "new",
    "diff": 0,
    "articles": 12,
    "link": "https://www.slist.kr/news/articleView.html?idxno=789904",
-   "search": "https://search.naver.com/search.naver?where=news&query=%ED%82%A4%EC%A6%88%20%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%20%ED%82%A4%EC%A6%88"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%20%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%20%ED%82%A4%EC%A6%88"
   },
   {
    "rank": 6,
@@ -71,30 +71,30 @@
   },
   {
    "rank": 8,
-   "keyword": "삼성전자 갤럭시 로봇 매진",
+   "keyword": "삼성전자 갤럭시 갤럭시코퍼레이션 매진",
    "change": "new",
    "diff": 0,
    "articles": 9,
    "link": "https://www.news1.kr/industry/general-industry/6385877",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%20%EB%A1%9C%EB%B4%87%20%EB%A7%A4%EC%A7%84"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%EC%BD%94%ED%8D%BC%EB%A0%88%EC%9D%B4%EC%85%98%20%EB%A7%A4%EC%A7%84"
   },
   {
    "rank": 9,
-   "keyword": "전석 전석 매진",
+   "keyword": "전석 리센느 매진",
    "change": "new",
    "diff": 0,
    "articles": 8,
    "link": "https://www.slist.kr/news/articleView.html?idxno=788087",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EC%84%9D%20%EC%A0%84%EC%84%9D%20%EB%A7%A4%EC%A7%84"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EC%84%9D%20%EB%A6%AC%EC%84%BC%EB%8A%90%20%EB%A7%A4%EC%A7%84"
   },
   {
    "rank": 10,
-   "keyword": "이디야 이디야커피 음료",
+   "keyword": "이디야 이디야커피 홀리데이",
    "change": "new",
    "diff": 0,
    "articles": 8,
    "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283705",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%94%94%EC%95%BC%20%EC%9D%B4%EB%94%94%EC%95%BC%EC%BB%A4%ED%94%BC%20%EC%9D%8C%EB%A3%8C"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%94%94%EC%95%BC%20%EC%9D%B4%EB%94%94%EC%95%BC%EC%BB%A4%ED%94%BC%20%ED%99%80%EB%A6%AC%EB%8D%B0%EC%9D%B4"
   }
  ],
  "events": [
@@ -424,13 +424,71 @@
    "important": true
   },
   {
-   "id": "c67797c8a6",
-   "brand": "매진",
+   "id": "c9469e39b4",
+   "brand": "맥도날드",
+   "ip": "치이카와",
+   "round": 1,
+   "group": "출시",
+   "category": "캐릭터",
+   "title": "[맥도날드×치이카와] 치이카와 해피밀",
+   "date": "2026-12-11",
+   "end": null,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 54,
+   "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990170.html",
+   "articles": [
+    {
+     "title": "\"먼작귀 싹쓸이 막는다\"…맥도날드, 치이카와 해피밀 1인 4개 구매 제한",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=581938&class=17&grp="
+    },
+    {
+     "title": "새벽부터 줄 서 사재기, 치이카와 대란에...맥도날드 \"1인 4세트 제한\"",
+     "link": "https://www.mt.co.kr/living/2026/12/16/2026121610452869926"
+    },
+    {
+     "title": "[단독]맥도날드 치이카와 1인당 4개 제한…사재기 막는다",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=02427206645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+    },
+    {
+     "title": "맥도날드·에버랜드, '치이카와 치트키' 쓰는 유통업계",
+     "link": "https://www.greened.kr/news/articleView.html?idxno=357372"
+    },
+    {
+     "title": "맥도날드 ‘치이카와’ 품절 대란…일본·홍콩은 구매 수량 제한도",
+     "link": "https://www.ekn.kr/web/view.php?key=20261213027232365"
+    }
+   ],
+   "verified": true,
+   "collab": true,
+   "label_ok": false,
+   "recent_articles": 4,
+   "signal": 55,
+   "spread": true,
+   "score": 105,
+   "reasons": [
+    "확산",
+    "한정",
+    "캐릭터",
+    "기사 54건"
+   ],
+   "trend": {
+    "latest": 7.05,
+    "baseline": 7.38,
+    "ratio": 0.95
+   },
+   "important": true
+  },
+  {
+   "id": "085311e66e",
+   "brand": "만에",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] 리센느, 첫 단독 콘서트 5분 만에 매진 \"추가…",
+   "title": "[만에] 리센느, 첫 단독 콘서트 5분 만에 매진 \"추가…",
    "date": "2026-12-11",
    "end": null,
    "first_seen": "2026-12-11",
@@ -474,69 +532,7 @@
     "일정 확정",
     "기사 6건"
    ],
-   "trend": {
-    "latest": 0.02,
-    "baseline": 0.02,
-    "ratio": 0.04
-   },
    "important": false
-  },
-  {
-   "id": "c9469e39b4",
-   "brand": "맥도날드",
-   "ip": "치이카와",
-   "round": 1,
-   "group": "출시",
-   "category": "캐릭터",
-   "title": "[맥도날드×치이카와] 치이카와 해피밀",
-   "date": "2026-12-11",
-   "end": null,
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-14",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 51,
-   "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990170.html",
-   "articles": [
-    {
-     "title": "맥도날드·에버랜드, '치이카와 치트키' 쓰는 유통업계",
-     "link": "https://www.greened.kr/news/articleView.html?idxno=357372"
-    },
-    {
-     "title": "맥도날드 ‘치이카와’ 품절 대란…일본·홍콩은 구매 수량 제한도",
-     "link": "https://www.ekn.kr/web/view.php?key=20261213027232365"
-    },
-    {
-     "title": "치이카와 피규어만 쏙 빼갔다... 길거리에 버려진 맥도날드 햄버거",
-     "link": "https://www.insight.co.kr/news/585872"
-    },
-    {
-     "title": "치이카와가 뭐길래…맥도날드 해피밀 열풍, 지친 어른들의 작은 위로",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299338"
-    },
-    {
-     "title": "한국맥도날드, 치이카와 해피밀 첫날 품절·재판매 논란",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092547"
-    }
-   ],
-   "verified": true,
-   "collab": true,
-   "label_ok": false,
-   "recent_articles": 2,
-   "signal": 40,
-   "spread": true,
-   "score": 90,
-   "reasons": [
-    "확산",
-    "캐릭터",
-    "기사 51건"
-   ],
-   "trend": {
-    "latest": 7.05,
-    "baseline": 7.38,
-    "ratio": 0.95
-   },
-   "important": true
   },
   {
    "id": "7e978f205d",
@@ -575,7 +571,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 2,
+   "recent_articles": 1,
    "signal": 30,
    "spread": false,
    "score": 70,
@@ -1255,13 +1251,13 @@
    "important": false
   },
   {
-   "id": "44d5684991",
-   "brand": "한중일",
+   "id": "c251075697",
+   "brand": "영훈",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[한중일] 더보이즈 영훈, 한중일 단독 팬미팅 연다",
+   "title": "[영훈] 더보이즈 영훈, 한중일 단독 팬미팅 연다",
    "date": "2026-12-18",
    "end": null,
    "first_seen": "2026-12-11",
@@ -1307,13 +1303,13 @@
    "important": false
   },
   {
-   "id": "d99de07a76",
-   "brand": "서울재즈페스티벌",
+   "id": "13cbc21576",
+   "brand": "제19회",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[서울재즈페스티벌] 제19회 서울재즈페스티벌 2027",
+   "title": "[제19회] 서울재즈페스티벌 2027",
    "date": "2026-12-21",
    "end": "2026-12-23",
    "first_seen": "2026-12-15",
@@ -1354,13 +1350,56 @@
    "important": false
   },
   {
-   "id": "41fdd06916",
-   "brand": "겨울왕국",
+   "id": "7fa0f4bfd3",
+   "brand": "안효섭",
+   "ip": null,
+   "round": null,
+   "group": "공연",
+   "category": "공연·티켓",
+   "title": "[안효섭] 2년 만에 국내 팬미팅 개최",
+   "date": "2026-12-23",
+   "end": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 3,
+   "link": "https://sports.donga.com/ent/article/all/20261216/135209156/1",
+   "articles": [
+    {
+     "title": "안효섭, 2년 만에 국내 팬미팅 개최",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612160152"
+    },
+    {
+     "title": "안효섭, 2년 2개월 만에 서울 팬미팅 개최…내년 1월 30일 국내 팬 만난...",
+     "link": "https://sports.donga.com/ent/article/all/20261216/135209124/1"
+    },
+    {
+     "title": "[공식] 안효섭, 2년 2개월 만에 서울팬미팅…27년 첫 공식 일정",
+     "link": "https://sports.donga.com/ent/article/all/20261216/135209156/1"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 3,
+   "signal": 10,
+   "spread": false,
+   "score": 30,
+   "reasons": [
+    "일정 확정",
+    "기사 3건"
+   ],
+   "important": false
+  },
+  {
+   "id": "4009bc9661",
+   "brand": "뮤지컬",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[겨울왕국] 겨울왕국",
+   "title": "[뮤지컬] 겨울왕국",
    "date": "2026-12-23",
    "end": "2027-03-01",
    "first_seen": "2026-12-14",
@@ -1397,13 +1436,13 @@
    "important": false
   },
   {
-   "id": "662ff202fe",
-   "brand": "양준일",
+   "id": "0bdf79c375",
+   "brand": "크리스마스",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
+   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
    "date": "2026-12-25",
    "end": null,
    "first_seen": "2026-11-17",
@@ -1604,13 +1643,13 @@
    "important": false
   },
   {
-   "id": "dacee9bb02",
-   "brand": "키즈",
+   "id": "3ab239d41d",
+   "brand": "스트레이",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-15",
@@ -1766,6 +1805,55 @@
     "ratio": 1.15
    },
    "important": true
+  },
+  {
+   "id": "189f64ea4c",
+   "brand": "LG전자",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "테크",
+   "title": "[LG전자] 4색 광원 마이크로 RGB TV 선보…",
+   "date": "2027-01-06",
+   "end": "2027-01-09",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "limited": "기간한정",
+   "has_date": true,
+   "article_count": 9,
+   "link": "https://www.news1.kr/industry/general-industry/6388163",
+   "articles": [
+    {
+     "title": "LG전자 세계 최초 4색 광원·컬러 필터 결합한 마이크로 RGB TV 선보여, 에...",
+     "link": "https://www.huffingtonpost.kr/article/262956"
+    },
+    {
+     "title": "LG전자, 4색 광원 적용 116형 마이크로 RGB TV 공개…CES 2027서 선보여",
+     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307206"
+    },
+    {
+     "title": "LG전자, 4색 광원 마이크로 RGB TV 선보여…색 표현력 강화",
+     "link": "https://www.news1.kr/industry/general-industry/6388163"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 3,
+   "signal": 10,
+   "spread": false,
+   "score": 53,
+   "reasons": [
+    "테크",
+    "일정 확정",
+    "기사 9건"
+   ],
+   "trend": {
+    "latest": 26.71,
+    "baseline": 23.31,
+    "ratio": 1.15
+   },
+   "important": false
   },
   {
    "id": "1a86c59c5b",
