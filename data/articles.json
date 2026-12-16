@@ -1,7 +1,151 @@
 {
- "updated_at": "2026-12-16T19:44:39+09:00",
- "count": 11496,
+ "updated_at": "2026-12-16T20:40:38+09:00",
+ "count": 11510,
  "articles": [
+  {
+   "title": "고객 지키려니 활용도가 숙제…‘AI 비서 출시’ 네이버의 고민",
+   "link": "https://www.khan.co.kr/article/202612162037005",
+   "published_at": "2026-12-16T20:37:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-16T20:40:38+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "정관장 동인비, 홍삼 유래 성분 83% 함유 마스크팩 선보여",
+   "link": "https://www.lawissue.co.kr/view.php?ud=202612162034396285204ead0791_12",
+   "published_at": "2026-12-16T20:36:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-16T20:40:38+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "푸르므아, 여성 생애주기에 맞춘 두피 케어 브랜드 '어게인미'로 활로 ...",
+   "link": "https://it.donga.com/110160/",
+   "published_at": "2026-12-16T20:22:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-16T20:40:38+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "P!NK·U2·이글스가 2027년 라스베이거스 달군다…'세계 엔터테인먼트 수...",
+   "link": "http://www.ttlnews.com/news/articleView.html?idxno=3172937",
+   "published_at": "2026-12-16T20:18:00+09:00",
+   "queries": [
+    "페스티벌 라인업",
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-16T20:40:38+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "기아는 25년 파트너인데…한국 선수는 왜 호주오픈 와일드카드에서 제외...",
+   "link": "http://www.tennispeople.kr/news/articleView.html?idxno=19994",
+   "published_at": "2026-12-16T20:14:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-16T20:40:38+09:00",
+   "event_start": "2026-12-09",
+   "event_end": null
+  },
+  {
+   "title": "아이폰으로 노래하고 영상 공유까지…애플뮤직, '셀피 싱' 공개",
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895103",
+   "published_at": "2026-12-16T20:10:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-16T20:40:38+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[비즈투데이] 현대차, '더 뉴 싼타페' 공개…RV 반등 주목",
+   "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547378",
+   "published_at": "2026-12-16T20:10:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-16T20:40:38+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "BMW iX3, 자동차안전도평가 10개 차종 중 1위… 전기차 안전성도 유일한...",
+   "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364545",
+   "published_at": "2026-12-16T20:10:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-16T20:40:38+09:00",
+   "event_start": "2026-12-15",
+   "event_end": null
+  },
+  {
+   "title": "[비즈투데이] LG전자, 세계 최초 4색광원·컬러필터 TV 공개",
+   "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547377",
+   "published_at": "2026-12-16T20:10:00+09:00",
+   "queries": [
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-16T20:40:38+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "CU, '귀멸의 칼날' 콜라보 제품 출시... 가격 라인업은?",
+   "link": "https://www.ggilbo.com/news/articleView.html?idxno=1200084",
+   "published_at": "2026-12-16T20:10:00+09:00",
+   "queries": [
+    "콜라보 출시"
+   ],
+   "collected_at": "2026-12-16T20:40:38+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "펄어비스 '검은사막', '각성 에이전트' 글로벌 출시… 이용자 성장 지원...",
+   "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364542",
+   "published_at": "2026-12-16T20:10:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-16T20:40:38+09:00",
+   "event_start": null,
+   "event_end": "2026-12-30"
+  },
+  {
+   "title": "LG전자, 세계 최초 4색 광원 적용…116형 마이크로 RGB TV 공개",
+   "link": "https://www.kizmom.com/news/articleView.html?idxno=114691",
+   "published_at": "2026-12-16T19:54:00+09:00",
+   "queries": [
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-16T20:40:38+09:00",
+   "event_start": "2027-01-06",
+   "event_end": "2027-01-09"
+  },
+  {
+   "title": "음성군, 농협중앙회 '2026년 농업발전혁신인상' 우수 지자체 선정",
+   "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2505295",
+   "published_at": "2026-12-16T19:50:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-16T20:40:38+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "[기업 리포트] '주주환원 50%' 약속 지킨 KG그룹…6개 상장사 배당·자사...",
    "link": "http://www.bizwnews.com/news/articleView.html?idxno=155468",
@@ -5366,6 +5510,34 @@
    ],
    "collected_at": "2026-12-16T15:09:31+09:00",
    "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[유통소식] 동서식품, '맥심커피배 입신최강전' 개최",
+   "link": "http://www.4th.kr/news/articleView.html?idxno=2124302",
+   "published_at": "2026-12-16T14:20:00+09:00",
+   "queries": [
+    "올리브영 콜라보",
+    "화장품 콜라보 출시",
+    "편의점 콜라보 한정",
+    "삼성 신제품 공개",
+    "애플 신제품 발표",
+    "뷰티 콜라보",
+    "화장품 신제품 출시",
+    "올리브영 단독 출시",
+    "출시 예정 콜라보",
+    "콜라보 출시",
+    "협업 굿즈 출시",
+    "신메뉴 출시",
+    "한정 메뉴 출시",
+    "커피 신메뉴",
+    "신제품 출시 예정",
+    "출시 기념 이벤트",
+    "콜라보 메뉴",
+    "페스티벌 라인업"
+   ],
+   "collected_at": "2026-12-16T20:40:38+09:00",
+   "event_start": "2026-12-15",
    "event_end": null
   },
   {
