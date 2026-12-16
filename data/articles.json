@@ -1,7 +1,99 @@
 {
- "updated_at": "2026-12-17T01:32:23+09:00",
- "count": 11561,
+ "updated_at": "2026-12-17T02:29:17+09:00",
+ "count": 11569,
  "articles": [
+  {
+   "title": "피즈글리 스튜디오 '체이싱: 칼레이도라이더', 17일 오전 11시 '두근두근...",
+   "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229150",
+   "published_at": "2026-12-17T02:24:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-17T02:29:17+09:00",
+   "event_start": "2026-12-17",
+   "event_end": null
+  },
+  {
+   "title": "\"삼성전자, 美텍사스 반도체 팹 투자 50조→최대 180조원 확대\"",
+   "link": "https://zdnet.co.kr/view/?no=20261217022111",
+   "published_at": "2026-12-17T02:22:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-17T02:29:17+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "“토리든, 북미·유럽·호주 휩쓸었다”···서구권 매출 696억 원, 1년 ...",
+   "link": "https://sports.khan.co.kr/article/202612170221003?pt=nv",
+   "published_at": "2026-12-17T02:22:00+09:00",
+   "queries": [
+    "블랙프라이데이"
+   ],
+   "collected_at": "2026-12-17T02:29:17+09:00",
+   "event_start": "2026-11-19",
+   "event_end": null
+  },
+  {
+   "title": "갤럭시 Z 폴드9, 배터리 100~250mAh 키우고 얇아진다…카메라는 폴드8 그...",
+   "link": "https://www.wikitree.co.kr/articles/1183902",
+   "published_at": "2026-12-17T02:10:00+09:00",
+   "queries": [
+    "갤럭시 언팩",
+    "삼성 신제품 공개",
+    "애플 신제품 발표",
+    "아이폰 공개",
+    "애플 신제품 공개 행사"
+   ],
+   "collected_at": "2026-12-17T02:29:17+09:00",
+   "event_start": "2026-07-22",
+   "event_end": null
+  },
+  {
+   "title": "치이카와 캐릭터 130여 종 굿즈까지… 에버랜드 겨울축제 19일 개막",
+   "link": "https://www.ggilbo.com/news/articleView.html?idxno=1199168",
+   "published_at": "2026-12-17T02:10:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-17T02:29:17+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "오딘, 연말 맞아 신규 클래스 추가하고 2000일 축제 연다",
+   "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=114081",
+   "published_at": "2026-12-17T02:04:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-17T02:29:17+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "미국 절세 매도가 비트코인에 추가 하락 압력 될까",
+   "link": "https://www.khgames.co.kr/news/articleView.html?idxno=311468",
+   "published_at": "2026-12-17T02:02:00+09:00",
+   "queries": [
+    "연말 세일"
+   ],
+   "collected_at": "2026-12-17T02:29:17+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "1인 AI 게임 개발, 이제 실시간 서버 기반 3D RPG까지! '스타해치' 글로...",
+   "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229145",
+   "published_at": "2026-12-17T01:44:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-17T02:29:17+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "[뉴스이슈&비즈] 초등 저학년 학원비까지 공제…연말정산 혜택 어디까지",
    "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82745",

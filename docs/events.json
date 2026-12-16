@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T01:34:05+09:00",
+ "updated_at": "2026-12-17T02:30:58+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -27,7 +27,7 @@
   {
    "rank": 3,
    "keyword": "키즈 스트레이 키즈",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 13,
    "link": "http://www.joynews24.com/view/2037056",
@@ -89,12 +89,12 @@
   },
   {
    "rank": 10,
-   "keyword": "삼성전자 갤럭시 갤럭시코퍼레이션 매진",
+   "keyword": "삼성전자 갤럭시 갤럭시코퍼레이션 로봇",
    "change": "new",
    "diff": 0,
    "articles": 9,
    "link": "https://www.news1.kr/industry/general-industry/6385877",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%EC%BD%94%ED%8D%BC%EB%A0%88%EC%9D%B4%EC%85%98%20%EB%A7%A4%EC%A7%84"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%EC%BD%94%ED%8D%BC%EB%A0%88%EC%9D%B4%EC%85%98%20%EB%A1%9C%EB%B4%87"
   }
  ],
  "events": [
@@ -204,13 +204,13 @@
    "important": true
   },
   {
-   "id": "11d4b09b29",
-   "brand": "방민아",
+   "id": "4f958535c7",
+   "brand": "데뷔",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[방민아] 데뷔 첫 단독 팬미팅 개최",
+   "title": "[데뷔] 방민아, 데뷔 첫 단독 팬미팅 개최",
    "date": "2026-12-10",
    "end": null,
    "first_seen": "2026-12-08",
@@ -246,11 +246,6 @@
     "일정 확정",
     "기사 3건"
    ],
-   "trend": {
-    "latest": 2.39,
-    "baseline": 2.55,
-    "ratio": 0.94
-   },
    "important": false
   },
   {
@@ -373,13 +368,13 @@
    "important": true
   },
   {
-   "id": "9990d8a33c",
-   "brand": "소극장",
+   "id": "92e0067d1d",
+   "brand": "홍이삭",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[소극장] 홍이삭, 연말 소극장 콘서트 '결' 오늘 개막……",
+   "title": "[홍이삭] 연말 소극장 콘서트 '결' 오늘 개막……",
    "date": "2026-12-11",
    "end": null,
    "first_seen": "2026-12-11",
@@ -422,6 +417,11 @@
     "일정 확정",
     "기사 6건"
    ],
+   "trend": {
+    "latest": 0.41,
+    "baseline": 0.85,
+    "ratio": 0.48
+   },
    "important": false
   },
   {
@@ -1292,13 +1292,13 @@
    "important": false
   },
   {
-   "id": "29432bdc66",
-   "brand": "서울재즈페스티벌",
+   "id": "84bbf06591",
+   "brand": "제19회",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[서울재즈페스티벌] 제19회 서울재즈페스티벌 2027",
+   "title": "[제19회] 서울재즈페스티벌 2027",
    "date": "2026-12-21",
    "end": "2026-12-23",
    "first_seen": "2026-12-15",
@@ -1339,13 +1339,13 @@
    "important": false
   },
   {
-   "id": "0c3d3ebca1",
-   "brand": "만에",
+   "id": "e331b613cc",
+   "brand": "안효섭",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[만에] 안효섭, 2년 만에 국내 팬미팅 개최",
+   "title": "[안효섭] 2년 만에 국내 팬미팅 개최",
    "date": "2026-12-23",
    "end": null,
    "first_seen": "2026-12-16",
@@ -1386,13 +1386,13 @@
    "important": false
   },
   {
-   "id": "4009bc9661",
-   "brand": "뮤지컬",
+   "id": "9576c4aa9b",
+   "brand": "마지막",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[뮤지컬] 겨울왕국",
+   "title": "[마지막] 겨울왕국",
    "date": "2026-12-23",
    "end": "2027-03-01",
    "first_seen": "2026-12-14",
@@ -1531,70 +1531,13 @@
    "important": true
   },
   {
-   "id": "5a67ae7e29",
+   "id": "f85af2069c",
    "brand": "매진",
-   "ip": null,
-   "round": null,
-   "group": "티켓팅",
-   "category": "공연·티켓",
-   "title": "[매진] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
-   "date": "2026-12-30",
-   "end": null,
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-12",
-   "limited": "상시",
-   "has_date": true,
-   "article_count": 7,
-   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296372",
-   "articles": [
-    {
-     "title": "몬스타엑스 기현, 너무 겸손했네…팬미팅 선예매로 ‘전석 매진’ [종합...",
-     "link": "https://sports.donga.com/ent/article/all/20261212/135188007/1"
-    },
-    {
-     "title": "김재원, 연말 팬미팅 예매 오픈 직후 전석 매진",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612110192"
-    },
-    {
-     "title": "박시우 홍콩 팬미팅, 예매 시작과 동시에 전석 매진",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296985"
-    },
-    {
-     "title": "변우석, 서울서 앵콜 팬미팅…선예매 전석 매진",
-     "link": "https://www.xportsnews.com/article/2227097"
-    },
-    {
-     "title": "변우석, 서울 앵콜 팬미팅 선예매 전석 매진",
-     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5066804"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 50,
-   "spread": true,
-   "score": 80,
-   "reasons": [
-    "확산",
-    "일정 확정",
-    "기사 7건"
-   ],
-   "trend": {
-    "latest": 0.02,
-    "baseline": 0.02,
-    "ratio": 0.04
-   },
-   "important": false
-  },
-  {
-   "id": "be30a682e6",
-   "brand": "전석",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[전석] 변우석, 서울 앙코르 팬미팅도 전석 매진…강력한…",
+   "title": "[매진] 변우석, 서울 앙코르 팬미팅도 전석 매진…강력한…",
    "date": "2026-12-30",
    "end": null,
    "first_seen": "2026-11-13",
@@ -1631,11 +1574,12 @@
    "recent_articles": 0,
    "signal": 50,
    "spread": true,
-   "score": 76,
+   "score": 96,
    "reasons": [
     "확산",
     "일정 확정",
-    "기사 5건"
+    "기사 5건",
+    "후속 차수"
    ],
    "important": false
   },
@@ -2012,13 +1956,13 @@
    "important": false
   },
   {
-   "id": "95e390cf76",
-   "brand": "매진",
+   "id": "216777c3f6",
+   "brand": "키라스",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[키라스] 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -2047,18 +1991,17 @@
    "recent_articles": 3,
    "signal": 65,
    "spread": true,
-   "score": 105,
+   "score": 85,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건",
-    "후속 차수"
+    "기사 3건"
    ],
    "trend": {
-    "latest": 0.02,
-    "baseline": 0.02,
-    "ratio": 0.04
+    "latest": 2.41,
+    "baseline": 1.96,
+    "ratio": 1.23
    },
    "important": false
   }
