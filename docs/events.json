@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T08:48:11+09:00",
+ "updated_at": "2026-12-16T10:02:55+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -44,12 +44,12 @@
   },
   {
    "rank": 5,
-   "keyword": "스트레이 스트레이 키즈",
-   "change": "same",
+   "keyword": "키즈 스트레이 키즈",
+   "change": "new",
    "diff": 0,
    "articles": 12,
    "link": "https://www.slist.kr/news/articleView.html?idxno=789904",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%20%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%20%ED%82%A4%EC%A6%88"
+   "search": "https://search.naver.com/search.naver?where=news&query=%ED%82%A4%EC%A6%88%20%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%20%ED%82%A4%EC%A6%88"
   },
   {
    "rank": 6,
@@ -71,30 +71,30 @@
   },
   {
    "rank": 8,
-   "keyword": "삼성전자 갤럭시 갤럭시코퍼레이션 로봇",
+   "keyword": "삼성전자 갤럭시 로봇 매진",
    "change": "new",
    "diff": 0,
    "articles": 9,
    "link": "https://www.news1.kr/industry/general-industry/6385877",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%EC%BD%94%ED%8D%BC%EB%A0%88%EC%9D%B4%EC%85%98%20%EB%A1%9C%EB%B4%87"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%20%EB%A1%9C%EB%B4%87%20%EB%A7%A4%EC%A7%84"
   },
   {
    "rank": 9,
-   "keyword": "전석 리센느 매진",
+   "keyword": "전석 전석 매진",
    "change": "new",
    "diff": 0,
    "articles": 8,
    "link": "https://www.slist.kr/news/articleView.html?idxno=788087",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EC%84%9D%20%EB%A6%AC%EC%84%BC%EB%8A%90%20%EB%A7%A4%EC%A7%84"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EC%84%9D%20%EC%A0%84%EC%84%9D%20%EB%A7%A4%EC%A7%84"
   },
   {
    "rank": 10,
-   "keyword": "이디야 홀리데이 음료",
+   "keyword": "이디야 이디야커피 음료",
    "change": "new",
    "diff": 0,
    "articles": 8,
    "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283705",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%94%94%EC%95%BC%20%ED%99%80%EB%A6%AC%EB%8D%B0%EC%9D%B4%20%EC%9D%8C%EB%A3%8C"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%94%94%EC%95%BC%20%EC%9D%B4%EB%94%94%EC%95%BC%EC%BB%A4%ED%94%BC%20%EC%9D%8C%EB%A3%8C"
   }
  ],
  "events": [
@@ -153,9 +153,9 @@
     "기사 23건"
    ],
    "trend": {
-    "latest": 1.0,
-    "baseline": 0.45,
-    "ratio": 2.0
+    "latest": 0.61,
+    "baseline": 0.48,
+    "ratio": 1.23
    },
    "important": true
   },
@@ -205,11 +205,6 @@
     "뷰티",
     "기사 4건"
    ],
-   "trend": {
-    "latest": 64.11,
-    "baseline": 54.55,
-    "ratio": 1.18
-   },
    "important": false
   },
   {
@@ -256,6 +251,11 @@
     "일정 확정",
     "기사 3건"
    ],
+   "trend": {
+    "latest": 1.69,
+    "baseline": 1.59,
+    "ratio": 1.06
+   },
    "important": false
   },
   {
@@ -313,13 +313,13 @@
    "important": true
   },
   {
-   "id": "c6d67e93be",
-   "brand": "데뷔",
+   "id": "e5af5a9eb4",
+   "brand": "방민아",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[데뷔] 방민아, 데뷔 첫 단독 팬미팅 개최",
+   "title": "[방민아] 데뷔 첫 단독 팬미팅 개최",
    "date": "2026-12-10",
    "end": null,
    "first_seen": "2026-12-08",
@@ -355,6 +355,11 @@
     "일정 확정",
     "기사 3건"
    ],
+   "trend": {
+    "latest": 2.39,
+    "baseline": 2.55,
+    "ratio": 0.94
+   },
    "important": false
   },
   {
@@ -412,9 +417,9 @@
     "기사 13건"
    ],
    "trend": {
-    "latest": 4.33,
-    "baseline": 14.68,
-    "ratio": 0.29
+    "latest": 3.55,
+    "baseline": 14.75,
+    "ratio": 0.24
    },
    "important": true
   },
@@ -470,9 +475,9 @@
     "기사 6건"
    ],
    "trend": {
-    "latest": 0.03,
-    "baseline": 0.04,
-    "ratio": 0.07
+    "latest": 0.02,
+    "baseline": 0.02,
+    "ratio": 0.04
    },
    "important": false
   },
@@ -527,9 +532,9 @@
     "기사 51건"
    ],
    "trend": {
-    "latest": 7.91,
-    "baseline": 7.1,
-    "ratio": 1.11
+    "latest": 7.05,
+    "baseline": 7.38,
+    "ratio": 0.95
    },
    "important": true
   },
@@ -570,7 +575,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 4,
+   "recent_articles": 2,
    "signal": 30,
    "spread": false,
    "score": 70,
@@ -582,7 +587,7 @@
    ],
    "trend": {
     "latest": 61.36,
-    "baseline": 56.41,
+    "baseline": 56.28,
     "ratio": 1.09
    },
    "important": false
@@ -638,9 +643,9 @@
     "기사 14건"
    ],
    "trend": {
-    "latest": 2.27,
-    "baseline": 1.52,
-    "ratio": 1.5
+    "latest": 1.53,
+    "baseline": 1.55,
+    "ratio": 0.99
    },
    "important": true
   },
@@ -695,9 +700,9 @@
     "기사 42건"
    ],
    "trend": {
-    "latest": 3.01,
-    "baseline": 3.13,
-    "ratio": 0.96
+    "latest": 2.79,
+    "baseline": 3.14,
+    "ratio": 0.89
    },
    "important": true
   },
@@ -751,11 +756,6 @@
     "일정 확정",
     "기사 5건"
    ],
-   "trend": {
-    "latest": 25.78,
-    "baseline": 25.5,
-    "ratio": 1.01
-   },
    "important": false
   },
   {
@@ -806,6 +806,11 @@
     "캐릭터",
     "기사 6건"
    ],
+   "trend": {
+    "latest": 8.37,
+    "baseline": 10.03,
+    "ratio": 0.83
+   },
    "important": false
   },
   {
@@ -860,9 +865,9 @@
     "기사 16건"
    ],
    "trend": {
-    "latest": 3.01,
-    "baseline": 3.13,
-    "ratio": 0.96
+    "latest": 2.79,
+    "baseline": 3.14,
+    "ratio": 0.89
    },
    "important": true
   },
@@ -1186,9 +1191,9 @@
     "기사 12건"
    ],
    "trend": {
-    "latest": 3.52,
-    "baseline": 2.78,
-    "ratio": 1.26
+    "latest": 39.48,
+    "baseline": 36.2,
+    "ratio": 1.09
    },
    "important": true
   },
@@ -1244,7 +1249,7 @@
    ],
    "trend": {
     "latest": 0.72,
-    "baseline": 0.81,
+    "baseline": 0.8,
     "ratio": 0.89
    },
    "important": false
@@ -1299,11 +1304,6 @@
     "일정 확정",
     "기사 6건"
    ],
-   "trend": {
-    "latest": 0.08,
-    "baseline": 0.16,
-    "ratio": 0.16
-   },
    "important": false
   },
   {
@@ -1491,9 +1491,9 @@
     "기사 31건"
    ],
    "trend": {
-    "latest": 0.02,
+    "latest": 0.03,
     "baseline": 0.02,
-    "ratio": 0.05
+    "ratio": 0.06
    },
    "important": true
   },
@@ -1548,9 +1548,9 @@
     "기사 7건"
    ],
    "trend": {
-    "latest": 0.03,
-    "baseline": 0.04,
-    "ratio": 0.07
+    "latest": 0.02,
+    "baseline": 0.02,
+    "ratio": 0.04
    },
    "important": false
   },
@@ -1604,13 +1604,13 @@
    "important": false
   },
   {
-   "id": "3ab239d41d",
-   "brand": "스트레이",
+   "id": "dacee9bb02",
+   "brand": "키즈",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-15",
@@ -1710,6 +1710,64 @@
    "important": true
   },
   {
+   "id": "247bb0acbf",
+   "brand": "LG전자",
+   "ip": null,
+   "round": null,
+   "group": "발표",
+   "category": "테크",
+   "title": "[LG전자] 에이전틱 AI",
+   "date": "2027-01-06",
+   "end": "2027-01-09",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-16",
+   "limited": "기간한정",
+   "has_date": true,
+   "article_count": 14,
+   "link": "http://www.popcornnews.net/news/articleView.html?idxno=142971",
+   "articles": [
+    {
+     "title": "LG전자, CES 2027서 '청록 광원' 추가한 마이크로 RGB TV 신제품 공개",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514587"
+    },
+    {
+     "title": "LG전자, CES 2027서 AI 입은 TV·오디오 신제품 공개",
+     "link": "https://www.thebigdata.co.kr/view.php?ud=2026120709353159450ecbf9426b_23"
+    },
+    {
+     "title": "LG전자, 에이전틱 AI로 TV의 진화…CES 2027서 신제품 공개",
+     "link": "https://www.thedailypost.kr/news/articleView.html?idxno=117705"
+    },
+    {
+     "title": "LG전자, CES 2027서 '에이전틱 AI' TV 첫 공개",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/07/2026120790195.html"
+    },
+    {
+     "title": "LG전자, CES 2027서 '에이전틱 AI 적용' TV 첫 공개",
+     "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269507"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 1,
+   "signal": 25,
+   "spread": false,
+   "score": 74,
+   "reasons": [
+    "한정",
+    "테크",
+    "일정 확정",
+    "기사 14건"
+   ],
+   "trend": {
+    "latest": 26.71,
+    "baseline": 23.31,
+    "ratio": 1.15
+   },
+   "important": true
+  },
+  {
    "id": "1a86c59c5b",
    "brand": "상파울루",
    "ip": null,
@@ -1760,6 +1818,11 @@
     "일정 확정",
     "기사 5건"
    ],
+   "trend": {
+    "latest": 0.05,
+    "baseline": 0.06,
+    "ratio": 0.11
+   },
    "important": false
   }
  ]
