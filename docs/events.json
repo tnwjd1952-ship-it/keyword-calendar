@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T16:36:40+09:00",
+ "updated_at": "2026-12-16T17:53:10+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -44,12 +44,12 @@
   },
   {
    "rank": 5,
-   "keyword": "스트레이 스트레이 키즈",
+   "keyword": "키즈 스트레이 키즈",
    "change": "new",
    "diff": 0,
    "articles": 12,
    "link": "https://www.slist.kr/news/articleView.html?idxno=789904",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%20%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%20%ED%82%A4%EC%A6%88"
+   "search": "https://search.naver.com/search.naver?where=news&query=%ED%82%A4%EC%A6%88%20%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%20%ED%82%A4%EC%A6%88"
   },
   {
    "rank": 6,
@@ -72,7 +72,7 @@
   {
    "rank": 8,
    "keyword": "삼성전자 갤럭시 로봇 매진",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 9,
    "link": "https://www.news1.kr/industry/general-industry/6385877",
@@ -81,7 +81,7 @@
   {
    "rank": 9,
    "keyword": "이영지 이번 티켓팅도 다 죽자",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 9,
    "link": "http://www.osen.co.kr/article/G1112923944",
@@ -89,12 +89,12 @@
   },
   {
    "rank": 10,
-   "keyword": "전석 리센느 매진",
+   "keyword": "전석 전석 매진",
    "change": "new",
    "diff": 0,
    "articles": 8,
    "link": "https://www.slist.kr/news/articleView.html?idxno=788087",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EC%84%9D%20%EB%A6%AC%EC%84%BC%EB%8A%90%20%EB%A7%A4%EC%A7%84"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EC%84%9D%20%EC%A0%84%EC%84%9D%20%EB%A7%A4%EC%A7%84"
   }
  ],
  "events": [
@@ -313,13 +313,13 @@
    "important": true
   },
   {
-   "id": "c6d67e93be",
-   "brand": "데뷔",
+   "id": "e5af5a9eb4",
+   "brand": "방민아",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[데뷔] 방민아, 데뷔 첫 단독 팬미팅 개최",
+   "title": "[방민아] 데뷔 첫 단독 팬미팅 개최",
    "date": "2026-12-10",
    "end": null,
    "first_seen": "2026-12-08",
@@ -355,6 +355,11 @@
     "일정 확정",
     "기사 3건"
    ],
+   "trend": {
+    "latest": 2.39,
+    "baseline": 2.55,
+    "ratio": 0.94
+   },
    "important": false
   },
   {
@@ -432,9 +437,13 @@
    "last_seen": "2026-12-16",
    "limited": "상시",
    "has_date": false,
-   "article_count": 56,
+   "article_count": 57,
    "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990170.html",
    "articles": [
+    {
+     "title": "맥도날드 치이카와 사재기 논란에... 1인 4세트 구매제한 한다",
+     "link": "https://www.insight.co.kr/news/586389"
+    },
     {
      "title": "맥도날드 '치이카와' 구매 제한에도…벌써 '4개 6만원' 매물",
      "link": "http://www.newsprime.co.kr/news/article.html?no=759535"
@@ -450,16 +459,12 @@
     {
      "title": "새벽부터 줄 서 사재기, 치이카와 대란에...맥도날드 \"1인 4세트 제한\"",
      "link": "https://www.mt.co.kr/living/2026/12/16/2026121610452869926"
-    },
-    {
-     "title": "[단독]맥도날드 치이카와 1인당 4개 제한…사재기 막는다",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=02427206645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
     }
    ],
    "verified": true,
    "collab": true,
    "label_ok": false,
-   "recent_articles": 6,
+   "recent_articles": 7,
    "signal": 55,
    "spread": true,
    "score": 105,
@@ -467,7 +472,7 @@
     "확산",
     "한정",
     "캐릭터",
-    "기사 56건"
+    "기사 57건"
    ],
    "trend": {
     "latest": 7.05,
@@ -477,13 +482,13 @@
    "important": true
   },
   {
-   "id": "c67797c8a6",
-   "brand": "매진",
+   "id": "085311e66e",
+   "brand": "만에",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] 리센느, 첫 단독 콘서트 5분 만에 매진 \"추가…",
+   "title": "[만에] 리센느, 첫 단독 콘서트 5분 만에 매진 \"추가…",
    "date": "2026-12-11",
    "end": null,
    "first_seen": "2026-12-11",
@@ -527,11 +532,6 @@
     "일정 확정",
     "기사 6건"
    ],
-   "trend": {
-    "latest": 0.02,
-    "baseline": 0.02,
-    "ratio": 0.04
-   },
    "important": false
   },
   {
@@ -703,13 +703,13 @@
    "important": true
   },
   {
-   "id": "e8ae87d6e0",
-   "brand": "문별",
+   "id": "f4c8927e8c",
+   "brand": "홍콩",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[문별] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
+   "title": "[홍콩] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
    "date": "2026-12-14",
    "end": null,
    "first_seen": "2026-12-09",
@@ -1303,13 +1303,13 @@
    "important": false
   },
   {
-   "id": "13cbc21576",
-   "brand": "제19회",
+   "id": "d99de07a76",
+   "brand": "서울재즈페스티벌",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[제19회] 서울재즈페스티벌 2027",
+   "title": "[서울재즈페스티벌] 제19회 서울재즈페스티벌 2027",
    "date": "2026-12-21",
    "end": "2026-12-23",
    "first_seen": "2026-12-15",
@@ -1393,13 +1393,13 @@
    "important": false
   },
   {
-   "id": "4009bc9661",
-   "brand": "뮤지컬",
+   "id": "9576c4aa9b",
+   "brand": "마지막",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[뮤지컬] 겨울왕국",
+   "title": "[마지막] 겨울왕국",
    "date": "2026-12-23",
    "end": "2027-03-01",
    "first_seen": "2026-12-14",
@@ -1537,13 +1537,13 @@
    "important": true
   },
   {
-   "id": "5a67ae7e29",
-   "brand": "매진",
+   "id": "3890018b54",
+   "brand": "전석",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[매진] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
+   "title": "[전석] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
    "date": "2026-12-30",
    "end": null,
    "first_seen": "2026-12-08",
@@ -1587,9 +1587,9 @@
     "기사 7건"
    ],
    "trend": {
-    "latest": 0.02,
+    "latest": 0.03,
     "baseline": 0.02,
-    "ratio": 0.04
+    "ratio": 0.06
    },
    "important": false
   },
@@ -1643,13 +1643,13 @@
    "important": false
   },
   {
-   "id": "3ab239d41d",
-   "brand": "스트레이",
+   "id": "dacee9bb02",
+   "brand": "키즈",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-15",
@@ -1807,50 +1807,54 @@
    "important": true
   },
   {
-   "id": "98f35a347a",
+   "id": "917de541ac",
    "brand": "LG전자",
    "ip": null,
    "round": null,
-   "group": "출시",
+   "group": "발표",
    "category": "테크",
-   "title": "[LG전자] 세계 최초 4색 광원·컬러 필터 결합한…",
+   "title": "[LG전자] 4색 광원 적용 '마이크로 RGB T…",
    "date": "2027-01-06",
    "end": "2027-01-09",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16",
    "limited": "기간한정",
    "has_date": true,
-   "article_count": 10,
-   "link": "https://www.news1.kr/industry/general-industry/6388163",
+   "article_count": 12,
+   "link": "https://www.cstimes.com/news/articleView.html?idxno=732158",
    "articles": [
     {
-     "title": "LG전자, 세계 최초 4색 광원 마이크로 RGB TV 선보인다...116형 초대형 화...",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=326916"
+     "title": "LG전자 쿼드컬러 TV…CES 2027서 첫 공개",
+     "link": "https://www.mk.co.kr/article/12235872"
     },
     {
-     "title": "LG전자 세계 최초 4색 광원·컬러 필터 결합한 마이크로 RGB TV 선보여, 에...",
-     "link": "https://www.huffingtonpost.kr/article/262956"
+     "title": "LG전자, 4색 광원 적용 '마이크로 RGB TV' CES 2027서 첫 공개",
+     "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269810"
     },
     {
-     "title": "LG전자, 4색 광원 적용 116형 마이크로 RGB TV 공개…CES 2027서 선보여",
-     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307206"
+     "title": "LG전자, CES 2027서 'LG 쿼드 컬러 마이크로 RGB AI' 116형 신제품 공개",
+     "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108868"
     },
     {
-     "title": "LG전자, 4색 광원 마이크로 RGB TV 선보여…색 표현력 강화",
-     "link": "https://www.news1.kr/industry/general-industry/6388163"
+     "title": "LG전자, CES 2027서 세계 최초 '4색 광원' 마이크로 RGB TV 첫 공개",
+     "link": "https://www.newsis.com/view/NISX20261216_0003910709"
+    },
+    {
+     "title": "LG전자, 4색 광원 116형 마이크로 RGB TV CES서 첫 공개",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=732158"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 4,
+   "recent_articles": 5,
    "signal": 10,
    "spread": false,
-   "score": 55,
+   "score": 57,
    "reasons": [
     "테크",
     "일정 확정",
-    "기사 10건"
+    "기사 12건"
    ],
    "trend": {
     "latest": 26.71,
@@ -1860,13 +1864,13 @@
    "important": true
   },
   {
-   "id": "1a86c59c5b",
-   "brand": "상파울루",
+   "id": "20302924d6",
+   "brand": "베이비몬스터",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[상파울루] 베이비몬스터, 브라질 상파울루 첫 단독 공연 전…",
+   "title": "[베이비몬스터] 브라질 상파울루 첫 단독 공연 전…",
    "date": "2027-01-11",
    "end": null,
    "first_seen": "2026-12-15",
@@ -1910,11 +1914,6 @@
     "일정 확정",
     "기사 5건"
    ],
-   "trend": {
-    "latest": 0.05,
-    "baseline": 0.06,
-    "ratio": 0.11
-   },
    "important": false
   }
  ]
