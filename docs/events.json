@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T17:53:10+09:00",
+ "updated_at": "2026-12-16T18:48:11+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -11,7 +11,7 @@
    "keyword": "이디야 이디야카드",
    "change": "same",
    "diff": 0,
-   "articles": 42,
+   "articles": 43,
    "link": "https://www.ziksir.com/news/articleView.html?idxno=156794",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%94%94%EC%95%BC%20%EC%9D%B4%EB%94%94%EC%95%BC%EC%B9%B4%EB%93%9C"
   },
@@ -45,7 +45,7 @@
   {
    "rank": 5,
    "keyword": "키즈 스트레이 키즈",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 12,
    "link": "https://www.slist.kr/news/articleView.html?idxno=789904",
@@ -71,12 +71,12 @@
   },
   {
    "rank": 8,
-   "keyword": "삼성전자 갤럭시 로봇 매진",
-   "change": "same",
+   "keyword": "삼성전자 갤럭시 갤럭시코퍼레이션 매진",
+   "change": "new",
    "diff": 0,
    "articles": 9,
    "link": "https://www.news1.kr/industry/general-industry/6385877",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%20%EB%A1%9C%EB%B4%87%20%EB%A7%A4%EC%A7%84"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%EC%BD%94%ED%8D%BC%EB%A0%88%EC%9D%B4%EC%85%98%20%EB%A7%A4%EC%A7%84"
   },
   {
    "rank": 9,
@@ -89,12 +89,12 @@
   },
   {
    "rank": 10,
-   "keyword": "전석 전석 매진",
+   "keyword": "전석 리센느 매진",
    "change": "new",
    "diff": 0,
    "articles": 8,
    "link": "https://www.slist.kr/news/articleView.html?idxno=788087",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EC%84%9D%20%EC%A0%84%EC%84%9D%20%EB%A7%A4%EC%A7%84"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EC%84%9D%20%EB%A6%AC%EC%84%BC%EB%8A%90%20%EB%A7%A4%EC%A7%84"
   }
  ],
  "events": [
@@ -313,13 +313,13 @@
    "important": true
   },
   {
-   "id": "e5af5a9eb4",
-   "brand": "방민아",
+   "id": "c6d67e93be",
+   "brand": "데뷔",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[방민아] 데뷔 첫 단독 팬미팅 개최",
+   "title": "[데뷔] 방민아, 데뷔 첫 단독 팬미팅 개최",
    "date": "2026-12-10",
    "end": null,
    "first_seen": "2026-12-08",
@@ -355,11 +355,6 @@
     "일정 확정",
     "기사 3건"
    ],
-   "trend": {
-    "latest": 2.39,
-    "baseline": 2.55,
-    "ratio": 0.94
-   },
    "important": false
   },
   {
@@ -656,12 +651,16 @@
    "date": "2026-12-14",
    "end": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "limited": "상시",
    "has_date": true,
-   "article_count": 42,
+   "article_count": 43,
    "link": "https://www.ziksir.com/news/articleView.html?idxno=156794",
    "articles": [
+    {
+     "title": "[카드] 하나금융, 발달장애인 작품 담은 '이디야카드' 출시",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=759038"
+    },
     {
      "title": "하나금융그룹, 발달장애인 예술가 작품 담은 ‘이디야카드’ 출시",
      "link": "https://www.livesnews.com/news/article.html?no=67064"
@@ -677,23 +676,19 @@
     {
      "title": "하나금융, 발달장애인 예술가 작품 담은 이디야카드 9종 출시",
      "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372009"
-    },
-    {
-     "title": "하나금융, 발달장애인 예술가들 작품 담은 '이디야카드' 출시",
-     "link": "https://hbnpress.com/news/view/1065598177906011"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 42,
+   "recent_articles": 43,
    "signal": 25,
    "spread": false,
    "score": 65,
    "reasons": [
     "콜라보",
     "일정 확정",
-    "기사 42건"
+    "기사 43건"
    ],
    "trend": {
     "latest": 2.79,
@@ -703,13 +698,13 @@
    "important": true
   },
   {
-   "id": "f4c8927e8c",
-   "brand": "홍콩",
+   "id": "e8ae87d6e0",
+   "brand": "문별",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[홍콩] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
+   "title": "[문별] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
    "date": "2026-12-14",
    "end": null,
    "first_seen": "2026-12-09",
@@ -1251,13 +1246,13 @@
    "important": false
   },
   {
-   "id": "c251075697",
-   "brand": "영훈",
+   "id": "44d5684991",
+   "brand": "한중일",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[영훈] 더보이즈 영훈, 한중일 단독 팬미팅 연다",
+   "title": "[한중일] 더보이즈 영훈, 한중일 단독 팬미팅 연다",
    "date": "2026-12-18",
    "end": null,
    "first_seen": "2026-12-11",
@@ -1692,6 +1687,49 @@
     "기사 12건"
    ],
    "important": true
+  },
+  {
+   "id": "be3fee3d50",
+   "brand": "취소",
+   "ip": null,
+   "round": null,
+   "group": "공연",
+   "category": "공연·티켓",
+   "title": "[취소] SNS 팔로워 60만 돌파했는데…박시우, 중국…",
+   "date": "2027-01-02",
+   "end": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 3,
+   "link": "https://www.mydaily.co.kr/page/view/2026121616524712930",
+   "articles": [
+    {
+     "title": "BL 드라마로 팔로워 대박 난 배우, 中 팬미팅 취소 \"불가항력적인 사유...",
+     "link": "https://www.tvreport.co.kr/star/article/1099169/"
+    },
+    {
+     "title": "SNS 팔로워 60만 돌파했는데…박시우, 중국 팬미팅 취소",
+     "link": "https://www.mk.co.kr/article/12235868"
+    },
+    {
+     "title": "'BL 프린스' 박시우, 2주 앞두고 中 칭다오 팬미팅 취소",
+     "link": "https://www.mydaily.co.kr/page/view/2026121616524712930"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 3,
+   "signal": 10,
+   "spread": false,
+   "score": 30,
+   "reasons": [
+    "일정 확정",
+    "기사 3건"
+   ],
+   "important": false
   },
   {
    "id": "f225becdc7",

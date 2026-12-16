@@ -1,7 +1,435 @@
 {
- "updated_at": "2026-12-16T17:51:15+09:00",
- "count": 11437,
+ "updated_at": "2026-12-16T18:46:33+09:00",
+ "count": 11476,
  "articles": [
+  {
+   "title": "[기업] LG전자, 4색 광원·컬러필터 결합한 차세대 TV 공개",
+   "link": "https://www.ytn.co.kr/_ln/0102_202612161845486873",
+   "published_at": "2026-12-16T18:45:00+09:00",
+   "queries": [
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-16T18:46:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "음성군, 농업 혁신 선도 지자체 우뚝",
+   "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1118202",
+   "published_at": "2026-12-16T18:42:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-16T18:46:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "침대 100개가 공연장에 깔린다…'막스 리히터' 첫 내한",
+   "link": "https://www.newsis.com/view/NISX20261216_0003912137",
+   "published_at": "2026-12-16T18:39:00+09:00",
+   "queries": [
+    "페스티벌 라인업"
+   ],
+   "collected_at": "2026-12-16T18:46:33+09:00",
+   "event_start": "2027-03-19",
+   "event_end": null
+  },
+  {
+   "title": "아이온2, 크리스마스 맞이 콘텐츠 업데이트",
+   "link": "https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1785765",
+   "published_at": "2026-12-16T18:38:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-16T18:46:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "진주시, 혁신도시 이전공공기관 실무협의회 열어",
+   "link": "http://www.gndomin.com/news/articleView.html?idxno=501375",
+   "published_at": "2026-12-16T18:38:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-16T18:46:33+09:00",
+   "event_start": null,
+   "event_end": "2026-12-20"
+  },
+  {
+   "title": "근대5종·골프 등 9개 종목, 2032 올림픽서 야구 등과 생존 경쟁",
+   "link": "http://www.gndomin.com/news/articleView.html?idxno=501271",
+   "published_at": "2026-12-16T18:37:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-16T18:46:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[리뷰] 첫인상부터 강렬하다. 매력적인 아트에 추리의 깊이 더한 탐정 ...",
+   "link": "https://game.donga.com/125633/",
+   "published_at": "2026-12-16T18:36:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-16T18:46:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "음반 '진은숙', 프랑스 '디아파종 도르' 현대음악 부문 수상",
+   "link": "http://www.gndomin.com/news/articleView.html?idxno=501308",
+   "published_at": "2026-12-16T18:36:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-16T18:46:33+09:00",
+   "event_start": "2026-12-16",
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 생활가전 B2B 전략 결실…美 기업 고객 늘린다",
+   "link": "https://www.bloter.net/news/articleView.html?idxno=681597",
+   "published_at": "2026-12-16T18:33:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-16T18:46:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[12월 16일] 아이온2, 크리스마스 시즌 업데이트 등 게임 업계 핫클립",
+   "link": "https://www.gameple.co.kr/news/articleView.html?idxno=217281",
+   "published_at": "2026-12-16T18:28:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-16T18:46:33+09:00",
+   "event_start": "2026-12-16",
+   "event_end": null
+  },
+  {
+   "title": "신차급 변화로 돌아온 '더 뉴 싼타페' 최초 공개… 차세대 하이브리드·...",
+   "link": "https://www.maxmovie.com/news/articleView.html?idxno=503504",
+   "published_at": "2026-12-16T18:24:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-16T18:46:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "또래오래, 신메뉴 ‘추억의 통닭’ 900원에 즐긴다",
+   "link": "https://www.fntimes.com/html/view.php?ud=20261216182207941dd55077bc2_18",
+   "published_at": "2026-12-16T18:24:00+09:00",
+   "queries": [
+    "신메뉴 출시"
+   ],
+   "collected_at": "2026-12-16T18:46:33+09:00",
+   "event_start": "2026-12-14",
+   "event_end": null
+  },
+  {
+   "title": "버거킹, '솔티드 카라멜 피칸 파이로얄' 출시... 올데이스낵 할인 혜택...",
+   "link": "https://www.ggilbo.com/news/articleView.html?idxno=1200051",
+   "published_at": "2026-12-16T18:24:00+09:00",
+   "queries": [
+    "신메뉴 출시",
+    "버거 신메뉴"
+   ],
+   "collected_at": "2026-12-16T18:46:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "누적 관람객 644만 명 돌파한 광안리 드론쇼… 광안리해수욕장, '2026 한...",
+   "link": "https://www.bzeronews.com/news/articleView.html?idxno=826897",
+   "published_at": "2026-12-16T18:24:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-16T18:46:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "대형마트 설 선물 예약 돌입… 얇아진 지갑에 ‘실속형’ 늘렸다",
+   "link": "https://www.fnnews.com/news/202612161821034937",
+   "published_at": "2026-12-16T18:22:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-16T18:46:33+09:00",
+   "event_start": "2027-02-07",
+   "event_end": null
+  },
+  {
+   "title": "CJ온스타일, '라방' 역량 살려 '청년 사장' 키운다",
+   "link": "http://www.srtimes.kr/news/articleView.html?idxno=220570",
+   "published_at": "2026-12-16T18:20:00+09:00",
+   "queries": [
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-16T18:46:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "국립금오공대 총장, 학생들에게 직접 배식하며 소통…'천원의 아침밥'",
+   "link": "https://www.hidomin.com/news/articleView.html?idxno=734179",
+   "published_at": "2026-12-16T18:20:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-16T18:46:33+09:00",
+   "event_start": "2026-09-01",
+   "event_end": null
+  },
+  {
+   "title": "넷마블 '레이븐2', 1대1 토너먼트 '아레나' 등 대규모 업데이트",
+   "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636797",
+   "published_at": "2026-12-16T18:18:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-16T18:46:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[게임 앤 플랫폼] 쌍석궁·혼령낫 든 새 클래스…게임업계 연말 업데이...",
+   "link": "https://www.seoultimes.news/news/article.html?no=2000103618",
+   "published_at": "2026-12-16T18:17:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-16T18:46:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "추억의 라그나로크에 새로운 세계를 더하다! '라그나로크 온라인 플러스...",
+   "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229124",
+   "published_at": "2026-12-16T18:16:00+09:00",
+   "queries": [
+    "사전 예약 시작",
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-16T18:46:33+09:00",
+   "event_start": "2027-02-25",
+   "event_end": null
+  },
+  {
+   "title": "유한킴벌리, 크리넥스 보습에센스 윈터 에디션 선봬",
+   "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216654",
+   "published_at": "2026-12-16T18:14:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-16T18:46:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "북구 ‘주민주권도시 조성’ 39개 공약사업 확정",
+   "link": "http://www.jndn.com/article.php?aid=1797412210445114068",
+   "published_at": "2026-12-16T18:14:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-16T18:46:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[ICT 종합] 엔에이치엔링크 및 IPX 소식 외",
+   "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=63243",
+   "published_at": "2026-12-16T18:12:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "팝업스토어 오픈 예정",
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-16T18:46:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "데이브레이크 “19년 차 장수 비결? 의견 충돌 땐 살짝 미루면 평화가 ...",
+   "link": "https://sports.khan.co.kr/article/202612161810003?pt=nv",
+   "published_at": "2026-12-16T18:11:00+09:00",
+   "queries": [
+    "페스티벌 라인업"
+   ],
+   "collected_at": "2026-12-16T18:46:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[게임뉴스] 펄어비스 및 쿠카게임즈 소식 외",
+   "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=63256",
+   "published_at": "2026-12-16T18:10:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개",
+    "사전 예약 시작",
+    "한정 메뉴 출시",
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-16T18:46:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "커피 전문점에서 어묵탕·홍삼차까지…메가MGC커피, 메뉴 영역 확장",
+   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095789",
+   "published_at": "2026-12-16T18:10:00+09:00",
+   "queries": [
+    "신메뉴 출시",
+    "커피 신메뉴"
+   ],
+   "collected_at": "2026-12-16T18:46:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'사업지주사 전환' 동아제약, 성장과 분배 병행…3차 주주환원책 검토",
+   "link": "https://daily.hankooki.com/news/articleView.html?idxno=1436212",
+   "published_at": "2026-12-16T18:04:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-16T18:46:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[카드] 하나금융, 발달장애인 작품 담은 '이디야카드' 출시",
+   "link": "http://www.newsprime.co.kr/news/article.html?no=759038",
+   "published_at": "2026-12-16T18:04:00+09:00",
+   "queries": [
+    "콜라보 출시"
+   ],
+   "collected_at": "2026-12-16T18:46:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "현대차, 주력 SUV 상품성 높이고 전동화 경쟁력 강화한다",
+   "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196388",
+   "published_at": "2026-12-16T18:02:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-16T18:46:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "미니소, CGV와 손잡고 마블 팬심 공략…'어벤져스: 둠스데이' 키링 3종 ...",
+   "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196435",
+   "published_at": "2026-12-16T18:02:00+09:00",
+   "queries": [
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-16T18:46:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "닌텐도, 저품질·모방 AI 게임에 칼 뺐다… e숍서 퇴출 예고",
+   "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003563",
+   "published_at": "2026-12-16T18:00:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-16T18:46:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "거실탈환 노리는 TV… 삼성·LG 'AI 차별화'로 승부수",
+   "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261217010006913",
+   "published_at": "2026-12-16T17:58:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-16T18:46:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "AI 품고 컴백 '더 뉴 싼타페'…중형SUV 첫 차세대 하이브리드 장착",
+   "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261217010006911",
+   "published_at": "2026-12-16T17:58:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-16T18:46:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "내수 한파 속 싼타페 새 단장…현대차, 안방·북미 투트랙",
+   "link": "https://www.sentv.co.kr/article/view/sentv202612160082",
+   "published_at": "2026-12-16T17:56:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-16T18:46:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "창고43, 올해 인기 메뉴 1위 '창고스페셜'…숙성 한우·제철 메뉴 인기",
+   "link": "https://www.ngetnews.com/news/articleView.html?idxno=557156",
+   "published_at": "2026-12-16T17:56:00+09:00",
+   "queries": [
+    "신메뉴 출시"
+   ],
+   "collected_at": "2026-12-16T18:46:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "한국지엠 미래대응 2028 위원회 출범 “노동자·지역사회 배제한 2018년 ...",
+   "link": "https://vop.co.kr/A00001698103.html",
+   "published_at": "2026-12-16T17:54:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-16T18:46:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "스마일게이트, 카제나 이용자와 결식 아동 돕는다",
+   "link": "https://www.getnews.co.kr/news/articleView.html?idxno=890993",
+   "published_at": "2026-12-16T17:54:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-16T18:46:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "BL 드라마로 팔로워 대박 난 배우, 中 팬미팅 취소 \"불가항력적인 사유...",
+   "link": "https://www.tvreport.co.kr/star/article/1099169/",
+   "published_at": "2026-12-16T17:54:00+09:00",
+   "queries": [
+    "티켓 오픈",
+    "팬미팅 예매"
+   ],
+   "collected_at": "2026-12-16T18:46:33+09:00",
+   "event_start": "2027-01-02",
+   "event_end": null
+  },
   {
    "title": "한과에 꽂힌 게임사, 민화에 빠진 패션업계",
    "link": "https://www.hankyung.com/article/2026121645831",
@@ -18,7 +446,8 @@
    "link": "https://biz.heraldcorp.com/article/10971624?ref=naver",
    "published_at": "2026-12-16T17:51:00+09:00",
    "queries": [
-    "팝업스토어 오픈 예정"
+    "팝업스토어 오픈 예정",
+    "팝업스토어 오픈"
    ],
    "collected_at": "2026-12-16T17:51:15+09:00",
    "event_start": null,
@@ -77,6 +506,17 @@
     "출시 기념 이벤트"
    ],
    "collected_at": "2026-12-16T17:51:15+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "고궁 한복 물결에서 명동 성탄 불빛까지…눈으로 확인한 '방한객 2000만...",
+   "link": "https://www.korea.kr/news/reporterView.do?newsId=148977957&call_from=naver_news",
+   "published_at": "2026-12-16T17:50:00+09:00",
+   "queries": [
+    "연말 세일"
+   ],
+   "collected_at": "2026-12-16T18:46:33+09:00",
    "event_start": null,
    "event_end": null
   },
