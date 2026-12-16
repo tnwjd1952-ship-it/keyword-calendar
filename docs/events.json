@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T04:15:48+09:00",
+ "updated_at": "2026-12-17T05:02:11+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -27,7 +27,7 @@
   {
    "rank": 3,
    "keyword": "스트레이 스트레이 키즈",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 13,
    "link": "http://www.joynews24.com/view/2037056",
@@ -89,12 +89,12 @@
   },
   {
    "rank": 10,
-   "keyword": "삼성전자 갤럭시 로봇 매진",
+   "keyword": "삼성전자 갤럭시 갤럭시코퍼레이션 로봇",
    "change": "new",
    "diff": 0,
    "articles": 9,
    "link": "https://www.news1.kr/industry/general-industry/6385877",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%20%EB%A1%9C%EB%B4%87%20%EB%A7%A4%EC%A7%84"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%EC%BD%94%ED%8D%BC%EB%A0%88%EC%9D%B4%EC%85%98%20%EB%A1%9C%EB%B4%87"
   }
  ],
  "events": [
@@ -884,7 +884,7 @@
    "last_seen": "2026-12-16",
    "limited": "상시",
    "has_date": false,
-   "article_count": 10,
+   "article_count": 14,
    "link": "http://www.osen.co.kr/article/G1112923944",
    "articles": [
     {
@@ -914,20 +914,20 @@
    "recent_articles": 10,
    "signal": 0,
    "spread": false,
-   "score": 35,
+   "score": 39,
    "reasons": [
-    "기사 10건"
+    "기사 14건"
    ],
    "important": false
   },
   {
-   "id": "99c6049964",
-   "brand": "KSPO",
+   "id": "25614ddb72",
+   "brand": "아이브",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[KSPO] 아이브, 2027년 KSPO 돔 앙코르 콘서트…",
+   "title": "[아이브] 2027년 KSPO 돔 앙코르 콘서트…",
    "date": "2026-12-16",
    "end": "2026-12-31",
    "first_seen": "2026-12-11",
@@ -1245,13 +1245,13 @@
    "important": false
   },
   {
-   "id": "b4a84150ad",
-   "brand": "영훈",
+   "id": "7e4d113c57",
+   "brand": "더보이즈",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[영훈] 더보이즈 영훈, 한중일 단독 팬미팅 연다",
+   "title": "[더보이즈] 영훈, 한중일 단독 팬미팅 연다",
    "date": "2026-12-18",
    "end": null,
    "first_seen": "2026-12-11",
@@ -1391,13 +1391,13 @@
    "important": false
   },
   {
-   "id": "9576c4aa9b",
-   "brand": "마지막",
+   "id": "4009bc9661",
+   "brand": "뮤지컬",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[마지막] 겨울왕국",
+   "title": "[뮤지컬] 겨울왕국",
    "date": "2026-12-23",
    "end": "2027-03-01",
    "first_seen": "2026-12-14",
@@ -1535,6 +1535,59 @@
    "important": true
   },
   {
+   "id": "be30a682e6",
+   "brand": "전석",
+   "ip": null,
+   "round": 2,
+   "group": "공연",
+   "category": "공연·티켓",
+   "title": "[전석] 변우석, 서울 앙코르 팬미팅도 전석 매진…강력한…",
+   "date": "2026-12-30",
+   "end": null,
+   "first_seen": "2026-11-13",
+   "last_seen": "2026-12-08",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 5,
+   "link": "https://enter.etoday.co.kr/news/view/305164",
+   "articles": [
+    {
+     "title": "변우석, 서울 앙코르 팬미팅도 전석 매진…강력한 티켓 파워",
+     "link": "https://www.news1.kr/entertain/celebrity-topic/6379529"
+    },
+    {
+     "title": "변우석 ‘2026 MBC 연기대상’ 불참→시상식 당일 개최 팬미팅 전석 매진",
+     "link": "https://www.newsen.com/news_view.php?uid=202612081105250310"
+    },
+    {
+     "title": "변우석, 서울 앙코르 팬미팅 전석 매진…시제석까지 '완판'",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=788087"
+    },
+    {
+     "title": "DAY6, 연말 360도 콘서트 ‘The Present' 전석 매진 [공식]",
+     "link": "http://www.osen.co.kr/article/G1112913320"
+    },
+    {
+     "title": "성시경, 연말 콘서트 ‘성시경’ 전석 매진 \"티켓 파워\"",
+     "link": "https://enter.etoday.co.kr/news/view/305164"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 0,
+   "signal": 50,
+   "spread": true,
+   "score": 96,
+   "reasons": [
+    "확산",
+    "일정 확정",
+    "기사 5건",
+    "후속 차수"
+   ],
+   "important": false
+  },
+  {
    "id": "3890018b54",
    "brand": "전석",
    "ip": null,
@@ -1589,58 +1642,6 @@
     "baseline": 0.02,
     "ratio": 0.06
    },
-   "important": false
-  },
-  {
-   "id": "f85af2069c",
-   "brand": "매진",
-   "ip": null,
-   "round": 2,
-   "group": "공연",
-   "category": "공연·티켓",
-   "title": "[매진] 변우석, 서울 앙코르 팬미팅도 전석 매진…강력한…",
-   "date": "2026-12-30",
-   "end": null,
-   "first_seen": "2026-11-13",
-   "last_seen": "2026-12-08",
-   "limited": "상시",
-   "has_date": true,
-   "article_count": 5,
-   "link": "https://enter.etoday.co.kr/news/view/305164",
-   "articles": [
-    {
-     "title": "변우석, 서울 앙코르 팬미팅도 전석 매진…강력한 티켓 파워",
-     "link": "https://www.news1.kr/entertain/celebrity-topic/6379529"
-    },
-    {
-     "title": "변우석 ‘2026 MBC 연기대상’ 불참→시상식 당일 개최 팬미팅 전석 매진",
-     "link": "https://www.newsen.com/news_view.php?uid=202612081105250310"
-    },
-    {
-     "title": "변우석, 서울 앙코르 팬미팅 전석 매진…시제석까지 '완판'",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=788087"
-    },
-    {
-     "title": "DAY6, 연말 360도 콘서트 ‘The Present' 전석 매진 [공식]",
-     "link": "http://www.osen.co.kr/article/G1112913320"
-    },
-    {
-     "title": "성시경, 연말 콘서트 ‘성시경’ 전석 매진 \"티켓 파워\"",
-     "link": "https://enter.etoday.co.kr/news/view/305164"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 50,
-   "spread": true,
-   "score": 76,
-   "reasons": [
-    "확산",
-    "일정 확정",
-    "기사 5건"
-   ],
    "important": false
   },
   {
@@ -2015,13 +2016,13 @@
    "important": false
   },
   {
-   "id": "95e390cf76",
-   "brand": "매진",
+   "id": "216777c3f6",
+   "brand": "키라스",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[키라스] 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -2058,9 +2059,9 @@
     "기사 3건"
    ],
    "trend": {
-    "latest": 0.02,
-    "baseline": 0.02,
-    "ratio": 0.04
+    "latest": 2.41,
+    "baseline": 1.96,
+    "ratio": 1.23
    },
    "important": false
   }

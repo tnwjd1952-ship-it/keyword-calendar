@@ -1,7 +1,40 @@
 {
- "updated_at": "2026-12-17T04:13:56+09:00",
- "count": 11575,
+ "updated_at": "2026-12-17T05:00:19+09:00",
+ "count": 11578,
  "articles": [
+  {
+   "title": "‘글로벌 대세’ 안효섭, 서울 팬미팅 ‘In Orbit’ 내년 1월 개최",
+   "link": "https://sports.khan.co.kr/article/202612170454003?pt=nv",
+   "published_at": "2026-12-17T04:55:00+09:00",
+   "queries": [
+    "팬미팅 예매"
+   ],
+   "collected_at": "2026-12-17T05:00:19+09:00",
+   "event_start": "2026-12-23",
+   "event_end": null
+  },
+  {
+   "title": "슬로우베드, ‘이브닝 모션’ 무인체험룸 오픈",
+   "link": "https://sports.khan.co.kr/article/202612170422003?pt=nv",
+   "published_at": "2026-12-17T04:23:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-17T05:00:19+09:00",
+   "event_start": null,
+   "event_end": "2026-12-31"
+  },
+  {
+   "title": "고대와 현대가 교차하는 그리스의 심장, 아테네",
+   "link": "https://www.tournews21.com/news/articleView.html?idxno=150488",
+   "published_at": "2026-12-17T04:16:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-17T05:00:19+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "\"신차급 환골탈태로 돌아왔다\"… 현대차, 차세대 하이브리드·AI 품은 '더...",
    "link": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93243",
