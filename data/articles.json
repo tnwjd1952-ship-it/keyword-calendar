@@ -1,7 +1,131 @@
 {
- "updated_at": "2026-12-16T22:51:11+09:00",
- "count": 11537,
+ "updated_at": "2026-12-16T23:45:30+09:00",
+ "count": 11548,
  "articles": [
+  {
+   "title": "BMW iX3, '2026 올해의 안전한 차' 선정⋯ 전기차 안전성도 최고 등급",
+   "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603085",
+   "published_at": "2026-12-16T23:46:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-16T23:45:30+09:00",
+   "event_start": "2026-07-08",
+   "event_end": null
+  },
+  {
+   "title": "네이버 '버드' 참전으로 완성된 韓 AI 에이전트시장 대진표···핵심은?",
+   "link": "https://www.globale.co.kr/news/articleView.html?idxno=42299",
+   "published_at": "2026-12-16T23:42:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-16T23:45:30+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[패트롤] 전남광주-서구-북구-광산구-남구",
+   "link": "https://www.ekn.kr/web/view.php?key=20261216022084225",
+   "published_at": "2026-12-16T23:42:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-16T23:45:30+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"사람만 모으면 성공?\"... 숫자로 본 뷰티 팝업스토어의 성공 조건",
+   "link": "https://www.meconomynews.com/news/articleView.html?idxno=204973",
+   "published_at": "2026-12-16T23:34:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-16T23:45:30+09:00",
+   "event_start": "2026-11-13",
+   "event_end": "2026-12-17"
+  },
+  {
+   "title": "올해 뷰티 팝업 34.3% 증가... '성수동 중심' 마케팅 공식도 달라졌다",
+   "link": "https://www.meconomynews.com/news/articleView.html?idxno=204972",
+   "published_at": "2026-12-16T23:20:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-16T23:45:30+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "애플 시리 AI 무료 한도, 연구자 테스트서 320건→20건…50GB 요금제는 한...",
+   "link": "https://www.wikitree.co.kr/articles/1183889",
+   "published_at": "2026-12-16T23:10:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-16T23:45:30+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "데이블, AI 검색이 언론사에 가져온 트래픽은 얼마나 될까…‘GEO 대시보...",
+   "link": "https://www.venturesquare.net/1137964/",
+   "published_at": "2026-12-16T23:08:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-16T23:45:30+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "캐릭터 IP 전문점, 강남·명동까지 보폭 넓힌다",
+   "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229685",
+   "published_at": "2026-12-16T23:00:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-16T23:45:30+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[현장르포] 판단을 키워주는 비서인가, 판단을 가로채는 내시인가… \"악...",
+   "link": "https://kr.aving.net/news/articleView.html?idxno=1818314",
+   "published_at": "2026-12-16T23:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-16T23:45:30+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "또래오래, 신메뉴 '추억의 통닭' 반마리 900원 행사",
+   "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56055",
+   "published_at": "2026-12-16T22:56:00+09:00",
+   "queries": [
+    "신메뉴 출시"
+   ],
+   "collected_at": "2026-12-16T23:45:30+09:00",
+   "event_start": "2026-12-14",
+   "event_end": null
+  },
+  {
+   "title": "\"입점 넘어 현지 시장 안착\"... K뷰티 브랜드, 글로벌 영토 확장 가속도",
+   "link": "https://www.meconomynews.com/news/articleView.html?idxno=204970",
+   "published_at": "2026-12-16T22:52:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "팝업스토어 오픈 예정",
+    "블랙프라이데이"
+   ],
+   "collected_at": "2026-12-16T23:45:30+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "약국 넘어 생활 채널로… 제약사 '두 번째 판로' 실험",
    "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261216010006818",
