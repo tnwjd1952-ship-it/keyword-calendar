@@ -1,7 +1,416 @@
 {
- "updated_at": "2026-12-17T08:00:05+09:00",
- "count": 11632,
+ "updated_at": "2026-12-17T08:35:20+09:00",
+ "count": 11668,
  "articles": [
+  {
+   "title": "[김대호-진단] 애플-마이크론...반도체 메모리 동맹",
+   "link": "https://www.g-enews.com/view.php?ud=202612170830533882906806b77b_1",
+   "published_at": "2026-12-17T08:34:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-17T08:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[2027 게임업계 전망②] 신작 출시에 엇갈린 희비...컴투스·카겜, 실적...",
+   "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372240",
+   "published_at": "2026-12-17T08:32:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-17T08:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "후지필름, 4020만 화소 미러리스 'X-T6' 국내 출시",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01872886645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "published_at": "2026-12-17T08:32:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-17T08:35:20+09:00",
+   "event_start": null,
+   "event_end": "2027-01-31"
+  },
+  {
+   "title": "[패밀리오피스 고객을 잡아라⑤] 하나증권 'THE H1 W' 쇼핑하던 곳에서 ...",
+   "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454560",
+   "published_at": "2026-12-17T08:30:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-17T08:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "김선호·이제훈, 연극 '오픈 더 도어' 응원",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16302808",
+   "published_at": "2026-12-17T08:30:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-17T08:35:20+09:00",
+   "event_start": "2027-01-05",
+   "event_end": null
+  },
+  {
+   "title": "이마트, 스타필드마켓 광명점-이마트 동청주점 연달아 오픈",
+   "link": "https://biz.heraldcorp.com/article/10972059?ref=naver",
+   "published_at": "2026-12-17T08:28:00+09:00",
+   "queries": [
+    "다이소 뷰티 한정"
+   ],
+   "collected_at": "2026-12-17T08:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "컴투스홀딩스, 신작 MMORPG '아스발드: 잔영' 글로벌 사전예약",
+   "link": "https://www.cstimes.com/news/articleView.html?idxno=732222",
+   "published_at": "2026-12-17T08:28:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-17T08:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "현대카드, NOL과 프리미엄 카드 출시…여행·여가 혜택 강화",
+   "link": "https://www.ajunews.com/view/20261217081709880",
+   "published_at": "2026-12-17T08:28:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-17T08:35:20+09:00",
+   "event_start": null,
+   "event_end": "2027-02-15"
+  },
+  {
+   "title": "얼음물 즐기는 미국 식탁 겨냥..삼성전자, CES서 북미 특화 주방가전 공...",
+   "link": "https://kpenews.com/View.aspx?No=4362314",
+   "published_at": "2026-12-17T08:26:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-17T08:35:20+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES 2027서 ‘AI 비전·6.8형 스크린’ 북미 특화 주방가전 공...",
+   "link": "https://www.sportsseoul.com/news/read/1657126?ref=naver",
+   "published_at": "2026-12-17T08:25:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-17T08:35:20+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
+  {
+   "title": "6.8형 스크린·끓음 감지 센서…삼성전자, 2027년형 북미 주방가전 첫선",
+   "link": "https://www.pointe.co.kr/news/articleView.html?idxno=89433",
+   "published_at": "2026-12-17T08:24:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-17T08:35:20+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, ‘CES 2027’서 북미 특화 주방가전 선보여",
+   "link": "https://www.busan.com/view/busan/view.php?code=2026121708181630216",
+   "published_at": "2026-12-17T08:24:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-17T08:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "매콤한 맛 더해 돌아온 노브랜드 버거 '트리플 맥앤치즈', 8만개 판매 돌...",
+   "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322268",
+   "published_at": "2026-12-17T08:24:00+09:00",
+   "queries": [
+    "신메뉴 출시",
+    "버거 신메뉴"
+   ],
+   "collected_at": "2026-12-17T08:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "오픈 더 도어, 김선호·이제훈·윤계상 응원 릴레이",
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612170086",
+   "published_at": "2026-12-17T08:24:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-17T08:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "타임스퀘어, '윈터 시즌오프'서 패션·잡화 최대 78% 할인",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=790448",
+   "published_at": "2026-12-17T08:24:00+09:00",
+   "queries": [
+    "연말 세일",
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-17T08:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"오전 7시 카운터 앞으로\"…맥도날드 '치이카와' 2차전 막 올랐다",
+   "link": "https://www.newsis.com/view/NISX20261217_0003912417",
+   "published_at": "2026-12-17T08:23:00+09:00",
+   "queries": [
+    "굿즈 오픈런",
+    "굿즈 품절 대란",
+    "협업 굿즈 출시",
+    "해피밀 출시"
+   ],
+   "collected_at": "2026-12-17T08:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"다이소, 너 떨고 있니\"…마사지건도 5000원, 온라인 접수 예고",
+   "link": "https://www.hankyung.com/article/202612175184g",
+   "published_at": "2026-12-17T08:22:00+09:00",
+   "queries": [
+    "다이소 뷰티 한정",
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-17T08:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'CES 2027' 삼성전자, 북미 특화 주방가전 대거 공개",
+   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096119",
+   "published_at": "2026-12-17T08:22:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-17T08:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "현대카드, NOL 제휴 카드 2종 출시…여행·여가 포인트 혜택 강화",
+   "link": "https://www.ziksir.com/news/articleView.html?idxno=157304",
+   "published_at": "2026-12-17T08:22:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-17T08:35:20+09:00",
+   "event_start": null,
+   "event_end": "2027-02-15"
+  },
+  {
+   "title": "김선호·이제훈·차학연·윤계상 등 연극 '오픈 더 도어' 응원 영상 공개",
+   "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=604656",
+   "published_at": "2026-12-17T08:22:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-17T08:35:20+09:00",
+   "event_start": "2027-01-05",
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES 2027서 북미 맞춤형 AI 냉장고·인덕션 공개",
+   "link": "https://www.gpkorea.com/news/articleView.html?idxno=149717",
+   "published_at": "2026-12-17T08:20:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-17T08:35:20+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
+  {
+   "title": "위버스, 인도 아티스트 품었다…아시아 전역으로 보폭 확대",
+   "link": "https://www.sportsworldi.com/newsView/20261217503359",
+   "published_at": "2026-12-17T08:16:00+09:00",
+   "queries": [
+    "페스티벌 라인업"
+   ],
+   "collected_at": "2026-12-17T08:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "김선호·이제훈·윤계상, 연극 '오픈 더 도어' 응원…\"저도 꼭 보러 갈 ...",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=790440",
+   "published_at": "2026-12-17T08:14:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-17T08:35:20+09:00",
+   "event_start": "2027-01-05",
+   "event_end": null
+  },
+  {
+   "title": "북미 주방 환경에 맞춘 AI 비전·고화력 인덕션…삼성전자, CES 2027서 특...",
+   "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97913",
+   "published_at": "2026-12-17T08:12:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-17T08:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "세계적 셰프의 초콜릿 전문점 성수에…타로카드 담은 파이도 출시 [쿠킹...",
+   "link": "https://www.joongang.co.kr/article/25488356",
+   "published_at": "2026-12-17T08:11:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "협업 굿즈 출시",
+    "팝업스토어 오픈 예정",
+    "한정 메뉴 출시",
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-17T08:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성웰스토리, 2027년 F&B 트렌드 9대 키워드 선정…AI·대체식품 주목",
+   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095798",
+   "published_at": "2026-12-17T08:10:00+09:00",
+   "queries": [
+    "커피 신메뉴"
+   ],
+   "collected_at": "2026-12-17T08:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "3년 만에 돌아온 '더 뉴 싼타페'…디자인·편의사양 등 신차급 변화 담...",
+   "link": "https://www.thepublic.kr/news/articleView.html?idxno=331911",
+   "published_at": "2026-12-17T08:08:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-17T08:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "광안리해수욕장·M 드론라이트쇼 ‘2026 한국관광의 별’ 올해의 관광지...",
+   "link": "https://www.geconomy.co.kr/news/article.html?no=327007",
+   "published_at": "2026-12-17T08:08:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-17T08:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "러브 액츄얼리, 20일 원소윤·최다은 GV",
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612170061",
+   "published_at": "2026-12-17T08:06:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "팝업스토어 오픈 예정"
+   ],
+   "collected_at": "2026-12-17T08:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "홍지윤, 첫 단독 콘서트 오늘 티켓 오픈",
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612170062",
+   "published_at": "2026-12-17T08:06:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-17T08:35:20+09:00",
+   "event_start": "2027-01-30",
+   "event_end": null
+  },
+  {
+   "title": "아이들 미연, 데뷔 첫 단독 팬콘...팬들과의 특별한 생일",
+   "link": "https://www.mediapen.com/news/view/1145299",
+   "published_at": "2026-12-17T08:06:00+09:00",
+   "queries": [
+    "팬미팅 예매"
+   ],
+   "collected_at": "2026-12-17T08:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"물류센터\"… 성수기 준비를 위한 비즈니스가 해야 할 6가지",
+   "link": "http://www.digitalbizon.com/news/articleView.html?idxno=2344492",
+   "published_at": "2026-12-17T08:06:00+09:00",
+   "queries": [
+    "블랙프라이데이"
+   ],
+   "collected_at": "2026-12-17T08:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "내용증명 후 갈아타영까지…무신사vs올리브영 사태 점입가경",
+   "link": "http://www.segyebiz.com/newsView/20261217503197?OutUrl=naver",
+   "published_at": "2026-12-17T08:04:00+09:00",
+   "queries": [
+    "굿즈 오픈런"
+   ],
+   "collected_at": "2026-12-17T08:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "원주 송년콘서트, 예매 이틀 만에 전석 매진…31일 백운아트홀",
+   "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2505249",
+   "published_at": "2026-12-17T08:03:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-17T08:35:20+09:00",
+   "event_start": "2027-01-11",
+   "event_end": null
+  },
+  {
+   "title": "무신사, 유즈드 페스티벌 개최…9개 브랜드 재고 최대 90% 할인",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515022",
+   "published_at": "2026-12-17T08:02:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-17T08:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "매머드커피, 뱅쇼·군고구마·초콜릿 활용한 ‘겨울 메뉴 3종’ 선봬",
+   "link": "https://www.mk.co.kr/article/12235725",
+   "published_at": "2026-12-17T08:01:00+09:00",
+   "queries": [
+    "신메뉴 출시",
+    "한정 메뉴 출시",
+    "커피 신메뉴"
+   ],
+   "collected_at": "2026-12-17T08:35:20+09:00",
+   "event_start": "2026-12-17",
+   "event_end": "2026-12-18"
+  },
   {
    "title": "블리쉐던, 신세계백화점 본점서 연말 팝업스토어 오픈 예정…신제품 룸...",
    "link": "https://www.gukjenews.com/news/articleView.html?idxno=3783947",
@@ -41,7 +450,8 @@
    "link": "https://www.banronbodo.com/news/articleView.html?idxno=33565",
    "published_at": "2026-12-17T08:00:00+09:00",
    "queries": [
-    "출시 기념 이벤트"
+    "출시 기념 이벤트",
+    "스타벅스 증정"
    ],
    "collected_at": "2026-12-17T08:00:05+09:00",
    "event_start": null,
