@@ -1,7 +1,279 @@
 {
- "updated_at": "2026-12-17T05:00:19+09:00",
- "count": 11578,
+ "updated_at": "2026-12-17T06:11:22+09:00",
+ "count": 11601,
  "articles": [
+  {
+   "title": "美, 틱톡 샵 ‘블프’ ‘사먼’ 매출 전년比 84% ↑",
+   "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336740",
+   "published_at": "2026-12-17T06:10:00+09:00",
+   "queries": [
+    "블랙프라이데이"
+   ],
+   "collected_at": "2026-12-17T06:11:22+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "중국 코오롱스포츠, 매출 1조·순이익 2000억 고공행진…코오롱 배당 두...",
+   "link": "https://www.consumernews.co.kr/news/articleView.html?idxno=770653",
+   "published_at": "2026-12-17T06:10:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-17T06:11:22+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "아이폰 잇겠다던 애플 비전 프로…3년도 안 돼 단종되나[모닝폰]",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01285766645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "published_at": "2026-12-17T06:03:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-17T06:11:22+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "이마트, 성탄·연말 대목 정조준…이달만 3개점 몰아치기 출점",
+   "link": "https://www.newstopkorea.com/ko-kr/articles/49767",
+   "published_at": "2026-12-17T06:02:00+09:00",
+   "queries": [
+    "다이소 뷰티 한정"
+   ],
+   "collected_at": "2026-12-17T06:11:22+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[송년기획-2026 되돌아본 청도군] ③ 찾아오는 청도에서 머무는 청도로...",
+   "link": "https://www.ajunews.com/view/20261216183806453",
+   "published_at": "2026-12-17T06:02:00+09:00",
+   "queries": [
+    "연말 세일"
+   ],
+   "collected_at": "2026-12-17T06:11:22+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "이마트, 9일간 트레이더스·스타필드마켓·이마트 잇단 출점… 본업 경...",
+   "link": "https://www.viva100.com/article/20261216501345",
+   "published_at": "2026-12-17T06:02:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-17T06:11:22+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'하루 1000만원 낼 바엔 딴 동네로 가자'…성수동의 굴욕",
+   "link": "https://www.hankyung.com/article/2026121645601",
+   "published_at": "2026-12-17T06:01:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-17T06:11:22+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "가격 낮추고 AS망 넓히고…中 TV 공세에 삼성·LG 수성 과제",
+   "link": "https://www.dailian.co.kr/news/view/1728119/?sc=Naver",
+   "published_at": "2026-12-17T06:01:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-17T06:11:22+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "‘치이카와’ 사재기 논란에…맥도날드, 2차 판매 1인 4세트 제한 [똑똑...",
+   "link": "https://www.sedaily.com/article/20127631?ref=naver",
+   "published_at": "2026-12-17T06:01:00+09:00",
+   "queries": [
+    "해피밀 출시"
+   ],
+   "collected_at": "2026-12-17T06:11:22+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "편의점 트렌드 상품 품귀에… 앱 주문 ‘쑥’",
+   "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612151707280540447",
+   "published_at": "2026-12-17T06:00:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-17T06:11:22+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "이마트, 스타필드 마켓 광명점·동청주점 17~18일 개점...12월 3개 점포 ...",
+   "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56071",
+   "published_at": "2026-12-17T06:00:00+09:00",
+   "queries": [
+    "다이소 뷰티 한정"
+   ],
+   "collected_at": "2026-12-17T06:11:22+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "이마트, 9일간 3개 점포 연속 출점 … 스타필드 마켓 광명점·이마트 동...",
+   "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93913",
+   "published_at": "2026-12-17T06:00:00+09:00",
+   "queries": [
+    "다이소 뷰티 한정"
+   ],
+   "collected_at": "2026-12-17T06:11:22+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[2026 전자·전기 10대 뉴스] HBM4 쟁탈전→100조 클럽까지…격변의 AI 영...",
+   "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=307194",
+   "published_at": "2026-12-17T06:00:00+09:00",
+   "queries": [
+    "갤럭시 언팩",
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-17T06:11:22+09:00",
+   "event_start": "2026-07-22",
+   "event_end": null
+  },
+  {
+   "title": "- AI 시대, 실리콘밸리 CEO들이 다급하게 찾는 남자",
+   "link": "https://www.fortunekorea.co.kr/news/articleView.html?idxno=55143",
+   "published_at": "2026-12-17T06:00:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-17T06:11:22+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[2026 모빌리티 10대 뉴스] 현대차그룹, '피지컬 AI' 기업 도약…통합 대...",
+   "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=307159",
+   "published_at": "2026-12-17T06:00:00+09:00",
+   "queries": [
+    "신차 공개",
+    "페스티벌 라인업"
+   ],
+   "collected_at": "2026-12-17T06:11:22+09:00",
+   "event_start": "2027-05-14",
+   "event_end": null
+  },
+  {
+   "title": "공항버스 놓쳤다면…'차급 예약'으로 편도 쏘카 더 쉬워진다",
+   "link": "https://www.mt.co.kr/tech/2026/12/17/2026121617185548971",
+   "published_at": "2026-12-17T06:00:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-17T06:11:22+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[2026 유통 10대 뉴스] 포트폴리오 재편…생존 경쟁 본격화",
+   "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=307142",
+   "published_at": "2026-12-17T06:00:00+09:00",
+   "queries": [
+    "블랙프라이데이"
+   ],
+   "collected_at": "2026-12-17T06:11:22+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "롯데百, 주말 추위 앞두고 최대 80% 아우터 할인전",
+   "link": "https://www.newsis.com/view/NISX20261216_0003911940",
+   "published_at": "2026-12-17T06:00:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-17T06:11:22+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'근대5종·골프·하키 등 9개 종목' 2032 브리즈번 올림픽 정식 종목서 ...",
+   "link": "https://www.thesportstimes.co.kr/news/articleView.html?idxno=378427",
+   "published_at": "2026-12-17T05:55:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-17T06:11:22+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"떠나보내기 아쉬워\"…식품업계, 한정 메뉴 상시 판매 전환 이어져",
+   "link": "https://www.newsis.com/view/NISX20261216_0003912033",
+   "published_at": "2026-12-17T05:30:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-17T06:11:22+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "CJ ENM, IP·미디어·플랫폼·AI 기술 연계한 통합광고 경쟁력 선보여··...",
+   "link": "https://sports.khan.co.kr/article/202612170515003?pt=nv",
+   "published_at": "2026-12-17T05:16:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "뷰티 콜라보",
+    "콜라보 출시",
+    "콜라보 메뉴"
+   ],
+   "collected_at": "2026-12-17T06:11:22+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "4색 광원·컬러 필터 합쳤다… LG 프리미엄 ‘청록색 TV’",
+   "link": "https://www.seoul.co.kr/news/economy/industry/2026/12/17/20261217032005?wlog_tag3=naver",
+   "published_at": "2026-12-17T05:05:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-17T06:11:22+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[경제 단신] 한화오션, 중형 가스운반선 2척 수주 외",
+   "link": "https://www.segye.com/newsView/20261216516739?OutUrl=naver",
+   "published_at": "2026-12-17T05:02:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-17T06:11:22+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"작고 귀여운 건 우리도 있다\"…먼작귀 열풍에 자체 IP 앞세우는 식품업...",
+   "link": "https://www.newsis.com/view/NISX20261216_0003911589",
+   "published_at": "2026-12-17T05:00:00+09:00",
+   "queries": [
+    "협업 굿즈 출시",
+    "해피밀 출시"
+   ],
+   "collected_at": "2026-12-17T06:11:22+09:00",
+   "event_start": "2027-01-03",
+   "event_end": null
+  },
   {
    "title": "‘글로벌 대세’ 안효섭, 서울 팬미팅 ‘In Orbit’ 내년 1월 개최",
    "link": "https://sports.khan.co.kr/article/202612170454003?pt=nv",
@@ -126085,17 +126357,6 @@
    "published_at": "2026-09-18T09:28:00+09:00",
    "queries": [
     "짱구 콜라보"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00",
-   "event_start": null,
-   "event_end": null
-  },
-  {
-   "title": "'경기 없는 날'도 K리그 즐기도록…팝업 너머 꿈꾼다[K리그 IP사업팀 인...",
-   "link": "https://sports.hankooki.com/news/articleView.html?idxno=6939895",
-   "published_at": "2026-09-18T06:00:00+09:00",
-   "queries": [
-    "산리오 콜라보"
    ],
    "collected_at": "2026-12-03T21:51:14+09:00",
    "event_start": null,
