@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T23:49:12+09:00",
+ "updated_at": "2026-12-17T00:38:49+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -26,12 +26,12 @@
   },
   {
    "rank": 3,
-   "keyword": "키즈 스트레이 키즈",
-   "change": "same",
+   "keyword": "스트레이 스트레이 키즈",
+   "change": "new",
    "diff": 0,
    "articles": 13,
    "link": "http://www.joynews24.com/view/2037056",
-   "search": "https://search.naver.com/search.naver?where=news&query=%ED%82%A4%EC%A6%88%20%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%20%ED%82%A4%EC%A6%88"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%20%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%20%ED%82%A4%EC%A6%88"
   },
   {
    "rank": 4,
@@ -89,124 +89,15 @@
   },
   {
    "rank": 10,
-   "keyword": "삼성전자 갤럭시 갤럭시코퍼레이션 로봇",
+   "keyword": "삼성전자 갤럭시 로봇 매진",
    "change": "new",
    "diff": 0,
    "articles": 9,
    "link": "https://www.news1.kr/industry/general-industry/6385877",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%EC%BD%94%ED%8D%BC%EB%A0%88%EC%9D%B4%EC%85%98%20%EB%A1%9C%EB%B4%87"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%20%EB%A1%9C%EB%B4%87%20%EB%A7%A4%EC%A7%84"
   }
  ],
  "events": [
-  {
-   "id": "50722d7f45",
-   "brand": "세븐일레븐",
-   "ip": "헬로키티",
-   "round": null,
-   "group": "출시",
-   "category": "캐릭터",
-   "title": "[세븐일레븐×헬로키티] MD 출시",
-   "date": "2026-12-09",
-   "end": null,
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-09",
-   "limited": "수량한정",
-   "has_date": true,
-   "article_count": 23,
-   "link": "https://zdnet.co.kr/view/?no=20261209085157",
-   "articles": [
-    {
-     "title": "세븐일레븐, 헬로키티 크리스마스 굿즈 4종 출시",
-     "link": "https://www.ngetnews.com/news/articleView.html?idxno=556878"
-    },
-    {
-     "title": "세븐일레븐, 헬로키티 크리스마스 굿즈 4종 출시 … 캐릭터 상품 매출 ...",
-     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93515"
-    },
-    {
-     "title": "세븐일레븐, 캐릭터 상품 매출 350% 급증…헬로키티 굿즈 흥행 잇는다",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215936"
-    },
-    {
-     "title": "세븐일레븐, 캐릭터 상품 매출 350% 증가…헬로키티 굿즈 확대",
-     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7198046"
-    },
-    {
-     "title": "세븐일레븐, ‘헬로키티 크리스마스 기획 굿즈’ 4종 출시",
-     "link": "http://www.breaknews.com/1258155"
-    }
-   ],
-   "verified": true,
-   "collab": true,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 95,
-   "spread": true,
-   "score": 145,
-   "reasons": [
-    "확산",
-    "콜라보",
-    "한정",
-    "대형 IP·유통",
-    "캐릭터",
-    "일정 확정",
-    "기사 23건"
-   ],
-   "trend": {
-    "latest": 0.61,
-    "baseline": 0.48,
-    "ratio": 1.23
-   },
-   "important": true
-  },
-  {
-   "id": "47c6e4b269",
-   "brand": "아모레퍼시픽",
-   "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "뷰티",
-   "title": "[아모레퍼시픽] 에이피 뷰티, 안티에이징 클렌저 출…",
-   "date": "2026-12-09",
-   "end": null,
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 4,
-   "link": "https://hbnpress.com/news/view/1065573795055534",
-   "articles": [
-    {
-     "title": "아모레퍼시픽 에이피 뷰티, 프라임 리저브 클렌저 출시",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512616"
-    },
-    {
-     "title": "세안부터 안티에이징⋯아모레 에이피 뷰티, 프리미엄 클렌저 출시",
-     "link": "https://www.etoday.co.kr/news/view/2658831"
-    },
-    {
-     "title": "아모레퍼시픽 에이피 뷰티, 안티에이징 클렌저 출시…프라임 리저브 라...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630418"
-    },
-    {
-     "title": "아모레퍼시픽, ‘프라임 리저브 리트리니티 오일 인 젤 클렌저' 출시",
-     "link": "https://hbnpress.com/news/view/1065573795055534"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 15,
-   "spread": false,
-   "score": 48,
-   "reasons": [
-    "대형 IP·유통",
-    "뷰티",
-    "기사 4건"
-   ],
-   "important": false
-  },
   {
    "id": "87068faf14",
    "brand": "오뚜기",
@@ -313,13 +204,13 @@
    "important": true
   },
   {
-   "id": "4f958535c7",
-   "brand": "데뷔",
+   "id": "11d4b09b29",
+   "brand": "방민아",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[데뷔] 방민아, 데뷔 첫 단독 팬미팅 개최",
+   "title": "[방민아] 데뷔 첫 단독 팬미팅 개최",
    "date": "2026-12-10",
    "end": null,
    "first_seen": "2026-12-08",
@@ -355,6 +246,11 @@
     "일정 확정",
     "기사 3건"
    ],
+   "trend": {
+    "latest": 2.39,
+    "baseline": 2.55,
+    "ratio": 0.94
+   },
    "important": false
   },
   {
@@ -918,6 +814,156 @@
    "important": true
   },
   {
+   "id": "d310b468d0",
+   "brand": "현대자동차",
+   "ip": null,
+   "round": null,
+   "group": "발표",
+   "category": "테크",
+   "title": "[현대자동차] 더 뉴 싼타페",
+   "date": "2026-12-16",
+   "end": null,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-16",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 27,
+   "link": "https://www.lawissue.co.kr/view.php?ud=20261203090519577867191f6c6e_12",
+   "articles": [
+    {
+     "title": "H-엣지 라이팅에 '스테이 모드'까지…현대차, 더 뉴 싼타페 첫 공개",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=732129"
+    },
+    {
+     "title": "중형 SUV 새 얼굴 예고… 현대차, '더 뉴 싼타페' 티저 첫 공개",
+     "link": "https://kr.aving.net/news/articleView.html?idxno=1817874"
+    },
+    {
+     "title": "현대차, '더 뉴 싼타페' 티저 이미지 첫 공개",
+     "link": "http://www.breaknews.com/1256668"
+    },
+    {
+     "title": "현대차, 부분변경 '더 뉴 싼타페' 전·후면 티저 이미지 첫 공개",
+     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55510"
+    },
+    {
+     "title": "현대차 '더 뉴 싼타페' 첫 공개…H자 조명 바꾸고 디자인 다듬었다",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321480"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 1,
+   "signal": 10,
+   "spread": false,
+   "score": 60,
+   "reasons": [
+    "테크",
+    "일정 확정",
+    "기사 27건"
+   ],
+   "trend": {
+    "latest": 6.85,
+    "baseline": 6.31,
+    "ratio": 1.09
+   },
+   "important": true
+  },
+  {
+   "id": "692d3e1ce7",
+   "brand": "이영지",
+   "ip": null,
+   "round": null,
+   "group": "티켓팅",
+   "category": "공연·티켓",
+   "title": "[이영지] 이번 티켓팅도 다 죽자",
+   "date": "2026-12-16",
+   "end": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 14,
+   "link": "http://www.osen.co.kr/article/G1112923944",
+   "articles": [
+    {
+     "title": "이영지, 서울 앙코르 콘서트 앞두고 암표상에 \"이번 티켓팅도 다 죽자\"...",
+     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62292"
+    },
+    {
+     "title": "이영지, 콘서트 앞두고 암표상에 경고…“이번 티켓팅도 다 죽자”",
+     "link": "https://isplus.com/article/view/isp202612160080"
+    },
+    {
+     "title": "이영지, 암표상과 전쟁 선포 “이번 티켓팅도 다 죽자” [셀럽톡]",
+     "link": "http://www.celuvmedia.com/article.php?aid=1797399896532707005"
+    },
+    {
+     "title": "이영지, 콘서트 티켓 암표상 향한 경고… \"이번 티켓팅도 다 죽자\"",
+     "link": "https://www.hankookilbo.com/news/article/A2026121613340003170?did=NA"
+    },
+    {
+     "title": "이영지, 티켓팅 시작 전부터 암표상에 선전포고…\"이번에도 다 죽자\"",
+     "link": "https://www.tenasia.co.kr/article/2026121639024"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 10,
+   "signal": 0,
+   "spread": false,
+   "score": 39,
+   "reasons": [
+    "기사 14건"
+   ],
+   "important": false
+  },
+  {
+   "id": "25614ddb72",
+   "brand": "아이브",
+   "ip": null,
+   "round": 2,
+   "group": "공연",
+   "category": "공연·티켓",
+   "title": "[아이브] 2027년 KSPO 돔 앙코르 콘서트…",
+   "date": "2026-12-16",
+   "end": "2026-12-31",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "limited": "기간한정",
+   "has_date": true,
+   "article_count": 3,
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298833",
+   "articles": [
+    {
+     "title": "아이브, KSPO DOME서 월드투어 피날레…앙코르 공연 개최",
+     "link": "https://enter.etoday.co.kr/news/view/306531"
+    },
+    {
+     "title": "아이브, 내년 1월 KSPO DOME 재입성…월드투어 앙코르 3일간 개최",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789085"
+    },
+    {
+     "title": "아이브, 2027년 KSPO 돔 앙코르 콘서트 연다",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298833"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 0,
+   "signal": 10,
+   "spread": false,
+   "score": 30,
+   "reasons": [
+    "일정 확정",
+    "기사 3건"
+   ],
+   "important": false
+  },
+  {
    "id": "8cd53db338",
    "brand": "스타벅스",
    "ip": "헬로키티",
@@ -1084,57 +1130,6 @@
    "ongoing": true
   },
   {
-   "id": "3b68dfde5e",
-   "brand": "이마트",
-   "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "유통·식음료",
-   "title": "[이마트] 2027년 설 선물세트 사전예약 시작",
-   "date": "2026-12-17",
-   "end": "2027-01-27",
-   "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "limited": "기간한정",
-   "has_date": true,
-   "article_count": 18,
-   "link": "https://news.ifm.kr/news/articleView.html?idxno=487266",
-   "articles": [
-    {
-     "title": "이마트, 2027년 설 선물세트 사전예약 시작… 할인·상품권 혜택은?",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1199784"
-    },
-    {
-     "title": "이마트, '최대 600만원 상품권 혜택'…17일부터 설 선물세트 사전예약 전...",
-     "link": "http://www.bizwnews.com/news/articleView.html?idxno=155190"
-    },
-    {
-     "title": "이마트·롯데마트 17일부터 2027년 설 사전예약",
-     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367559"
-    },
-    {
-     "title": "이마트, 설 선물세트 사전예약 시작…행사카드 최대 50% 할인·상품권 6...",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000093507"
-    },
-    {
-     "title": "이마트, 2027년 설 선물세트 사전예약 시작",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124795"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 13,
-   "signal": 10,
-   "spread": false,
-   "score": 50,
-   "reasons": [
-    "일정 확정",
-    "기사 18건"
-   ],
-   "important": true
-  },
-  {
    "id": "712582fd20",
    "brand": "세븐일레븐",
    "ip": null,
@@ -1250,13 +1245,13 @@
    "important": false
   },
   {
-   "id": "b4a84150ad",
-   "brand": "영훈",
+   "id": "c5b683dec6",
+   "brand": "한중일",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[영훈] 더보이즈 영훈, 한중일 단독 팬미팅 연다",
+   "title": "[한중일] 더보이즈 영훈, 한중일 단독 팬미팅 연다",
    "date": "2026-12-18",
    "end": null,
    "first_seen": "2026-12-11",
@@ -1302,13 +1297,13 @@
    "important": false
   },
   {
-   "id": "84bbf06591",
-   "brand": "제19회",
+   "id": "29432bdc66",
+   "brand": "서울재즈페스티벌",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[제19회] 서울재즈페스티벌 2027",
+   "title": "[서울재즈페스티벌] 제19회 서울재즈페스티벌 2027",
    "date": "2026-12-21",
    "end": "2026-12-23",
    "first_seen": "2026-12-15",
@@ -1349,13 +1344,13 @@
    "important": false
   },
   {
-   "id": "e331b613cc",
-   "brand": "안효섭",
+   "id": "0c3d3ebca1",
+   "brand": "만에",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[안효섭] 2년 만에 국내 팬미팅 개최",
+   "title": "[만에] 안효섭, 2년 만에 국내 팬미팅 개최",
    "date": "2026-12-23",
    "end": null,
    "first_seen": "2026-12-16",
@@ -1396,13 +1391,13 @@
    "important": false
   },
   {
-   "id": "41fdd06916",
-   "brand": "겨울왕국",
+   "id": "4009bc9661",
+   "brand": "뮤지컬",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[겨울왕국] 겨울왕국",
+   "title": "[뮤지컬] 겨울왕국",
    "date": "2026-12-23",
    "end": "2027-03-01",
    "first_seen": "2026-12-14",
@@ -1699,13 +1694,13 @@
    "important": false
   },
   {
-   "id": "ac238f39db",
-   "brand": "키즈",
+   "id": "392c230eaa",
+   "brand": "스트레이",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -2017,6 +2012,56 @@
     "latest": 0.02,
     "baseline": 0.02,
     "ratio": 0.04
+   },
+   "important": false
+  },
+  {
+   "id": "216777c3f6",
+   "brand": "키라스",
+   "ip": null,
+   "round": 2,
+   "group": "공연",
+   "category": "공연·티켓",
+   "title": "[키라스] 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "date": "2027-01-16",
+   "end": null,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 3,
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16301057",
+   "articles": [
+    {
+     "title": "키라스, 말레이시아 첫 팬콘서트 10분 만에 전석 매진",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=894221"
+    },
+    {
+     "title": "키라스, 말레이시아도 통했다…첫 단독 팬콘 10분 만에 매진",
+     "link": "https://www.gpkorea.com/news/articleView.html?idxno=149659"
+    },
+    {
+     "title": "키라스, 말레이시아 첫 팬콘 10분 매진",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16301057"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 3,
+   "signal": 65,
+   "spread": true,
+   "score": 85,
+   "reasons": [
+    "확산",
+    "한정",
+    "일정 확정",
+    "기사 3건"
+   ],
+   "trend": {
+    "latest": 2.41,
+    "baseline": 1.96,
+    "ratio": 1.23
    },
    "important": false
   }

@@ -1,7 +1,75 @@
 {
- "updated_at": "2026-12-16T23:45:30+09:00",
- "count": 11548,
+ "updated_at": "2026-12-17T00:36:54+09:00",
+ "count": 11554,
  "articles": [
+  {
+   "title": "현대차 싼타페 ‘신차급 변신’… 판매 부진 뚫는다",
+   "link": "https://www.chosun.com/economy/auto/2026/12/17/AGFR4V43PJF27AQQ5AO64U2E4I/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "published_at": "2026-12-17T00:34:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-17T00:36:54+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "코오롱모빌리티그룹, 신차급 중고차 ‘언더1’ 기획전",
+   "link": "https://www.donga.com/news/Economy/article/all/20261216/135213861/2",
+   "published_at": "2026-12-17T00:31:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-17T00:36:54+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[12월 16일 병원계 이모저모⑦]고려대구로, 전북대, 한양대병원 등 소식",
+   "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510979034",
+   "published_at": "2026-12-17T00:10:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "팝업스토어 오픈 예정"
+   ],
+   "collected_at": "2026-12-17T00:36:54+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "‘아빠차’ 싼타페의 변신… 디자인 혹평 씻어낼까",
+   "link": "https://www.kmib.co.kr/article/20261216502469",
+   "published_at": "2026-12-17T00:09:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-17T00:36:54+09:00",
+   "event_start": "2026-12-16",
+   "event_end": null
+  },
+  {
+   "title": "“이제 독일차 끝난 건가”…中 전기차 몰다 눈물 흘린 독일 유튜버",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01079126645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "published_at": "2026-12-17T00:02:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-17T00:36:54+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "의협ㆍ치협, 천막농성장에서 건보공단 특사경 대응 긴급회의 개최 外",
+   "link": "http://www.newsmp.com/news/articleView.html?idxno=259971",
+   "published_at": "2026-12-16T23:50:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "팝업스토어 오픈 예정"
+   ],
+   "collected_at": "2026-12-17T00:36:54+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "BMW iX3, '2026 올해의 안전한 차' 선정⋯ 전기차 안전성도 최고 등급",
    "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603085",
