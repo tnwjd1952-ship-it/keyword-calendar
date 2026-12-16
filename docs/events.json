@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T18:48:11+09:00",
+ "updated_at": "2026-12-16T19:46:21+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -26,30 +26,30 @@
   },
   {
    "rank": 3,
+   "keyword": "키즈 스트레이 키즈",
+   "change": "up",
+   "diff": 2,
+   "articles": 13,
+   "link": "http://www.joynews24.com/view/2037056",
+   "search": "https://search.naver.com/search.naver?where=news&query=%ED%82%A4%EC%A6%88%20%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%20%ED%82%A4%EC%A6%88"
+  },
+  {
+   "rank": 4,
    "keyword": "세븐일레븐 하정우 마키키 와인 팝…",
-   "change": "same",
-   "diff": 0,
+   "change": "down",
+   "diff": 1,
    "articles": 12,
    "link": "https://www.slist.kr/news/articleView.html?idxno=789490",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90%20%ED%95%98%EC%A0%95%EC%9A%B0%20%EB%A7%88%ED%82%A4%ED%82%A4%20%EC%99%80%EC%9D%B8%20%ED%8C%9D%E2%80%A6"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "keyword": "구글 제미나이 에이전트",
-   "change": "same",
-   "diff": 0,
+   "change": "down",
+   "diff": 1,
    "articles": 12,
    "link": "https://www.yna.co.kr/view/AKR20261214110700091?input=1195m",
    "search": "https://search.naver.com/search.naver?where=news&query=%EA%B5%AC%EA%B8%80%20%EC%A0%9C%EB%AF%B8%EB%82%98%EC%9D%B4%20%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8"
-  },
-  {
-   "rank": 5,
-   "keyword": "키즈 스트레이 키즈",
-   "change": "same",
-   "diff": 0,
-   "articles": 12,
-   "link": "https://www.slist.kr/news/articleView.html?idxno=789904",
-   "search": "https://search.naver.com/search.naver?where=news&query=%ED%82%A4%EC%A6%88%20%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%20%ED%82%A4%EC%A6%88"
   },
   {
    "rank": 6,
@@ -71,30 +71,30 @@
   },
   {
    "rank": 8,
-   "keyword": "삼성전자 갤럭시 갤럭시코퍼레이션 매진",
-   "change": "new",
-   "diff": 0,
-   "articles": 9,
-   "link": "https://www.news1.kr/industry/general-industry/6385877",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%EC%BD%94%ED%8D%BC%EB%A0%88%EC%9D%B4%EC%85%98%20%EB%A7%A4%EC%A7%84"
-  },
-  {
-   "rank": 9,
    "keyword": "이영지 이번 티켓팅도 다 죽자",
-   "change": "same",
-   "diff": 0,
-   "articles": 9,
+   "change": "up",
+   "diff": 1,
+   "articles": 10,
    "link": "http://www.osen.co.kr/article/G1112923944",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EC%98%81%EC%A7%80%20%EC%9D%B4%EB%B2%88%20%ED%8B%B0%EC%BC%93%ED%8C%85%EB%8F%84%20%EB%8B%A4%20%EC%A3%BD%EC%9E%90"
   },
   {
-   "rank": 10,
-   "keyword": "전석 리센느 매진",
+   "rank": 9,
+   "keyword": "매진 전석 매진",
    "change": "new",
    "diff": 0,
-   "articles": 8,
-   "link": "https://www.slist.kr/news/articleView.html?idxno=788087",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EC%84%9D%20%EB%A6%AC%EC%84%BC%EB%8A%90%20%EB%A7%A4%EC%A7%84"
+   "articles": 9,
+   "link": "http://www.atstar1.com/news/articleView.html?idxno=6041642",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20%EC%A0%84%EC%84%9D%20%EB%A7%A4%EC%A7%84"
+  },
+  {
+   "rank": 10,
+   "keyword": "삼성전자 갤럭시 갤럭시코퍼레이션 매진",
+   "change": "down",
+   "diff": 2,
+   "articles": 9,
+   "link": "https://www.news1.kr/industry/general-industry/6385877",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%EC%BD%94%ED%8D%BC%EB%A0%88%EC%9D%B4%EC%85%98%20%EB%A7%A4%EC%A7%84"
   }
  ],
  "events": [
@@ -313,13 +313,13 @@
    "important": true
   },
   {
-   "id": "c6d67e93be",
-   "brand": "데뷔",
+   "id": "11d4b09b29",
+   "brand": "방민아",
    "ip": null,
-   "round": null,
+   "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[데뷔] 방민아, 데뷔 첫 단독 팬미팅 개최",
+   "title": "[방민아] 데뷔 첫 단독 팬미팅 개최",
    "date": "2026-12-10",
    "end": null,
    "first_seen": "2026-12-08",
@@ -355,6 +355,11 @@
     "일정 확정",
     "기사 3건"
    ],
+   "trend": {
+    "latest": 2.39,
+    "baseline": 2.55,
+    "ratio": 0.94
+   },
    "important": false
   },
   {
@@ -477,53 +482,52 @@
    "important": true
   },
   {
-   "id": "085311e66e",
-   "brand": "만에",
+   "id": "9990d8a33c",
+   "brand": "소극장",
    "ip": null,
-   "round": null,
+   "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[만에] 리센느, 첫 단독 콘서트 5분 만에 매진 \"추가…",
+   "title": "[소극장] 홍이삭, 연말 소극장 콘서트 '결' 오늘 개막……",
    "date": "2026-12-11",
    "end": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-12",
    "limited": "상시",
    "has_date": true,
    "article_count": 6,
-   "link": "http://www.stoo.com/article.php?aid=110334144485",
+   "link": "https://www.newsis.com/view/NISX20261211_0003906034",
    "articles": [
     {
-     "title": "리센느…단독 콘서트 5분 만에 매진",
-     "link": "https://kookbang.dema.mil.kr/newsWeb/20261215/4/ATCE_CTGR_0060010000/view.do"
+     "title": "하성운, 팬미팅 3분 만에 매진…\"하늘과 우주여행, 기대해\"",
+     "link": "http://www.dispatch.co.kr/2352163"
     },
     {
-     "title": "리센느, ‘거제 야호’가 쏘아 올린 역주행…서울 콘서트 5분 만에 전석...",
-     "link": "https://www.sportsseoul.com/news/read/1656433?ref=naver"
+     "title": "'2026 하성운 팬미팅', 3분 만 전석 매진 '기염'",
+     "link": "http://www.tvdaily.co.kr/read.php3?aid=17969892801813270010"
     },
     {
-     "title": "[공식] 리센느 콘서트, 매진까지 걸린 시간 '단 5분'",
-     "link": "https://www.mydaily.co.kr/page/view/2026121409311745082"
+     "title": "홍이삭, 연말 소극장 콘서트 '결' 오늘 개막…9회 전석 매진",
+     "link": "https://www.newsis.com/view/NISX20261211_0003906034"
     },
     {
-     "title": "리센느, 첫 단독 콘서트 5분 만에 매진 \"추가 공연 확정\" [공식]",
-     "link": "http://enews.imbc.com/News/RetrieveNewsInfo/528047"
+     "title": "홍이삭, 소극장 콘서트 '결' 개막",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893248"
     },
     {
-     "title": "\"특별한 우주 여행\"…하성운, 팬미팅 예매 3분 만에 초고속 매진",
-     "link": "http://www.celuvmedia.com/article.php?aid=1796988853532482007"
+     "title": "홍이삭, 소극장 콘서트 '결' 오늘 개막",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298590"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 4,
-   "signal": 65,
+   "recent_articles": 0,
+   "signal": 50,
    "spread": true,
-   "score": 93,
+   "score": 78,
    "reasons": [
     "확산",
-    "한정",
     "일정 확정",
     "기사 6건"
    ],
@@ -698,22 +702,26 @@
    "important": true
   },
   {
-   "id": "e8ae87d6e0",
-   "brand": "문별",
+   "id": "82461e2543",
+   "brand": "홍콩",
    "ip": null,
-   "round": null,
+   "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[문별] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
+   "title": "[홍콩] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
    "date": "2026-12-14",
    "end": null,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-16",
    "limited": "상시",
    "has_date": true,
-   "article_count": 5,
+   "article_count": 6,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296909",
    "articles": [
+    {
+     "title": "글로벌 누빈 안효섭, 2년만 서울 팬미팅…팬들과 새해 연다",
+     "link": "https://news.jtbc.co.kr/article/NB12333223?influxDiv=NAVER"
+    },
     {
      "title": "마마무 문별, 내년 1월 16일 홍콩 팬들과 재회한다..단독 팬미팅 확정",
      "link": "http://www.osen.co.kr/article/G1112921120"
@@ -729,23 +737,19 @@
     {
      "title": "문별, 홍콩 단독 팬미팅 개최…'약 9개월 만' 현지 팬들과 재회",
      "link": "https://mhnse.com/news/articleView.html?idxno=1729953"
-    },
-    {
-     "title": "문별, 2027년 홍콩 단독 팬미팅 연다",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296909"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 0,
+   "recent_articles": 1,
    "signal": 25,
    "spread": false,
-   "score": 51,
+   "score": 53,
    "reasons": [
     "한정",
     "일정 확정",
-    "기사 5건"
+    "기사 6건"
    ],
    "important": false
   },
@@ -1246,10 +1250,10 @@
    "important": false
   },
   {
-   "id": "44d5684991",
+   "id": "c5b683dec6",
    "brand": "한중일",
    "ip": null,
-   "round": null,
+   "round": 2,
    "group": "공연",
    "category": "공연·티켓",
    "title": "[한중일] 더보이즈 영훈, 한중일 단독 팬미팅 연다",
@@ -1298,10 +1302,10 @@
    "important": false
   },
   {
-   "id": "d99de07a76",
+   "id": "29432bdc66",
    "brand": "서울재즈페스티벌",
    "ip": null,
-   "round": null,
+   "round": 2,
    "group": "공연",
    "category": "공연·티켓",
    "title": "[서울재즈페스티벌] 제19회 서울재즈페스티벌 2027",
@@ -1345,22 +1349,26 @@
    "important": false
   },
   {
-   "id": "e700d37f5c",
-   "brand": "만에",
+   "id": "e331b613cc",
+   "brand": "안효섭",
    "ip": null,
-   "round": null,
+   "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[만에] 안효섭, 2년 만에 국내 팬미팅 개최",
+   "title": "[안효섭] 2년 만에 국내 팬미팅 개최",
    "date": "2026-12-23",
    "end": null,
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16",
    "limited": "상시",
    "has_date": true,
-   "article_count": 3,
+   "article_count": 4,
    "link": "https://sports.donga.com/ent/article/all/20261216/135209156/1",
    "articles": [
+    {
+     "title": "안효섭, 2년 2개월 만에 국내 팬미팅…팬과 새해 연다",
+     "link": "https://ent.sbs.co.kr/news/article.do?article_id=E10010326030&plink=ORI&cooper=NAVER"
+    },
     {
      "title": "안효섭, 2년 만에 국내 팬미팅 개최",
      "link": "https://www.bntnews.co.kr/article/view/bnt202612160152"
@@ -1377,24 +1385,24 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 3,
+   "recent_articles": 4,
    "signal": 10,
    "spread": false,
-   "score": 30,
+   "score": 33,
    "reasons": [
     "일정 확정",
-    "기사 3건"
+    "기사 4건"
    ],
    "important": false
   },
   {
-   "id": "9576c4aa9b",
-   "brand": "마지막",
+   "id": "4009bc9661",
+   "brand": "뮤지컬",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[마지막] 겨울왕국",
+   "title": "[뮤지컬] 겨울왕국",
    "date": "2026-12-23",
    "end": "2027-03-01",
    "first_seen": "2026-12-14",
@@ -1431,13 +1439,13 @@
    "important": false
   },
   {
-   "id": "662ff202fe",
-   "brand": "양준일",
+   "id": "b02dd04a84",
+   "brand": "크리스마스",
    "ip": null,
-   "round": null,
+   "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
+   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
    "date": "2026-12-25",
    "end": null,
    "first_seen": "2026-11-17",
@@ -1474,22 +1482,34 @@
    "important": false
   },
   {
-   "id": "e47809cf66",
-   "brand": "전석",
+   "id": "e58925453a",
+   "brand": "매진",
    "ip": null,
-   "round": null,
+   "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[전석] 변우석, 서울 앵콜 팬미팅도 전석 매진",
+   "title": "[매진] 변우석, 서울 앵콜 팬미팅도 전석 매진",
    "date": "2026-12-30",
    "end": null,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "limited": "상시",
    "has_date": true,
-   "article_count": 31,
-   "link": "https://www.slist.kr/news/articleView.html?idxno=788087",
+   "article_count": 30,
+   "link": "http://www.atstar1.com/news/articleView.html?idxno=6041642",
    "articles": [
+    {
+     "title": "하남 케미콘서트, 케이윌·나윤권 전석 매진 공연",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2031949"
+    },
+    {
+     "title": "원주문화재단, 2026 ‘송년콘서트’ 공연 티켓 전석 매진",
+     "link": "https://www.sportsseoul.com/news/read/1657064?ref=naver"
+    },
+    {
+     "title": "베이비몬스터 상파울루 콘서트 전석 매진",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16301083"
+    },
     {
      "title": "리센느, 첫 단독 콘서트 5분 만에 전석 매진",
      "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=568265"
@@ -1497,24 +1517,12 @@
     {
      "title": "“오이쉬~” 리센느, 쿠팡플레이 첫 단독 콘서트 3회차 전석 매진…대전...",
      "link": "https://isplus.com/article/view/isp202612140055"
-    },
-    {
-     "title": "쿠팡플레이, 리센느 단독 콘서트 5분 만에 전석 매진",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893554"
-    },
-    {
-     "title": "리센느 첫 단독 콘서트 서울 공연 전석 매진…대전·광주·부산 추가 개...",
-     "link": "https://www.dailian.co.kr/news/view/1726880/?sc=Naver"
-    },
-    {
-     "title": "‘5분 만에 끝났다’…리센느, 첫 단독 콘서트 전석 매진에 추가 공연 ...",
-     "link": "https://biz.heraldcorp.com/article/10968350?ref=naver"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 8,
+   "recent_articles": 9,
    "signal": 65,
    "spread": true,
    "score": 105,
@@ -1522,14 +1530,67 @@
     "확산",
     "한정",
     "일정 확정",
-    "기사 31건"
+    "기사 30건"
    ],
    "trend": {
-    "latest": 0.03,
+    "latest": 0.02,
     "baseline": 0.02,
-    "ratio": 0.06
+    "ratio": 0.04
    },
    "important": true
+  },
+  {
+   "id": "be30a682e6",
+   "brand": "전석",
+   "ip": null,
+   "round": 2,
+   "group": "공연",
+   "category": "공연·티켓",
+   "title": "[전석] 변우석, 서울 앙코르 팬미팅도 전석 매진…강력한…",
+   "date": "2026-12-30",
+   "end": null,
+   "first_seen": "2026-11-13",
+   "last_seen": "2026-12-08",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 5,
+   "link": "https://enter.etoday.co.kr/news/view/305164",
+   "articles": [
+    {
+     "title": "변우석, 서울 앙코르 팬미팅도 전석 매진…강력한 티켓 파워",
+     "link": "https://www.news1.kr/entertain/celebrity-topic/6379529"
+    },
+    {
+     "title": "변우석 ‘2026 MBC 연기대상’ 불참→시상식 당일 개최 팬미팅 전석 매진",
+     "link": "https://www.newsen.com/news_view.php?uid=202612081105250310"
+    },
+    {
+     "title": "변우석, 서울 앙코르 팬미팅 전석 매진…시제석까지 '완판'",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=788087"
+    },
+    {
+     "title": "DAY6, 연말 360도 콘서트 ‘The Present' 전석 매진 [공식]",
+     "link": "http://www.osen.co.kr/article/G1112913320"
+    },
+    {
+     "title": "성시경, 연말 콘서트 ‘성시경’ 전석 매진 \"티켓 파워\"",
+     "link": "https://enter.etoday.co.kr/news/view/305164"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 0,
+   "signal": 50,
+   "spread": true,
+   "score": 96,
+   "reasons": [
+    "확산",
+    "일정 확정",
+    "기사 5건",
+    "후속 차수"
+   ],
+   "important": false
   },
   {
    "id": "3890018b54",
@@ -1638,21 +1699,21 @@
    "important": false
   },
   {
-   "id": "dacee9bb02",
+   "id": "ac238f39db",
    "brand": "키즈",
    "ip": null,
-   "round": null,
+   "round": 2,
    "group": "공연",
    "category": "공연·티켓",
    "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
-   "first_seen": "2026-12-15",
+   "first_seen": "2026-12-14",
    "last_seen": "2026-12-15",
    "limited": "기간한정",
    "has_date": true,
-   "article_count": 12,
-   "link": "https://www.slist.kr/news/articleView.html?idxno=789904",
+   "article_count": 13,
+   "link": "http://www.joynews24.com/view/2037056",
    "articles": [
     {
      "title": "스트레이 키즈, 스테이 위한 겨울 선물...신곡부터 새해 콘서트까지",
@@ -1678,21 +1739,21 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 12,
+   "recent_articles": 13,
    "signal": 10,
    "spread": false,
-   "score": 47,
+   "score": 48,
    "reasons": [
     "일정 확정",
-    "기사 12건"
+    "기사 13건"
    ],
    "important": true
   },
   {
-   "id": "be3fee3d50",
+   "id": "99f983be91",
    "brand": "취소",
    "ip": null,
-   "round": null,
+   "round": 2,
    "group": "공연",
    "category": "공연·티켓",
    "title": "[취소] SNS 팔로워 60만 돌파했는데…박시우, 중국…",
@@ -1845,22 +1906,26 @@
    "important": true
   },
   {
-   "id": "917de541ac",
+   "id": "d7728ec8e4",
    "brand": "LG전자",
    "ip": null,
    "round": null,
    "group": "발표",
    "category": "테크",
-   "title": "[LG전자] 4색 광원 적용 '마이크로 RGB T…",
+   "title": "[LG전자] 4색 광원",
    "date": "2027-01-06",
    "end": "2027-01-09",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16",
    "limited": "기간한정",
    "has_date": true,
-   "article_count": 12,
+   "article_count": 13,
    "link": "https://www.cstimes.com/news/articleView.html?idxno=732158",
    "articles": [
+    {
+     "title": "LG전자, CES 2027서 '4색 광원' 마이크로 RGB TV 첫 공개...청록색 더해 ...",
+     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448741"
+    },
     {
      "title": "LG전자 쿼드컬러 TV…CES 2027서 첫 공개",
      "link": "https://www.mk.co.kr/article/12235872"
@@ -1876,23 +1941,19 @@
     {
      "title": "LG전자, CES 2027서 세계 최초 '4색 광원' 마이크로 RGB TV 첫 공개",
      "link": "https://www.newsis.com/view/NISX20261216_0003910709"
-    },
-    {
-     "title": "LG전자, 4색 광원 116형 마이크로 RGB TV CES서 첫 공개",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=732158"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 5,
+   "recent_articles": 6,
    "signal": 10,
    "spread": false,
-   "score": 57,
+   "score": 58,
    "reasons": [
     "테크",
     "일정 확정",
-    "기사 12건"
+    "기사 13건"
    ],
    "trend": {
     "latest": 26.71,
@@ -1902,56 +1963,61 @@
    "important": true
   },
   {
-   "id": "20302924d6",
-   "brand": "베이비몬스터",
+   "id": "0781ca37aa",
+   "brand": "매진",
    "ip": null,
-   "round": null,
+   "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[베이비몬스터] 브라질 상파울루 첫 단독 공연 전…",
+   "title": "[매진] ‘5분 만에 끝났다’…리센느, 첫 단독 콘서트…",
    "date": "2027-01-11",
    "end": null,
-   "first_seen": "2026-12-15",
+   "first_seen": "2026-11-17",
    "last_seen": "2026-12-15",
    "limited": "상시",
    "has_date": true,
-   "article_count": 5,
-   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16301083",
+   "article_count": 9,
+   "link": "http://www.4th.kr/news/articleView.html?idxno=2122008",
    "articles": [
     {
      "title": "베이비몬스터, 브라질 상파울루 첫 단독 공연 전석 매진…추가 회차 전...",
      "link": "https://www.sportsseoul.com/news/read/1656718?ref=naver"
     },
     {
-     "title": "베이비몬스터, 상파울루 공연 1회 추가…더욱 뜨거워지는 월드투어",
-     "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025311"
-    },
-    {
-     "title": "베이비몬스터, 상파울루 3월 19일 공연 추가..월드투어 26개 도시 44회",
-     "link": "http://www.breaknews.com/1260164"
-    },
-    {
      "title": "[피플] 첫 콘서트 전석 매진, 제대로 꽃피운 리센느",
      "link": "https://news.jtbc.co.kr/article/NB12333032?influxDiv=NAVER"
     },
     {
-     "title": "베이비몬스터 상파울루 콘서트 전석 매진",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16301083"
+     "title": "리센느…단독 콘서트 5분 만에 매진",
+     "link": "https://kookbang.dema.mil.kr/newsWeb/20261215/4/ATCE_CTGR_0060010000/view.do"
+    },
+    {
+     "title": "리센느, ‘거제 야호’가 쏘아 올린 역주행…서울 콘서트 5분 만에 전석...",
+     "link": "https://www.sportsseoul.com/news/read/1656433?ref=naver"
+    },
+    {
+     "title": "리센느 첫 단독 콘서트 서울 공연 전석 매진…대전·광주·부산 추가 개...",
+     "link": "https://www.dailian.co.kr/news/view/1726880/?sc=Naver"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 5,
+   "recent_articles": 8,
    "signal": 65,
    "spread": true,
-   "score": 91,
+   "score": 98,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 5건"
+    "기사 9건"
    ],
+   "trend": {
+    "latest": 0.02,
+    "baseline": 0.02,
+    "ratio": 0.04
+   },
    "important": false
   }
  ]
