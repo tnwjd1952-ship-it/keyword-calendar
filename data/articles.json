@@ -1,7 +1,208 @@
 {
- "updated_at": "2026-12-17T07:09:40+09:00",
- "count": 11614,
+ "updated_at": "2026-12-17T08:00:05+09:00",
+ "count": 11632,
  "articles": [
+  {
+   "title": "블리쉐던, 신세계백화점 본점서 연말 팝업스토어 오픈 예정…신제품 룸...",
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3783947",
+   "published_at": "2026-12-17T08:00:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "팝업스토어 오픈 예정"
+   ],
+   "collected_at": "2026-12-17T08:00:05+09:00",
+   "event_start": "2026-12-18",
+   "event_end": "2026-12-24"
+  },
+  {
+   "title": "[카드뉴스] 유행이 다 지났다 ‘오히려 지금이 기회?’",
+   "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261216000937163",
+   "published_at": "2026-12-17T08:00:00+09:00",
+   "queries": [
+    "굿즈 오픈런"
+   ],
+   "collected_at": "2026-12-17T08:00:05+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[잇슈템] 5900원의 연말 홈파티…GS25, 도시락에 '경험' 담는다",
+   "link": "https://www.apnews.kr/news/articleView.html?idxno=3054250",
+   "published_at": "2026-12-17T08:00:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-17T08:00:05+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[기업들, 양의 해와 함께 上] '붉은 양의 해' 맞아 신년 한정판 선보인...",
+   "link": "https://www.banronbodo.com/news/articleView.html?idxno=33565",
+   "published_at": "2026-12-17T08:00:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-17T08:00:05+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[MZ컨슈머] 얼리버드·크리스마스 특가…항공사 연말 할인 경쟁",
+   "link": "https://www.cstimes.com/news/articleView.html?idxno=732218",
+   "published_at": "2026-12-17T08:00:00+09:00",
+   "queries": [
+    "연말 세일"
+   ],
+   "collected_at": "2026-12-17T08:00:05+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "노브랜드 버거 \"트리플 맥앤치즈, 8만개 돌파…일평균 약 1만개씩 판매...",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515018",
+   "published_at": "2026-12-17T07:58:00+09:00",
+   "queries": [
+    "신메뉴 출시",
+    "버거 신메뉴"
+   ],
+   "collected_at": "2026-12-17T08:00:05+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "JSK바이오메드, '미라젯' 대학병원 공급 확대…니들프리 기술 저변 넓힌...",
+   "link": "https://www.k-health.com/news/articleView.html?idxno=102933",
+   "published_at": "2026-12-17T07:56:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-17T08:00:05+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "CU, 올해 외국인 고객 4천만 돌파...구매 1위 '빙그레 바나나우유'",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=790415",
+   "published_at": "2026-12-17T07:50:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-17T08:00:05+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성·LG '연 1조 TV 광고', 인도서 심사대…\"첫 화면이라고 다 보는 건...",
+   "link": "https://www.the-today.com/news/articleView.html?idxno=95254",
+   "published_at": "2026-12-17T07:32:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-17T08:00:05+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "제로베이스원, ‘2026 마마 어워즈’ 비하인드 공개…무대 뒤에서도 빛...",
+   "link": "https://swtvnews.com/news/newsview.php?ncode=1065564600831483",
+   "published_at": "2026-12-17T07:32:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-17T08:00:05+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "무신사, '유즈드 개러지 세일'서 중고 패션상품 최대 90% 할인",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=790405",
+   "published_at": "2026-12-17T07:32:00+09:00",
+   "queries": [
+    "연말 세일"
+   ],
+   "collected_at": "2026-12-17T08:00:05+09:00",
+   "event_start": "2026-12-21",
+   "event_end": "2026-12-30"
+  },
+  {
+   "title": "[연합뉴스 이 시각 헤드라인] - 07:30",
+   "link": "https://www.yna.co.kr/view/AKR20261217016800011?input=1195m",
+   "published_at": "2026-12-17T07:30:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-17T08:00:05+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"방한객 2천만 시대 맞은 편의점\"…CU, 올해 외국인 결제 4천만 건 '돌파...",
+   "link": "http://www.popcornnews.net/news/articleView.html?idxno=144438",
+   "published_at": "2026-12-17T07:26:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-17T08:00:05+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[G-IT템+] 스마일게이트, RPG 팬덤 강화..“서비스 기념일도 이용자와 함...",
+   "link": "https://kpenews.com/View.aspx?No=4362261",
+   "published_at": "2026-12-17T07:24:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-17T08:00:05+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "몰려온다, 2027년 나오는 신차 캘린더 7",
+   "link": "https://www.gqkorea.co.kr/2026/12/17/%eb%aa%b0%eb%a0%a4%ec%98%a8%eb%8b%a4-2027%eb%85%84-%eb%82%98%ec%98%a4%eb%8a%94-%ec%8b%a0%ec%b0%a8-%ec%ba%98%eb%a6%b0%eb%8d%94-7/?utm_source=naver&utm_medium=partnership",
+   "published_at": "2026-12-17T07:22:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-17T08:00:05+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[2026결산] 화제의 인물 : 국제",
+   "link": "https://www.yna.co.kr/view/AKR20261211179400009?input=1195m",
+   "published_at": "2026-12-17T07:11:00+09:00",
+   "queries": [
+    "테슬라 로드스터"
+   ],
+   "collected_at": "2026-12-17T08:00:05+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[2026결산] 화제의 인물 : 국내",
+   "link": "https://www.yna.co.kr/view/AKR20261215165100005?input=1195m",
+   "published_at": "2026-12-17T07:11:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-17T08:00:05+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "경쟁사 신차도 반갑다…'가성비' PHEV에 기대 거는 중견 브랜드",
+   "link": "https://www.news1.kr/industry/auto-industry/6389251",
+   "published_at": "2026-12-17T07:10:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-17T08:00:05+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "포켓몬부터 산리오까지…통신3사, 키즈폰 경쟁 '본격화'",
    "link": "https://www.newsway.co.kr/news/view?ud=2026121616101839488",
