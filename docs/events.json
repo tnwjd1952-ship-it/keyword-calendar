@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T21:47:29+09:00",
+ "updated_at": "2026-12-16T22:53:02+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -27,7 +27,7 @@
   {
    "rank": 3,
    "keyword": "키즈 스트레이 키즈",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 13,
    "link": "http://www.joynews24.com/view/2037056",
@@ -89,12 +89,12 @@
   },
   {
    "rank": 10,
-   "keyword": "삼성전자 갤럭시 갤럭시코퍼레이션 매진",
+   "keyword": "삼성전자 갤럭시 로봇 매진",
    "change": "new",
    "diff": 0,
    "articles": 9,
    "link": "https://www.news1.kr/industry/general-industry/6385877",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%EC%BD%94%ED%8D%BC%EB%A0%88%EC%9D%B4%EC%85%98%20%EB%A7%A4%EC%A7%84"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%20%EB%A1%9C%EB%B4%87%20%EB%A7%A4%EC%A7%84"
   }
  ],
  "events": [
@@ -477,13 +477,13 @@
    "important": true
   },
   {
-   "id": "92e0067d1d",
-   "brand": "홍이삭",
+   "id": "9990d8a33c",
+   "brand": "소극장",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[홍이삭] 연말 소극장 콘서트 '결' 오늘 개막……",
+   "title": "[소극장] 홍이삭, 연말 소극장 콘서트 '결' 오늘 개막……",
    "date": "2026-12-11",
    "end": null,
    "first_seen": "2026-12-11",
@@ -526,11 +526,6 @@
     "일정 확정",
     "기사 6건"
    ],
-   "trend": {
-    "latest": 0.41,
-    "baseline": 0.85,
-    "ratio": 0.48
-   },
    "important": false
   },
   {
@@ -702,13 +697,13 @@
    "important": true
   },
   {
-   "id": "82461e2543",
-   "brand": "홍콩",
+   "id": "e12bc3c5a4",
+   "brand": "문별",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[홍콩] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
+   "title": "[문별] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
    "date": "2026-12-14",
    "end": null,
    "first_seen": "2026-12-09",
@@ -1250,13 +1245,13 @@
    "important": false
   },
   {
-   "id": "b4a84150ad",
-   "brand": "영훈",
+   "id": "7e4d113c57",
+   "brand": "더보이즈",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[영훈] 더보이즈 영훈, 한중일 단독 팬미팅 연다",
+   "title": "[더보이즈] 영훈, 한중일 단독 팬미팅 연다",
    "date": "2026-12-18",
    "end": null,
    "first_seen": "2026-12-11",
@@ -1396,13 +1391,13 @@
    "important": false
   },
   {
-   "id": "4009bc9661",
-   "brand": "뮤지컬",
+   "id": "41fdd06916",
+   "brand": "겨울왕국",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[뮤지컬] 겨울왕국",
+   "title": "[겨울왕국] 겨울왕국",
    "date": "2026-12-23",
    "end": "2027-03-01",
    "first_seen": "2026-12-14",
