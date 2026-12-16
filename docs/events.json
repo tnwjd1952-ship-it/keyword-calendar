@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T11:20:11+09:00",
+ "updated_at": "2026-12-16T12:12:37+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -45,7 +45,7 @@
   {
    "rank": 5,
    "keyword": "스트레이 스트레이 키즈",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 12,
    "link": "https://www.slist.kr/news/articleView.html?idxno=789904",
@@ -71,17 +71,17 @@
   },
   {
    "rank": 8,
-   "keyword": "삼성전자 갤럭시 갤럭시코퍼레이션 매진",
+   "keyword": "삼성전자 갤럭시 로봇 매진",
    "change": "new",
    "diff": 0,
    "articles": 9,
    "link": "https://www.news1.kr/industry/general-industry/6385877",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%EC%BD%94%ED%8D%BC%EB%A0%88%EC%9D%B4%EC%85%98%20%EB%A7%A4%EC%A7%84"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%20%EB%A1%9C%EB%B4%87%20%EB%A7%A4%EC%A7%84"
   },
   {
    "rank": 9,
    "keyword": "전석 리센느 매진",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 8,
    "link": "https://www.slist.kr/news/articleView.html?idxno=788087",
@@ -89,12 +89,12 @@
   },
   {
    "rank": 10,
-   "keyword": "이디야 이디야커피 홀리데이",
+   "keyword": "이디야 홀리데이 음료",
    "change": "new",
    "diff": 0,
    "articles": 8,
    "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283705",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%94%94%EC%95%BC%20%EC%9D%B4%EB%94%94%EC%95%BC%EC%BB%A4%ED%94%BC%20%ED%99%80%EB%A6%AC%EB%8D%B0%EC%9D%B4"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%94%94%EC%95%BC%20%ED%99%80%EB%A6%AC%EB%8D%B0%EC%9D%B4%20%EC%9D%8C%EB%A3%8C"
   }
  ],
  "events": [
@@ -1251,13 +1251,13 @@
    "important": false
   },
   {
-   "id": "c251075697",
-   "brand": "영훈",
+   "id": "44d5684991",
+   "brand": "한중일",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[영훈] 더보이즈 영훈, 한중일 단독 팬미팅 연다",
+   "title": "[한중일] 더보이즈 영훈, 한중일 단독 팬미팅 연다",
    "date": "2026-12-18",
    "end": null,
    "first_seen": "2026-12-11",
@@ -1303,13 +1303,13 @@
    "important": false
   },
   {
-   "id": "13cbc21576",
-   "brand": "제19회",
+   "id": "d99de07a76",
+   "brand": "서울재즈페스티벌",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[제19회] 서울재즈페스티벌 2027",
+   "title": "[서울재즈페스티벌] 제19회 서울재즈페스티벌 2027",
    "date": "2026-12-21",
    "end": "2026-12-23",
    "first_seen": "2026-12-15",
@@ -1350,13 +1350,13 @@
    "important": false
   },
   {
-   "id": "7fa0f4bfd3",
-   "brand": "안효섭",
+   "id": "e700d37f5c",
+   "brand": "만에",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[안효섭] 2년 만에 국내 팬미팅 개최",
+   "title": "[만에] 안효섭, 2년 만에 국내 팬미팅 개최",
    "date": "2026-12-23",
    "end": null,
    "first_seen": "2026-12-16",
@@ -1393,13 +1393,13 @@
    "important": false
   },
   {
-   "id": "4009bc9661",
-   "brand": "뮤지컬",
+   "id": "9576c4aa9b",
+   "brand": "마지막",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[뮤지컬] 겨울왕국",
+   "title": "[마지막] 겨울왕국",
    "date": "2026-12-23",
    "end": "2027-03-01",
    "first_seen": "2026-12-14",
@@ -1807,22 +1807,26 @@
    "important": true
   },
   {
-   "id": "189f64ea4c",
+   "id": "98f35a347a",
    "brand": "LG전자",
    "ip": null,
    "round": null,
    "group": "출시",
    "category": "테크",
-   "title": "[LG전자] 4색 광원 마이크로 RGB TV 선보…",
+   "title": "[LG전자] 세계 최초 4색 광원·컬러 필터 결합한…",
    "date": "2027-01-06",
    "end": "2027-01-09",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16",
    "limited": "기간한정",
    "has_date": true,
-   "article_count": 9,
+   "article_count": 10,
    "link": "https://www.news1.kr/industry/general-industry/6388163",
    "articles": [
+    {
+     "title": "LG전자, 세계 최초 4색 광원 마이크로 RGB TV 선보인다...116형 초대형 화...",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=326916"
+    },
     {
      "title": "LG전자 세계 최초 4색 광원·컬러 필터 결합한 마이크로 RGB TV 선보여, 에...",
      "link": "https://www.huffingtonpost.kr/article/262956"
@@ -1839,21 +1843,21 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 3,
+   "recent_articles": 4,
    "signal": 10,
    "spread": false,
-   "score": 53,
+   "score": 55,
    "reasons": [
     "테크",
     "일정 확정",
-    "기사 9건"
+    "기사 10건"
    ],
    "trend": {
     "latest": 26.71,
     "baseline": 23.31,
     "ratio": 1.15
    },
-   "important": false
+   "important": true
   },
   {
    "id": "1a86c59c5b",
