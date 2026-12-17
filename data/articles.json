@@ -1,7 +1,167 @@
 {
- "updated_at": "2026-12-18T07:03:36+09:00",
- "count": 12995,
+ "updated_at": "2026-12-18T07:59:10+09:00",
+ "count": 13009,
  "articles": [
+  {
+   "title": "버거킹, '플레임그라운드' 신메뉴 6종 출시",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=790717",
+   "published_at": "2026-12-18T07:58:00+09:00",
+   "queries": [
+    "신메뉴 출시",
+    "버거 신메뉴"
+   ],
+   "collected_at": "2026-12-18T07:59:10+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "AI발 가격 인상에 지갑 닫았다…中 스마트폰 시장 급랭[모닝폰]",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01774486645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "published_at": "2026-12-18T07:47:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-18T07:59:10+09:00",
+   "event_start": "2027-01-13",
+   "event_end": null
+  },
+  {
+   "title": "완성차는 미래차로 달리는데…부품업계 연구개발 양극화 심화",
+   "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322336",
+   "published_at": "2026-12-18T07:42:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-18T07:59:10+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "IFC몰, 연말맞아 최대 80% 할인에 크리스마스 이벤트",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=790708",
+   "published_at": "2026-12-18T07:42:00+09:00",
+   "queries": [
+    "연말 세일",
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-18T07:59:10+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "육개장 사발면·스팸을 ‘입는다’…패션으로 영역 넓히는 식품 IP",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01728566645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "published_at": "2026-12-18T07:37:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-18T07:59:10+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "“진짜 힙합·R&B로 승부”…‘해밀턴’ 음악 수퍼바이저가 밝힌 흥행 ...",
+   "link": "https://www.mk.co.kr/article/12237403",
+   "published_at": "2026-12-18T07:31:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-18T07:59:10+09:00",
+   "event_start": "2027-01-21",
+   "event_end": null
+  },
+  {
+   "title": "스팀 최대 행사 '겨울 할인' 시작, 1월 5일까지 진행",
+   "link": "https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1785912",
+   "published_at": "2026-12-18T07:31:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-18T07:59:10+09:00",
+   "event_start": "2027-01-05",
+   "event_end": null
+  },
+  {
+   "title": "[데스크시각] 시야를 장악하라",
+   "link": "https://www.bloter.net/news/articleView.html?idxno=681723",
+   "published_at": "2026-12-18T07:30:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-18T07:59:10+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "퍼시스 슬로우베드, '이브닝 모션' 직접 만날 수 있는 무인체험룸 운영",
+   "link": "http://www.bizwnews.com/news/articleView.html?idxno=155413",
+   "published_at": "2026-12-18T07:22:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-18T07:59:10+09:00",
+   "event_start": null,
+   "event_end": "2026-12-31"
+  },
+  {
+   "title": "[증시키워드] 반도체 강세 속 안랩 '上'…LG·삼성전기 동반 상승",
+   "link": "https://www.etoday.co.kr/news/view/2662459",
+   "published_at": "2026-12-18T07:18:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-18T07:59:10+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "수이(SUI), AI 에이전트 '호출당 결제' 메인넷 베타…실수요가 관건",
+   "link": "https://www.jemin.com/news/articleView.html?idxno=852686",
+   "published_at": "2026-12-18T07:18:00+09:00",
+   "queries": [
+    "블랙프라이데이"
+   ],
+   "collected_at": "2026-12-18T07:59:10+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "폭스바겐 스카우트 공장서 아우디 첫 미국 생산…8억 달러 추가 투자",
+   "link": "https://www.jemin.com/news/articleView.html?idxno=852675",
+   "published_at": "2026-12-18T07:14:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-18T07:59:10+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "캐릭터 때문에 새벽 '오픈런', 이유 들어보니",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898780&plink=ORI&cooper=NAVER",
+   "published_at": "2026-12-18T07:08:00+09:00",
+   "queries": [
+    "헬로키티 콜라보",
+    "스타벅스 콜라보",
+    "콜라보 출시"
+   ],
+   "collected_at": "2026-12-18T07:59:10+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "땅콩새싹 추출물 피넛트라, 기능성 식품시장 판도 바꿀수 있나?",
+   "link": "https://www.munhwa.com/article/11639587?ref=naver",
+   "published_at": "2026-12-18T07:07:00+09:00",
+   "queries": [
+    "블랙프라이데이",
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-18T07:59:10+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "[2027 운용전략] [NH아문디운용] \"AI 아직 시작도 안해…구조적 성장 놓...",
    "link": "https://dealsite.co.kr/articles/174787",
