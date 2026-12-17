@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T13:42:04+09:00",
+ "updated_at": "2026-12-17T14:40:41+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -17,48 +17,48 @@
   },
   {
    "rank": 2,
-   "keyword": "키즈 스트레이 키즈",
-   "change": "same",
-   "diff": 0,
-   "articles": 13,
-   "link": "http://www.joynews24.com/view/2037056",
-   "search": "https://search.naver.com/search.naver?where=news&query=%ED%82%A4%EC%A6%88%20%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%20%ED%82%A4%EC%A6%88"
-  },
-  {
-   "rank": 3,
    "keyword": "롯데리아 리아 불고기 레드·두툼…",
-   "change": "new",
-   "diff": 0,
+   "change": "up",
+   "diff": 1,
    "articles": 12,
    "link": "https://www.news1.kr/industry/distribution/6389706",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%A1%AF%EB%8D%B0%EB%A6%AC%EC%95%84%20%EB%A6%AC%EC%95%84%20%EB%B6%88%EA%B3%A0%EA%B8%B0%20%EB%A0%88%EB%93%9C%C2%B7%EB%91%90%ED%88%BC%E2%80%A6"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "keyword": "구글 제미나이 에이전트",
-   "change": "same",
-   "diff": 0,
+   "change": "up",
+   "diff": 1,
    "articles": 12,
    "link": "https://www.yna.co.kr/view/AKR20261214110700091?input=1195m",
    "search": "https://search.naver.com/search.naver?where=news&query=%EA%B5%AC%EA%B8%80%20%EC%A0%9C%EB%AF%B8%EB%82%98%EC%9D%B4%20%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8"
   },
   {
-   "rank": 5,
-   "keyword": "이디야 이디야카드",
-   "change": "down",
-   "diff": 2,
-   "articles": 11,
-   "link": "https://www.ziksir.com/news/articleView.html?idxno=156794",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%94%94%EC%95%BC%20%EC%9D%B4%EB%94%94%EC%95%BC%EC%B9%B4%EB%93%9C"
+   "rank": 4,
+   "keyword": "스트레이 스트레이 키즈",
+   "change": "new",
+   "diff": 0,
+   "articles": 12,
+   "link": "http://www.joynews24.com/view/2037056",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%20%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%20%ED%82%A4%EC%A6%88"
   },
   {
-   "rank": 6,
+   "rank": 5,
    "keyword": "스타벅스 럭키 쉽 케이크",
-   "change": "same",
-   "diff": 0,
+   "change": "up",
+   "diff": 1,
    "articles": 11,
    "link": "https://www.yna.co.kr/view/AKR20261215032500030?input=1195m",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%8A%A4%ED%83%80%EB%B2%85%EC%8A%A4%20%EB%9F%AD%ED%82%A4%20%EC%89%BD%20%EC%BC%80%EC%9D%B4%ED%81%AC"
+  },
+  {
+   "rank": 6,
+   "keyword": "이디야 이디야카드",
+   "change": "down",
+   "diff": 1,
+   "articles": 10,
+   "link": "https://www.ziksir.com/news/articleView.html?idxno=156794",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%94%94%EC%95%BC%20%EC%9D%B4%EB%94%94%EC%95%BC%EC%B9%B4%EB%93%9C"
   },
   {
    "rank": 7,
@@ -80,21 +80,21 @@
   },
   {
    "rank": 9,
-   "keyword": "이디야 이디야커피 홀리데이",
+   "keyword": "매진 매진 추가",
    "change": "new",
    "diff": 0,
    "articles": 8,
-   "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283705",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%94%94%EC%95%BC%20%EC%9D%B4%EB%94%94%EC%95%BC%EC%BB%A4%ED%94%BC%20%ED%99%80%EB%A6%AC%EB%8D%B0%EC%9D%B4"
+   "link": "http://www.4th.kr/news/articleView.html?idxno=2122008",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20%EB%A7%A4%EC%A7%84%20%EC%B6%94%EA%B0%80"
   },
   {
    "rank": 10,
-   "keyword": "맥도날드×치이카와",
-   "change": "same",
-   "diff": 0,
-   "articles": 7,
-   "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990170.html",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A5%EB%8F%84%EB%82%A0%EB%93%9C%20%EC%B9%98%EC%9D%B4%EC%B9%B4%EC%99%80"
+   "keyword": "이디야 이디야커피 홀리데이",
+   "change": "down",
+   "diff": 1,
+   "articles": 8,
+   "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283705",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%94%94%EC%95%BC%20%EC%9D%B4%EB%94%94%EC%95%BC%EC%BB%A4%ED%94%BC%20%ED%99%80%EB%A6%AC%EB%8D%B0%EC%9D%B4"
   }
  ],
  "events": [
@@ -523,7 +523,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 6,
+   "recent_articles": 4,
    "signal": 55,
    "spread": true,
    "score": 94,
@@ -580,7 +580,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 11,
+   "recent_articles": 10,
    "signal": 25,
    "spread": false,
    "score": 65,
@@ -597,13 +597,13 @@
    "important": true
   },
   {
-   "id": "82461e2543",
-   "brand": "홍콩",
+   "id": "e12bc3c5a4",
+   "brand": "문별",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[홍콩] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
+   "title": "[문별] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
    "date": "2026-12-14",
    "end": null,
    "first_seen": "2026-12-09",
@@ -925,13 +925,13 @@
    "important": false
   },
   {
-   "id": "25614ddb72",
-   "brand": "아이브",
+   "id": "99c6049964",
+   "brand": "KSPO",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아이브] 2027년 KSPO 돔 앙코르 콘서트…",
+   "title": "[KSPO] 아이브, 2027년 KSPO 돔 앙코르 콘서트…",
    "date": "2026-12-16",
    "end": "2026-12-31",
    "first_seen": "2026-12-11",
@@ -1362,13 +1362,13 @@
    "important": false
   },
   {
-   "id": "29432bdc66",
-   "brand": "서울재즈페스티벌",
+   "id": "84bbf06591",
+   "brand": "제19회",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[서울재즈페스티벌] 제19회 서울재즈페스티벌 2027",
+   "title": "[제19회] 서울재즈페스티벌 2027",
    "date": "2026-12-21",
    "end": "2026-12-23",
    "first_seen": "2026-12-15",
@@ -1409,13 +1409,13 @@
    "important": false
   },
   {
-   "id": "0c3d3ebca1",
-   "brand": "만에",
+   "id": "e331b613cc",
+   "brand": "안효섭",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[만에] 안효섭, 2년 만에 국내 팬미팅 개최",
+   "title": "[안효섭] 2년 만에 국내 팬미팅 개최",
    "date": "2026-12-23",
    "end": null,
    "first_seen": "2026-12-16",
@@ -1456,13 +1456,13 @@
    "important": false
   },
   {
-   "id": "9576c4aa9b",
-   "brand": "마지막",
+   "id": "41fdd06916",
+   "brand": "겨울왕국",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[마지막] 겨울왕국",
+   "title": "[겨울왕국] 겨울왕국",
    "date": "2026-12-23",
    "end": "2027-03-01",
    "first_seen": "2026-12-14",
@@ -1582,7 +1582,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 4,
+   "recent_articles": 3,
    "signal": 65,
    "spread": true,
    "score": 125,
@@ -1703,13 +1703,13 @@
    "important": false
   },
   {
-   "id": "ac238f39db",
-   "brand": "키즈",
+   "id": "392c230eaa",
+   "brand": "스트레이",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -1743,7 +1743,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 13,
+   "recent_articles": 12,
    "signal": 10,
    "spread": false,
    "score": 48,
@@ -1810,9 +1810,13 @@
    "last_seen": "2026-12-17",
    "limited": "상시",
    "has_date": true,
-   "article_count": 5,
+   "article_count": 6,
    "link": "https://www.busan.com/view/busan/view.php?code=2026121708181630216",
    "articles": [
+    {
+     "title": "[전자는 지금] 삼성전자, CES 2027서 북미 특화 주방가전 선보여 外",
+     "link": "https://dealsite.co.kr/articles/174855"
+    },
     {
      "title": "삼성전자, ‘CES 2027’서 ‘북미 맞춤형 주방가전’ 선보인다",
      "link": "https://www.viva100.com/article/20261217500647"
@@ -1828,24 +1832,20 @@
     {
      "title": "삼성전자, CES ‘퍼스트룩’서 북미 시장 특화 주방가전 선보인다",
      "link": "https://www.inthenews.co.kr/news/article.html?no=96026"
-    },
-    {
-     "title": "삼성전자, ‘CES 2027’서 북미 특화 주방가전 선보여",
-     "link": "https://www.busan.com/view/busan/view.php?code=2026121708181630216"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 5,
+   "recent_articles": 6,
    "signal": 25,
    "spread": false,
-   "score": 61,
+   "score": 63,
    "reasons": [
     "대형 IP·유통",
     "테크",
     "일정 확정",
-    "기사 5건"
+    "기사 6건"
    ],
    "trend": {
     "latest": 60.77,
@@ -2038,9 +2038,17 @@
    "last_seen": "2026-12-17",
    "limited": "상시",
    "has_date": true,
-   "article_count": 11,
+   "article_count": 13,
    "link": "http://www.4th.kr/news/articleView.html?idxno=2122008",
    "articles": [
+    {
+     "title": "투바투, 가오슝 첫 콘서트 매진…1회 추가 개최 확정",
+     "link": "http://www.dispatch.co.kr/2352332"
+    },
+    {
+     "title": "투바투, 가오슝 첫 단독 콘서트 전석 매진…1회 추가",
+     "link": "https://www.mk.co.kr/article/12236602"
+    },
     {
      "title": "투모로우바이투게더, 가오슝 첫 단독 콘서트 매진…공연 1회 추가",
      "link": "https://www.slist.kr/news/articleView.html?idxno=790551"
@@ -2052,28 +2060,20 @@
     {
      "title": "베이비몬스터, 브라질 상파울루 첫 단독 공연 전석 매진…추가 회차 전...",
      "link": "https://www.sportsseoul.com/news/read/1656718?ref=naver"
-    },
-    {
-     "title": "[피플] 첫 콘서트 전석 매진, 제대로 꽃피운 리센느",
-     "link": "https://news.jtbc.co.kr/article/NB12333032?influxDiv=NAVER"
-    },
-    {
-     "title": "리센느…단독 콘서트 5분 만에 매진",
-     "link": "https://kookbang.dema.mil.kr/newsWeb/20261215/4/ATCE_CTGR_0060010000/view.do"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 6,
+   "recent_articles": 8,
    "signal": 65,
    "spread": true,
-   "score": 121,
+   "score": 123,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 11건",
+    "기사 13건",
     "후속 차수"
    ],
    "trend": {
@@ -2084,13 +2084,13 @@
    "important": true
   },
   {
-   "id": "95e390cf76",
-   "brand": "매진",
+   "id": "a75da9c08e",
+   "brand": "말레이시아",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[말레이시아] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -2119,19 +2119,13 @@
    "recent_articles": 3,
    "signal": 65,
    "spread": true,
-   "score": 105,
+   "score": 85,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건",
-    "후속 차수"
+    "기사 3건"
    ],
-   "trend": {
-    "latest": 0.02,
-    "baseline": 0.02,
-    "ratio": 0.05
-   },
    "important": false
   }
  ]
