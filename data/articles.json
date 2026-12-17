@@ -1,7 +1,119 @@
 {
- "updated_at": "2026-12-18T05:00:16+09:00",
- "count": 12971,
+ "updated_at": "2026-12-18T06:08:49+09:00",
+ "count": 12981,
  "articles": [
+  {
+   "title": "성장동력 생활건강에 힘 싣는 동화약품, 인재 전진 배치",
+   "link": "https://www.medipana.com/news/articleView.html?idxno=424472",
+   "published_at": "2026-12-18T06:06:00+09:00",
+   "queries": [
+    "LG생활건강 출시"
+   ],
+   "collected_at": "2026-12-18T06:08:49+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "동아제약, 피부외용제 경쟁력 앞세워 더마화장품 사업 확대",
+   "link": "http://www.newsmp.com/news/articleView.html?idxno=260012",
+   "published_at": "2026-12-18T06:02:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-18T06:08:49+09:00",
+   "event_start": "2026-12-16",
+   "event_end": null
+  },
+  {
+   "title": "화면 가려도 폰 비번 맞혔다…AI의 '눈'에 흔들리는 보안 상식",
+   "link": "https://www.newsis.com/view/NISX20261217_0003913742",
+   "published_at": "2026-12-18T06:00:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-18T06:08:49+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "디저트의 쉴 새 없는 ‘환승유행’…그 달콤씁쓸한 뒷맛",
+   "link": "https://www.khan.co.kr/article/202612180600005",
+   "published_at": "2026-12-18T06:00:00+09:00",
+   "queries": [
+    "신메뉴 출시"
+   ],
+   "collected_at": "2026-12-18T06:08:49+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "확대경으로 김 보고 이연복 짜장…컬리가 차린 연말 식탁",
+   "link": "https://www.newstopkorea.com/ko-kr/articles/49805",
+   "published_at": "2026-12-18T06:00:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-18T06:08:49+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"연간 1000만 명 찾는 섬나라\"…미국인들이 크루즈에 열광하는 이유",
+   "link": "https://www.news1.kr/industry/hotel-tourism/6388461",
+   "published_at": "2026-12-18T06:00:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-18T06:08:49+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "싸우다 정든 애플·마이크론…K메모리엔 경고등 [글로벌 모닝 브리핑]",
+   "link": "https://www.sedaily.com/article/20128197?ref=naver",
+   "published_at": "2026-12-18T05:38:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "애플 신제품 발표"
+   ],
+   "collected_at": "2026-12-18T06:08:49+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "할라이드 3.5, 셔터 연타 따라잡는다…프로세스 제로 500%·프로로 100% 빨...",
+   "link": "https://www.wikitree.co.kr/articles/1184250",
+   "published_at": "2026-12-18T05:08:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-18T06:08:49+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "햄버거보다 장난감… 새벽 4시부터 줄 세운 ‘굿즈의 경제학’",
+   "link": "https://www.seoul.co.kr/news/economy/distribution/2026/12/18/20261218030002?wlog_tag3=naver",
+   "published_at": "2026-12-18T05:06:00+09:00",
+   "queries": [
+    "굿즈 품절 대란",
+    "해피밀 출시"
+   ],
+   "collected_at": "2026-12-18T06:08:49+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[경제 단신] 서울 매매가 3주째 하락 속 전세는 상승 외",
+   "link": "https://www.segye.com/newsView/20261217516309?OutUrl=naver",
+   "published_at": "2026-12-18T05:02:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-18T06:08:49+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
   {
    "title": "\"식품 기술력이 뷰티 경쟁력\" 화장대로 영역 넓히는 식품업계",
    "link": "https://www.newsis.com/view/NISX20261217_0003913471",
@@ -20,7 +132,8 @@
    "queries": [
     "협업 굿즈 출시",
     "해피밀 출시",
-    "사전 예약 시작"
+    "사전 예약 시작",
+    "굿즈 오픈런"
    ],
    "collected_at": "2026-12-18T05:00:16+09:00",
    "event_start": null,
