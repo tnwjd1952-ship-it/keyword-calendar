@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T16:55:40+09:00",
+ "updated_at": "2026-12-17T17:47:36+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -9,7 +9,7 @@
   {
    "rank": 1,
    "keyword": "스트레이 스트레이 키즈",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 13,
    "link": "http://www.joynews24.com/view/2037056",
@@ -71,26 +71,26 @@
   },
   {
    "rank": 8,
+   "keyword": "아모레퍼시픽 오리지널 컬렉션 금목서…",
+   "change": "up",
+   "diff": 1,
+   "articles": 9,
+   "link": "https://www.thepowernews.co.kr/view.php?ud=202612171107295322de3f0aa1be_7",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%95%84%EB%AA%A8%EB%A0%88%ED%8D%BC%EC%8B%9C%ED%94%BD%20%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90%20%EC%BB%AC%EB%A0%89%EC%85%98%20%EA%B8%88%EB%AA%A9%EC%84%9C%E2%80%A6"
+  },
+  {
+   "rank": 9,
    "keyword": "맥도날드×치이카와",
-   "change": "new",
-   "diff": 0,
+   "change": "down",
+   "diff": 1,
    "articles": 8,
    "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990170.html",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A5%EB%8F%84%EB%82%A0%EB%93%9C%20%EC%B9%98%EC%9D%B4%EC%B9%B4%EC%99%80"
   },
   {
-   "rank": 9,
-   "keyword": "아모레퍼시픽 오리지널 컬렉션 금목서…",
-   "change": "new",
-   "diff": 0,
-   "articles": 8,
-   "link": "https://www.thepowernews.co.kr/view.php?ud=202612171107295322de3f0aa1be_7",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%95%84%EB%AA%A8%EB%A0%88%ED%8D%BC%EC%8B%9C%ED%94%BD%20%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90%20%EC%BB%AC%EB%A0%89%EC%85%98%20%EA%B8%88%EB%AA%A9%EC%84%9C%E2%80%A6"
-  },
-  {
    "rank": 10,
    "keyword": "이디야 홀리데이 음료",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 8,
    "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283705",
@@ -204,13 +204,13 @@
    "important": true
   },
   {
-   "id": "11d4b09b29",
-   "brand": "방민아",
+   "id": "4f958535c7",
+   "brand": "데뷔",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[방민아] 데뷔 첫 단독 팬미팅 개최",
+   "title": "[데뷔] 방민아, 데뷔 첫 단독 팬미팅 개최",
    "date": "2026-12-10",
    "end": null,
    "first_seen": "2026-12-08",
@@ -246,11 +246,6 @@
     "일정 확정",
     "기사 3건"
    ],
-   "trend": {
-    "latest": 1.93,
-    "baseline": 2.58,
-    "ratio": 0.75
-   },
    "important": false
   },
   {
@@ -373,13 +368,13 @@
    "important": true
   },
   {
-   "id": "92e0067d1d",
-   "brand": "홍이삭",
+   "id": "9990d8a33c",
+   "brand": "소극장",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[홍이삭] 연말 소극장 콘서트 '결' 오늘 개막……",
+   "title": "[소극장] 홍이삭, 연말 소극장 콘서트 '결' 오늘 개막……",
    "date": "2026-12-11",
    "end": null,
    "first_seen": "2026-12-11",
@@ -422,11 +417,6 @@
     "일정 확정",
     "기사 6건"
    ],
-   "trend": {
-    "latest": 0.4,
-    "baseline": 0.85,
-    "ratio": 0.47
-   },
    "important": false
   },
   {
@@ -585,7 +575,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 4,
+   "recent_articles": 3,
    "signal": 25,
    "spread": false,
    "score": 65,
@@ -930,13 +920,13 @@
    "important": false
   },
   {
-   "id": "25614ddb72",
-   "brand": "아이브",
+   "id": "99c6049964",
+   "brand": "KSPO",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아이브] 2027년 KSPO 돔 앙코르 콘서트…",
+   "title": "[KSPO] 아이브, 2027년 KSPO 돔 앙코르 콘서트…",
    "date": "2026-12-16",
    "end": "2026-12-31",
    "first_seen": "2026-12-11",
@@ -1043,9 +1033,13 @@
    "last_seen": "2026-12-17",
    "limited": "상시",
    "has_date": false,
-   "article_count": 8,
+   "article_count": 9,
    "link": "https://www.thepowernews.co.kr/view.php?ud=202612171107295322de3f0aa1be_7",
    "articles": [
+    {
+     "title": "'금목서 향' 인기에… 아모레퍼시픽 해피바스, 바디로션 추가 출시",
+     "link": "https://www.tournews21.com/news/articleView.html?idxno=150679"
+    },
     {
      "title": "아모레퍼시픽 해피바스, '오리지널 컬렉션 금목서 바디로션' 출시",
      "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7199368"
@@ -1061,24 +1055,20 @@
     {
      "title": "아모레퍼시픽 해피바스, ‘오리지널 컬렉션 금목서 바디로션’ 출시",
      "link": "https://www.metroseoul.co.kr/article/20261217500091"
-    },
-    {
-     "title": "아모레퍼시픽 해피바스, '오리지널 컬렉션 금목서 바디로션' 선보여",
-     "link": "https://www.newspost.kr/news/articleView.html?idxno=228574"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 8,
+   "recent_articles": 9,
    "signal": 55,
    "spread": true,
-   "score": 97,
+   "score": 98,
    "reasons": [
     "확산",
     "대형 IP·유통",
     "뷰티",
-    "기사 8건"
+    "기사 9건"
    ],
    "important": false
   },
@@ -1310,22 +1300,26 @@
    "important": false
   },
   {
-   "id": "fcf953c52a",
+   "id": "86a635708b",
    "brand": "무신사",
    "ip": null,
    "round": null,
    "group": "세일",
    "category": "쇼핑·세일",
-   "title": "[무신사] 개러지 세일",
+   "title": "[무신사] 유즈드 개러지 세일",
    "date": "2026-12-21",
    "end": "2026-12-30",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17",
    "limited": "기간한정",
    "has_date": true,
-   "article_count": 8,
+   "article_count": 9,
    "link": "https://www.slist.kr/news/articleView.html?idxno=790405",
    "articles": [
+    {
+     "title": "무신사, 브랜드 이월 재고 할인...'유즈드 개러지 세일' 첫 개최",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=327048"
+    },
     {
      "title": "무신사, 브랜드 이월 재고 중고로…개러지 세일 첫 개최",
      "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029186"
@@ -1341,23 +1335,19 @@
     {
      "title": "무신사 유즈드, 브랜드 재고 판매 '개러지 세일' 첫선",
      "link": "https://daily.hankooki.com/news/articleView.html?idxno=1436373"
-    },
-    {
-     "title": "무신사, 브랜드 이월 재고 중고로 판다…유즈드 개러지 세일 행사",
-     "link": "https://www.news1.kr/industry/distribution/6389651"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 6,
+   "recent_articles": 7,
    "signal": 25,
    "spread": false,
-   "score": 57,
+   "score": 58,
    "reasons": [
     "한정",
     "일정 확정",
-    "기사 8건"
+    "기사 9건"
    ],
    "trend": {
     "latest": 37.87,
@@ -1414,13 +1404,13 @@
    "important": false
   },
   {
-   "id": "e331b613cc",
-   "brand": "안효섭",
+   "id": "0c3d3ebca1",
+   "brand": "만에",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[안효섭] 2년 만에 국내 팬미팅 개최",
+   "title": "[만에] 안효섭, 2년 만에 국내 팬미팅 개최",
    "date": "2026-12-23",
    "end": null,
    "first_seen": "2026-12-16",
@@ -1461,13 +1451,13 @@
    "important": false
   },
   {
-   "id": "9576c4aa9b",
-   "brand": "마지막",
+   "id": "4009bc9661",
+   "brand": "뮤지컬",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[마지막] 겨울왕국",
+   "title": "[뮤지컬] 겨울왕국",
    "date": "2026-12-23",
    "end": "2027-03-01",
    "first_seen": "2026-12-14",
