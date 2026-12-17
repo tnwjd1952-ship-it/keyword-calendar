@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T12:36:46+09:00",
+ "updated_at": "2026-12-17T13:42:04+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -9,8 +9,8 @@
   {
    "rank": 1,
    "keyword": "이마트 선물세트 사전예약",
-   "change": "up",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 13,
    "link": "https://news.ifm.kr/news/articleView.html?idxno=487266",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%A7%88%ED%8A%B8%20%EC%84%A0%EB%AC%BC%EC%84%B8%ED%8A%B8%20%EC%82%AC%EC%A0%84%EC%98%88%EC%95%BD"
@@ -18,20 +18,20 @@
   {
    "rank": 2,
    "keyword": "키즈 스트레이 키즈",
-   "change": "up",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 13,
    "link": "http://www.joynews24.com/view/2037056",
    "search": "https://search.naver.com/search.naver?where=news&query=%ED%82%A4%EC%A6%88%20%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%20%ED%82%A4%EC%A6%88"
   },
   {
    "rank": 3,
-   "keyword": "이디야 이디야카드",
-   "change": "down",
-   "diff": 2,
+   "keyword": "롯데리아 리아 불고기 레드·두툼…",
+   "change": "new",
+   "diff": 0,
    "articles": 12,
-   "link": "https://www.ziksir.com/news/articleView.html?idxno=156794",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%94%94%EC%95%BC%20%EC%9D%B4%EB%94%94%EC%95%BC%EC%B9%B4%EB%93%9C"
+   "link": "https://www.news1.kr/industry/distribution/6389706",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A1%AF%EB%8D%B0%EB%A6%AC%EC%95%84%20%EB%A6%AC%EC%95%84%20%EB%B6%88%EA%B3%A0%EA%B8%B0%20%EB%A0%88%EB%93%9C%C2%B7%EB%91%90%ED%88%BC%E2%80%A6"
   },
   {
    "rank": 4,
@@ -44,12 +44,12 @@
   },
   {
    "rank": 5,
-   "keyword": "롯데리아 두툼새우 재출시",
-   "change": "new",
-   "diff": 0,
+   "keyword": "이디야 이디야카드",
+   "change": "down",
+   "diff": 2,
    "articles": 11,
-   "link": "https://www.news1.kr/industry/distribution/6389706",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A1%AF%EB%8D%B0%EB%A6%AC%EC%95%84%20%EB%91%90%ED%88%BC%EC%83%88%EC%9A%B0%20%EC%9E%AC%EC%B6%9C%EC%8B%9C"
+   "link": "https://www.ziksir.com/news/articleView.html?idxno=156794",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%94%94%EC%95%BC%20%EC%9D%B4%EB%94%94%EC%95%BC%EC%B9%B4%EB%93%9C"
   },
   {
    "rank": 6,
@@ -80,12 +80,12 @@
   },
   {
    "rank": 9,
-   "keyword": "이디야 홀리데이 음료",
+   "keyword": "이디야 이디야커피 홀리데이",
    "change": "new",
    "diff": 0,
    "articles": 8,
    "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283705",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%94%94%EC%95%BC%20%ED%99%80%EB%A6%AC%EB%8D%B0%EC%9D%B4%20%EC%9D%8C%EB%A3%8C"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%94%94%EC%95%BC%20%EC%9D%B4%EB%94%94%EC%95%BC%EC%BB%A4%ED%94%BC%20%ED%99%80%EB%A6%AC%EB%8D%B0%EC%9D%B4"
   },
   {
    "rank": 10,
@@ -368,13 +368,13 @@
    "important": true
   },
   {
-   "id": "9990d8a33c",
-   "brand": "소극장",
+   "id": "92e0067d1d",
+   "brand": "홍이삭",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[소극장] 홍이삭, 연말 소극장 콘서트 '결' 오늘 개막……",
+   "title": "[홍이삭] 연말 소극장 콘서트 '결' 오늘 개막……",
    "date": "2026-12-11",
    "end": null,
    "first_seen": "2026-12-11",
@@ -417,6 +417,11 @@
     "일정 확정",
     "기사 6건"
    ],
+   "trend": {
+    "latest": 0.4,
+    "baseline": 0.85,
+    "ratio": 0.47
+   },
    "important": false
   },
   {
@@ -518,7 +523,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 7,
+   "recent_articles": 6,
    "signal": 55,
    "spread": true,
    "score": 94,
@@ -575,7 +580,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 12,
+   "recent_articles": 11,
    "signal": 25,
    "spread": false,
    "score": 65,
@@ -920,13 +925,13 @@
    "important": false
   },
   {
-   "id": "99c6049964",
-   "brand": "KSPO",
+   "id": "25614ddb72",
+   "brand": "아이브",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[KSPO] 아이브, 2027년 KSPO 돔 앙코르 콘서트…",
+   "title": "[아이브] 2027년 KSPO 돔 앙코르 콘서트…",
    "date": "2026-12-16",
    "end": "2026-12-31",
    "first_seen": "2026-12-11",
@@ -1088,9 +1093,13 @@
    "last_seen": "2026-12-17",
    "limited": "상시",
    "has_date": false,
-   "article_count": 4,
+   "article_count": 5,
    "link": "https://www.thepowernews.co.kr/view.php?ud=202612171107295322de3f0aa1be_7",
    "articles": [
+    {
+     "title": "아모레퍼시픽 해피바스, ‘오리지널 컬렉션 금목서 바디로션’ 출시",
+     "link": "https://www.metroseoul.co.kr/article/20261217500091"
+    },
     {
      "title": "아모레퍼시픽 해피바스, '오리지널 컬렉션 금목서 바디로션' 선보여",
      "link": "https://www.newspost.kr/news/articleView.html?idxno=228574"
@@ -1111,15 +1120,15 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 4,
+   "recent_articles": 5,
    "signal": 55,
    "spread": true,
-   "score": 88,
+   "score": 91,
    "reasons": [
     "확산",
     "대형 IP·유통",
     "뷰티",
-    "기사 4건"
+    "기사 5건"
    ],
    "important": false
   },
@@ -1353,13 +1362,13 @@
    "important": false
   },
   {
-   "id": "84bbf06591",
-   "brand": "제19회",
+   "id": "29432bdc66",
+   "brand": "서울재즈페스티벌",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[제19회] 서울재즈페스티벌 2027",
+   "title": "[서울재즈페스티벌] 제19회 서울재즈페스티벌 2027",
    "date": "2026-12-21",
    "end": "2026-12-23",
    "first_seen": "2026-12-15",
@@ -1447,13 +1456,13 @@
    "important": false
   },
   {
-   "id": "41fdd06916",
-   "brand": "겨울왕국",
+   "id": "9576c4aa9b",
+   "brand": "마지막",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[겨울왕국] 겨울왕국",
+   "title": "[마지막] 겨울왕국",
    "date": "2026-12-23",
    "end": "2027-03-01",
    "first_seen": "2026-12-14",
@@ -1490,13 +1499,13 @@
    "important": false
   },
   {
-   "id": "60d25c53fc",
-   "brand": "양준일",
+   "id": "b02dd04a84",
+   "brand": "크리스마스",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
+   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
    "date": "2026-12-25",
    "end": null,
    "first_seen": "2026-11-17",
@@ -2029,9 +2038,13 @@
    "last_seen": "2026-12-17",
    "limited": "상시",
    "has_date": true,
-   "article_count": 10,
+   "article_count": 11,
    "link": "http://www.4th.kr/news/articleView.html?idxno=2122008",
    "articles": [
+    {
+     "title": "투모로우바이투게더, 가오슝 첫 단독 콘서트 매진…공연 1회 추가",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=790551"
+    },
     {
      "title": "원주 송년콘서트, 예매 이틀 만에 전석 매진…31일 백운아트홀",
      "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2505249"
@@ -2047,24 +2060,20 @@
     {
      "title": "리센느…단독 콘서트 5분 만에 매진",
      "link": "https://kookbang.dema.mil.kr/newsWeb/20261215/4/ATCE_CTGR_0060010000/view.do"
-    },
-    {
-     "title": "리센느, ‘거제 야호’가 쏘아 올린 역주행…서울 콘서트 5분 만에 전석...",
-     "link": "https://www.sportsseoul.com/news/read/1656433?ref=naver"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 5,
+   "recent_articles": 6,
    "signal": 65,
    "spread": true,
-   "score": 120,
+   "score": 121,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 10건",
+    "기사 11건",
     "후속 차수"
    ],
    "trend": {
