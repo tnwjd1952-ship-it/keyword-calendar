@@ -1,7 +1,85 @@
 {
- "updated_at": "2026-12-17T22:51:57+09:00",
- "count": 12929,
+ "updated_at": "2026-12-17T23:43:39+09:00",
+ "count": 12936,
  "articles": [
+  {
+   "title": "밤하늘 밝힌 ‘서울라이트 DDP 2026 겨울’…31일까지 ‘반짝’",
+   "link": "https://www.seoul.co.kr/news/society/2026/12/17/20261217500360?wlog_tag3=naver",
+   "published_at": "2026-12-17T23:39:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-17T23:43:39+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[식품] 배스킨라빈스, 크리스마스 케이크·독일 캐릭터 브랜드 협업…농...",
+   "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2420680",
+   "published_at": "2026-12-17T23:30:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-17T23:43:39+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "백업은 했는데 복구는?… 정기 점검하는 기업 31%뿐",
+   "link": "https://www.newscj.com/news/articleView.html?idxno=3458562",
+   "published_at": "2026-12-17T23:28:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-17T23:43:39+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "KOTOR 리메이크 트레일러, TGA서 유출로 마지막 자리 내주고 비용 요구까...",
+   "link": "https://www.wikitree.co.kr/articles/1184233",
+   "published_at": "2026-12-17T23:20:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-17T23:43:39+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "위메이드플레이 '애니팡3', 6년 만에 시즌4 개막… 신규 퍼즐 엔진 도입",
+   "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364649",
+   "published_at": "2026-12-17T23:14:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-17T23:43:39+09:00",
+   "event_start": "2026-12-23",
+   "event_end": null
+  },
+  {
+   "title": "커피 액세서리부터 크리스마스 굿즈...연말 '홈파티' 아이템 주목",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=790664",
+   "published_at": "2026-12-17T23:02:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-17T23:43:39+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "시놀로지, AI 시대 데이터 인프라 전략 공개…영상보안 시장 공략 강화",
+   "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134894",
+   "published_at": "2026-12-17T23:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-17T23:43:39+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "애플 비전 프로 재고 부족, 수요 폭발 아닌 판매 부진…수개월째 한 대...",
    "link": "https://www.wikitree.co.kr/articles/1184229",
