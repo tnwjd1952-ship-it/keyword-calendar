@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T23:45:28+09:00",
+ "updated_at": "2026-12-18T00:37:42+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -8,12 +8,12 @@
  "trending": [
   {
    "rank": 1,
-   "keyword": "키즈 스트레이 키즈",
+   "keyword": "스트레이 스트레이 키즈",
    "change": "new",
    "diff": 0,
    "articles": 13,
    "link": "http://www.joynews24.com/view/2037056",
-   "search": "https://search.naver.com/search.naver?where=news&query=%ED%82%A4%EC%A6%88%20%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%20%ED%82%A4%EC%A6%88"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%20%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%20%ED%82%A4%EC%A6%88"
   },
   {
    "rank": 2,
@@ -89,165 +89,15 @@
   },
   {
    "rank": 10,
-   "keyword": "이디야 홀리데이 음료",
+   "keyword": "이디야 이디야커피 홀리데이",
    "change": "new",
    "diff": 0,
    "articles": 8,
    "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283705",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%94%94%EC%95%BC%20%ED%99%80%EB%A6%AC%EB%8D%B0%EC%9D%B4%20%EC%9D%8C%EB%A3%8C"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%94%94%EC%95%BC%20%EC%9D%B4%EB%94%94%EC%95%BC%EC%BB%A4%ED%94%BC%20%ED%99%80%EB%A6%AC%EB%8D%B0%EC%9D%B4"
   }
  ],
  "events": [
-  {
-   "id": "87068faf14",
-   "brand": "오뚜기",
-   "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "유통·식음료",
-   "title": "[오뚜기] 열라멘",
-   "date": "2026-12-10",
-   "end": null,
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-15",
-   "limited": "상시",
-   "has_date": true,
-   "article_count": 3,
-   "link": "https://www.mhns.co.kr/news/articleView.html?idxno=772665",
-   "articles": [
-    {
-     "title": "백소정·오뚜기 협업 신메뉴 '열라멘', 초도 물량 조기 소진",
-     "link": "http://www.beyondpost.co.kr/view.php?ud=20261215091910139337600e7ec7_30"
-    },
-    {
-     "title": "백소정, 오뚜기 협업 메뉴 '열라멘' 조기 품절에 공급 정상화 나서",
-     "link": "https://www.mhns.co.kr/news/articleView.html?idxno=772665"
-    },
-    {
-     "title": "백소정, 오뚜기 열라면과 협업한 신메뉴 ‘열라멘’ 10일 출시",
-     "link": "http://www.beyondpost.co.kr/view.php?ud=2026120915234717469aeda69934_30"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 2,
-   "signal": 80,
-   "spread": true,
-   "score": 100,
-   "reasons": [
-    "확산",
-    "콜라보",
-    "한정",
-    "일정 확정",
-    "기사 3건"
-   ],
-   "trend": {
-    "latest": 0.76,
-    "baseline": 0.71,
-    "ratio": 1.07
-   },
-   "important": false
-  },
-  {
-   "id": "cd940706ba",
-   "brand": "삼성전자",
-   "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "테크",
-   "title": "[삼성전자] AI 안경",
-   "date": "2026-12-10",
-   "end": null,
-   "first_seen": "2026-11-13",
-   "last_seen": "2026-11-18",
-   "limited": "상시",
-   "has_date": true,
-   "article_count": 14,
-   "link": "http://www.4th.kr/news/articleView.html?idxno=2121768",
-   "articles": [
-    {
-     "title": "삼성, 젠틀몬스터 입힌 AI 안경 출시… 가격·출시일은?",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1192978"
-    },
-    {
-     "title": "삼성전자, 'AI 안경' 승부수…메타 선점 시장에 안경 브랜드 협업으로 ...",
-     "link": "http://www.dailypop.kr/news/articleView.html?idxno=104594"
-    },
-    {
-     "title": "삼성전자, 구글 AI 탑재한 스마트 안경 공개…12월 10일 국내 출시",
-     "link": "https://www.businessplus.kr/news/articleView.html?idxno=119841"
-    },
-    {
-     "title": "삼성전자, 구글-젠틀몬스터-워비파커와 협업한 AI 안경 30종 공개",
-     "link": "http://www.efnews.co.kr/news/articleView.html?idxno=133936"
-    },
-    {
-     "title": "삼성전자, 'AI 안경' 전체 라인업 공개…12월 10일 국내 출시",
-     "link": "https://www.koit.co.kr/news/articleView.html?idxno=209893"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 40,
-   "spread": false,
-   "score": 89,
-   "reasons": [
-    "콜라보",
-    "대형 IP·유통",
-    "테크",
-    "일정 확정",
-    "기사 14건"
-   ],
-   "important": true
-  },
-  {
-   "id": "4f958535c7",
-   "brand": "데뷔",
-   "ip": null,
-   "round": 2,
-   "group": "공연",
-   "category": "공연·티켓",
-   "title": "[데뷔] 방민아, 데뷔 첫 단독 팬미팅 개최",
-   "date": "2026-12-10",
-   "end": null,
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-14",
-   "limited": "상시",
-   "has_date": true,
-   "article_count": 3,
-   "link": "http://www.breaknews.com/1259746",
-   "articles": [
-    {
-     "title": "방민아, 23일 홍대서 데뷔 첫 팬미팅..1분 매진에 추가 좌석 마련",
-     "link": "http://www.breaknews.com/1259746"
-    },
-    {
-     "title": "'온주완♥' 방민아, 데뷔 후 처음…23일 뜻깊은 '단독 팬미팅' 개최",
-     "link": "https://www.mydaily.co.kr/page/view/2026120816273999777"
-    },
-    {
-     "title": "방민아, 데뷔 첫 단독 팬미팅 개최",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612080185"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 65,
-   "spread": true,
-   "score": 85,
-   "reasons": [
-    "확산",
-    "한정",
-    "일정 확정",
-    "기사 3건"
-   ],
-   "important": false
-  },
   {
    "id": "a684531254",
    "brand": "스타벅스",
@@ -302,11 +152,6 @@
     "일정 확정",
     "기사 13건"
    ],
-   "trend": {
-    "latest": 1.2,
-    "baseline": 6.65,
-    "ratio": 0.18
-   },
    "important": true
   },
   {
@@ -597,13 +442,13 @@
    "important": true
   },
   {
-   "id": "82461e2543",
-   "brand": "홍콩",
+   "id": "e12bc3c5a4",
+   "brand": "문별",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[홍콩] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
+   "title": "[문별] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
    "date": "2026-12-14",
    "end": null,
    "first_seen": "2026-12-09",
@@ -925,13 +770,13 @@
    "important": false
   },
   {
-   "id": "99c6049964",
-   "brand": "KSPO",
+   "id": "25614ddb72",
+   "brand": "아이브",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[KSPO] 아이브, 2027년 KSPO 돔 앙코르 콘서트…",
+   "title": "[아이브] 2027년 KSPO 돔 앙코르 콘서트…",
    "date": "2026-12-16",
    "end": "2026-12-31",
    "first_seen": "2026-12-11",
@@ -966,6 +811,161 @@
     "기사 3건"
    ],
    "important": false
+  },
+  {
+   "id": "0a1b0b1747",
+   "brand": "아모레퍼시픽",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "뷰티",
+   "title": "[아모레퍼시픽] 오리지널 컬렉션 금목서 바디로션",
+   "date": "2026-12-17",
+   "end": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 9,
+   "link": "https://www.thepowernews.co.kr/view.php?ud=202612171107295322de3f0aa1be_7",
+   "articles": [
+    {
+     "title": "'금목서 향' 인기에… 아모레퍼시픽 해피바스, 바디로션 추가 출시",
+     "link": "https://www.tournews21.com/news/articleView.html?idxno=150679"
+    },
+    {
+     "title": "아모레퍼시픽 해피바스, '오리지널 컬렉션 금목서 바디로션' 출시",
+     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7199368"
+    },
+    {
+     "title": "바디워시 완판 이끈 금목서 향…아모레퍼시픽 해피바스, 로션으로 재현",
+     "link": "https://www.cnbizm.com/news/articleView.html?idxno=325205"
+    },
+    {
+     "title": "아모레퍼시픽 해피바스, 금목서 향 보디로션 출시",
+     "link": "https://www.swtvnews.com/news/newsview.php?ncode=1065587990895564"
+    },
+    {
+     "title": "아모레퍼시픽 해피바스, ‘오리지널 컬렉션 금목서 바디로션’ 출시",
+     "link": "https://www.metroseoul.co.kr/article/20261217500091"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 9,
+   "signal": 55,
+   "spread": true,
+   "score": 98,
+   "reasons": [
+    "확산",
+    "대형 IP·유통",
+    "뷰티",
+    "기사 9건"
+   ],
+   "important": false
+  },
+  {
+   "id": "15937c689f",
+   "brand": null,
+   "ip": "디즈니",
+   "round": null,
+   "group": "출시",
+   "category": "캐릭터",
+   "title": "[디즈니] 어벤져스: 둠스데이",
+   "date": "2026-12-17",
+   "end": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "limited": "수량한정",
+   "has_date": false,
+   "article_count": 4,
+   "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=6992",
+   "articles": [
+    {
+     "title": "아웃백-디즈니 협업 '어벤져스: 둠스데이' 한정판 굿즈 눈길… 희소성과...",
+     "link": "http://www.queen.co.kr/news/articleView.html?idxno=468119"
+    },
+    {
+     "title": "아웃백, 디즈니와 협업 확대…'어벤져스: 둠스데이' 한정 굿즈 출시",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=157415"
+    },
+    {
+     "title": "아웃백, 디즈니코리아와 '어벤져스: 둠스데이' 세 번째 협업 굿즈 출시",
+     "link": "https://www.pointe.co.kr/news/articleView.html?idxno=89461"
+    },
+    {
+     "title": "아웃백, 디즈니코리아 협업 '어벤져스: 둠스데이' 새 테마 굿즈 출시",
+     "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=6992"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 4,
+   "signal": 45,
+   "spread": false,
+   "score": 78,
+   "reasons": [
+    "콜라보",
+    "한정",
+    "대형 IP·유통",
+    "캐릭터",
+    "기사 4건"
+   ],
+   "important": false
+  },
+  {
+   "id": "0e66c818af",
+   "brand": "롯데리아",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "유통·식음료",
+   "title": "[롯데리아] 리아 불고기 레드·두툼새우",
+   "date": "2026-12-17",
+   "end": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "limited": "시즌반복",
+   "has_date": true,
+   "article_count": 13,
+   "link": "https://www.news1.kr/industry/distribution/6389706",
+   "articles": [
+    {
+     "title": "롯데리아, '리아 불고기 레드·두툼새우' 재출시... 신메뉴도?",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1200356"
+    },
+    {
+     "title": "롯데리아, ‘리아 불고기 레드·두툼새우’ 재출시…누적 판매 300만개",
+     "link": "https://www.metroseoul.co.kr/article/20261217500257"
+    },
+    {
+     "title": "롯데리아, ‘불고기 레드·두툼새우’ 재출시…시즌 메뉴 4종 운영",
+     "link": "https://www.fntimes.com/html/view.php?ud=202612171059116575923defd0cc_18"
+    },
+    {
+     "title": "롯데리아, '리아 불고기 레드'·'리아 두툼새우' 한정 재출시",
+     "link": "http://www.newsdream.kr/news/articleView.html?idxno=124624"
+    },
+    {
+     "title": "롯데리아, 300만개 팔린 인기 버거 2종 재출시",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2032161"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 13,
+   "signal": 25,
+   "spread": false,
+   "score": 63,
+   "reasons": [
+    "한정",
+    "일정 확정",
+    "기사 13건"
+   ],
+   "important": true
   },
   {
    "id": "8cd53db338",
@@ -1023,59 +1023,6 @@
    ],
    "important": true,
    "ongoing": true
-  },
-  {
-   "id": "0a1b0b1747",
-   "brand": "아모레퍼시픽",
-   "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "뷰티",
-   "title": "[아모레퍼시픽] 오리지널 컬렉션 금목서 바디로션",
-   "date": "2026-12-17",
-   "end": null,
-   "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 9,
-   "link": "https://www.thepowernews.co.kr/view.php?ud=202612171107295322de3f0aa1be_7",
-   "articles": [
-    {
-     "title": "'금목서 향' 인기에… 아모레퍼시픽 해피바스, 바디로션 추가 출시",
-     "link": "https://www.tournews21.com/news/articleView.html?idxno=150679"
-    },
-    {
-     "title": "아모레퍼시픽 해피바스, '오리지널 컬렉션 금목서 바디로션' 출시",
-     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7199368"
-    },
-    {
-     "title": "바디워시 완판 이끈 금목서 향…아모레퍼시픽 해피바스, 로션으로 재현",
-     "link": "https://www.cnbizm.com/news/articleView.html?idxno=325205"
-    },
-    {
-     "title": "아모레퍼시픽 해피바스, 금목서 향 보디로션 출시",
-     "link": "https://www.swtvnews.com/news/newsview.php?ncode=1065587990895564"
-    },
-    {
-     "title": "아모레퍼시픽 해피바스, ‘오리지널 컬렉션 금목서 바디로션’ 출시",
-     "link": "https://www.metroseoul.co.kr/article/20261217500091"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 9,
-   "signal": 55,
-   "spread": true,
-   "score": 98,
-   "reasons": [
-    "확산",
-    "대형 IP·유통",
-    "뷰티",
-    "기사 9건"
-   ],
-   "important": false
   },
   {
    "id": "45c5d799e6",
@@ -1191,120 +1138,6 @@
    "important": true
   },
   {
-   "id": "13e4e82a09",
-   "brand": "신세계",
-   "ip": null,
-   "round": null,
-   "group": "팝업",
-   "category": "유통·식음료",
-   "title": "[신세계] 뷰티레스트 팝업스토어",
-   "date": "2026-12-18",
-   "end": "2026-12-17",
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-17",
-   "limited": "기간한정",
-   "has_date": true,
-   "article_count": 16,
-   "link": "http://www.ikld.kr/news/articleView.html?idxno=345422",
-   "articles": [
-    {
-     "title": "블리쉐던, 신세계백화점 본점서 연말 팝업스토어 오픈 예정…신제품 룸...",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3783947"
-    },
-    {
-     "title": "시몬스, 신세계百 강남점에 ‘뷰티레스트 팝업스토어’ 오픈",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612041516192800038"
-    },
-    {
-     "title": "시몬스, 신세계百 강남점에 뷰티레스트 팝업…프리미엄 매트리스 판매 ...",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=329978"
-    },
-    {
-     "title": "시몬스·에몬스, 신세계백화점 강남점에 '뷰티레스트 팝업스토어' 오픈...",
-     "link": "https://www.wsobi.com/news/articleView.html?idxno=400165"
-    },
-    {
-     "title": "시몬스, 신세계백화점 강남점에 뷰티레스트 팝업스토어 오픈",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245149"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 1,
-   "signal": 35,
-   "spread": false,
-   "score": 75,
-   "reasons": [
-    "이벤트·발표",
-    "일정 확정",
-    "기사 16건"
-   ],
-   "trend": {
-    "latest": 0.0,
-    "baseline": 4.47,
-    "ratio": 0.0
-   },
-   "important": true
-  },
-  {
-   "id": "16297affa5",
-   "brand": "신세계",
-   "ip": null,
-   "round": null,
-   "group": "팝업",
-   "category": "유통·식음료",
-   "title": "[신세계] 뿔바투",
-   "date": "2026-12-18",
-   "end": "2027-01-03",
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-13",
-   "limited": "기간한정",
-   "has_date": true,
-   "article_count": 5,
-   "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889542",
-   "articles": [
-    {
-     "title": "신세계百, 크리스마스 선물 수요 공략...취향별 추천부터 이색 팝업까지",
-     "link": "http://www.popcornnews.net/news/articleView.html?idxno=143842"
-    },
-    {
-     "title": "[캐릭터 성지순례] \"귀여움이 세상을 지배한다\"…신세계百 '뿔바투' 팝업...",
-     "link": "https://www.cnbizm.com/news/articleView.html?idxno=324212"
-    },
-    {
-     "title": "\"미리 만나는 크리스마스 선물\"… '레일큐브', 신세계 대구점 팝업 운영",
-     "link": "https://www.kizmom.com/news/articleView.html?idxno=114489"
-    },
-    {
-     "title": "[유통24시] 신세계百 강남점, '뿔바투' 팝업 운영 外",
-     "link": "https://news.dealsitetv.com/articles/179643"
-    },
-    {
-     "title": "[유통단신] 신세계 강남점, 투바투 캐릭터 '뿔바투' 팝업 오픈 外 이마트...",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889542"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 35,
-   "spread": false,
-   "score": 61,
-   "reasons": [
-    "이벤트·발표",
-    "일정 확정",
-    "기사 5건"
-   ],
-   "trend": {
-    "latest": 0.0,
-    "baseline": 4.47,
-    "ratio": 0.0
-   },
-   "important": false
-  },
-  {
    "id": "86a635708b",
    "brand": "무신사",
    "ip": null,
@@ -1409,13 +1242,13 @@
    "important": false
   },
   {
-   "id": "0c3d3ebca1",
-   "brand": "만에",
+   "id": "e331b613cc",
+   "brand": "안효섭",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[만에] 안효섭, 2년 만에 국내 팬미팅 개최",
+   "title": "[안효섭] 2년 만에 국내 팬미팅 개최",
    "date": "2026-12-23",
    "end": null,
    "first_seen": "2026-12-16",
@@ -1499,13 +1332,13 @@
    "important": false
   },
   {
-   "id": "60d25c53fc",
-   "brand": "양준일",
+   "id": "b02dd04a84",
+   "brand": "크리스마스",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
+   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
    "date": "2026-12-25",
    "end": null,
    "first_seen": "2026-11-17",
@@ -1754,13 +1587,13 @@
    "important": false
   },
   {
-   "id": "ac238f39db",
-   "brand": "키즈",
+   "id": "392c230eaa",
+   "brand": "스트레이",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
