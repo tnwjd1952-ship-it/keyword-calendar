@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T04:19:21+09:00",
+ "updated_at": "2026-12-18T05:03:54+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -8,12 +8,12 @@
  "trending": [
   {
    "rank": 1,
-   "keyword": "키즈 스트레이 키즈",
-   "change": "same",
+   "keyword": "스트레이 스트레이 키즈",
+   "change": "new",
    "diff": 0,
    "articles": 13,
    "link": "http://www.joynews24.com/view/2037056",
-   "search": "https://search.naver.com/search.naver?where=news&query=%ED%82%A4%EC%A6%88%20%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%20%ED%82%A4%EC%A6%88"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%20%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%20%ED%82%A4%EC%A6%88"
   },
   {
    "rank": 2,
@@ -44,21 +44,21 @@
   },
   {
    "rank": 5,
-   "keyword": "구글 제미나이 에이전트",
-   "change": "same",
-   "diff": 0,
-   "articles": 11,
-   "link": "https://www.yna.co.kr/view/AKR20261214110700091?input=1195m",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EA%B5%AC%EA%B8%80%20%EC%A0%9C%EB%AF%B8%EB%82%98%EC%9D%B4%20%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8"
-  },
-  {
-   "rank": 6,
    "keyword": "세븐일레븐 간식 해외",
-   "change": "same",
-   "diff": 0,
+   "change": "up",
+   "diff": 1,
    "articles": 10,
    "link": "http://www.popcornnews.net/news/articleView.html?idxno=144092",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90%20%EA%B0%84%EC%8B%9D%20%ED%95%B4%EC%99%B8"
+  },
+  {
+   "rank": 6,
+   "keyword": "구글 제미나이 에이전트",
+   "change": "down",
+   "diff": 1,
+   "articles": 10,
+   "link": "https://www.yna.co.kr/view/AKR20261214110700091?input=1195m",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EA%B5%AC%EA%B8%80%20%EC%A0%9C%EB%AF%B8%EB%82%98%EC%9D%B4%20%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8"
   },
   {
    "rank": 7,
@@ -89,12 +89,12 @@
   },
   {
    "rank": 10,
-   "keyword": "이디야 이디야커피 음료",
+   "keyword": "이디야 이디야커피 홀리데이",
    "change": "new",
    "diff": 0,
    "articles": 8,
    "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283705",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%94%94%EC%95%BC%20%EC%9D%B4%EB%94%94%EC%95%BC%EC%BB%A4%ED%94%BC%20%EC%9D%8C%EB%A3%8C"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%94%94%EC%95%BC%20%EC%9D%B4%EB%94%94%EC%95%BC%EC%BB%A4%ED%94%BC%20%ED%99%80%EB%A6%AC%EB%8D%B0%EC%9D%B4"
   }
  ],
  "events": [
@@ -213,13 +213,13 @@
    "important": true
   },
   {
-   "id": "9990d8a33c",
-   "brand": "소극장",
+   "id": "92e0067d1d",
+   "brand": "홍이삭",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[소극장] 홍이삭, 연말 소극장 콘서트 '결' 오늘 개막……",
+   "title": "[홍이삭] 연말 소극장 콘서트 '결' 오늘 개막……",
    "date": "2026-12-11",
    "end": null,
    "first_seen": "2026-12-11",
@@ -262,6 +262,11 @@
     "일정 확정",
     "기사 6건"
    ],
+   "trend": {
+    "latest": 0.4,
+    "baseline": 0.85,
+    "ratio": 0.47
+   },
    "important": false
   },
   {
@@ -728,7 +733,7 @@
    "last_seen": "2026-12-16",
    "limited": "상시",
    "has_date": false,
-   "article_count": 14,
+   "article_count": 10,
    "link": "http://www.osen.co.kr/article/G1112923944",
    "articles": [
     {
@@ -758,20 +763,20 @@
    "recent_articles": 10,
    "signal": 0,
    "spread": false,
-   "score": 39,
+   "score": 35,
    "reasons": [
-    "기사 14건"
+    "기사 10건"
    ],
    "important": false
   },
   {
-   "id": "25614ddb72",
-   "brand": "아이브",
+   "id": "99c6049964",
+   "brand": "KSPO",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아이브] 2027년 KSPO 돔 앙코르 콘서트…",
+   "title": "[KSPO] 아이브, 2027년 KSPO 돔 앙코르 콘서트…",
    "date": "2026-12-16",
    "end": "2026-12-31",
    "first_seen": "2026-12-11",
@@ -1237,13 +1242,13 @@
    "important": false
   },
   {
-   "id": "0c3d3ebca1",
-   "brand": "만에",
+   "id": "e331b613cc",
+   "brand": "안효섭",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[만에] 안효섭, 2년 만에 국내 팬미팅 개최",
+   "title": "[안효섭] 2년 만에 국내 팬미팅 개최",
    "date": "2026-12-23",
    "end": null,
    "first_seen": "2026-12-16",
@@ -1582,13 +1587,13 @@
    "important": false
   },
   {
-   "id": "ac238f39db",
-   "brand": "키즈",
+   "id": "392c230eaa",
+   "brand": "스트레이",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -1965,13 +1970,13 @@
    "important": true
   },
   {
-   "id": "1a3944553b",
-   "brand": "매진",
+   "id": "38f9c97386",
+   "brand": "가오슝",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
+   "title": "[가오슝] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
    "date": "2027-01-13",
    "end": null,
    "first_seen": "2026-12-17",
@@ -2007,21 +2012,16 @@
     "일정 확정",
     "기사 3건"
    ],
-   "trend": {
-    "latest": 0.02,
-    "baseline": 0.02,
-    "ratio": 0.05
-   },
    "important": false
   },
   {
-   "id": "a75da9c08e",
-   "brand": "말레이시아",
+   "id": "95e390cf76",
+   "brand": "매진",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[말레이시아] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[매진] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -2057,6 +2057,11 @@
     "일정 확정",
     "기사 3건"
    ],
+   "trend": {
+    "latest": 0.02,
+    "baseline": 0.02,
+    "ratio": 0.05
+   },
    "important": false
   }
  ]
