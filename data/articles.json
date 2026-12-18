@@ -1,13 +1,235 @@
 {
- "updated_at": "2026-12-19T08:00:24+09:00",
- "count": 13977,
+ "updated_at": "2026-12-19T08:57:41+09:00",
+ "count": 13997,
  "articles": [
+  {
+   "title": "햄버거 장난감에 새벽부터 줄섰다…유통가 덮친 '치이카와' 열풍",
+   "link": "https://www.sentv.co.kr/article/view/sentv202612190005",
+   "published_at": "2026-12-19T08:58:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-19T08:57:41+09:00",
+   "event_start": null,
+   "event_end": "2026-12-17"
+  },
+  {
+   "title": "3배 커진 오예스에 전복 넣은 햄버거까지…연말 먹거리 경쟁",
+   "link": "https://www.segye.com/newsView/20261219502298?OutUrl=naver",
+   "published_at": "2026-12-19T08:51:00+09:00",
+   "queries": [
+    "신메뉴 출시",
+    "한정 메뉴 출시",
+    "버거 신메뉴",
+    "커피 신메뉴"
+   ],
+   "collected_at": "2026-12-19T08:57:41+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "외식비 부담에 '집콕 송년회'…청년피자, 신메뉴·배달 할인으로 연말 ...",
+   "link": "https://www.gokorea.kr/news/articleView.html?idxno=889726",
+   "published_at": "2026-12-19T08:50:00+09:00",
+   "queries": [
+    "신메뉴 출시"
+   ],
+   "collected_at": "2026-12-19T08:57:41+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"그랜저 60만원, 쏘렌토 89만원\"…헤드램프 하나가 왜 이렇게 비쌀까",
+   "link": "https://www.gpkorea.com/news/articleView.html?idxno=149672",
+   "published_at": "2026-12-19T08:48:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-19T08:57:41+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[무엇이든 리뷰] '갈아타영' 할 만해? 닷츠에 물어보니…올리브영 vs 무...",
+   "link": "https://www.etnews.com/20261219000004",
+   "published_at": "2026-12-19T08:44:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-19T08:57:41+09:00",
+   "event_start": null,
+   "event_end": "2026-12-20"
+  },
+  {
+   "title": "뚝섬 한강플플 주말 무료 만들기, 20분 전 현장 접수",
+   "link": "https://www.vegannews.co.kr/news/article.html?no=425420",
+   "published_at": "2026-12-19T08:44:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-19T08:57:41+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[주말 장보기] 이마트 방어회 반값·롯데마트 한우 50% 할인…크리스마...",
+   "link": "https://www.kizmom.com/news/articleView.html?idxno=114745",
+   "published_at": "2026-12-19T08:34:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-19T08:57:41+09:00",
+   "event_start": null,
+   "event_end": "2026-12-30"
+  },
+  {
+   "title": "보이넥스트도어·비투비·더윈드·배진영...'2026 웨이브 오브 이클립스...",
+   "link": "http://www.osen.co.kr/article/G1112925168",
+   "published_at": "2026-12-19T08:34:00+09:00",
+   "queries": [
+    "페스티벌 라인업"
+   ],
+   "collected_at": "2026-12-19T08:57:41+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "한겨울에 웬 아이스크림?…1만원대 성탄 케이크 벌써 완판",
+   "link": "https://www.segye.com/newsView/20261219502290?OutUrl=naver",
+   "published_at": "2026-12-19T08:32:00+09:00",
+   "queries": [
+    "스타벅스 증정",
+    "사전 예약 시작",
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-19T08:57:41+09:00",
+   "event_start": null,
+   "event_end": "2026-12-31"
+  },
+  {
+   "title": "\"무대 콘셉트가 트와일라잇\"…김재중, 18년 만의 '가요대축제' 귀환에 팬...",
+   "link": "https://www.mydaily.co.kr/page/view/2026121907050934732",
+   "published_at": "2026-12-19T08:31:00+09:00",
+   "queries": [
+    "페스티벌 라인업"
+   ],
+   "collected_at": "2026-12-19T08:57:41+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[게임리뷰] 카카오게임즈 '도깨비의세계', 업데이트 쇼케이스 '도깨비전...",
+   "link": "https://www.theguru.co.kr/news/article.html?no=111291",
+   "published_at": "2026-12-19T08:26:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-19T08:57:41+09:00",
+   "event_start": "2026-10-08",
+   "event_end": null
+  },
+  {
+   "title": "아이폰18e, 아이폰18과 비슷하게 나오나",
+   "link": "https://zdnet.co.kr/view/?no=20261218153909",
+   "published_at": "2026-12-19T08:22:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-19T08:57:41+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "인텔 차세대 노트북 CPU '노바레이크' 윤곽... \"NPU 70 TOPS\"",
+   "link": "https://zdnet.co.kr/view/?no=20261218170458",
+   "published_at": "2026-12-19T08:22:00+09:00",
+   "queries": [
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-19T08:57:41+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'가요대축제' 마마무, 4년 만 완전체 무대",
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612190040",
+   "published_at": "2026-12-19T08:20:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-19T08:57:41+09:00",
+   "event_start": "2027-01-02",
+   "event_end": "2027-01-03"
+  },
+  {
+   "title": "'2026 KBS 가요대축제' 시청률 1.7%…김재중·전소연 깜짝 라이브→이수...",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=790992",
+   "published_at": "2026-12-19T08:20:00+09:00",
+   "queries": [
+    "페스티벌 라인업"
+   ],
+   "collected_at": "2026-12-19T08:57:41+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "국제골프연맹(IGF) “2032년 브리즈번 올림픽서 골프 잔류 확신”",
+   "link": "https://biz.heraldcorp.com/article/10974573?ref=naver",
+   "published_at": "2026-12-19T08:19:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-19T08:57:41+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "후무스 샌드위치에 타코 호빵까지…식탁으로 들어온 세계의 맛",
+   "link": "https://www.dailian.co.kr/news/view/1728177/?sc=Naver",
+   "published_at": "2026-12-19T08:15:00+09:00",
+   "queries": [
+    "신메뉴 출시"
+   ],
+   "collected_at": "2026-12-19T08:57:41+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "방어회 1만9900원·한우 등심 반값…크리스마스 장보기 어디서?",
+   "link": "https://www.segye.com/newsView/20261219502288?OutUrl=naver",
+   "published_at": "2026-12-19T08:12:00+09:00",
+   "queries": [
+    "헬로키티 한정",
+    "뷰티 한정판 출시",
+    "한정 메뉴 출시",
+    "연말 세일"
+   ],
+   "collected_at": "2026-12-19T08:57:41+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "마마무, 4년 만에 완전체 '가요대축제'...라이브 저력 입증",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=790989",
+   "published_at": "2026-12-19T08:08:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-19T08:57:41+09:00",
+   "event_start": "2027-01-02",
+   "event_end": "2027-01-03"
+  },
   {
    "title": "새벽잠 포기하고 줄 선다…'캐릭터 오픈런', 왜?",
    "link": "http://www.yonhapnewstv.co.kr/news/AKR20261218180944UJ2",
    "published_at": "2026-12-19T08:01:00+09:00",
    "queries": [
-    "사전 예약 시작"
+    "사전 예약 시작",
+    "헬로키티 콜라보",
+    "포켓몬 콜라보",
+    "스타벅스 콜라보",
+    "스타벅스 굿즈",
+    "굿즈 오픈런"
    ],
    "collected_at": "2026-12-19T08:00:24+09:00",
    "event_start": null,
@@ -34,6 +256,17 @@
    ],
    "collected_at": "2026-12-19T08:00:24+09:00",
    "event_start": "2026-12-16",
+   "event_end": null
+  },
+  {
+   "title": "맛집의 레시피가 집으로, 온라인의 취향이 오프라인으로…‘컬리푸드페...",
+   "link": "https://www.venturesquare.net/1138612/",
+   "published_at": "2026-12-19T08:00:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-19T08:57:41+09:00",
+   "event_start": null,
    "event_end": null
   },
   {
