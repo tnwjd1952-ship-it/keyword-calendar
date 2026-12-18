@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T16:57:56+09:00",
+ "updated_at": "2026-12-18T17:48:01+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -27,17 +27,17 @@
   {
    "rank": 3,
    "keyword": "신세계 신면세일",
-   "change": "up",
-   "diff": 2,
-   "articles": 11,
+   "change": "same",
+   "diff": 0,
+   "articles": 12,
    "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307409",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%8B%A0%EC%84%B8%EA%B3%84%20%EC%8B%A0%EB%A9%B4%EC%84%B8%EC%9D%BC"
   },
   {
    "rank": 4,
    "keyword": "이영지 이번 티켓팅도 다 죽자",
-   "change": "down",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 10,
    "link": "http://www.osen.co.kr/article/G1112923944",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EC%98%81%EC%A7%80%20%EC%9D%B4%EB%B2%88%20%ED%8B%B0%EC%BC%93%ED%8C%85%EB%8F%84%20%EB%8B%A4%20%EC%A3%BD%EC%9E%90"
@@ -45,26 +45,26 @@
   {
    "rank": 5,
    "keyword": "아모레퍼시픽 오리지널 컬렉션 금목서…",
-   "change": "down",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 9,
    "link": "https://www.thepowernews.co.kr/view.php?ud=202612171107295322de3f0aa1be_7",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%95%84%EB%AA%A8%EB%A0%88%ED%8D%BC%EC%8B%9C%ED%94%BD%20%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90%20%EC%BB%AC%EB%A0%89%EC%85%98%20%EA%B8%88%EB%AA%A9%EC%84%9C%E2%80%A6"
   },
   {
    "rank": 6,
-   "keyword": "세븐일레븐 하정우 마키키 와인 팝…",
-   "change": "up",
-   "diff": 3,
-   "articles": 7,
+   "keyword": "세븐일레븐 와인 하정우",
+   "change": "new",
+   "diff": 0,
+   "articles": 8,
    "link": "https://www.slist.kr/news/articleView.html?idxno=789490",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90%20%ED%95%98%EC%A0%95%EC%9A%B0%20%EB%A7%88%ED%82%A4%ED%82%A4%20%EC%99%80%EC%9D%B8%20%ED%8C%9D%E2%80%A6"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90%20%EC%99%80%EC%9D%B8%20%ED%95%98%EC%A0%95%EC%9A%B0"
   },
   {
    "rank": 7,
    "keyword": "삼성전자 북미 주방가전",
-   "change": "down",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 7,
    "link": "https://www.busan.com/view/busan/view.php?code=2026121708181630216",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%B6%81%EB%AF%B8%20%EC%A3%BC%EB%B0%A9%EA%B0%80%EC%A0%84"
@@ -72,8 +72,8 @@
   {
    "rank": 8,
    "keyword": "무신사 개러지 세일",
-   "change": "down",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 7,
    "link": "https://www.slist.kr/news/articleView.html?idxno=790405",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%AC%B4%EC%8B%A0%EC%82%AC%20%EA%B0%9C%EB%9F%AC%EC%A7%80%20%EC%84%B8%EC%9D%BC"
@@ -81,20 +81,20 @@
   {
    "rank": 9,
    "keyword": "LG전자 4색 광원",
-   "change": "down",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 6,
    "link": "https://www.cstimes.com/news/articleView.html?idxno=732158",
    "search": "https://search.naver.com/search.naver?where=news&query=LG%EC%A0%84%EC%9E%90%204%EC%83%89%20%EA%B4%91%EC%9B%90"
   },
   {
    "rank": 10,
-   "keyword": "맘스터치 핫치즈 골든밤",
-   "change": "same",
+   "keyword": "버거킹 신메뉴 성수",
+   "change": "new",
    "diff": 0,
-   "articles": 5,
-   "link": "https://www.ziksir.com/news/articleView.html?idxno=157328",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%98%EC%8A%A4%ED%84%B0%EC%B9%98%20%ED%95%AB%EC%B9%98%EC%A6%88%20%EA%B3%A8%EB%93%A0%EB%B0%A4"
+   "articles": 6,
+   "link": "https://www.slist.kr/news/articleView.html?idxno=790717",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%B2%84%EA%B1%B0%ED%82%B9%20%EC%8B%A0%EB%A9%94%EB%89%B4%20%EC%84%B1%EC%88%98"
   }
  ],
  "events": [
@@ -443,13 +443,13 @@
    "important": true
   },
   {
-   "id": "82461e2543",
-   "brand": "홍콩",
+   "id": "e12bc3c5a4",
+   "brand": "문별",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[홍콩] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
+   "title": "[문별] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
    "date": "2026-12-14",
    "end": null,
    "first_seen": "2026-12-09",
@@ -729,7 +729,7 @@
    "last_seen": "2026-12-16",
    "limited": "상시",
    "has_date": false,
-   "article_count": 14,
+   "article_count": 10,
    "link": "http://www.osen.co.kr/article/G1112923944",
    "articles": [
     {
@@ -759,20 +759,20 @@
    "recent_articles": 10,
    "signal": 0,
    "spread": false,
-   "score": 39,
+   "score": 35,
    "reasons": [
-    "기사 14건"
+    "기사 10건"
    ],
    "important": false
   },
   {
-   "id": "99c6049964",
-   "brand": "KSPO",
+   "id": "25614ddb72",
+   "brand": "아이브",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[KSPO] 아이브, 2027년 KSPO 돔 앙코르 콘서트…",
+   "title": "[아이브] 2027년 KSPO 돔 앙코르 콘서트…",
    "date": "2026-12-16",
    "end": "2026-12-31",
    "first_seen": "2026-12-11",
@@ -1105,9 +1105,13 @@
    "last_seen": "2026-12-18",
    "limited": "기간한정",
    "has_date": true,
-   "article_count": 19,
+   "article_count": 20,
    "link": "https://www.slist.kr/news/articleView.html?idxno=789490",
    "articles": [
+    {
+     "title": "세븐일레븐, '마키키 와인 팝업스토어' 오픈...하정우 콜라보",
+     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=142979"
+    },
     {
      "title": "150만병 팔린 세븐일레븐 하정우 와인 '마키키' … 잠실 이어 성수 팝업",
      "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850259.html"
@@ -1123,16 +1127,12 @@
     {
      "title": "세븐일레븐, '하정우 마키키 와인 팝업스토어' 오픈",
      "link": "https://www.yna.co.kr/view/PYH20261218119000013?input=1196m"
-    },
-    {
-     "title": "세븐일레븐, '하정우 마키키 와인 팝업스토어' 오픈",
-     "link": "https://www.yna.co.kr/view/PYH20261218118700013?input=1196m"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 7,
+   "recent_articles": 8,
    "signal": 50,
    "spread": false,
    "score": 90,
@@ -1140,7 +1140,7 @@
     "이벤트·발표",
     "콜라보",
     "일정 확정",
-    "기사 19건"
+    "기사 20건"
    ],
    "trend": {
     "latest": 39.71,
@@ -1301,13 +1301,13 @@
    "important": false
   },
   {
-   "id": "9576c4aa9b",
-   "brand": "마지막",
+   "id": "4009bc9661",
+   "brand": "뮤지컬",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[마지막] 겨울왕국",
+   "title": "[뮤지컬] 겨울왕국",
    "date": "2026-12-23",
    "end": "2027-03-01",
    "first_seen": "2026-12-14",
@@ -1987,13 +1987,13 @@
    "important": false
   },
   {
-   "id": "a75da9c08e",
-   "brand": "말레이시아",
+   "id": "95e390cf76",
+   "brand": "매진",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[말레이시아] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[매진] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -2022,17 +2022,18 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 85,
+   "score": 105,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건"
+    "기사 3건",
+    "후속 차수"
    ],
    "trend": {
-    "latest": 12.81,
-    "baseline": 12.78,
-    "ratio": 1.0
+    "latest": 0.02,
+    "baseline": 0.02,
+    "ratio": 0.05
    },
    "important": false
   }
