@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T17:48:01+09:00",
+ "updated_at": "2026-12-18T18:43:38+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -53,12 +53,12 @@
   },
   {
    "rank": 6,
-   "keyword": "세븐일레븐 와인 하정우",
+   "keyword": "세븐일레븐 하정우 와인",
    "change": "new",
    "diff": 0,
-   "articles": 8,
+   "articles": 9,
    "link": "https://www.slist.kr/news/articleView.html?idxno=789490",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90%20%EC%99%80%EC%9D%B8%20%ED%95%98%EC%A0%95%EC%9A%B0"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90%20%ED%95%98%EC%A0%95%EC%9A%B0%20%EC%99%80%EC%9D%B8"
   },
   {
    "rank": 7,
@@ -90,7 +90,7 @@
   {
    "rank": 10,
    "keyword": "버거킹 신메뉴 성수",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 6,
    "link": "https://www.slist.kr/news/articleView.html?idxno=790717",
@@ -214,13 +214,13 @@
    "important": true
   },
   {
-   "id": "9990d8a33c",
-   "brand": "소극장",
+   "id": "92e0067d1d",
+   "brand": "홍이삭",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[소극장] 홍이삭, 연말 소극장 콘서트 '결' 오늘 개막……",
+   "title": "[홍이삭] 연말 소극장 콘서트 '결' 오늘 개막……",
    "date": "2026-12-11",
    "end": null,
    "first_seen": "2026-12-11",
@@ -263,11 +263,6 @@
     "일정 확정",
     "기사 6건"
    ],
-   "trend": {
-    "latest": 0.03,
-    "baseline": 0.03,
-    "ratio": 0.06
-   },
    "important": false
   },
   {
@@ -766,13 +761,13 @@
    "important": false
   },
   {
-   "id": "25614ddb72",
-   "brand": "아이브",
+   "id": "99c6049964",
+   "brand": "KSPO",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아이브] 2027년 KSPO 돔 앙코르 콘서트…",
+   "title": "[KSPO] 아이브, 2027년 KSPO 돔 앙코르 콘서트…",
    "date": "2026-12-16",
    "end": "2026-12-31",
    "first_seen": "2026-12-11",
@@ -1105,9 +1100,13 @@
    "last_seen": "2026-12-18",
    "limited": "기간한정",
    "has_date": true,
-   "article_count": 20,
+   "article_count": 21,
    "link": "https://www.slist.kr/news/articleView.html?idxno=789490",
    "articles": [
+    {
+     "title": "세븐일레븐, 성수에 하정우 마키키 와인 팝업스토어 개점",
+     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372424"
+    },
     {
      "title": "세븐일레븐, '마키키 와인 팝업스토어' 오픈...하정우 콜라보",
      "link": "http://www.newslock.co.kr/news/articleView.html?idxno=142979"
@@ -1123,16 +1122,12 @@
     {
      "title": "하정우 결혼식 답례 와인 만난다…세븐일레븐, 성수동 팝업 운영",
      "link": "https://www.fntimes.com/html/view.php?ud=202612181530578212b5b890e35c_18"
-    },
-    {
-     "title": "세븐일레븐, '하정우 마키키 와인 팝업스토어' 오픈",
-     "link": "https://www.yna.co.kr/view/PYH20261218119000013?input=1196m"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 8,
+   "recent_articles": 9,
    "signal": 50,
    "spread": false,
    "score": 90,
@@ -1140,7 +1135,7 @@
     "이벤트·발표",
     "콜라보",
     "일정 확정",
-    "기사 20건"
+    "기사 21건"
    ],
    "trend": {
     "latest": 39.71,
@@ -1207,13 +1202,13 @@
    "important": false
   },
   {
-   "id": "29432bdc66",
-   "brand": "서울재즈페스티벌",
+   "id": "84bbf06591",
+   "brand": "제19회",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[서울재즈페스티벌] 제19회 서울재즈페스티벌 2027",
+   "title": "[제19회] 서울재즈페스티벌 2027",
    "date": "2026-12-21",
    "end": "2026-12-23",
    "first_seen": "2026-12-15",
@@ -1301,13 +1296,13 @@
    "important": false
   },
   {
-   "id": "4009bc9661",
-   "brand": "뮤지컬",
+   "id": "41fdd06916",
+   "brand": "겨울왕국",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[뮤지컬] 겨울왕국",
+   "title": "[겨울왕국] 겨울왕국",
    "date": "2026-12-23",
    "end": "2027-03-01",
    "first_seen": "2026-12-14",
@@ -1548,13 +1543,13 @@
    "important": false
   },
   {
-   "id": "392c230eaa",
-   "brand": "스트레이",
+   "id": "ac238f39db",
+   "brand": "키즈",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -1598,11 +1593,6 @@
     "일정 확정",
     "기사 14건"
    ],
-   "trend": {
-    "latest": 0.01,
-    "baseline": 0.01,
-    "ratio": 0.01
-   },
    "important": true
   },
   {
