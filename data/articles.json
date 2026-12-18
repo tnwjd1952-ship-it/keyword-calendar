@@ -1,7 +1,145 @@
 {
- "updated_at": "2026-12-19T07:02:11+09:00",
- "count": 13965,
+ "updated_at": "2026-12-19T08:00:24+09:00",
+ "count": 13977,
  "articles": [
+  {
+   "title": "새벽잠 포기하고 줄 선다…'캐릭터 오픈런', 왜?",
+   "link": "http://www.yonhapnewstv.co.kr/news/AKR20261218180944UJ2",
+   "published_at": "2026-12-19T08:01:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-19T08:00:24+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[주말에 뭐하지] '메이플스토리' 등 겨울 대규모 업데이트...크리스마스...",
+   "link": "https://www.techm.kr/news/articleView.html?idxno=158506",
+   "published_at": "2026-12-19T08:00:00+09:00",
+   "queries": [
+    "협업 굿즈 출시",
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-19T08:00:24+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "오타니 쇼헤이의 질문에서 시작된 '세이코'의 특별한 시계",
+   "link": "https://www.esquirekorea.co.kr/article/1915118",
+   "published_at": "2026-12-19T08:00:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-19T08:00:24+09:00",
+   "event_start": "2026-12-16",
+   "event_end": null
+  },
+  {
+   "title": "㈜큐띠, 맞춤형 화장품 제조 나선다... OEM·ODM·자체 브랜드 동시 강화",
+   "link": "https://www.tournews21.com/news/articleView.html?idxno=150802",
+   "published_at": "2026-12-19T07:50:00+09:00",
+   "queries": [
+    "화장품 신제품 출시",
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-19T08:00:24+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[스브스夜] '비서진' 장한나, \"연애 상대로 음악가는 싫어\"···음악가와...",
+   "link": "https://ent.sbs.co.kr/news/article.do?article_id=E10010326168&plink=ORI&cooper=NAVER",
+   "published_at": "2026-12-19T07:36:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-19T08:00:24+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "뉴발란스에 온·아디다스 가세…글로벌 스포츠 브랜드 경쟁 격화",
+   "link": "https://www.news1.kr/industry/distribution/6391512",
+   "published_at": "2026-12-19T07:30:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "팝업스토어 오픈 예정"
+   ],
+   "collected_at": "2026-12-19T08:00:24+09:00",
+   "event_start": null,
+   "event_end": "2026-12-20"
+  },
+  {
+   "title": "\"다시, 아라드로\"…넥슨 '던파', 120레벨 확장 속 신규 시즌 '제국 전쟁...",
+   "link": "https://www.youthdaily.co.kr/news/article.html?no=231428",
+   "published_at": "2026-12-19T07:30:00+09:00",
+   "queries": [
+    "사전 예약 시작",
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-19T08:00:24+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "뜨끈한 국물부터 제철 딸기까지…외식업계, 연말 소비심리 잡는다[이번...",
+   "link": "https://www.news1.kr/industry/distribution/6390545",
+   "published_at": "2026-12-19T07:30:00+09:00",
+   "queries": [
+    "신메뉴 출시",
+    "한정 메뉴 출시",
+    "커피 신메뉴"
+   ],
+   "collected_at": "2026-12-19T08:00:24+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[공식] 변우석, 악플러에 칼 빼 들었다…\"공소청 처분 기다리는 중, 어떠...",
+   "link": "https://www.tenasia.co.kr/article/2026121879334",
+   "published_at": "2026-12-19T07:30:00+09:00",
+   "queries": [
+    "팬미팅 예매"
+   ],
+   "collected_at": "2026-12-19T08:00:24+09:00",
+   "event_start": "2027-01-07",
+   "event_end": null
+  },
+  {
+   "title": "H 마트 새크라멘토점 그랜드 오픈",
+   "link": "https://www.koreatimes.com/article/11636034?utm_source=naver",
+   "published_at": "2026-12-19T07:20:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-19T08:00:24+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "허리 펴면 자신감 높아질까...'지식채널e' 자세·웨이팅·페스티벌의 심...",
+   "link": "https://www.nc.press/news/articleView.html?idxno=633637",
+   "published_at": "2026-12-19T07:18:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-19T08:00:24+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "윤홍근 회장의 BBQ, 대한민국 100대 브랜드 21위…7년 연속 순위 상승",
+   "link": "https://www.news2day.co.kr/article/20261218500208",
+   "published_at": "2026-12-19T07:12:00+09:00",
+   "queries": [
+    "신메뉴 출시"
+   ],
+   "collected_at": "2026-12-19T08:00:24+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "에이전트 AI ‘춘추전국’…네이버·카카오 수익 공식 흔들리나",
    "link": "https://www.etoday.co.kr/news/view/2662715",
