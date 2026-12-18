@@ -1,7 +1,96 @@
 {
- "updated_at": "2026-12-19T05:29:15+09:00",
- "count": 13942,
+ "updated_at": "2026-12-19T06:08:45+09:00",
+ "count": 13950,
  "articles": [
+  {
+   "title": "그록 봇 카플레이 지원…127.5MB 업데이트인데 앱스토어엔 ‘버그 수정...",
+   "link": "https://www.wikitree.co.kr/articles/1184577",
+   "published_at": "2026-12-19T06:08:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-19T06:08:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "휴비스트제약, 매출 800억 정조준…신제품 8종 장전",
+   "link": "https://www.dailypharm.com/user/news/345891?REFERER=NP",
+   "published_at": "2026-12-19T06:02:00+09:00",
+   "queries": [
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-19T06:08:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "랩하는 미국 건국의 주역들?…‘해밀턴’ 뮤지컬 문법 깼지만 ‘음악의...",
+   "link": "https://www.hani.co.kr/arti/culture/culture_general/1292704.html",
+   "published_at": "2026-12-19T06:02:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-19T06:08:45+09:00",
+   "event_start": "2027-01-21",
+   "event_end": null
+  },
+  {
+   "title": "스마트폰 화면 안 보여도 뚫렸다?… AI, 손가락 움직임만으로 비밀번호...",
+   "link": "https://www.etnews.com/20261218000413",
+   "published_at": "2026-12-19T06:01:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-19T06:08:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "“베젤도, 금속 테두리도 안보인다” 애플, ‘올글라스 아이폰’ 특허 ...",
+   "link": "https://biz.chosun.com/it-science/ict/2026/12/19/TKRUFPTH7VGKFO42DM6ZQPRQFE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "published_at": "2026-12-19T06:01:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-19T06:08:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"피자 베어 물었더니 치즈버거 맛\"…피자몰의 겨울 변주 [현장]",
+   "link": "http://www.inews24.com/view/2036968",
+   "published_at": "2026-12-19T06:01:00+09:00",
+   "queries": [
+    "버거 신메뉴"
+   ],
+   "collected_at": "2026-12-19T06:08:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "4대 그룹 총수 빠지는 CES…국내외 CEO 누가 뛰나",
+   "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003628",
+   "published_at": "2026-12-19T06:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-19T06:08:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"명품부터 장난감까지\"…크리스마스 선물 최대 90% 할인[주말e커머스]",
+   "link": "https://www.newsis.com/view/NISX20261218_0003915351",
+   "published_at": "2026-12-19T06:00:00+09:00",
+   "queries": [
+    "연말 세일"
+   ],
+   "collected_at": "2026-12-19T06:08:45+09:00",
+   "event_start": null,
+   "event_end": "2026-12-20"
+  },
   {
    "title": "여의도 '봄ON한강' 19일 오후 1시 개장…겨울 한강페스티벌 무료 돔 운영",
    "link": "https://www.jemin.com/news/articleView.html?idxno=853088",
