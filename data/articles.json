@@ -1,7 +1,29 @@
 {
- "updated_at": "2026-12-19T00:33:41+09:00",
- "count": 13918,
+ "updated_at": "2026-12-19T01:32:04+09:00",
+ "count": 13919,
  "articles": [
+  {
+   "title": "마카오에서 홍콩까지 뱃길이 공짜…NOL, 왕복 페리 증정",
+   "link": "https://www.newscj.com/news/articleView.html?idxno=3458754",
+   "published_at": "2026-12-19T00:58:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-19T01:32:04+09:00",
+   "event_start": null,
+   "event_end": "2027-01-05"
+  },
+  {
+   "title": "드이시 유입인데 어케함? 스튜디오비사이드 '스타세이비어' 버터플라이...",
+   "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229284",
+   "published_at": "2026-12-19T00:44:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-19T01:32:04+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "'30분의 생존 승부'... 어센드투제로, 신규 보스 6종 출격",
    "link": "https://www.stnsports.co.kr/news/articleView.html?idxno=326805",
@@ -152541,17 +152563,6 @@
    "collected_at": "2026-12-11T17:54:26+09:00",
    "event_start": "2026-11-06",
    "event_end": null
-  },
-  {
-   "title": "'9월 넷째 주' 덕후를 위한 전국 서브컬처 행사…1회 신촌 코스어 페스...",
-   "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=225530",
-   "published_at": "2026-09-20T00:38:00+09:00",
-   "queries": [
-    "포켓몬 콜라보"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00",
-   "event_start": "2026-09-21",
-   "event_end": "2026-10-11"
   }
  ]
 }
