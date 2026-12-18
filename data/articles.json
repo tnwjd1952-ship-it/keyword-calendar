@@ -1,7 +1,192 @@
 {
- "updated_at": "2026-12-19T06:08:45+09:00",
- "count": 13950,
+ "updated_at": "2026-12-19T07:02:11+09:00",
+ "count": 13965,
  "articles": [
+  {
+   "title": "에이전트 AI ‘춘추전국’…네이버·카카오 수익 공식 흔들리나",
+   "link": "https://www.etoday.co.kr/news/view/2662715",
+   "published_at": "2026-12-19T07:02:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-19T07:02:11+09:00",
+   "event_start": "2026-09-29",
+   "event_end": null
+  },
+  {
+   "title": "[르포] 수출은 웃는데 골목은 운다…팔면 손해, 접으면 빚",
+   "link": "https://shindonga.donga.com/3/all/13/6506560/1",
+   "published_at": "2026-12-19T07:01:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-19T07:02:11+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "스벅 앞 오픈런 무슨일?…'헬로키티' 다시 나온다",
+   "link": "https://biz.sbs.co.kr/article_hub/20000353734?division=NAVER",
+   "published_at": "2026-12-19T07:00:00+09:00",
+   "queries": [
+    "헬로키티 한정",
+    "스타벅스 굿즈",
+    "스타벅스 증정",
+    "굿즈 오픈런",
+    "리유저블컵 증정",
+    "협업 굿즈 출시",
+    "해피밀 출시",
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-19T07:02:11+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[이번주뭘살까] 유통가, 연말기념 캐릭터 팝업…홈파티 기획전",
+   "link": "https://www.yna.co.kr/view/AKR20261218058300030?input=1195m",
+   "published_at": "2026-12-19T07:00:00+09:00",
+   "queries": [
+    "헬로키티 한정",
+    "연말 세일"
+   ],
+   "collected_at": "2026-12-19T07:02:11+09:00",
+   "event_start": null,
+   "event_end": "2026-12-30"
+  },
+  {
+   "title": "[신상잇슈] 동원F&B '페이스 브이 이지샷'·해태 '오예스 빅위시케이크...",
+   "link": "https://www.yna.co.kr/view/AKR20261218087000030?input=1195m",
+   "published_at": "2026-12-19T07:00:00+09:00",
+   "queries": [
+    "뷰티 한정판 출시",
+    "신메뉴 출시",
+    "한정 메뉴 출시",
+    "버거 신메뉴",
+    "커피 신메뉴"
+   ],
+   "collected_at": "2026-12-19T07:02:11+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[CES 2027] 거인들의 퇴장과 새 판 짜기, '의전성 순방' 끝내자",
+   "link": "http://www.seouleconews.com/news/articleView.html?idxno=95770",
+   "published_at": "2026-12-19T07:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-19T07:02:11+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[주차장] 12월 4주, 안전성 '별 5개'…아우디 A6 외 3가지 차",
+   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096807",
+   "published_at": "2026-12-19T07:00:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-19T07:02:11+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"겨울엔 스테이크지“ 피자·샌드위치로 맛보는 스테이크 신메뉴 '풍성...",
+   "link": "https://www.newsis.com/view/NISX20261217_0003913744",
+   "published_at": "2026-12-19T07:00:00+09:00",
+   "queries": [
+    "신메뉴 출시"
+   ],
+   "collected_at": "2026-12-19T07:02:11+09:00",
+   "event_start": "2027-01-11",
+   "event_end": null
+  },
+  {
+   "title": "중소제약사, 'CSO 플러팅' … 수수료ㆍ신제품 등 '유혹의 새해'",
+   "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145749",
+   "published_at": "2026-12-19T07:00:00+09:00",
+   "queries": [
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-19T07:02:11+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "전문가 38인에 물었다…올해 최고 가수는? '방탄소년단' [2026 총결산-가...",
+   "link": "https://www.news1.kr/entertain/music/6391616",
+   "published_at": "2026-12-19T07:00:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-19T07:02:11+09:00",
+   "event_start": "2027-03-21",
+   "event_end": null
+  },
+  {
+   "title": "캐릭터 굿즈부터 겨울 아우터까지…'성탄절' 수요 공략[주말쇼핑포인트...",
+   "link": "https://www.news1.kr/industry/distribution/6391871",
+   "published_at": "2026-12-19T07:00:00+09:00",
+   "queries": [
+    "연말 세일"
+   ],
+   "collected_at": "2026-12-19T07:02:11+09:00",
+   "event_start": "2026-12-19",
+   "event_end": "2026-12-20"
+  },
+  {
+   "title": "양띠 만년필부터 십이지신 패키지까지…유통가 벌써 새해 마케팅",
+   "link": "https://www.segye.com/newsView/20261219501507?OutUrl=naver",
+   "published_at": "2026-12-19T06:32:00+09:00",
+   "queries": [
+    "설화수 한정판",
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-19T07:02:11+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "어린이 장난감에 어른들 '오픈런'…치이카와 열풍에 업계 '들썩'",
+   "link": "https://www.yna.co.kr/view/AKR20261218156400030?input=1195m",
+   "published_at": "2026-12-19T06:31:00+09:00",
+   "queries": [
+    "스타벅스 굿즈",
+    "팝업스토어 오픈",
+    "굿즈 오픈런",
+    "협업 굿즈 출시",
+    "해피밀 출시",
+    "사전 예약 시작",
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-19T07:02:11+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "설계사 없이 앱에서 진단·가입… 플랫폼 보험 확대",
+   "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003759",
+   "published_at": "2026-12-19T06:30:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-19T07:02:11+09:00",
+   "event_start": null,
+   "event_end": "2026-12-21"
+  },
+  {
+   "title": "[단독탐사(MICE)]③ 국립목포대 서남권 글로벌 메가 관광권 도약 위한 발...",
+   "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087715",
+   "published_at": "2026-12-19T06:22:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-19T07:02:11+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "그록 봇 카플레이 지원…127.5MB 업데이트인데 앱스토어엔 ‘버그 수정...",
    "link": "https://www.wikitree.co.kr/articles/1184577",
