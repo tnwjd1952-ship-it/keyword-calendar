@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T14:39:37+09:00",
+ "updated_at": "2026-12-18T15:50:06+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -45,26 +45,26 @@
   {
    "rank": 5,
    "keyword": "신세계 신면세일",
-   "change": "up",
-   "diff": 3,
+   "change": "same",
+   "diff": 0,
    "articles": 8,
    "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307409",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%8B%A0%EC%84%B8%EA%B3%84%20%EC%8B%A0%EB%A9%B4%EC%84%B8%EC%9D%BC"
   },
   {
    "rank": 6,
-   "keyword": "삼성전자 주방가전 AI",
-   "change": "down",
-   "diff": 1,
+   "keyword": "삼성전자 북미 주방가전",
+   "change": "new",
+   "diff": 0,
    "articles": 7,
-   "link": "https://www.seoultimes.news/news/article.html?no=2000103625",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EC%A3%BC%EB%B0%A9%EA%B0%80%EC%A0%84%20AI"
+   "link": "https://www.busan.com/view/busan/view.php?code=2026121708181630216",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%B6%81%EB%AF%B8%20%EC%A3%BC%EB%B0%A9%EA%B0%80%EC%A0%84"
   },
   {
    "rank": 7,
    "keyword": "무신사 개러지 세일",
-   "change": "down",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 7,
    "link": "https://www.slist.kr/news/articleView.html?idxno=790405",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%AC%B4%EC%8B%A0%EC%82%AC%20%EA%B0%9C%EB%9F%AC%EC%A7%80%20%EC%84%B8%EC%9D%BC"
@@ -72,20 +72,20 @@
   {
    "rank": 8,
    "keyword": "LG전자 4색 광원",
-   "change": "down",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 6,
    "link": "https://www.cstimes.com/news/articleView.html?idxno=732158",
    "search": "https://search.naver.com/search.naver?where=news&query=LG%EC%A0%84%EC%9E%90%204%EC%83%89%20%EA%B4%91%EC%9B%90"
   },
   {
    "rank": 9,
-   "keyword": "매진 매진 추가",
-   "change": "same",
+   "keyword": "세븐일레븐 하정우 마키키 와인 팝…",
+   "change": "new",
    "diff": 0,
    "articles": 5,
-   "link": "http://www.4th.kr/news/articleView.html?idxno=2122008",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20%EB%A7%A4%EC%A7%84%20%EC%B6%94%EA%B0%80"
+   "link": "https://www.slist.kr/news/articleView.html?idxno=789490",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90%20%ED%95%98%EC%A0%95%EC%9A%B0%20%EB%A7%88%ED%82%A4%ED%82%A4%20%EC%99%80%EC%9D%B8%20%ED%8C%9D%E2%80%A6"
   },
   {
    "rank": 10,
@@ -214,13 +214,13 @@
    "important": true
   },
   {
-   "id": "9990d8a33c",
-   "brand": "소극장",
+   "id": "92e0067d1d",
+   "brand": "홍이삭",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[소극장] 홍이삭, 연말 소극장 콘서트 '결' 오늘 개막……",
+   "title": "[홍이삭] 연말 소극장 콘서트 '결' 오늘 개막……",
    "date": "2026-12-11",
    "end": null,
    "first_seen": "2026-12-11",
@@ -263,11 +263,6 @@
     "일정 확정",
     "기사 6건"
    ],
-   "trend": {
-    "latest": 0.03,
-    "baseline": 0.03,
-    "ratio": 0.06
-   },
    "important": false
   },
   {
@@ -443,13 +438,13 @@
    "important": true
   },
   {
-   "id": "e12bc3c5a4",
-   "brand": "문별",
+   "id": "82461e2543",
+   "brand": "홍콩",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[문별] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
+   "title": "[홍콩] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
    "date": "2026-12-14",
    "end": null,
    "first_seen": "2026-12-09",
@@ -531,7 +526,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 2,
+   "recent_articles": 1,
    "signal": 45,
    "spread": false,
    "score": 85,
@@ -648,7 +643,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 2,
+   "recent_articles": 1,
    "signal": 15,
    "spread": false,
    "score": 54,
@@ -1105,9 +1100,13 @@
    "last_seen": "2026-12-18",
    "limited": "기간한정",
    "has_date": true,
-   "article_count": 16,
+   "article_count": 17,
    "link": "https://www.slist.kr/news/articleView.html?idxno=789490",
    "articles": [
+    {
+     "title": "하정우 결혼식 답례 와인 만난다…세븐일레븐, 성수동 팝업 운영",
+     "link": "https://www.fntimes.com/html/view.php?ud=202612181530578212b5b890e35c_18"
+    },
     {
      "title": "세븐일레븐, '하정우 마키키 와인 팝업스토어' 오픈",
      "link": "https://www.yna.co.kr/view/PYH20261218119000013?input=1196m"
@@ -1123,16 +1122,12 @@
     {
      "title": "세븐일레븐, '하정우 마키키 와인 팝업스토어' 오픈",
      "link": "https://www.yna.co.kr/view/PYH20261218118600013?input=1196m"
-    },
-    {
-     "title": "\"연말 크리스마스 시즌\" 세븐일레븐, 팝업 메카 성수동에 '하정우 마키...",
-     "link": "https://www.sommeliertimes.com/news/articleView.html?idxno=131997"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 4,
+   "recent_articles": 5,
    "signal": 50,
    "spread": false,
    "score": 90,
@@ -1140,7 +1135,7 @@
     "이벤트·발표",
     "콜라보",
     "일정 확정",
-    "기사 16건"
+    "기사 17건"
    ],
    "trend": {
     "latest": 39.71,
@@ -1207,13 +1202,13 @@
    "important": false
   },
   {
-   "id": "84bbf06591",
-   "brand": "제19회",
+   "id": "29432bdc66",
+   "brand": "서울재즈페스티벌",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[제19회] 서울재즈페스티벌 2027",
+   "title": "[서울재즈페스티벌] 제19회 서울재즈페스티벌 2027",
    "date": "2026-12-21",
    "end": "2026-12-23",
    "first_seen": "2026-12-15",
@@ -1243,7 +1238,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 3,
+   "recent_articles": 2,
    "signal": 10,
    "spread": false,
    "score": 33,
@@ -1344,13 +1339,13 @@
    "important": false
   },
   {
-   "id": "b02dd04a84",
-   "brand": "크리스마스",
+   "id": "60d25c53fc",
+   "brand": "양준일",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
+   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
    "date": "2026-12-25",
    "end": null,
    "first_seen": "2026-11-17",
@@ -1430,12 +1425,13 @@
    "recent_articles": 2,
    "signal": 65,
    "spread": true,
-   "score": 105,
+   "score": 125,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 30건"
+    "기사 30건",
+    "후속 차수"
    ],
    "trend": {
     "latest": 0.02,
@@ -1445,13 +1441,13 @@
    "important": true
   },
   {
-   "id": "be30a682e6",
-   "brand": "전석",
+   "id": "f85af2069c",
+   "brand": "매진",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[전석] 변우석, 서울 앙코르 팬미팅도 전석 매진…강력한…",
+   "title": "[매진] 변우석, 서울 앙코르 팬미팅도 전석 매진…강력한…",
    "date": "2026-12-30",
    "end": null,
    "first_seen": "2026-11-13",
@@ -1495,63 +1491,6 @@
     "기사 5건",
     "후속 차수"
    ],
-   "important": false
-  },
-  {
-   "id": "3890018b54",
-   "brand": "전석",
-   "ip": null,
-   "round": null,
-   "group": "티켓팅",
-   "category": "공연·티켓",
-   "title": "[전석] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
-   "date": "2026-12-30",
-   "end": null,
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-12",
-   "limited": "상시",
-   "has_date": true,
-   "article_count": 7,
-   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296372",
-   "articles": [
-    {
-     "title": "몬스타엑스 기현, 너무 겸손했네…팬미팅 선예매로 ‘전석 매진’ [종합...",
-     "link": "https://sports.donga.com/ent/article/all/20261212/135188007/1"
-    },
-    {
-     "title": "김재원, 연말 팬미팅 예매 오픈 직후 전석 매진",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612110192"
-    },
-    {
-     "title": "박시우 홍콩 팬미팅, 예매 시작과 동시에 전석 매진",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296985"
-    },
-    {
-     "title": "변우석, 서울서 앵콜 팬미팅…선예매 전석 매진",
-     "link": "https://www.xportsnews.com/article/2227097"
-    },
-    {
-     "title": "변우석, 서울 앵콜 팬미팅 선예매 전석 매진",
-     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5066804"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 50,
-   "spread": true,
-   "score": 80,
-   "reasons": [
-    "확산",
-    "일정 확정",
-    "기사 7건"
-   ],
-   "trend": {
-    "latest": 0.01,
-    "baseline": 0.01,
-    "ratio": 0.02
-   },
    "important": false
   },
   {
@@ -1604,13 +1543,13 @@
    "important": false
   },
   {
-   "id": "392c230eaa",
-   "brand": "스트레이",
+   "id": "ac238f39db",
+   "brand": "키즈",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -1644,7 +1583,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 2,
+   "recent_articles": 1,
    "signal": 50,
    "spread": false,
    "score": 89,
@@ -1654,11 +1593,6 @@
     "일정 확정",
     "기사 14건"
    ],
-   "trend": {
-    "latest": 0.01,
-    "baseline": 0.01,
-    "ratio": 0.01
-   },
    "important": true
   },
   {
@@ -1705,13 +1639,13 @@
    "important": false
   },
   {
-   "id": "935d843775",
+   "id": "de602e76e7",
    "brand": "삼성전자",
    "ip": null,
    "round": null,
-   "group": "발표",
+   "group": "출시",
    "category": "테크",
-   "title": "[삼성전자] CES 2027서 북미 특화 주방가전…",
+   "title": "[삼성전자] CES 2027",
    "date": "2027-01-04",
    "end": null,
    "first_seen": "2026-12-17",
@@ -1719,39 +1653,38 @@
    "limited": "상시",
    "has_date": true,
    "article_count": 14,
-   "link": "https://www.seoultimes.news/news/article.html?no=2000103625",
+   "link": "https://www.busan.com/view/busan/view.php?code=2026121708181630216",
    "articles": [
     {
-     "title": "삼성전자, CES 2027서 북미 특화 주방가전 신제품 공개…'AI 비전' 기술로...",
-     "link": "https://www.consumernews.co.kr/news/articleView.html?idxno=770776"
+     "title": "[Tech뷰] 삼성전자, 북미 시장 특화 주방가전 선보여",
+     "link": "https://theviewers.co.kr/View.aspx?No=4363570"
     },
     {
-     "title": "삼성전자, 북미 주방가전 시장 정조준…CES서 AI 신제품 공개",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065597015512349"
+     "title": "[전자는 지금] 삼성전자, CES 2027서 북미 특화 주방가전 선보여 外",
+     "link": "https://dealsite.co.kr/articles/174855"
     },
     {
-     "title": "삼성·LG전자, 'CES 2027'서 AI 기술 적용 신제품 공개",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369150"
+     "title": "삼성전자, ‘CES 2027’서 ‘북미 맞춤형 주방가전’ 선보인다",
+     "link": "https://www.viva100.com/article/20261217500647"
     },
     {
-     "title": "삼성전자, 북미 맞춤형 주방가전 확대…CES 2027서 신제품 공개",
-     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330434"
+     "title": "삼성전자, CES 2027서 북미 특화 주방가전 선보여",
+     "link": "https://www.betanews.net/article/view/beta202612170047"
     },
     {
-     "title": "삼성전자, 북미 주방가전 공략…CES서 AI 신제품 공개",
-     "link": "https://www.metroseoul.co.kr/article/20261217500718"
+     "title": "삼성전자 CES 2027서 북미 특화 주방가전 선보인다 : AI가 보관 목록 관...",
+     "link": "https://www.huffingtonpost.kr/article/262992"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
    "recent_articles": 7,
-   "signal": 40,
+   "signal": 25,
    "spread": false,
-   "score": 89,
+   "score": 74,
    "reasons": [
     "대형 IP·유통",
-    "대형 발표회",
     "테크",
     "일정 확정",
     "기사 14건"
@@ -1974,15 +1907,16 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 5,
+   "recent_articles": 4,
    "signal": 65,
    "spread": true,
-   "score": 103,
+   "score": 123,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 13건"
+    "기사 13건",
+    "후속 차수"
    ],
    "trend": {
     "latest": 0.02,
@@ -2027,12 +1961,13 @@
    "recent_articles": 3,
    "signal": 65,
    "spread": true,
-   "score": 85,
+   "score": 105,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건"
+    "기사 3건",
+    "후속 차수"
    ],
    "trend": {
     "latest": 0.02,
@@ -2042,13 +1977,13 @@
    "important": false
   },
   {
-   "id": "a75da9c08e",
-   "brand": "말레이시아",
+   "id": "216777c3f6",
+   "brand": "키라스",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[말레이시아] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[키라스] 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -2084,11 +2019,6 @@
     "일정 확정",
     "기사 3건"
    ],
-   "trend": {
-    "latest": 12.81,
-    "baseline": 12.78,
-    "ratio": 1.0
-   },
    "important": false
   }
  ]
