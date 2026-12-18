@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T08:34:39+09:00",
+ "updated_at": "2026-12-18T09:48:16+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -8,30 +8,30 @@
  "trending": [
   {
    "rank": 1,
-   "keyword": "스트레이 스트레이 키즈",
-   "change": "new",
-   "diff": 0,
-   "articles": 13,
-   "link": "http://www.joynews24.com/view/2037056",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%20%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%20%ED%82%A4%EC%A6%88"
+   "keyword": "맥도날드×치이카와",
+   "change": "up",
+   "diff": 6,
+   "articles": 8,
+   "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990170.html",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A5%EB%8F%84%EB%82%A0%EB%93%9C%20%EC%B9%98%EC%9D%B4%EC%B9%B4%EC%99%80"
   },
   {
    "rank": 2,
    "keyword": "롯데리아 리아 불고기 레드·두툼…",
    "change": "same",
    "diff": 0,
-   "articles": 13,
-   "link": "https://www.news1.kr/industry/distribution/6389706",
+   "articles": 15,
+   "link": "https://www.econovill.com/news/articleView.html?idxno=761406",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%A1%AF%EB%8D%B0%EB%A6%AC%EC%95%84%20%EB%A6%AC%EC%95%84%20%EB%B6%88%EA%B3%A0%EA%B8%B0%20%EB%A0%88%EB%93%9C%C2%B7%EB%91%90%ED%88%BC%E2%80%A6"
   },
   {
    "rank": 3,
-   "keyword": "스타벅스 럭키 쉽 케이크",
-   "change": "same",
-   "diff": 0,
-   "articles": 11,
-   "link": "https://www.yna.co.kr/view/AKR20261215032500030?input=1195m",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%8A%A4%ED%83%80%EB%B2%85%EC%8A%A4%20%EB%9F%AD%ED%82%A4%20%EC%89%BD%20%EC%BC%80%EC%9D%B4%ED%81%AC"
+   "keyword": "스트레이 스트레이 키즈",
+   "change": "down",
+   "diff": 2,
+   "articles": 13,
+   "link": "http://www.joynews24.com/view/2037056",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%20%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%20%ED%82%A4%EC%A6%88"
   },
   {
    "rank": 4,
@@ -53,48 +53,48 @@
   },
   {
    "rank": 6,
-   "keyword": "이마트 선물세트 사전예약",
-   "change": "same",
-   "diff": 0,
-   "articles": 9,
-   "link": "https://news.ifm.kr/news/articleView.html?idxno=487266",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%A7%88%ED%8A%B8%20%EC%84%A0%EB%AC%BC%EC%84%B8%ED%8A%B8%20%EC%82%AC%EC%A0%84%EC%98%88%EC%95%BD"
-  },
-  {
-   "rank": 7,
-   "keyword": "맥도날드×치이카와",
-   "change": "up",
-   "diff": 1,
-   "articles": 8,
-   "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990170.html",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A5%EB%8F%84%EB%82%A0%EB%93%9C%20%EC%B9%98%EC%9D%B4%EC%B9%B4%EC%99%80"
-  },
-  {
-   "rank": 8,
-   "keyword": "세븐일레븐 간식 해외",
-   "change": "down",
-   "diff": 1,
-   "articles": 8,
-   "link": "http://www.popcornnews.net/news/articleView.html?idxno=144092",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90%20%EA%B0%84%EC%8B%9D%20%ED%95%B4%EC%99%B8"
-  },
-  {
-   "rank": 9,
    "keyword": "삼성전자 북미 AI",
-   "change": "new",
-   "diff": 0,
+   "change": "up",
+   "diff": 3,
    "articles": 7,
    "link": "https://www.seoultimes.news/news/article.html?no=2000103625",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%B6%81%EB%AF%B8%20AI"
   },
   {
-   "rank": 10,
+   "rank": 7,
    "keyword": "무신사 개러지 세일",
-   "change": "new",
-   "diff": 0,
+   "change": "up",
+   "diff": 3,
    "articles": 7,
    "link": "https://www.slist.kr/news/articleView.html?idxno=790405",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%AC%B4%EC%8B%A0%EC%82%AC%20%EA%B0%9C%EB%9F%AC%EC%A7%80%20%EC%84%B8%EC%9D%BC"
+  },
+  {
+   "rank": 8,
+   "keyword": "매진 매진 추가",
+   "change": "new",
+   "diff": 0,
+   "articles": 6,
+   "link": "http://www.4th.kr/news/articleView.html?idxno=2122008",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20%EB%A7%A4%EC%A7%84%20%EC%B6%94%EA%B0%80"
+  },
+  {
+   "rank": 9,
+   "keyword": "LG전자 4색 광원",
+   "change": "new",
+   "diff": 0,
+   "articles": 6,
+   "link": "https://www.cstimes.com/news/articleView.html?idxno=732158",
+   "search": "https://search.naver.com/search.naver?where=news&query=LG%EC%A0%84%EC%9E%90%204%EC%83%89%20%EA%B4%91%EC%9B%90"
+  },
+  {
+   "rank": 10,
+   "keyword": "스타벅스 럭키 쉽 케이크",
+   "change": "down",
+   "diff": 7,
+   "articles": 6,
+   "link": "https://www.yna.co.kr/view/AKR20261215032500030?input=1195m",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%8A%A4%ED%83%80%EB%B2%85%EC%8A%A4%20%EB%9F%AD%ED%82%A4%20%EC%89%BD%20%EC%BC%80%EC%9D%B4%ED%81%AC"
   }
  ],
  "events": [
@@ -198,28 +198,29 @@
    "recent_articles": 8,
    "signal": 55,
    "spread": true,
-   "score": 105,
+   "score": 125,
    "reasons": [
     "확산",
     "한정",
     "캐릭터",
-    "기사 59건"
+    "기사 59건",
+    "검색 4.96배"
    ],
    "trend": {
-    "latest": 13.94,
-    "baseline": 7.63,
-    "ratio": 1.83
+    "latest": 39.0,
+    "baseline": 7.86,
+    "ratio": 4.96
    },
    "important": true
   },
   {
-   "id": "92e0067d1d",
-   "brand": "홍이삭",
+   "id": "9990d8a33c",
+   "brand": "소극장",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[홍이삭] 연말 소극장 콘서트 '결' 오늘 개막……",
+   "title": "[소극장] 홍이삭, 연말 소극장 콘서트 '결' 오늘 개막……",
    "date": "2026-12-11",
    "end": null,
    "first_seen": "2026-12-11",
@@ -263,9 +264,9 @@
     "기사 6건"
    ],
    "trend": {
-    "latest": 0.4,
-    "baseline": 0.85,
-    "ratio": 0.47
+    "latest": 0.03,
+    "baseline": 0.03,
+    "ratio": 0.06
    },
    "important": false
   },
@@ -322,8 +323,8 @@
    ],
    "trend": {
     "latest": 60.77,
-    "baseline": 55.88,
-    "ratio": 1.09
+    "baseline": 55.45,
+    "ratio": 1.1
    },
    "important": false
   },
@@ -378,9 +379,9 @@
     "기사 14건"
    ],
    "trend": {
-    "latest": 18.92,
-    "baseline": 19.85,
-    "ratio": 0.95
+    "latest": 0.37,
+    "baseline": 0.39,
+    "ratio": 0.73
    },
    "important": true
   },
@@ -435,20 +436,20 @@
     "기사 43건"
    ],
    "trend": {
-    "latest": 2.79,
-    "baseline": 3.16,
-    "ratio": 0.88
+    "latest": 2.55,
+    "baseline": 3.18,
+    "ratio": 0.8
    },
    "important": true
   },
   {
-   "id": "e12bc3c5a4",
-   "brand": "문별",
+   "id": "82461e2543",
+   "brand": "홍콩",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[문별] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
+   "title": "[홍콩] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
    "date": "2026-12-14",
    "end": null,
    "first_seen": "2026-12-09",
@@ -530,7 +531,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 4,
+   "recent_articles": 3,
    "signal": 45,
    "spread": false,
    "score": 83,
@@ -542,9 +543,9 @@
     "기사 6건"
    ],
    "trend": {
-    "latest": 0.87,
-    "baseline": 1.1,
-    "ratio": 0.79
+    "latest": 8.18,
+    "baseline": 10.08,
+    "ratio": 0.81
    },
    "important": false
   },
@@ -589,7 +590,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 1,
+   "recent_articles": 0,
    "signal": 40,
    "spread": false,
    "score": 80,
@@ -600,9 +601,9 @@
     "기사 16건"
    ],
    "trend": {
-    "latest": 2.79,
-    "baseline": 3.16,
-    "ratio": 0.88
+    "latest": 2.55,
+    "baseline": 3.18,
+    "ratio": 0.8
    },
    "important": true
   },
@@ -647,7 +648,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 11,
+   "recent_articles": 6,
    "signal": 15,
    "spread": false,
    "score": 54,
@@ -655,11 +656,6 @@
     "대형 IP·유통",
     "기사 14건"
    ],
-   "trend": {
-    "latest": 16.37,
-    "baseline": 21.76,
-    "ratio": 0.75
-   },
    "important": true
   },
   {
@@ -713,8 +709,8 @@
     "기사 27건"
    ],
    "trend": {
-    "latest": 8.36,
-    "baseline": 6.3,
+    "latest": 36.65,
+    "baseline": 27.56,
     "ratio": 1.33
    },
    "important": true
@@ -770,13 +766,13 @@
    "important": false
   },
   {
-   "id": "25614ddb72",
-   "brand": "아이브",
+   "id": "99c6049964",
+   "brand": "KSPO",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아이브] 2027년 KSPO 돔 앙코르 콘서트…",
+   "title": "[KSPO] 아이브, 2027년 KSPO 돔 앙코르 콘서트…",
    "date": "2026-12-16",
    "end": "2026-12-31",
    "first_seen": "2026-12-11",
@@ -811,6 +807,64 @@
     "기사 3건"
    ],
    "important": false
+  },
+  {
+   "id": "0e66c818af",
+   "brand": "롯데리아",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "유통·식음료",
+   "title": "[롯데리아] 리아 불고기 레드·두툼새우",
+   "date": "2026-12-17",
+   "end": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
+   "limited": "수량한정",
+   "has_date": true,
+   "article_count": 15,
+   "link": "https://www.econovill.com/news/articleView.html?idxno=761406",
+   "articles": [
+    {
+     "title": "'품절대란' 롯데리아 인기 그 버거 재출시…'맛 품질 업그레이드'",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=761406"
+    },
+    {
+     "title": "롯데리아, '리아 불고기 레드'·'리아 두툼새우' 한정판 재출시…고객 ...",
+     "link": "http://www.bizwnews.com/news/articleView.html?idxno=155564"
+    },
+    {
+     "title": "롯데리아, '리아 불고기 레드·두툼새우' 재출시... 신메뉴도?",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1200356"
+    },
+    {
+     "title": "롯데리아, ‘리아 불고기 레드·두툼새우’ 재출시…누적 판매 300만개",
+     "link": "https://www.metroseoul.co.kr/article/20261217500257"
+    },
+    {
+     "title": "롯데리아, ‘불고기 레드·두툼새우’ 재출시…시즌 메뉴 4종 운영",
+     "link": "https://www.fntimes.com/html/view.php?ud=202612171059116575923defd0cc_18"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 15,
+   "signal": 65,
+   "spread": true,
+   "score": 105,
+   "reasons": [
+    "확산",
+    "한정",
+    "일정 확정",
+    "기사 15건"
+   ],
+   "trend": {
+    "latest": 7.95,
+    "baseline": 6.7,
+    "ratio": 1.19
+   },
+   "important": true
   },
   {
    "id": "0a1b0b1747",
@@ -863,6 +917,11 @@
     "뷰티",
     "기사 9건"
    ],
+   "trend": {
+    "latest": 0.7,
+    "baseline": 0.84,
+    "ratio": 0.84
+   },
    "important": false
   },
   {
@@ -913,59 +972,12 @@
     "캐릭터",
     "기사 4건"
    ],
+   "trend": {
+    "latest": 1.92,
+    "baseline": 2.02,
+    "ratio": 0.95
+   },
    "important": false
-  },
-  {
-   "id": "0e66c818af",
-   "brand": "롯데리아",
-   "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "유통·식음료",
-   "title": "[롯데리아] 리아 불고기 레드·두툼새우",
-   "date": "2026-12-17",
-   "end": null,
-   "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
-   "limited": "시즌반복",
-   "has_date": true,
-   "article_count": 13,
-   "link": "https://www.news1.kr/industry/distribution/6389706",
-   "articles": [
-    {
-     "title": "롯데리아, '리아 불고기 레드·두툼새우' 재출시... 신메뉴도?",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1200356"
-    },
-    {
-     "title": "롯데리아, ‘리아 불고기 레드·두툼새우’ 재출시…누적 판매 300만개",
-     "link": "https://www.metroseoul.co.kr/article/20261217500257"
-    },
-    {
-     "title": "롯데리아, ‘불고기 레드·두툼새우’ 재출시…시즌 메뉴 4종 운영",
-     "link": "https://www.fntimes.com/html/view.php?ud=202612171059116575923defd0cc_18"
-    },
-    {
-     "title": "롯데리아, '리아 불고기 레드'·'리아 두툼새우' 한정 재출시",
-     "link": "http://www.newsdream.kr/news/articleView.html?idxno=124624"
-    },
-    {
-     "title": "롯데리아, 300만개 팔린 인기 버거 2종 재출시",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2032161"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 13,
-   "signal": 25,
-   "spread": false,
-   "score": 63,
-   "reasons": [
-    "한정",
-    "일정 확정",
-    "기사 13건"
-   ],
-   "important": true
   },
   {
    "id": "8cd53db338",
@@ -1132,8 +1144,8 @@
    ],
    "trend": {
     "latest": 39.71,
-    "baseline": 36.47,
-    "ratio": 1.09
+    "baseline": 36.79,
+    "ratio": 1.08
    },
    "important": true
   },
@@ -1188,20 +1200,20 @@
     "기사 9건"
    ],
    "trend": {
-    "latest": 37.87,
+    "latest": 36.72,
     "baseline": 49.34,
-    "ratio": 0.77
+    "ratio": 0.74
    },
    "important": false
   },
   {
-   "id": "84bbf06591",
-   "brand": "제19회",
+   "id": "29432bdc66",
+   "brand": "서울재즈페스티벌",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[제19회] 서울재즈페스티벌 2027",
+   "title": "[서울재즈페스티벌] 제19회 서울재즈페스티벌 2027",
    "date": "2026-12-21",
    "end": "2026-12-23",
    "first_seen": "2026-12-15",
@@ -1332,13 +1344,13 @@
    "important": false
   },
   {
-   "id": "b02dd04a84",
-   "brand": "크리스마스",
+   "id": "60d25c53fc",
+   "brand": "양준일",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
+   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
    "date": "2026-12-25",
    "end": null,
    "first_seen": "2026-11-17",
@@ -1415,7 +1427,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 3,
+   "recent_articles": 2,
    "signal": 65,
    "spread": true,
    "score": 105,
@@ -1535,6 +1547,11 @@
     "일정 확정",
     "기사 7건"
    ],
+   "trend": {
+    "latest": 0.01,
+    "baseline": 0.01,
+    "ratio": 0.02
+   },
    "important": false
   },
   {
@@ -1637,6 +1654,11 @@
     "일정 확정",
     "기사 14건"
    ],
+   "trend": {
+    "latest": 0.01,
+    "baseline": 0.01,
+    "ratio": 0.01
+   },
    "important": true
   },
   {
@@ -1736,8 +1758,8 @@
    ],
    "trend": {
     "latest": 60.77,
-    "baseline": 55.88,
-    "ratio": 1.09
+    "baseline": 55.45,
+    "ratio": 1.1
    },
    "important": true
   },
@@ -1848,9 +1870,9 @@
     "기사 14건"
    ],
    "trend": {
-    "latest": 4.37,
-    "baseline": 4.18,
-    "ratio": 1.05
+    "latest": 22.88,
+    "baseline": 18.35,
+    "ratio": 1.25
    },
    "important": true
   },
@@ -1905,9 +1927,9 @@
     "기사 13건"
    ],
    "trend": {
-    "latest": 4.37,
-    "baseline": 4.18,
-    "ratio": 1.05
+    "latest": 22.88,
+    "baseline": 18.35,
+    "ratio": 1.25
    },
    "important": true
   },
@@ -1970,13 +1992,13 @@
    "important": true
   },
   {
-   "id": "38f9c97386",
-   "brand": "가오슝",
+   "id": "1a3944553b",
+   "brand": "매진",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[가오슝] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
+   "title": "[매진] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
    "date": "2027-01-13",
    "end": null,
    "first_seen": "2026-12-17",
@@ -2012,6 +2034,11 @@
     "일정 확정",
     "기사 3건"
    ],
+   "trend": {
+    "latest": 0.02,
+    "baseline": 0.02,
+    "ratio": 0.05
+   },
    "important": false
   },
   {
@@ -2047,7 +2074,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 3,
+   "recent_articles": 2,
    "signal": 65,
    "spread": true,
    "score": 85,
@@ -2057,6 +2084,11 @@
     "일정 확정",
     "기사 3건"
    ],
+   "trend": {
+    "latest": 12.81,
+    "baseline": 12.78,
+    "ratio": 1.0
+   },
    "important": false
   }
  ]
