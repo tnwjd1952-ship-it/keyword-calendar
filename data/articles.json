@@ -1,7 +1,98 @@
 {
- "updated_at": "2026-12-18T23:41:00+09:00",
- "count": 13910,
+ "updated_at": "2026-12-19T00:33:41+09:00",
+ "count": 13918,
  "articles": [
+  {
+   "title": "'30분의 생존 승부'... 어센드투제로, 신규 보스 6종 출격",
+   "link": "https://www.stnsports.co.kr/news/articleView.html?idxno=326805",
+   "published_at": "2026-12-19T00:16:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-19T00:33:41+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "12/19~ 12/20이마트·홈플러스·롯데마트·코스트코, 휴무일·영업시간.....",
+   "link": "http://www.newskr.kr/news/articleView.html?idxno=109045",
+   "published_at": "2026-12-19T00:06:00+09:00",
+   "queries": [
+    "사전 예약 시작",
+    "연말 세일",
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-19T00:33:41+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "대형마트 휴무일? 이마트·롯데마트·홈플러스·코스트코 '설 선물 할인...",
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612180301",
+   "published_at": "2026-12-19T00:02:00+09:00",
+   "queries": [
+    "연말 세일"
+   ],
+   "collected_at": "2026-12-19T00:33:41+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "하정우, ♥차정원과 결혼식 답례품 들고 첫 공식석상",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16304342",
+   "published_at": "2026-12-19T00:00:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "팝업스토어 오픈 예정"
+   ],
+   "collected_at": "2026-12-19T00:33:41+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "영탁, 인천 콘서트 오늘 개막…올해 마지막 탁쇼5",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16304156",
+   "published_at": "2026-12-19T00:00:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-19T00:33:41+09:00",
+   "event_start": "2027-01-16",
+   "event_end": null
+  },
+  {
+   "title": "크래프톤 '인조이', 이제는 스타의 삶이다… 배우·뮤지션 도전기 펼쳐...",
+   "link": "https://www.stnsports.co.kr/news/articleView.html?idxno=326804",
+   "published_at": "2026-12-18T23:57:00+09:00",
+   "queries": [
+    "연말 세일"
+   ],
+   "collected_at": "2026-12-19T00:33:41+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[던페 2026] 거래 장비 풀린다, 던파 '제국 전쟁' 발표 총정리",
+   "link": "https://www.gameple.co.kr/news/articleView.html?idxno=217305",
+   "published_at": "2026-12-18T23:50:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-19T00:33:41+09:00",
+   "event_start": "2027-01-28",
+   "event_end": null
+  },
+  {
+   "title": "애플, 미국산 D램 미리 확보…삼성·SK하이닉스, 美 생산거점이 수주 경...",
+   "link": "https://sateconomy.co.kr/news/view/1065623147335175",
+   "published_at": "2026-12-18T23:46:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-19T00:33:41+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "김민, 전당포서 멕시코 모자 솜브레로 착용…\"복 들어와\"",
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16304366",
