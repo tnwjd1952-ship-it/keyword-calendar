@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T18:43:38+09:00",
+ "updated_at": "2026-12-18T19:40:36+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -54,7 +54,7 @@
   {
    "rank": 6,
    "keyword": "세븐일레븐 하정우 와인",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 9,
    "link": "https://www.slist.kr/news/articleView.html?idxno=789490",
@@ -214,13 +214,13 @@
    "important": true
   },
   {
-   "id": "92e0067d1d",
-   "brand": "홍이삭",
+   "id": "9990d8a33c",
+   "brand": "소극장",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[홍이삭] 연말 소극장 콘서트 '결' 오늘 개막……",
+   "title": "[소극장] 홍이삭, 연말 소극장 콘서트 '결' 오늘 개막……",
    "date": "2026-12-11",
    "end": null,
    "first_seen": "2026-12-11",
@@ -263,6 +263,11 @@
     "일정 확정",
     "기사 6건"
    ],
+   "trend": {
+    "latest": 0.03,
+    "baseline": 0.03,
+    "ratio": 0.06
+   },
    "important": false
   },
   {
@@ -1425,13 +1430,12 @@
    "recent_articles": 2,
    "signal": 65,
    "spread": true,
-   "score": 125,
+   "score": 105,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 30건",
-    "후속 차수"
+    "기사 30건"
    ],
    "trend": {
     "latest": 0.02,
@@ -1441,13 +1445,13 @@
    "important": true
   },
   {
-   "id": "f85af2069c",
-   "brand": "매진",
+   "id": "be30a682e6",
+   "brand": "전석",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] 변우석, 서울 앙코르 팬미팅도 전석 매진…강력한…",
+   "title": "[전석] 변우석, 서울 앙코르 팬미팅도 전석 매진…강력한…",
    "date": "2026-12-30",
    "end": null,
    "first_seen": "2026-11-13",
@@ -1491,6 +1495,63 @@
     "기사 5건",
     "후속 차수"
    ],
+   "important": false
+  },
+  {
+   "id": "3890018b54",
+   "brand": "전석",
+   "ip": null,
+   "round": null,
+   "group": "티켓팅",
+   "category": "공연·티켓",
+   "title": "[전석] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
+   "date": "2026-12-30",
+   "end": null,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-12",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 7,
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296372",
+   "articles": [
+    {
+     "title": "몬스타엑스 기현, 너무 겸손했네…팬미팅 선예매로 ‘전석 매진’ [종합...",
+     "link": "https://sports.donga.com/ent/article/all/20261212/135188007/1"
+    },
+    {
+     "title": "김재원, 연말 팬미팅 예매 오픈 직후 전석 매진",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612110192"
+    },
+    {
+     "title": "박시우 홍콩 팬미팅, 예매 시작과 동시에 전석 매진",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296985"
+    },
+    {
+     "title": "변우석, 서울서 앵콜 팬미팅…선예매 전석 매진",
+     "link": "https://www.xportsnews.com/article/2227097"
+    },
+    {
+     "title": "변우석, 서울 앵콜 팬미팅 선예매 전석 매진",
+     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5066804"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 0,
+   "signal": 50,
+   "spread": true,
+   "score": 80,
+   "reasons": [
+    "확산",
+    "일정 확정",
+    "기사 7건"
+   ],
+   "trend": {
+    "latest": 0.01,
+    "baseline": 0.01,
+    "ratio": 0.02
+   },
    "important": false
   },
   {
@@ -1543,13 +1604,13 @@
    "important": false
   },
   {
-   "id": "ac238f39db",
-   "brand": "키즈",
+   "id": "392c230eaa",
+   "brand": "스트레이",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -1593,6 +1654,11 @@
     "일정 확정",
     "기사 14건"
    ],
+   "trend": {
+    "latest": 0.01,
+    "baseline": 0.01,
+    "ratio": 0.01
+   },
    "important": true
   },
   {
@@ -1910,13 +1976,12 @@
    "recent_articles": 4,
    "signal": 65,
    "spread": true,
-   "score": 123,
+   "score": 103,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 13건",
-    "후속 차수"
+    "기사 13건"
    ],
    "trend": {
     "latest": 0.02,
@@ -1961,13 +2026,12 @@
    "recent_articles": 3,
    "signal": 65,
    "spread": true,
-   "score": 105,
+   "score": 85,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건",
-    "후속 차수"
+    "기사 3건"
    ],
    "trend": {
     "latest": 0.02,
@@ -2012,13 +2076,12 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 105,
+   "score": 85,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건",
-    "후속 차수"
+    "기사 3건"
    ],
    "trend": {
     "latest": 0.02,
