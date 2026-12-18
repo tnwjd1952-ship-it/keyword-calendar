@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T22:50:50+09:00",
+ "updated_at": "2026-12-18T23:42:52+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -724,7 +724,7 @@
    "last_seen": "2026-12-16",
    "limited": "상시",
    "has_date": false,
-   "article_count": 10,
+   "article_count": 14,
    "link": "http://www.osen.co.kr/article/G1112923944",
    "articles": [
     {
@@ -754,9 +754,9 @@
    "recent_articles": 10,
    "signal": 0,
    "spread": false,
-   "score": 35,
+   "score": 39,
    "reasons": [
-    "기사 10건"
+    "기사 14건"
    ],
    "important": false
   },
@@ -1202,13 +1202,13 @@
    "important": false
   },
   {
-   "id": "84bbf06591",
-   "brand": "제19회",
+   "id": "29432bdc66",
+   "brand": "서울재즈페스티벌",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[제19회] 서울재즈페스티벌 2027",
+   "title": "[서울재즈페스티벌] 제19회 서울재즈페스티벌 2027",
    "date": "2026-12-21",
    "end": "2026-12-23",
    "first_seen": "2026-12-15",
@@ -1238,7 +1238,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 2,
+   "recent_articles": 1,
    "signal": 10,
    "spread": false,
    "score": 33,
@@ -1296,13 +1296,13 @@
    "important": false
   },
   {
-   "id": "41fdd06916",
-   "brand": "겨울왕국",
+   "id": "9576c4aa9b",
+   "brand": "마지막",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[겨울왕국] 겨울왕국",
+   "title": "[마지막] 겨울왕국",
    "date": "2026-12-23",
    "end": "2027-03-01",
    "first_seen": "2026-12-14",
@@ -1599,13 +1599,13 @@
    "important": false
   },
   {
-   "id": "ac238f39db",
-   "brand": "키즈",
+   "id": "392c230eaa",
+   "brand": "스트레이",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -1649,6 +1649,11 @@
     "일정 확정",
     "기사 14건"
    ],
+   "trend": {
+    "latest": 0.01,
+    "baseline": 0.01,
+    "ratio": 0.01
+   },
    "important": true
   },
   {
