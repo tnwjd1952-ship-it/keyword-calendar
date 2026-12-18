@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T09:48:16+09:00",
+ "updated_at": "2026-12-18T10:51:03+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -9,9 +9,9 @@
   {
    "rank": 1,
    "keyword": "맥도날드×치이카와",
-   "change": "up",
-   "diff": 6,
-   "articles": 8,
+   "change": "same",
+   "diff": 0,
+   "articles": 9,
    "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990170.html",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A5%EB%8F%84%EB%82%A0%EB%93%9C%20%EC%B9%98%EC%9D%B4%EC%B9%B4%EC%99%80"
   },
@@ -26,12 +26,12 @@
   },
   {
    "rank": 3,
-   "keyword": "스트레이 스트레이 키즈",
-   "change": "down",
-   "diff": 2,
+   "keyword": "키즈 스트레이 키즈",
+   "change": "new",
+   "diff": 0,
    "articles": 13,
    "link": "http://www.joynews24.com/view/2037056",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%20%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%20%ED%82%A4%EC%A6%88"
+   "search": "https://search.naver.com/search.naver?where=news&query=%ED%82%A4%EC%A6%88%20%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%20%ED%82%A4%EC%A6%88"
   },
   {
    "rank": 4,
@@ -53,46 +53,46 @@
   },
   {
    "rank": 6,
-   "keyword": "삼성전자 북미 AI",
-   "change": "up",
-   "diff": 3,
+   "keyword": "삼성전자 주방가전 AI",
+   "change": "new",
+   "diff": 0,
    "articles": 7,
    "link": "https://www.seoultimes.news/news/article.html?no=2000103625",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%B6%81%EB%AF%B8%20AI"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EC%A3%BC%EB%B0%A9%EA%B0%80%EC%A0%84%20AI"
   },
   {
    "rank": 7,
    "keyword": "무신사 개러지 세일",
-   "change": "up",
-   "diff": 3,
+   "change": "same",
+   "diff": 0,
    "articles": 7,
    "link": "https://www.slist.kr/news/articleView.html?idxno=790405",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%AC%B4%EC%8B%A0%EC%82%AC%20%EA%B0%9C%EB%9F%AC%EC%A7%80%20%EC%84%B8%EC%9D%BC"
   },
   {
    "rank": 8,
-   "keyword": "매진 매진 추가",
-   "change": "new",
-   "diff": 0,
-   "articles": 6,
-   "link": "http://www.4th.kr/news/articleView.html?idxno=2122008",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20%EB%A7%A4%EC%A7%84%20%EC%B6%94%EA%B0%80"
-  },
-  {
-   "rank": 9,
    "keyword": "LG전자 4색 광원",
-   "change": "new",
-   "diff": 0,
+   "change": "up",
+   "diff": 1,
    "articles": 6,
    "link": "https://www.cstimes.com/news/articleView.html?idxno=732158",
    "search": "https://search.naver.com/search.naver?where=news&query=LG%EC%A0%84%EC%9E%90%204%EC%83%89%20%EA%B4%91%EC%9B%90"
   },
   {
+   "rank": 9,
+   "keyword": "매진 매진 추가",
+   "change": "down",
+   "diff": 1,
+   "articles": 5,
+   "link": "http://www.4th.kr/news/articleView.html?idxno=2122008",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20%EB%A7%A4%EC%A7%84%20%EC%B6%94%EA%B0%80"
+  },
+  {
    "rank": 10,
    "keyword": "스타벅스 럭키 쉽 케이크",
-   "change": "down",
-   "diff": 7,
-   "articles": 6,
+   "change": "same",
+   "diff": 0,
+   "articles": 5,
    "link": "https://www.yna.co.kr/view/AKR20261215032500030?input=1195m",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%8A%A4%ED%83%80%EB%B2%85%EC%8A%A4%20%EB%9F%AD%ED%82%A4%20%EC%89%BD%20%EC%BC%80%EC%9D%B4%ED%81%AC"
   }
@@ -165,12 +165,16 @@
    "date": "2026-12-11",
    "end": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "limited": "수량한정",
    "has_date": false,
-   "article_count": 59,
+   "article_count": 60,
    "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990170.html",
    "articles": [
+    {
+     "title": "'치이카와 해피밀’ 사재기 논란에…맥도날드, 1인당 4세트 구매 제한",
+     "link": "https://www.news2day.co.kr/article/20261218500047"
+    },
     {
      "title": "\"이번엔 4개까지만\"…맥도날드, 치이카와 대란에 결국 판매 방식 바꿔",
      "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=520380"
@@ -186,16 +190,12 @@
     {
      "title": "맥도날드 '치이카와' 구매 제한에도…벌써 '4개 6만원' 매물",
      "link": "http://www.newsprime.co.kr/news/article.html?no=759535"
-    },
-    {
-     "title": "맥도날드 치이카와 싹쓸이 토벌 막는다…이번엔 \"1인 4개 제한\"",
-     "link": "https://news.jtbc.co.kr/article/NB12333277?influxDiv=NAVER"
     }
    ],
    "verified": true,
    "collab": true,
    "label_ok": false,
-   "recent_articles": 8,
+   "recent_articles": 9,
    "signal": 55,
    "spread": true,
    "score": 125,
@@ -203,7 +203,7 @@
     "확산",
     "한정",
     "캐릭터",
-    "기사 59건",
+    "기사 60건",
     "검색 4.96배"
    ],
    "trend": {
@@ -369,7 +369,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 2,
+   "recent_articles": 1,
    "signal": 55,
    "spread": true,
    "score": 94,
@@ -443,13 +443,13 @@
    "important": true
   },
   {
-   "id": "82461e2543",
-   "brand": "홍콩",
+   "id": "e12bc3c5a4",
+   "brand": "문별",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[홍콩] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
+   "title": "[문별] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
    "date": "2026-12-14",
    "end": null,
    "first_seen": "2026-12-09",
@@ -508,7 +508,7 @@
    "last_seen": "2026-12-15",
    "limited": "수량한정",
    "has_date": false,
-   "article_count": 6,
+   "article_count": 7,
    "link": "https://www.insight.co.kr/news/586157",
    "articles": [
     {
@@ -531,16 +531,16 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 3,
+   "recent_articles": 2,
    "signal": 45,
    "spread": false,
-   "score": 83,
+   "score": 85,
    "reasons": [
     "콜라보",
     "한정",
     "대형 IP·유통",
     "캐릭터",
-    "기사 6건"
+    "기사 7건"
    ],
    "trend": {
     "latest": 8.18,
@@ -648,7 +648,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 6,
+   "recent_articles": 5,
    "signal": 15,
    "spread": false,
    "score": 54,
@@ -729,7 +729,7 @@
    "last_seen": "2026-12-16",
    "limited": "상시",
    "has_date": false,
-   "article_count": 14,
+   "article_count": 10,
    "link": "http://www.osen.co.kr/article/G1112923944",
    "articles": [
     {
@@ -759,9 +759,9 @@
    "recent_articles": 10,
    "signal": 0,
    "spread": false,
-   "score": 39,
+   "score": 35,
    "reasons": [
-    "기사 14건"
+    "기사 10건"
    ],
    "important": false
   },
@@ -1254,13 +1254,13 @@
    "important": false
   },
   {
-   "id": "0c3d3ebca1",
-   "brand": "만에",
+   "id": "e331b613cc",
+   "brand": "안효섭",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[만에] 안효섭, 2년 만에 국내 팬미팅 개최",
+   "title": "[안효섭] 2년 만에 국내 팬미팅 개최",
    "date": "2026-12-23",
    "end": null,
    "first_seen": "2026-12-16",
@@ -1301,13 +1301,13 @@
    "important": false
   },
   {
-   "id": "41fdd06916",
-   "brand": "겨울왕국",
+   "id": "4009bc9661",
+   "brand": "뮤지컬",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[겨울왕국] 겨울왕국",
+   "title": "[뮤지컬] 겨울왕국",
    "date": "2026-12-23",
    "end": "2027-03-01",
    "first_seen": "2026-12-14",
@@ -1604,13 +1604,13 @@
    "important": false
   },
   {
-   "id": "392c230eaa",
-   "brand": "스트레이",
+   "id": "ac238f39db",
+   "brand": "키즈",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -1654,11 +1654,6 @@
     "일정 확정",
     "기사 14건"
    ],
-   "trend": {
-    "latest": 0.01,
-    "baseline": 0.01,
-    "ratio": 0.01
-   },
    "important": true
   },
   {
@@ -1974,7 +1969,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 6,
+   "recent_articles": 5,
    "signal": 65,
    "spread": true,
    "score": 103,
@@ -1992,13 +1987,13 @@
    "important": true
   },
   {
-   "id": "1a3944553b",
-   "brand": "매진",
+   "id": "38f9c97386",
+   "brand": "가오슝",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
+   "title": "[가오슝] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
    "date": "2027-01-13",
    "end": null,
    "first_seen": "2026-12-17",
@@ -2034,21 +2029,16 @@
     "일정 확정",
     "기사 3건"
    ],
-   "trend": {
-    "latest": 0.02,
-    "baseline": 0.02,
-    "ratio": 0.05
-   },
    "important": false
   },
   {
-   "id": "a75da9c08e",
-   "brand": "말레이시아",
+   "id": "216777c3f6",
+   "brand": "키라스",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[말레이시아] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[키라스] 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -2084,11 +2074,6 @@
     "일정 확정",
     "기사 3건"
    ],
-   "trend": {
-    "latest": 12.81,
-    "baseline": 12.78,
-    "ratio": 1.0
-   },
    "important": false
   }
  ]
