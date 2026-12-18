@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T11:42:41+09:00",
+ "updated_at": "2026-12-18T12:42:23+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -11,7 +11,7 @@
    "keyword": "맥도날드×치이카와",
    "change": "same",
    "diff": 0,
-   "articles": 9,
+   "articles": 10,
    "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990170.html",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A5%EB%8F%84%EB%82%A0%EB%93%9C%20%EC%B9%98%EC%9D%B4%EC%B9%B4%EC%99%80"
   },
@@ -27,8 +27,8 @@
   {
    "rank": 3,
    "keyword": "이영지 이번 티켓팅도 다 죽자",
-   "change": "up",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 10,
    "link": "http://www.osen.co.kr/article/G1112923944",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EC%98%81%EC%A7%80%20%EC%9D%B4%EB%B2%88%20%ED%8B%B0%EC%BC%93%ED%8C%85%EB%8F%84%20%EB%8B%A4%20%EC%A3%BD%EC%9E%90"
@@ -36,29 +36,29 @@
   {
    "rank": 4,
    "keyword": "아모레퍼시픽 오리지널 컬렉션 금목서…",
-   "change": "up",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 9,
    "link": "https://www.thepowernews.co.kr/view.php?ud=202612171107295322de3f0aa1be_7",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%95%84%EB%AA%A8%EB%A0%88%ED%8D%BC%EC%8B%9C%ED%94%BD%20%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90%20%EC%BB%AC%EB%A0%89%EC%85%98%20%EA%B8%88%EB%AA%A9%EC%84%9C%E2%80%A6"
   },
   {
    "rank": 5,
-   "keyword": "스트레이 스트레이 키즈",
+   "keyword": "키즈 스트레이 키즈",
    "change": "new",
    "diff": 0,
-   "articles": 8,
+   "articles": 7,
    "link": "http://www.joynews24.com/view/2037056",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%20%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%20%ED%82%A4%EC%A6%88"
+   "search": "https://search.naver.com/search.naver?where=news&query=%ED%82%A4%EC%A6%88%20%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%20%ED%82%A4%EC%A6%88"
   },
   {
    "rank": 6,
-   "keyword": "삼성전자 북미 AI",
+   "keyword": "삼성전자 주방가전 AI",
    "change": "new",
    "diff": 0,
    "articles": 7,
    "link": "https://www.seoultimes.news/news/article.html?no=2000103625",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%B6%81%EB%AF%B8%20AI"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EC%A3%BC%EB%B0%A9%EA%B0%80%EC%A0%84%20AI"
   },
   {
    "rank": 7,
@@ -80,21 +80,21 @@
   },
   {
    "rank": 9,
-   "keyword": "매진 매진 추가",
-   "change": "same",
+   "keyword": "신세계 신면세일",
+   "change": "new",
    "diff": 0,
-   "articles": 5,
-   "link": "http://www.4th.kr/news/articleView.html?idxno=2122008",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20%EB%A7%A4%EC%A7%84%20%EC%B6%94%EA%B0%80"
+   "articles": 6,
+   "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307409",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%8B%A0%EC%84%B8%EA%B3%84%20%EC%8B%A0%EB%A9%B4%EC%84%B8%EC%9D%BC"
   },
   {
    "rank": 10,
-   "keyword": "맘스터치 핫치즈 골든밤",
-   "change": "new",
-   "diff": 0,
+   "keyword": "매진 매진 추가",
+   "change": "down",
+   "diff": 1,
    "articles": 5,
-   "link": "https://www.ziksir.com/news/articleView.html?idxno=157328",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%98%EC%8A%A4%ED%84%B0%EC%B9%98%20%ED%95%AB%EC%B9%98%EC%A6%88%20%EA%B3%A8%EB%93%A0%EB%B0%A4"
+   "link": "http://www.4th.kr/news/articleView.html?idxno=2122008",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20%EB%A7%A4%EC%A7%84%20%EC%B6%94%EA%B0%80"
   }
  ],
  "events": [
@@ -168,12 +168,16 @@
    "last_seen": "2026-12-18",
    "limited": "수량한정",
    "has_date": false,
-   "article_count": 60,
+   "article_count": 61,
    "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990170.html",
    "articles": [
     {
      "title": "'치이카와 해피밀’ 사재기 논란에…맥도날드, 1인당 4세트 구매 제한",
      "link": "https://www.news2day.co.kr/article/20261218500047"
+    },
+    {
+     "title": "5시간 대기에 되팔이까지...맥도날드 치이카와 대란 [자막뉴스]",
+     "link": "https://www.ytn.co.kr/_ln/0134_202612180957567098"
     },
     {
      "title": "\"이번엔 4개까지만\"…맥도날드, 치이카와 대란에 결국 판매 방식 바꿔",
@@ -186,16 +190,12 @@
     {
      "title": "맥도날드 치이카와 사재기 논란에... 1인 4세트 구매제한 한다",
      "link": "https://www.insight.co.kr/news/586389"
-    },
-    {
-     "title": "맥도날드 '치이카와' 구매 제한에도…벌써 '4개 6만원' 매물",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=759535"
     }
    ],
    "verified": true,
    "collab": true,
    "label_ok": false,
-   "recent_articles": 9,
+   "recent_articles": 10,
    "signal": 55,
    "spread": true,
    "score": 125,
@@ -203,7 +203,7 @@
     "확산",
     "한정",
     "캐릭터",
-    "기사 60건",
+    "기사 61건",
     "검색 4.96배"
    ],
    "trend": {
@@ -724,7 +724,7 @@
    "last_seen": "2026-12-16",
    "limited": "상시",
    "has_date": false,
-   "article_count": 14,
+   "article_count": 10,
    "link": "http://www.osen.co.kr/article/G1112923944",
    "articles": [
     {
@@ -754,20 +754,20 @@
    "recent_articles": 10,
    "signal": 0,
    "spread": false,
-   "score": 39,
+   "score": 35,
    "reasons": [
-    "기사 14건"
+    "기사 10건"
    ],
    "important": false
   },
   {
-   "id": "25614ddb72",
-   "brand": "아이브",
+   "id": "99c6049964",
+   "brand": "KSPO",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아이브] 2027년 KSPO 돔 앙코르 콘서트…",
+   "title": "[KSPO] 아이브, 2027년 KSPO 돔 앙코르 콘서트…",
    "date": "2026-12-16",
    "end": "2026-12-31",
    "first_seen": "2026-12-11",
@@ -1238,7 +1238,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 4,
+   "recent_articles": 3,
    "signal": 10,
    "spread": false,
    "score": 33,
@@ -1249,13 +1249,13 @@
    "important": false
   },
   {
-   "id": "e331b613cc",
-   "brand": "안효섭",
+   "id": "0c3d3ebca1",
+   "brand": "만에",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[안효섭] 2년 만에 국내 팬미팅 개최",
+   "title": "[만에] 안효섭, 2년 만에 국내 팬미팅 개최",
    "date": "2026-12-23",
    "end": null,
    "first_seen": "2026-12-16",
@@ -1296,13 +1296,13 @@
    "important": false
   },
   {
-   "id": "41fdd06916",
-   "brand": "겨울왕국",
+   "id": "4009bc9661",
+   "brand": "뮤지컬",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[겨울왕국] 겨울왕국",
+   "title": "[뮤지컬] 겨울왕국",
    "date": "2026-12-23",
    "end": "2027-03-01",
    "first_seen": "2026-12-14",
@@ -1543,13 +1543,13 @@
    "important": false
   },
   {
-   "id": "392c230eaa",
-   "brand": "스트레이",
+   "id": "ac238f39db",
+   "brand": "키즈",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -1583,7 +1583,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 8,
+   "recent_articles": 7,
    "signal": 50,
    "spread": false,
    "score": 89,
@@ -1593,11 +1593,6 @@
     "일정 확정",
     "기사 14건"
    ],
-   "trend": {
-    "latest": 0.01,
-    "baseline": 0.01,
-    "ratio": 0.01
-   },
    "important": true
   },
   {
@@ -1932,13 +1927,13 @@
    "important": true
   },
   {
-   "id": "1a3944553b",
-   "brand": "매진",
+   "id": "38f9c97386",
+   "brand": "가오슝",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
+   "title": "[가오슝] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
    "date": "2027-01-13",
    "end": null,
    "first_seen": "2026-12-17",
@@ -1967,29 +1962,23 @@
    "recent_articles": 3,
    "signal": 65,
    "spread": true,
-   "score": 105,
+   "score": 85,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건",
-    "후속 차수"
+    "기사 3건"
    ],
-   "trend": {
-    "latest": 0.02,
-    "baseline": 0.02,
-    "ratio": 0.05
-   },
    "important": false
   },
   {
-   "id": "95e390cf76",
-   "brand": "매진",
+   "id": "216777c3f6",
+   "brand": "키라스",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[키라스] 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -2015,22 +2004,16 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 2,
+   "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 105,
+   "score": 85,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건",
-    "후속 차수"
+    "기사 3건"
    ],
-   "trend": {
-    "latest": 0.02,
-    "baseline": 0.02,
-    "ratio": 0.05
-   },
    "important": false
   }
  ]
