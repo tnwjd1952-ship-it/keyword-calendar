@@ -1,7 +1,53 @@
 {
- "updated_at": "2026-12-20T07:00:16+09:00",
- "count": 14163,
+ "updated_at": "2026-12-20T07:57:28+09:00",
+ "count": 14167,
  "articles": [
+  {
+   "title": "[글로벌 주간 브리핑] 중동은 다시 불안, 미국은 빗장…반도체 호황에도...",
+   "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322408",
+   "published_at": "2026-12-20T07:54:00+09:00",
+   "queries": [
+    "애플 신제품 발표"
+   ],
+   "collected_at": "2026-12-20T07:57:28+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'생산중단' 테슬라 사이버트럭 몸값 역주행…중고가 21%↑",
+   "link": "https://www.yna.co.kr/view/AKR20261220007700091?input=1195m",
+   "published_at": "2026-12-20T07:54:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-20T07:57:28+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "한겨울에 빙수 일주일 만에 20만개…카페선 라자냐까지",
+   "link": "https://www.segye.com/newsView/20261220500949?OutUrl=naver",
+   "published_at": "2026-12-20T07:32:00+09:00",
+   "queries": [
+    "신메뉴 출시",
+    "한정 메뉴 출시",
+    "커피 신메뉴"
+   ],
+   "collected_at": "2026-12-20T07:57:28+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[Who Is ?] 이승준 오리온 대표이사 사장",
+   "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454557",
+   "published_at": "2026-12-20T07:02:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-20T07:57:28+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "서울~부산 왕복도 거뜬한 제네시스 G80…‘올 블랙’ 입은 3억 지바겐 [...",
    "link": "https://www.dailian.co.kr/news/view/1728905/?sc=Naver",
@@ -18,7 +64,8 @@
    "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003741",
    "published_at": "2026-12-20T07:00:00+09:00",
    "queries": [
-    "LG전자 신제품 공개"
+    "LG전자 신제품 공개",
+    "삼성 신제품 공개"
    ],
    "collected_at": "2026-12-20T07:00:16+09:00",
    "event_start": null,
