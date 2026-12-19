@@ -1,7 +1,52 @@
 {
- "updated_at": "2026-12-20T06:29:45+09:00",
- "count": 14159,
+ "updated_at": "2026-12-20T07:00:16+09:00",
+ "count": 14163,
  "articles": [
+  {
+   "title": "서울~부산 왕복도 거뜬한 제네시스 G80…‘올 블랙’ 입은 3억 지바겐 [...",
+   "link": "https://www.dailian.co.kr/news/view/1728905/?sc=Naver",
+   "published_at": "2026-12-20T07:00:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-20T07:00:16+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "주연은 로봇·AI 가전…CES 앞서 단독 무대 여는 삼성·LG",
+   "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003741",
+   "published_at": "2026-12-20T07:00:00+09:00",
+   "queries": [
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-20T07:00:16+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "뮤지컬 '해밀턴' 성공 비결 \"힙합·랩·재즈로 빚은 음악의 진정성\" [인...",
+   "link": "https://www.newdaily.co.kr/site/data/html/2026/12/18/2026121850300.html",
+   "published_at": "2026-12-20T06:58:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-20T07:00:16+09:00",
+   "event_start": "2027-01-21",
+   "event_end": null
+  },
+  {
+   "title": "서울 없어도 통했다…K팝 거점·역대급 실적 잡은 ‘파라다이스’ [2026...",
+   "link": "https://www.mk.co.kr/article/12238469",
+   "published_at": "2026-12-20T06:53:00+09:00",
+   "queries": [
+    "한정 메뉴 출시",
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-20T07:00:16+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "현대차 2조 중국 공장, 1559억 원에 7번째 매각 공고",
    "link": "https://www.g-enews.com/view.php?ud=2026122006054070222bd56fbc3c_1",
