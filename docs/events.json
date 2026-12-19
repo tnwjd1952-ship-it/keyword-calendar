@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T10:50:25+09:00",
+ "updated_at": "2026-12-19T11:40:02+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -11,7 +11,7 @@
    "keyword": "맥도날드×치이카와",
    "change": "same",
    "diff": 0,
-   "articles": 9,
+   "articles": 7,
    "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990170.html",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A5%EB%8F%84%EB%82%A0%EB%93%9C%20%EC%B9%98%EC%9D%B4%EC%B9%B4%EC%99%80"
   },
@@ -81,20 +81,20 @@
   {
    "rank": 9,
    "keyword": "버거킹 신메뉴 성수",
-   "change": "up",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 6,
    "link": "https://www.slist.kr/news/articleView.html?idxno=790717",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%B2%84%EA%B1%B0%ED%82%B9%20%EC%8B%A0%EB%A9%94%EB%89%B4%20%EC%84%B1%EC%88%98"
   },
   {
    "rank": 10,
-   "keyword": "맘스터치 핫치즈 골든밤",
+   "keyword": "매진 전석 매진",
    "change": "new",
    "diff": 0,
    "articles": 5,
-   "link": "https://www.ziksir.com/news/articleView.html?idxno=157328",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%98%EC%8A%A4%ED%84%B0%EC%B9%98%20%ED%95%AB%EC%B9%98%EC%A6%88%20%EA%B3%A8%EB%93%A0%EB%B0%A4"
+   "link": "http://www.breaknews.com/1261234",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20%EC%A0%84%EC%84%9D%20%EB%A7%A4%EC%A7%84"
   }
  ],
  "events": [
@@ -557,7 +557,7 @@
    "last_seen": "2026-12-16",
    "limited": "상시",
    "has_date": false,
-   "article_count": 14,
+   "article_count": 10,
    "link": "http://www.osen.co.kr/article/G1112923944",
    "articles": [
     {
@@ -587,9 +587,9 @@
    "recent_articles": 9,
    "signal": 0,
    "spread": false,
-   "score": 39,
+   "score": 35,
    "reasons": [
-    "기사 14건"
+    "기사 10건"
    ],
    "important": false
   },
@@ -1292,13 +1292,13 @@
    "important": false
   },
   {
-   "id": "4009bc9661",
-   "brand": "뮤지컬",
+   "id": "41fdd06916",
+   "brand": "겨울왕국",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[뮤지컬] 겨울왕국",
+   "title": "[겨울왕국] 겨울왕국",
    "date": "2026-12-23",
    "end": "2027-03-01",
    "first_seen": "2026-12-14",
@@ -1335,13 +1335,13 @@
    "important": false
   },
   {
-   "id": "60d25c53fc",
-   "brand": "양준일",
+   "id": "b02dd04a84",
+   "brand": "크리스마스",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
+   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
    "date": "2026-12-25",
    "end": null,
    "first_seen": "2026-11-17",
@@ -1987,9 +1987,17 @@
    "last_seen": "2026-12-19",
    "limited": "상시",
    "has_date": true,
-   "article_count": 3,
+   "article_count": 5,
    "link": "http://www.breaknews.com/1261234",
    "articles": [
+    {
+     "title": "또 다 팔렸다…아이브, 월드투어 앙코르 3회차 전석 매진",
+     "link": "https://isplus.com/article/view/isp202612190020"
+    },
+    {
+     "title": "내 자리만 없다..아이브, 월드투어 앙코르 콘서트 3회차 전석 매진",
+     "link": "http://www.osen.co.kr/article/G1112925210"
+    },
     {
      "title": "산토스 브라보스, 팬 콘서트 8회 전석 매진",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16304663"
@@ -2006,15 +2014,15 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 3,
+   "recent_articles": 5,
    "signal": 65,
    "spread": true,
-   "score": 85,
+   "score": 91,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건"
+    "기사 5건"
    ],
    "trend": {
     "latest": 0.02,
