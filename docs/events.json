@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T11:40:02+09:00",
+ "updated_at": "2026-12-19T12:36:58+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -80,21 +80,21 @@
   },
   {
    "rank": 9,
-   "keyword": "버거킹 신메뉴 성수",
-   "change": "same",
-   "diff": 0,
+   "keyword": "매진 전석 매진",
+   "change": "up",
+   "diff": 1,
    "articles": 6,
-   "link": "https://www.slist.kr/news/articleView.html?idxno=790717",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%B2%84%EA%B1%B0%ED%82%B9%20%EC%8B%A0%EB%A9%94%EB%89%B4%20%EC%84%B1%EC%88%98"
+   "link": "http://www.breaknews.com/1261234",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20%EC%A0%84%EC%84%9D%20%EB%A7%A4%EC%A7%84"
   },
   {
    "rank": 10,
-   "keyword": "매진 전석 매진",
-   "change": "new",
-   "diff": 0,
-   "articles": 5,
-   "link": "http://www.breaknews.com/1261234",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20%EC%A0%84%EC%84%9D%20%EB%A7%A4%EC%A7%84"
+   "keyword": "버거킹 신메뉴 성수",
+   "change": "down",
+   "diff": 1,
+   "articles": 6,
+   "link": "https://www.slist.kr/news/articleView.html?idxno=790717",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%B2%84%EA%B1%B0%ED%82%B9%20%EC%8B%A0%EB%A9%94%EB%89%B4%20%EC%84%B1%EC%88%98"
   }
  ],
  "events": [
@@ -271,13 +271,13 @@
    "important": true
   },
   {
-   "id": "82461e2543",
-   "brand": "홍콩",
+   "id": "e12bc3c5a4",
+   "brand": "문별",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[홍콩] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
+   "title": "[문별] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
    "date": "2026-12-14",
    "end": null,
    "first_seen": "2026-12-09",
@@ -594,13 +594,13 @@
    "important": false
   },
   {
-   "id": "99c6049964",
-   "brand": "KSPO",
+   "id": "25614ddb72",
+   "brand": "아이브",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[KSPO] 아이브, 2027년 KSPO 돔 앙코르 콘서트…",
+   "title": "[아이브] 2027년 KSPO 돔 앙코르 콘서트…",
    "date": "2026-12-16",
    "end": "2026-12-31",
    "first_seen": "2026-12-11",
@@ -1198,13 +1198,13 @@
    "important": false
   },
   {
-   "id": "29432bdc66",
-   "brand": "서울재즈페스티벌",
+   "id": "84bbf06591",
+   "brand": "제19회",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[서울재즈페스티벌] 제19회 서울재즈페스티벌 2027",
+   "title": "[제19회] 서울재즈페스티벌 2027",
    "date": "2026-12-21",
    "end": "2026-12-23",
    "first_seen": "2026-12-15",
@@ -1292,13 +1292,13 @@
    "important": false
   },
   {
-   "id": "41fdd06916",
-   "brand": "겨울왕국",
+   "id": "4009bc9661",
+   "brand": "뮤지컬",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[겨울왕국] 겨울왕국",
+   "title": "[뮤지컬] 겨울왕국",
    "date": "2026-12-23",
    "end": "2027-03-01",
    "first_seen": "2026-12-14",
@@ -1974,71 +1974,13 @@
    "important": true
   },
   {
-   "id": "884105dc05",
+   "id": "1a3944553b",
    "brand": "매진",
-   "ip": null,
-   "round": 1,
-   "group": "공연",
-   "category": "공연·티켓",
-   "title": "[매진] 투모로우바이투게더, 가오슝도 전석 매진..첫 단…",
-   "date": "2027-01-13",
-   "end": null,
-   "first_seen": "2026-12-17",
-   "last_seen": "2026-12-19",
-   "limited": "상시",
-   "has_date": true,
-   "article_count": 5,
-   "link": "http://www.breaknews.com/1261234",
-   "articles": [
-    {
-     "title": "또 다 팔렸다…아이브, 월드투어 앙코르 3회차 전석 매진",
-     "link": "https://isplus.com/article/view/isp202612190020"
-    },
-    {
-     "title": "내 자리만 없다..아이브, 월드투어 앙코르 콘서트 3회차 전석 매진",
-     "link": "http://www.osen.co.kr/article/G1112925210"
-    },
-    {
-     "title": "산토스 브라보스, 팬 콘서트 8회 전석 매진",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16304663"
-    },
-    {
-     "title": "투모로우바이투게더, 첫 가오슝 단독 콘서트 매진에 1회 추가…BTS·세븐...",
-     "link": "https://www.sportsseoul.com/news/read/1657347?ref=naver"
-    },
-    {
-     "title": "투모로우바이투게더, 가오슝도 전석 매진..첫 단독 공연 사흘로 늘렸다",
-     "link": "http://www.breaknews.com/1261234"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 5,
-   "signal": 65,
-   "spread": true,
-   "score": 91,
-   "reasons": [
-    "확산",
-    "한정",
-    "일정 확정",
-    "기사 5건"
-   ],
-   "trend": {
-    "latest": 0.02,
-    "baseline": 0.02,
-    "ratio": 0.03
-   },
-   "important": false
-  },
-  {
-   "id": "38f9c97386",
-   "brand": "가오슝",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[가오슝] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
+   "title": "[매진] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
    "date": "2027-01-13",
    "end": null,
    "first_seen": "2026-12-17",
@@ -2067,23 +2009,29 @@
    "recent_articles": 3,
    "signal": 65,
    "spread": true,
-   "score": 85,
+   "score": 105,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건"
+    "기사 3건",
+    "후속 차수"
    ],
+   "trend": {
+    "latest": 0.02,
+    "baseline": 0.02,
+    "ratio": 0.03
+   },
    "important": false
   },
   {
-   "id": "a75da9c08e",
-   "brand": "말레이시아",
+   "id": "95e390cf76",
+   "brand": "매진",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[말레이시아] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[매진] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -2112,17 +2060,18 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 85,
+   "score": 105,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건"
+    "기사 3건",
+    "후속 차수"
    ],
    "trend": {
-    "latest": 11.52,
-    "baseline": 12.77,
-    "ratio": 0.9
+    "latest": 0.02,
+    "baseline": 0.02,
+    "ratio": 0.03
    },
    "important": false
   }
