@@ -1,7 +1,117 @@
 {
- "updated_at": "2026-12-20T08:26:14+09:00",
- "count": 14176,
+ "updated_at": "2026-12-20T08:54:01+09:00",
+ "count": 14186,
  "articles": [
+  {
+   "title": "스타벅스, 우유 바꿨더니…'리치 밀크 카페 라떼' 사흘 만에 15만 잔",
+   "link": "http://www.newslock.co.kr/news/articleView.html?idxno=143001",
+   "published_at": "2026-12-20T08:54:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-20T08:54:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "스타벅스 '리치 밀크 카페 라떼' 출시 3일 만에 15만잔 판매",
+   "link": "https://www.etnews.com/20261220000009",
+   "published_at": "2026-12-20T08:53:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-20T08:54:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "생산중단에 중고가 뛴 테슬라 '사이버트럭'…美 신차 가격 추월",
+   "link": "https://www.ikbc.co.kr/article/view/kbc202612200007",
+   "published_at": "2026-12-20T08:51:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-20T08:54:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "실패작 오명 쓰더니…중고차 시장서 '귀한 몸' 됐다",
+   "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612200007&t=NN",
+   "published_at": "2026-12-20T08:36:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-20T08:54:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "“확보에 혈안” 중고가 21% 급등 이례적…생산 중단되자 투기꾼까지 몰...",
+   "link": "https://biz.heraldcorp.com/article/10974904?ref=naver",
+   "published_at": "2026-12-20T08:34:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-20T08:54:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "테슬라 ‘실패작’ 사이버트럭, 중고가 21% 급등… ‘안 팔려서 귀해졌...",
+   "link": "https://biz.chosun.com/international/international_economy/2026/12/20/GNHC7LFAE5BBDEUMEGTJ62RHD4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "published_at": "2026-12-20T08:34:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-20T08:54:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "단종 소식에 몸값 뛴 사이버트럭…신차 가격도 넘어섰다",
+   "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095255",
+   "published_at": "2026-12-20T08:34:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-20T08:54:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "두쫀쿠·버터떡 다음은?…편의점에 등장한 4900원 ‘머랭롤’",
+   "link": "https://www.segye.com/newsView/20261220501730?OutUrl=naver",
+   "published_at": "2026-12-20T08:32:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-20T08:54:01+09:00",
+   "event_start": "2026-09-03",
+   "event_end": null
+  },
+  {
+   "title": "리센느 먹거리 800만개 팔렸다…CU, 호빵·삼각김밥 등으로 확대",
+   "link": "https://zdnet.co.kr/view/?no=20261220082127",
+   "published_at": "2026-12-20T08:30:00+09:00",
+   "queries": [
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-20T08:54:01+09:00",
+   "event_start": "2026-12-23",
+   "event_end": null
+  },
+  {
+   "title": "윤홍근의 BBQ, 대한민국 100대 브랜드 21위…11년 연속 프랜차이즈 1위",
+   "link": "https://www.thepublic.kr/news/articleView.html?idxno=332332",
+   "published_at": "2026-12-20T08:28:00+09:00",
+   "queries": [
+    "신메뉴 출시"
+   ],
+   "collected_at": "2026-12-20T08:54:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "제너시스BBQ 그룹, '대한민국 100대 브랜드' 종합 21위…프랜차이즈 11년...",
    "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372400",
