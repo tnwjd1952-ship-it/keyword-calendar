@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T08:59:23+09:00",
+ "updated_at": "2026-12-19T09:54:32+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -150,9 +150,9 @@
     "기사 9건"
    ],
    "trend": {
-    "latest": 60.77,
-    "baseline": 55.45,
-    "ratio": 1.1
+    "latest": 60.05,
+    "baseline": 55.08,
+    "ratio": 1.09
    },
    "important": false
   },
@@ -207,9 +207,9 @@
     "기사 14건"
    ],
    "trend": {
-    "latest": 0.37,
-    "baseline": 0.39,
-    "ratio": 0.73
+    "latest": 22.11,
+    "baseline": 26.07,
+    "ratio": 0.85
    },
    "important": true
   },
@@ -264,20 +264,20 @@
     "기사 43건"
    ],
    "trend": {
-    "latest": 2.55,
-    "baseline": 3.18,
+    "latest": 23.23,
+    "baseline": 29.11,
     "ratio": 0.8
    },
    "important": true
   },
   {
-   "id": "82461e2543",
-   "brand": "홍콩",
+   "id": "e12bc3c5a4",
+   "brand": "문별",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[홍콩] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
+   "title": "[문별] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
    "date": "2026-12-14",
    "end": null,
    "first_seen": "2026-12-09",
@@ -371,9 +371,9 @@
     "기사 7건"
    ],
    "trend": {
-    "latest": 8.18,
-    "baseline": 10.08,
-    "ratio": 0.81
+    "latest": 8.34,
+    "baseline": 10.07,
+    "ratio": 0.83
    },
    "important": false
   },
@@ -429,8 +429,8 @@
     "기사 16건"
    ],
    "trend": {
-    "latest": 2.55,
-    "baseline": 3.18,
+    "latest": 23.23,
+    "baseline": 29.11,
     "ratio": 0.8
    },
    "important": true
@@ -537,9 +537,9 @@
     "기사 27건"
    ],
    "trend": {
-    "latest": 36.65,
-    "baseline": 27.56,
-    "ratio": 1.33
+    "latest": 11.52,
+    "baseline": 6.34,
+    "ratio": 1.82
    },
    "important": true
   },
@@ -689,8 +689,8 @@
    ],
    "trend": {
     "latest": 7.95,
-    "baseline": 6.7,
-    "ratio": 1.19
+    "baseline": 6.74,
+    "ratio": 1.18
    },
    "important": true
   },
@@ -746,9 +746,9 @@
     "기사 9건"
    ],
    "trend": {
-    "latest": 0.7,
-    "baseline": 0.84,
-    "ratio": 0.84
+    "latest": 43.84,
+    "baseline": 55.05,
+    "ratio": 0.8
    },
    "important": false
   },
@@ -802,8 +802,8 @@
    ],
    "trend": {
     "latest": 1.92,
-    "baseline": 2.02,
-    "ratio": 0.95
+    "baseline": 1.99,
+    "ratio": 0.96
    },
    "important": false
   },
@@ -859,9 +859,9 @@
     "기사 23건"
    ],
    "trend": {
-    "latest": 39.71,
-    "baseline": 36.79,
-    "ratio": 1.08
+    "latest": 46.81,
+    "baseline": 48.82,
+    "ratio": 0.96
    },
    "important": true
   },
@@ -917,7 +917,7 @@
    ],
    "trend": {
     "latest": 0.0,
-    "baseline": 3.39,
+    "baseline": 4.14,
     "ratio": 0.0
    },
    "important": true
@@ -974,7 +974,7 @@
    ],
    "trend": {
     "latest": 0.0,
-    "baseline": 3.39,
+    "baseline": 4.14,
     "ratio": 0.0
    },
    "important": false
@@ -1195,11 +1195,6 @@
     "일정 확정",
     "기사 9건"
    ],
-   "trend": {
-    "latest": 36.72,
-    "baseline": 49.34,
-    "ratio": 0.74
-   },
    "important": false
   },
   {
@@ -1250,13 +1245,13 @@
    "important": false
   },
   {
-   "id": "e331b613cc",
-   "brand": "안효섭",
+   "id": "0c3d3ebca1",
+   "brand": "만에",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[안효섭] 2년 만에 국내 팬미팅 개최",
+   "title": "[만에] 안효섭, 2년 만에 국내 팬미팅 개최",
    "date": "2026-12-23",
    "end": null,
    "first_seen": "2026-12-16",
@@ -1286,7 +1281,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 4,
+   "recent_articles": 2,
    "signal": 10,
    "spread": false,
    "score": 33,
@@ -1297,13 +1292,13 @@
    "important": false
   },
   {
-   "id": "41fdd06916",
-   "brand": "겨울왕국",
+   "id": "9576c4aa9b",
+   "brand": "마지막",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[겨울왕국] 겨울왕국",
+   "title": "[마지막] 겨울왕국",
    "date": "2026-12-23",
    "end": "2027-03-01",
    "first_seen": "2026-12-14",
@@ -1426,19 +1421,77 @@
    "recent_articles": 2,
    "signal": 65,
    "spread": true,
-   "score": 105,
+   "score": 125,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 30건"
+    "기사 30건",
+    "후속 차수"
    ],
    "trend": {
     "latest": 0.02,
     "baseline": 0.02,
-    "ratio": 0.05
+    "ratio": 0.03
    },
    "important": true
+  },
+  {
+   "id": "5a67ae7e29",
+   "brand": "매진",
+   "ip": null,
+   "round": null,
+   "group": "티켓팅",
+   "category": "공연·티켓",
+   "title": "[매진] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
+   "date": "2026-12-30",
+   "end": null,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-12",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 7,
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296372",
+   "articles": [
+    {
+     "title": "몬스타엑스 기현, 너무 겸손했네…팬미팅 선예매로 ‘전석 매진’ [종합...",
+     "link": "https://sports.donga.com/ent/article/all/20261212/135188007/1"
+    },
+    {
+     "title": "김재원, 연말 팬미팅 예매 오픈 직후 전석 매진",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612110192"
+    },
+    {
+     "title": "박시우 홍콩 팬미팅, 예매 시작과 동시에 전석 매진",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296985"
+    },
+    {
+     "title": "변우석, 서울서 앵콜 팬미팅…선예매 전석 매진",
+     "link": "https://www.xportsnews.com/article/2227097"
+    },
+    {
+     "title": "변우석, 서울 앵콜 팬미팅 선예매 전석 매진",
+     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5066804"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 0,
+   "signal": 50,
+   "spread": true,
+   "score": 80,
+   "reasons": [
+    "확산",
+    "일정 확정",
+    "기사 7건"
+   ],
+   "trend": {
+    "latest": 0.02,
+    "baseline": 0.02,
+    "ratio": 0.03
+   },
+   "important": false
   },
   {
    "id": "be30a682e6",
@@ -1484,70 +1537,12 @@
    "recent_articles": 0,
    "signal": 50,
    "spread": true,
-   "score": 96,
+   "score": 76,
    "reasons": [
     "확산",
     "일정 확정",
-    "기사 5건",
-    "후속 차수"
+    "기사 5건"
    ],
-   "important": false
-  },
-  {
-   "id": "3890018b54",
-   "brand": "전석",
-   "ip": null,
-   "round": null,
-   "group": "티켓팅",
-   "category": "공연·티켓",
-   "title": "[전석] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
-   "date": "2026-12-30",
-   "end": null,
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-12",
-   "limited": "상시",
-   "has_date": true,
-   "article_count": 7,
-   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296372",
-   "articles": [
-    {
-     "title": "몬스타엑스 기현, 너무 겸손했네…팬미팅 선예매로 ‘전석 매진’ [종합...",
-     "link": "https://sports.donga.com/ent/article/all/20261212/135188007/1"
-    },
-    {
-     "title": "김재원, 연말 팬미팅 예매 오픈 직후 전석 매진",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612110192"
-    },
-    {
-     "title": "박시우 홍콩 팬미팅, 예매 시작과 동시에 전석 매진",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296985"
-    },
-    {
-     "title": "변우석, 서울서 앵콜 팬미팅…선예매 전석 매진",
-     "link": "https://www.xportsnews.com/article/2227097"
-    },
-    {
-     "title": "변우석, 서울 앵콜 팬미팅 선예매 전석 매진",
-     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5066804"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 50,
-   "spread": true,
-   "score": 80,
-   "reasons": [
-    "확산",
-    "일정 확정",
-    "기사 7건"
-   ],
-   "trend": {
-    "latest": 0.01,
-    "baseline": 0.01,
-    "ratio": 0.02
-   },
    "important": false
   },
   {
@@ -1651,9 +1646,9 @@
     "기사 14건"
    ],
    "trend": {
-    "latest": 0.01,
-    "baseline": 0.01,
-    "ratio": 0.01
+    "latest": 0.43,
+    "baseline": 0.54,
+    "ratio": 0.81
    },
    "important": true
   },
@@ -1752,9 +1747,9 @@
     "기사 14건"
    ],
    "trend": {
-    "latest": 60.77,
-    "baseline": 55.45,
-    "ratio": 1.1
+    "latest": 60.05,
+    "baseline": 55.08,
+    "ratio": 1.09
    },
    "important": true
   },
@@ -1865,8 +1860,8 @@
     "기사 14건"
    ],
    "trend": {
-    "latest": 22.88,
-    "baseline": 18.35,
+    "latest": 5.22,
+    "baseline": 4.16,
     "ratio": 1.25
    },
    "important": true
@@ -1922,8 +1917,8 @@
     "기사 13건"
    ],
    "trend": {
-    "latest": 22.88,
-    "baseline": 18.35,
+    "latest": 5.22,
+    "baseline": 4.16,
     "ratio": 1.25
    },
    "important": true
@@ -1972,17 +1967,18 @@
    "recent_articles": 4,
    "signal": 65,
    "spread": true,
-   "score": 103,
+   "score": 123,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 13건"
+    "기사 13건",
+    "후속 차수"
    ],
    "trend": {
     "latest": 0.02,
     "baseline": 0.02,
-    "ratio": 0.05
+    "ratio": 0.03
    },
    "important": true
   },
@@ -2022,6 +2018,57 @@
    "recent_articles": 3,
    "signal": 65,
    "spread": true,
+   "score": 105,
+   "reasons": [
+    "확산",
+    "한정",
+    "일정 확정",
+    "기사 3건",
+    "후속 차수"
+   ],
+   "trend": {
+    "latest": 0.02,
+    "baseline": 0.02,
+    "ratio": 0.03
+   },
+   "important": false
+  },
+  {
+   "id": "884105dc05",
+   "brand": "매진",
+   "ip": null,
+   "round": 1,
+   "group": "공연",
+   "category": "공연·티켓",
+   "title": "[매진] 투모로우바이투게더, 가오슝도 전석 매진..첫 단…",
+   "date": "2027-01-13",
+   "end": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-19",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 3,
+   "link": "http://www.breaknews.com/1261234",
+   "articles": [
+    {
+     "title": "산토스 브라보스, 팬 콘서트 8회 전석 매진",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16304663"
+    },
+    {
+     "title": "투모로우바이투게더, 첫 가오슝 단독 콘서트 매진에 1회 추가…BTS·세븐...",
+     "link": "https://www.sportsseoul.com/news/read/1657347?ref=naver"
+    },
+    {
+     "title": "투모로우바이투게더, 가오슝도 전석 매진..첫 단독 공연 사흘로 늘렸다",
+     "link": "http://www.breaknews.com/1261234"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 3,
+   "signal": 65,
+   "spread": true,
    "score": 85,
    "reasons": [
     "확산",
@@ -2032,7 +2079,7 @@
    "trend": {
     "latest": 0.02,
     "baseline": 0.02,
-    "ratio": 0.05
+    "ratio": 0.03
    },
    "important": false
   },
@@ -2080,9 +2127,9 @@
     "기사 3건"
    ],
    "trend": {
-    "latest": 12.81,
-    "baseline": 12.78,
-    "ratio": 1.0
+    "latest": 11.52,
+    "baseline": 12.77,
+    "ratio": 0.9
    },
    "important": false
   }

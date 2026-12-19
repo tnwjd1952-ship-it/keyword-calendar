@@ -1,17 +1,231 @@
 {
- "updated_at": "2026-12-19T08:57:41+09:00",
- "count": 13997,
+ "updated_at": "2026-12-19T09:52:50+09:00",
+ "count": 14015,
  "articles": [
+  {
+   "title": "오답 논란 속 하루 203만명 찾은 '모두의 AI'…무엇으로 평가해야 하나",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01823686645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "published_at": "2026-12-19T09:50:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-19T09:52:50+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "현대차, 'Project N GT'로 커스터머 GT 레이싱 진출",
+   "link": "https://www.seoultimes.news/news/article.html?no=2000103741",
+   "published_at": "2026-12-19T09:36:00+09:00",
+   "queries": [
+    "페스티벌 라인업"
+   ],
+   "collected_at": "2026-12-19T09:52:50+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'방시혁 ‘K-팝 방법론’ 통했다'..산토스 브라보스, 48시간 만에 8회 공...",
+   "link": "http://www.osen.co.kr/article/G1112925183",
+   "published_at": "2026-12-19T09:32:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-19T09:52:50+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "오뚜기, 용산역에 '참깨라면' 크리스마스 팝업 오픈",
+   "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=276728",
+   "published_at": "2026-12-19T09:30:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-19T09:52:50+09:00",
+   "event_start": null,
+   "event_end": "2026-12-25"
+  },
+  {
+   "title": "현대차 신형 싼타페 계약 개시…중국산 GM 뷰익과 4300만원대 경쟁",
+   "link": "https://www.g-enews.com/view.php?ud=2026121909144262722bd56fbc3c_1",
+   "published_at": "2026-12-19T09:20:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-19T09:52:50+09:00",
+   "event_start": "2026-11-23",
+   "event_end": null
+  },
+  {
+   "title": "맥도날드, 치이카와 해피밀 구매 제한에도 품절…\"3차 출시 계획 없다\"",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515942",
+   "published_at": "2026-12-19T09:16:00+09:00",
+   "queries": [
+    "굿즈 오픈런",
+    "협업 굿즈 출시",
+    "해피밀 출시"
+   ],
+   "collected_at": "2026-12-19T09:52:50+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "산토스 브라보스, 팬 콘서트 8회 전석 매진",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16304663",
+   "published_at": "2026-12-19T09:12:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-19T09:52:50+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "에르메스 향수가 10만원 이하…크리스마스 선물 할인전",
+   "link": "https://www.segye.com/newsView/20261219502316?OutUrl=naver",
+   "published_at": "2026-12-19T09:12:00+09:00",
+   "queries": [
+    "연말 세일"
+   ],
+   "collected_at": "2026-12-19T09:52:50+09:00",
+   "event_start": null,
+   "event_end": "2026-12-20"
+  },
+  {
+   "title": "애들 장난감에 어른이 더 난리…새벽잠까지 포기한 이유",
+   "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612190013&t=NN",
+   "published_at": "2026-12-19T09:04:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "해피밀 출시",
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-19T09:52:50+09:00",
+   "event_start": null,
+   "event_end": "2026-12-17"
+  },
+  {
+   "title": "오우르, 뮷즈(MU:DS)와 협업… 프랑스 궁정 드레스 문양을 입은 한국 전...",
+   "link": "https://www.livesnews.com/news/article.html?no=67262",
+   "published_at": "2026-12-19T09:02:00+09:00",
+   "queries": [
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-19T09:52:50+09:00",
+   "event_start": "2026-12-17",
+   "event_end": null
+  },
+  {
+   "title": "게임업계, 산타 의상부터 컬래버까지...크리스마스 이벤트 풍성",
+   "link": "https://www.thebigdata.co.kr/view.php?ud=2026121812512157770a47484cf8_23",
+   "published_at": "2026-12-19T09:02:00+09:00",
+   "queries": [
+    "한정 메뉴 출시",
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-19T09:52:50+09:00",
+   "event_start": null,
+   "event_end": "2026-12-27"
+  },
+  {
+   "title": "[유통가 패트롤] 집으로 들어온 연말 외식...홈파티 수요 공략",
+   "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148592",
+   "published_at": "2026-12-19T09:00:00+09:00",
+   "queries": [
+    "스타벅스 증정",
+    "사전 예약 시작",
+    "신메뉴 출시",
+    "한정 메뉴 출시",
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-19T09:52:50+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[이 주의 전자수첩] 로마선 로마법… 삼성·LG 국가별 맞춤형 가전",
+   "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=733723",
+   "published_at": "2026-12-19T09:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "삼성전자 발표회",
+    "신제품 발표회",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-19T09:52:50+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"추위에도 러닝은 계속된다\"…프로-스펙스, 방한용품 출시[패션·뷰티 H...",
+   "link": "https://www.newsis.com/view/NISX20261218_0003914942",
+   "published_at": "2026-12-19T09:00:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시",
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-19T09:52:50+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "크라운호프, '2026 올해를 빛낸 브랜드 대상' 선정…생맥주 품질 관리·...",
+   "link": "http://www.hortitimes.com/news/articleView.html?idxno=34563",
+   "published_at": "2026-12-19T09:00:00+09:00",
+   "queries": [
+    "신메뉴 출시"
+   ],
+   "collected_at": "2026-12-19T09:52:50+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "다비치안경, 하단 그라데이션 적용한 뷰티 안경 '블러셜(blushr)' 선봬",
+   "link": "https://www.apnews.kr/news/articleView.html?idxno=3054354",
+   "published_at": "2026-12-19T09:00:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-19T09:52:50+09:00",
+   "event_start": null,
+   "event_end": "2027-01-31"
+  },
+  {
+   "title": "니드라보, 박타클리어 재출시 기념 할인 행사 진행",
+   "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075607",
+   "published_at": "2026-12-19T09:00:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-19T09:52:50+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "햄버거 장난감에 새벽부터 줄섰다…유통가 덮친 '치이카와' 열풍",
    "link": "https://www.sentv.co.kr/article/view/sentv202612190005",
    "published_at": "2026-12-19T08:58:00+09:00",
    "queries": [
-    "사전 예약 시작"
+    "사전 예약 시작",
+    "팝업스토어 오픈",
+    "굿즈 오픈런",
+    "해피밀 출시"
    ],
    "collected_at": "2026-12-19T08:57:41+09:00",
    "event_start": null,
    "event_end": "2026-12-17"
+  },
+  {
+   "title": "샤브올데이 ‘나폴리 맛피아’와 함께 한 겨울 신메뉴, 출시 후 19일간 ...",
+   "link": "https://sports.khan.co.kr/article/202612190857003?pt=nv",
+   "published_at": "2026-12-19T08:58:00+09:00",
+   "queries": [
+    "신메뉴 출시"
+   ],
+   "collected_at": "2026-12-19T09:52:50+09:00",
+   "event_start": null,
+   "event_end": "2027-01-14"
   },
   {
    "title": "3배 커진 오예스에 전복 넣은 햄버거까지…연말 먹거리 경쟁",
