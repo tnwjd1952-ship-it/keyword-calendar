@@ -1,7 +1,121 @@
 {
- "updated_at": "2026-12-20T20:33:10+09:00",
- "count": 14539,
+ "updated_at": "2026-12-20T21:40:40+09:00",
+ "count": 14549,
  "articles": [
+  {
+   "title": "정형돈, 지드래곤 전화번호도 삭제했는데..정작 폰케이스는 ‘GD 콜라보...",
+   "link": "http://www.osen.co.kr/article/G1112925640",
+   "published_at": "2026-12-20T21:29:00+09:00",
+   "queries": [
+    "콜라보 출시"
+   ],
+   "collected_at": "2026-12-20T21:40:40+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[스트레이트] '민생'은 몇 번째입니까?",
+   "link": "https://imnews.imbc.com/replay/straight/10001930_28993.html",
+   "published_at": "2026-12-20T21:15:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-20T21:40:40+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 세탁건조기 영역 넓힌다… 'CES 2027'서 '비스포크 AI 콤보' 공...",
+   "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364750",
+   "published_at": "2026-12-20T21:04:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-20T21:40:40+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "LG전자, 16형 노트북 '1kg 벽' 깼다… 990g 그램 프로 CES서 공개",
+   "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364749",
+   "published_at": "2026-12-20T21:04:00+09:00",
+   "queries": [
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-20T21:40:40+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "해외 진출 넘어 현지 시장 안착... K패션, 글로벌 영토 확장 성과 눈길",
+   "link": "https://www.meconomynews.com/news/articleView.html?idxno=205079",
+   "published_at": "2026-12-20T20:50:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-20T21:40:40+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[CES 2027] 삼성전자, 신형 비스포크 AI 콤보 공개…의류 관리 기능 강화",
+   "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134948",
+   "published_at": "2026-12-20T20:46:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-20T21:40:40+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[CES 2027] LG전자, 990g 초경량 16형 대화면 '2027 LG 그램 프로' 공개",
+   "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134946",
+   "published_at": "2026-12-20T20:46:00+09:00",
+   "queries": [
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-20T21:40:40+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "옷을 파는 공간에서 경험을 파는 공간으로... 패션업계, 소비자 접점 확...",
+   "link": "https://www.meconomynews.com/news/articleView.html?idxno=205078",
+   "published_at": "2026-12-20T20:38:00+09:00",
+   "queries": [
+    "헬로키티 한정",
+    "팝업스토어 오픈",
+    "팝업스토어 오픈 예정",
+    "사전 예약 시작",
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-20T21:40:40+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "류재철의 LG전자, '990g' 16인치 노트북…'LG 그램 프로' 내달 출시",
+   "link": "http://www.paxetv.com/news/articleView.html?idxno=289879",
+   "published_at": "2026-12-20T20:36:00+09:00",
+   "queries": [
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-20T21:40:40+09:00",
+   "event_start": "2027-01-05",
+   "event_end": null
+  },
+  {
+   "title": "R)\"액운 털고, 새해 소망 담고\" 연말연시 행사 잇따라",
+   "link": "http://news.mbccb.co.kr/home/sub.php?menukey=61&mod=view&RECEIVE_DATE=20261220&SEQUENCE=0110",
+   "published_at": "2026-12-20T20:36:00+09:00",
+   "queries": [
+    "연말 세일"
+   ],
+   "collected_at": "2026-12-20T21:40:40+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "삼성전자, 세탁하며 발수 성능도 되살리는 '스페셜 케어' 세탁건조기 공...",
    "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=213388",
