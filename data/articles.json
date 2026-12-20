@@ -1,7 +1,593 @@
 {
- "updated_at": "2026-12-20T10:42:32+09:00",
- "count": 14291,
+ "updated_at": "2026-12-20T11:34:32+09:00",
+ "count": 14344,
  "articles": [
+  {
+   "title": "\"고급·기능성 의류도 집에서\"…삼성전자 ‘비스포크 AI 콤보’ 신모델...",
+   "link": "https://www.busan.com/view/busan/view.php?code=2026122011060511390",
+   "published_at": "2026-12-20T11:34:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "러버블, 아이폰·안드로이드 앱 제작…스토어 심사는 별도",
+   "link": "http://coinreaders.com/280059",
+   "published_at": "2026-12-20T11:34:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES서 '비스포크 AI 콤보' 신제품 공개…의류 관리 기능 강화",
+   "link": "https://www.fnnews.com/news/202612201111049881",
+   "published_at": "2026-12-20T11:33:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "800만개 팔린 ‘리센느’ 빵·도시락…CU, 상품 14종 추가로 낸다",
+   "link": "https://www.mk.co.kr/article/12238532",
+   "published_at": "2026-12-20T11:31:00+09:00",
+   "queries": [
+    "협업 굿즈 출시",
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": "2026-12-23",
+   "event_end": null
+  },
+  {
+   "title": "이마트24 올라잇택배, 출시 2주차 이용 38% 증가",
+   "link": "https://www.seoultimes.news/news/article.html?no=2000103763",
+   "published_at": "2026-12-20T11:31:00+09:00",
+   "queries": [
+    "사전 예약 시작",
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": "2027-01-01",
+   "event_end": "2027-01-07"
+  },
+  {
+   "title": "대구 중구, 자활·관광·복지·나눔으로 연말 온기 더한다",
+   "link": "https://www.pressian.com/pages/articles/2026122011062410080?utm_source=naver&utm_medium=search",
+   "published_at": "2026-12-20T11:30:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": "2027-01-02",
+   "event_end": null
+  },
+  {
+   "title": "16인치 크기에 무게 990g…‘LG 그램 프로’ 신제품 공개",
+   "link": "https://www.sedaily.com/article/20128820?ref=naver",
+   "published_at": "2026-12-20T11:24:00+09:00",
+   "queries": [
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "韓서만 맛보는 스벅 '리치 밀크 라떼'…첫날부터 판매량 3위 올랐다",
+   "link": "https://www.apnews.kr/news/articleView.html?idxno=3054404",
+   "published_at": "2026-12-20T11:22:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "라떼 한 잔의 차이는 우유에서…스타벅스 신제품 15만 잔 돌파",
+   "link": "https://www.sportsseoul.com/news/read/1657706?ref=naver",
+   "published_at": "2026-12-20T11:20:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES 2027서 '비스포크 AI 콤보' 신모델 공개…고급·기능성 의...",
+   "link": "https://www.cbci.co.kr/news/articleView.html?idxno=637863",
+   "published_at": "2026-12-20T11:18:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "단종되니 귀하신 몸…테슬라 사이버트럭 중고가 21% 급등",
+   "link": "https://www.kado.net/news/articleView.html?idxno=2092563",
+   "published_at": "2026-12-20T11:18:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "스타벅스, '리치 밀크 카페 라떼' 출시 3일 만에 15만 잔…전국 음료 판...",
+   "link": "https://www.cbci.co.kr/news/articleView.html?idxno=637866",
+   "published_at": "2026-12-20T11:18:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성·LG, CES 2027서 차세대 세탁건조기·노트북 공개",
+   "link": "http://www.newstomato.com/ReadNews.aspx?no=1324809&inflow=N",
+   "published_at": "2026-12-20T11:16:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "CU, 호빵·삼각김밥·스낵 등 '리센느 협업' 먹거리 14종 내놔",
+   "link": "https://www.seoultimes.news/news/article.html?no=2000103769",
+   "published_at": "2026-12-20T11:11:00+09:00",
+   "queries": [
+    "협업 굿즈 출시",
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES서 세탁건조기 '비스포크 AI 콤보' 신모델 공개",
+   "link": "http://www.newslock.co.kr/news/articleView.html?idxno=143003",
+   "published_at": "2026-12-20T11:10:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 북미 특화 '주방·세탁·건조' 신제품 공개",
+   "link": "https://www.techm.kr/news/articleView.html?idxno=158526",
+   "published_at": "2026-12-20T11:10:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "LG전자, 16형 노트북 '1kg 벽' 깼다...CES서 신제품 공개",
+   "link": "https://www.fnnews.com/news/202612201058038527",
+   "published_at": "2026-12-20T11:10:00+09:00",
+   "queries": [
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'최대 2000원대' 이마트24 택배 서비스, 알뜰소비族 취향 저격",
+   "link": "https://www.econovill.com/news/articleView.html?idxno=761584",
+   "published_at": "2026-12-20T11:10:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "새해 첫날 어디서 해 볼까… 2027년 꼭 가볼 만한 전국 해돋이 명소 10곳",
+   "link": "https://www.wikitree.co.kr/articles/1183716",
+   "published_at": "2026-12-20T11:08:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES 2027서 '비스포크 AI 콤보' 공개…의류 관리 강화",
+   "link": "https://www.socialvalue.kr/news/view/1065575967800759",
+   "published_at": "2026-12-20T11:06:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"고급 의류도 집에서 안전 세탁\"…삼성전자, CES서 '비스포크 AI 콤보' 공...",
+   "link": "https://www.nocutnews.co.kr/news/6624451?utm_source=naver&utm_medium=article&utm_campaign=20261220110524",
+   "published_at": "2026-12-20T11:06:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"빵인데 빵이 아니다\"...신세계百 강남서 크리스마스 홀리데이 빵집 '빵...",
+   "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372455",
+   "published_at": "2026-12-20T11:04:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": "2026-12-31"
+  },
+  {
+   "title": "크리스마스에 홈파티까지 '북적북적'…식품·외식업계 연말 특수 경쟁",
+   "link": "https://www.jasm.co.kr/news/view/328605/?sc=Naver",
+   "published_at": "2026-12-20T11:04:00+09:00",
+   "queries": [
+    "신메뉴 출시",
+    "한정 메뉴 출시",
+    "커피 신메뉴"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": "2027-01-14"
+  },
+  {
+   "title": "스타벅스, 블렌딩 밀크 더한 리치밀크 카페 라떼 출시",
+   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097115",
+   "published_at": "2026-12-20T11:04:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "CU,'리센느 파워' 이어간다…상품 14종 확대 출시",
+   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097133",
+   "published_at": "2026-12-20T11:04:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "리센느 빵·도시락 800만개 판 CU… 이번엔 ‘띠부씰 190종’ 승부수",
+   "link": "https://biz.chosun.com/distribution/channel/2026/12/20/C2B73JAQLNGTPME3H4B3ELAX5M/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "published_at": "2026-12-20T11:03:00+09:00",
+   "queries": [
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"사람이 만만해?\"…이영지→박보검·박규리까지, ★들 암표상 공개 저격...",
+   "link": "https://mhnse.com/news/articleView.html?idxno=1739122",
+   "published_at": "2026-12-20T11:01:00+09:00",
+   "queries": [
+    "콘서트 티켓팅",
+    "팬미팅 예매",
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "16인치 노트북 무게 990g으로 낮췄다…LG전자, 2027년형 'LG 그램 프로' ...",
+   "link": "https://www.socialvalue.kr/news/view/1065574410193465",
+   "published_at": "2026-12-20T11:00:00+09:00",
+   "queries": [
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "‘고물가에 인기상승’…햄버거 프랜차이즈, 신제품 출시 경쟁 후끈",
+   "link": "https://www.ekn.kr/web/view.php?key=20261220021165686",
+   "published_at": "2026-12-20T11:00:00+09:00",
+   "queries": [
+    "신메뉴 출시",
+    "한정 메뉴 출시",
+    "버거 신메뉴"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "‘K치킨 대표’ BBQ, 11년 연속 프랜차이즈 1위…한국 100대 브랜드 중 ...",
+   "link": "https://www.munhwa.com/article/11639856?ref=naver",
+   "published_at": "2026-12-20T11:00:00+09:00",
+   "queries": [
+    "신메뉴 출시"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "LG전자 새 ‘그램 프로’, 전작보다 200g 이상 가벼워졌다",
+   "link": "https://www.seoultimes.news/news/article.html?no=2000103767",
+   "published_at": "2026-12-20T10:59:00+09:00",
+   "queries": [
+    "LG전자 신제품 공개",
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES 2027서 '비스포크 AI 콤보' 공개···고급·기능성 의류 ...",
+   "link": "https://www.ziksir.com/news/articleView.html?idxno=157677",
+   "published_at": "2026-12-20T10:58:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "사흘만에 15만잔…스타벅스 ‘리치 밀크 카페라떼’ 통했다",
+   "link": "https://www.mk.co.kr/article/12238514",
+   "published_at": "2026-12-20T10:55:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성·LG, CES 2027서 혁신 기술 격돌…AI 가전부터 로봇까지",
+   "link": "https://www.m-i.kr/news/articleView.html?idxno=2033145",
+   "published_at": "2026-12-20T10:54:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "LG전자, 990g짜리 16형 노트북 공개…대화면 1kg 벽 깼다",
+   "link": "https://www.press9.kr/news/articleView.html?idxno=90543",
+   "published_at": "2026-12-20T10:54:00+09:00",
+   "queries": [
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "존박의 랩이 햄버거 세트로… 틱톡샵이 열어갈 새로운 시장",
+   "link": "https://www.hankookilbo.com/news/article/A2026122010450002164?did=NA",
+   "published_at": "2026-12-20T10:53:00+09:00",
+   "queries": [
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "빵 없는 빵집의 연말 변신…신세계백화점 강남점, '빵고미 홀리데이 빵...",
+   "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98252",
+   "published_at": "2026-12-20T10:52:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": "2026-12-31"
+  },
+  {
+   "title": "삼성전자, CES 2027서 '비스포크 AI 콤보' 신모델 공개",
+   "link": "http://www.breaknews.com/1261951",
+   "published_at": "2026-12-20T10:52:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES2027서 세탁건조기 신제품 공개",
+   "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044641",
+   "published_at": "2026-12-20T10:52:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[리얼푸드] 오직 한국에서만…출시하자마자 판매량 3위 오른 스타벅스,...",
+   "link": "https://www.realfoods.co.kr/article/10974998?ref=naver",
+   "published_at": "2026-12-20T10:52:00+09:00",
+   "queries": [
+    "신메뉴 출시",
+    "커피 신메뉴"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "양구 사과시래기축제 방문객 10명 중 7명 외지인…27억5,000만원 소비",
+   "link": "https://www.kwnews.co.kr/article/20261218500450",
+   "published_at": "2026-12-20T10:51:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES 2027서 '비스포크 AI 콤보' 신모델 공개",
+   "link": "https://www.newsis.com/view/NISI20261220_0021574103",
+   "published_at": "2026-12-20T10:50:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES 2027서 '비스포크 AI 콤보' 신모델 공개",
+   "link": "https://www.newsis.com/view/NISI20261220_0021574105",
+   "published_at": "2026-12-20T10:50:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES 2027서 '비스포크 AI 콤보' 신모델 공개",
+   "link": "https://www.newsis.com/view/NISI20261220_0021574104",
+   "published_at": "2026-12-20T10:50:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES 2027서 비스포크 AI 콤보 신모델 공개…의류 관리 기능 확...",
+   "link": "https://www.press9.kr/news/articleView.html?idxno=90542",
+   "published_at": "2026-12-20T10:50:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "LG전자, 2027년형 ‘LG 그램 프로’ 공개",
+   "link": "https://www.newsis.com/view/NISI20261220_0021574102",
+   "published_at": "2026-12-20T10:50:00+09:00",
+   "queries": [
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "LG전자, 2027년형 ‘LG 그램 프로’ 공개",
+   "link": "https://www.newsis.com/view/NISI20261220_0021574106",
+   "published_at": "2026-12-20T10:50:00+09:00",
+   "queries": [
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "LG전자, 16형 무게 990g 'LG 그램 프로' 공개···전작보다 209g 가벼워져",
+   "link": "https://www.ziksir.com/news/articleView.html?idxno=157676",
+   "published_at": "2026-12-20T10:48:00+09:00",
+   "queries": [
+    "LG전자 신제품 공개",
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "CU, 리센느 '데뷔 1000일' 기념 간편식 14종 출시",
+   "link": "https://www.mt.co.kr/living/2026/12/20/2026122009580729595",
+   "published_at": "2026-12-20T10:48:00+09:00",
+   "queries": [
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"출시 첫날부터 3위\"…스벅 '리치 밀크 라떼' 사흘 만에 15만잔 돌파",
+   "link": "https://www.mt.co.kr/living/2026/12/20/2026122009374369339",
+   "published_at": "2026-12-20T10:45:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[포토] 신세계 강남점에 빵 좋아하는 빵고미 굿즈가 '풍성'",
+   "link": "https://www.econovill.com/news/articleView.html?idxno=761581",
+   "published_at": "2026-12-20T10:44:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": "2026-12-31"
+  },
+  {
+   "title": "신차보다 비싼 중고차…테슬라 사이버트럭 몸값 역주행",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901357&plink=ORI&cooper=NAVER",
+   "published_at": "2026-12-20T10:42:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "삼성전자, CES 2027서 ‘비스포크 AI 콤보’ 신모델 공개…울·등산복도...",
    "link": "https://www.sportsseoul.com/news/read/1657694?ref=naver",
@@ -764,6 +1350,17 @@
     "커피 신메뉴"
    ],
    "collected_at": "2026-12-20T10:42:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES 2027서 '비스포크 AI 콤보' 공개…고급·기능성 의류도 집...",
+   "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9812",
+   "published_at": "2026-12-20T10:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-20T11:34:32+09:00",
    "event_start": null,
    "event_end": null
   },
