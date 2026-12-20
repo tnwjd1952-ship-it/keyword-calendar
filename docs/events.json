@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T21:42:25+09:00",
+ "updated_at": "2026-12-20T22:51:30+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -35,12 +35,12 @@
   },
   {
    "rank": 4,
-   "keyword": "매진 전석 매진",
+   "keyword": "매진 아이브 매진",
    "change": "new",
    "diff": 0,
    "articles": 10,
    "link": "http://www.breaknews.com/1261234",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20%EC%A0%84%EC%84%9D%20%EB%A7%A4%EC%A7%84"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20%EC%95%84%EC%9D%B4%EB%B8%8C%20%EB%A7%A4%EC%A7%84"
   },
   {
    "rank": 5,
@@ -271,13 +271,13 @@
    "important": true
   },
   {
-   "id": "e12bc3c5a4",
-   "brand": "문별",
+   "id": "82461e2543",
+   "brand": "홍콩",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[문별] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
+   "title": "[홍콩] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
    "date": "2026-12-14",
    "end": null,
    "first_seen": "2026-12-09",
@@ -562,7 +562,7 @@
    "last_seen": "2026-12-16",
    "limited": "상시",
    "has_date": false,
-   "article_count": 10,
+   "article_count": 14,
    "link": "http://www.osen.co.kr/article/G1112923944",
    "articles": [
     {
@@ -592,20 +592,20 @@
    "recent_articles": 0,
    "signal": 0,
    "spread": false,
-   "score": 35,
+   "score": 39,
    "reasons": [
-    "기사 10건"
+    "기사 14건"
    ],
    "important": false
   },
   {
-   "id": "99c6049964",
-   "brand": "KSPO",
+   "id": "25614ddb72",
+   "brand": "아이브",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[KSPO] 아이브, 2027년 KSPO 돔 앙코르 콘서트…",
+   "title": "[아이브] 2027년 KSPO 돔 앙코르 콘서트…",
    "date": "2026-12-16",
    "end": "2026-12-31",
    "first_seen": "2026-12-11",
@@ -1439,13 +1439,13 @@
    "important": false
   },
   {
-   "id": "60d25c53fc",
-   "brand": "양준일",
+   "id": "b02dd04a84",
+   "brand": "크리스마스",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
+   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
    "date": "2026-12-25",
    "end": null,
    "first_seen": "2026-11-17",
@@ -1643,13 +1643,13 @@
    "important": false
   },
   {
-   "id": "392c230eaa",
-   "brand": "스트레이",
+   "id": "ac238f39db",
+   "brand": "키즈",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -1693,6 +1693,11 @@
     "일정 확정",
     "기사 14건"
    ],
+   "trend": {
+    "latest": 1.7,
+    "baseline": 1.68,
+    "ratio": 1.01
+   },
    "important": true
   },
   {
@@ -2027,13 +2032,13 @@
    "important": true
   },
   {
-   "id": "1a3944553b",
-   "brand": "매진",
+   "id": "38f9c97386",
+   "brand": "가오슝",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
+   "title": "[가오슝] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
    "date": "2027-01-13",
    "end": null,
    "first_seen": "2026-12-17",
@@ -2062,18 +2067,17 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 105,
+   "score": 85,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건",
-    "후속 차수"
+    "기사 3건"
    ],
    "trend": {
-    "latest": 0.01,
-    "baseline": 0.02,
-    "ratio": 0.03
+    "latest": 8.45,
+    "baseline": 14.92,
+    "ratio": 0.57
    },
    "important": false
   },
