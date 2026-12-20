@@ -1,7 +1,122 @@
 {
- "updated_at": "2026-12-20T14:30:00+09:00",
- "count": 14441,
+ "updated_at": "2026-12-20T15:06:36+09:00",
+ "count": 14451,
  "articles": [
+  {
+   "title": "빨강·초록·파랑만으론 부족?…LG가 더한 '청록 빛' 정체는",
+   "link": "https://news.bizwatch.co.kr/article/industry/2026/12/18/0032",
+   "published_at": "2026-12-20T15:00:00+09:00",
+   "queries": [
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-20T15:06:36+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[유통정보통] 익숙한 메뉴에 새로운 맛… 연말 '입맛 잡기'",
+   "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=733726",
+   "published_at": "2026-12-20T15:00:00+09:00",
+   "queries": [
+    "신메뉴 출시",
+    "한정 메뉴 출시",
+    "버거 신메뉴"
+   ],
+   "collected_at": "2026-12-20T15:06:36+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "CU, 리센느 데뷔 1000일 맞아 팬심 공략…먹거리 14종 추가",
+   "link": "https://www.ajunews.com/view/20261220145133266",
+   "published_at": "2026-12-20T14:56:00+09:00",
+   "queries": [
+    "협업 굿즈 출시",
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-20T15:06:36+09:00",
+   "event_start": "2026-12-23",
+   "event_end": null
+  },
+  {
+   "title": "스타벅스, ‘리치 밀크 카페 라떼’ 출시 사흘 만에 15만잔 판매",
+   "link": "https://www.dt.co.kr/article/12101517?ref=naver",
+   "published_at": "2026-12-20T14:56:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-20T15:06:36+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "16인치 노트북 990g 시대…LG 그램 프로, 초경량 기준 바꿨다",
+   "link": "https://www.goodkyung.com/news/articleView.html?idxno=294654",
+   "published_at": "2026-12-20T14:50:00+09:00",
+   "queries": [
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-20T15:06:36+09:00",
+   "event_start": "2026-12-20",
+   "event_end": null
+  },
+  {
+   "title": "[로아] \"올 겨울 로스트아크에 '트레이서'가 온다\"…'로스트아크' 겨울...",
+   "link": "https://www.apnews.kr/news/articleView.html?idxno=3054414",
+   "published_at": "2026-12-20T14:46:00+09:00",
+   "queries": [
+    "협업 굿즈 출시",
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-20T15:06:36+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "“신작, 상반기에 집중할 것”…국내 게임사들, 2027년 청사진 제시",
+   "link": "https://www.metroseoul.co.kr/article/20261220500385",
+   "published_at": "2026-12-20T14:44:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개",
+    "페스티벌 라인업"
+   ],
+   "collected_at": "2026-12-20T15:06:36+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"이름값 제대로 했네\"…LG전자 '국내최초' 야심작, 美CES서 공개",
+   "link": "https://www.hankyung.com/article/202612201044g",
+   "published_at": "2026-12-20T14:43:00+09:00",
+   "queries": [
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-20T15:06:36+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[여담:旅談] 섬비엔날레, 내년 봄 보령에서는 섬이 미술관이 된다",
+   "link": "https://sports.donga.com/life/article/all/20261220/135230389/1",
+   "published_at": "2026-12-20T14:32:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-20T15:06:36+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'로스트아크' 2부 '신들의 전쟁' 오는 23일 오픈",
+   "link": "https://www.tgdaily.co.kr/news/articleView.html?idxno=408681",
+   "published_at": "2026-12-20T14:32:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-20T15:06:36+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "인기 IP 통했다…CU 리센느·GS25 떡복퀸 간편식 호응",
    "link": "http://www.segyebiz.com/newsView/20261220506487?OutUrl=naver",
