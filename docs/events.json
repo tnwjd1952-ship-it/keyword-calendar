@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T17:15:49+09:00",
+ "updated_at": "2026-12-20T18:09:41+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -27,26 +27,26 @@
   {
    "rank": 3,
    "keyword": "세븐일레븐 마키키",
-   "change": "up",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 11,
    "link": "https://www.slist.kr/news/articleView.html?idxno=789490",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90%20%EB%A7%88%ED%82%A4%ED%82%A4"
   },
   {
    "rank": 4,
-   "keyword": "매진 아이브 전석",
+   "keyword": "매진 전석 매진",
    "change": "new",
    "diff": 0,
    "articles": 10,
    "link": "http://www.breaknews.com/1261234",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20%EC%95%84%EC%9D%B4%EB%B8%8C%20%EC%A0%84%EC%84%9D"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20%EC%A0%84%EC%84%9D%20%EB%A7%A4%EC%A7%84"
   },
   {
    "rank": 5,
    "keyword": "삼성전자 비스포크 AI 콤보",
-   "change": "up",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 10,
    "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=275743",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%B9%84%EC%8A%A4%ED%8F%AC%ED%81%AC%20AI%20%EC%BD%A4%EB%B3%B4"
@@ -54,8 +54,8 @@
   {
    "rank": 6,
    "keyword": "신세계 빵고미",
-   "change": "down",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 10,
    "link": "https://www.slist.kr/news/articleView.html?idxno=791142",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%8B%A0%EC%84%B8%EA%B3%84%20%EB%B9%B5%EA%B3%A0%EB%AF%B8"
@@ -80,21 +80,21 @@
   },
   {
    "rank": 9,
-   "keyword": "CU 리센느",
-   "change": "same",
-   "diff": 0,
-   "articles": 4,
-   "link": "http://www.inews24.com/view/9990087",
-   "search": "https://search.naver.com/search.naver?where=news&query=CU%20%EB%A6%AC%EC%84%BC%EB%8A%90"
+   "keyword": "CU 리센느 먹거리",
+   "change": "up",
+   "diff": 1,
+   "articles": 5,
+   "link": "https://www.dailian.co.kr/news/view/1729479/?sc=Naver",
+   "search": "https://search.naver.com/search.naver?where=news&query=CU%20%EB%A6%AC%EC%84%BC%EB%8A%90%20%EB%A8%B9%EA%B1%B0%EB%A6%AC"
   },
   {
    "rank": 10,
-   "keyword": "CU 리센느 먹거리",
-   "change": "same",
+   "keyword": "LG전자 1kg 벽",
+   "change": "new",
    "diff": 0,
    "articles": 4,
-   "link": "https://www.dailian.co.kr/news/view/1729479/?sc=Naver",
-   "search": "https://search.naver.com/search.naver?where=news&query=CU%20%EB%A6%AC%EC%84%BC%EB%8A%90%20%EB%A8%B9%EA%B1%B0%EB%A6%AC"
+   "link": "https://www.mt.co.kr/industry/2026/12/20/2026122009385271601",
+   "search": "https://search.naver.com/search.naver?where=news&query=LG%EC%A0%84%EC%9E%90%201kg%20%EB%B2%BD"
   }
  ],
  "events": [
@@ -599,13 +599,13 @@
    "important": false
   },
   {
-   "id": "25614ddb72",
-   "brand": "아이브",
+   "id": "99c6049964",
+   "brand": "KSPO",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아이브] 2027년 KSPO 돔 앙코르 콘서트…",
+   "title": "[KSPO] 아이브, 2027년 KSPO 돔 앙코르 콘서트…",
    "date": "2026-12-16",
    "end": "2026-12-31",
    "first_seen": "2026-12-11",
@@ -1238,7 +1238,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 1,
+   "recent_articles": 0,
    "signal": 25,
    "spread": false,
    "score": 58,
@@ -1310,9 +1310,13 @@
    "last_seen": "2026-12-20",
    "limited": "상시",
    "has_date": true,
-   "article_count": 4,
+   "article_count": 5,
    "link": "https://www.dailian.co.kr/news/view/1729479/?sc=Naver",
    "articles": [
+    {
+     "title": "CU, 리센느 협업 상품 800만개 돌파…호빵 등 먹거리 14종 출시",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095453"
+    },
     {
      "title": "CU, 리센느 협업 먹거리 800만개 판매…팬덤 마케팅 확대",
      "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=134353"
@@ -1333,25 +1337,25 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 4,
+   "recent_articles": 5,
    "signal": 25,
    "spread": false,
-   "score": 48,
+   "score": 51,
    "reasons": [
     "콜라보",
     "일정 확정",
-    "기사 4건"
+    "기사 5건"
    ],
    "important": false
   },
   {
-   "id": "e331b613cc",
-   "brand": "안효섭",
+   "id": "0c3d3ebca1",
+   "brand": "만에",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[안효섭] 2년 만에 국내 팬미팅 개최",
+   "title": "[만에] 안효섭, 2년 만에 국내 팬미팅 개최",
    "date": "2026-12-23",
    "end": null,
    "first_seen": "2026-12-16",
@@ -1392,13 +1396,13 @@
    "important": false
   },
   {
-   "id": "4009bc9661",
-   "brand": "뮤지컬",
+   "id": "41fdd06916",
+   "brand": "겨울왕국",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[뮤지컬] 겨울왕국",
+   "title": "[겨울왕국] 겨울왕국",
    "date": "2026-12-23",
    "end": "2027-03-01",
    "first_seen": "2026-12-14",
@@ -1537,13 +1541,13 @@
    "important": true
   },
   {
-   "id": "be30a682e6",
-   "brand": "전석",
+   "id": "f85af2069c",
+   "brand": "매진",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[전석] 변우석, 서울 앙코르 팬미팅도 전석 매진…강력한…",
+   "title": "[매진] 변우석, 서울 앙코르 팬미팅도 전석 매진…강력한…",
    "date": "2026-12-30",
    "end": null,
    "first_seen": "2026-11-13",
