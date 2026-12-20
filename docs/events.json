@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T08:55:58+09:00",
+ "updated_at": "2026-12-20T09:41:50+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -8,69 +8,60 @@
  "trending": [
   {
    "rank": 1,
-   "keyword": "맥도날드×치이카와",
-   "change": "same",
-   "diff": 0,
-   "articles": 3,
-   "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990170.html",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A5%EB%8F%84%EB%82%A0%EB%93%9C%20%EC%B9%98%EC%9D%B4%EC%B9%B4%EC%99%80"
-  },
-  {
-   "rank": 2,
    "keyword": "롯데리아 리아 불고기 레드·두툼…",
-   "change": "same",
-   "diff": 0,
-   "articles": 15,
+   "change": "up",
+   "diff": 1,
+   "articles": 13,
    "link": "https://www.econovill.com/news/articleView.html?idxno=761406",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%A1%AF%EB%8D%B0%EB%A6%AC%EC%95%84%20%EB%A6%AC%EC%95%84%20%EB%B6%88%EA%B3%A0%EA%B8%B0%20%EB%A0%88%EB%93%9C%C2%B7%EB%91%90%ED%88%BC%E2%80%A6"
   },
   {
-   "rank": 3,
+   "rank": 2,
    "keyword": "신세계 신면세일",
-   "change": "same",
-   "diff": 0,
+   "change": "up",
+   "diff": 1,
    "articles": 12,
    "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307409",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%8B%A0%EC%84%B8%EA%B3%84%20%EC%8B%A0%EB%A9%B4%EC%84%B8%EC%9D%BC"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "keyword": "세븐일레븐 마키키",
-   "change": "same",
-   "diff": 0,
+   "change": "up",
+   "diff": 1,
    "articles": 11,
    "link": "https://www.slist.kr/news/articleView.html?idxno=789490",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90%20%EB%A7%88%ED%82%A4%ED%82%A4"
   },
   {
-   "rank": 5,
-   "keyword": "매진 아이브 매진",
+   "rank": 4,
+   "keyword": "매진 아이브 전석",
    "change": "new",
    "diff": 0,
    "articles": 10,
    "link": "http://www.breaknews.com/1261234",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20%EC%95%84%EC%9D%B4%EB%B8%8C%20%EB%A7%A4%EC%A7%84"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20%EC%95%84%EC%9D%B4%EB%B8%8C%20%EC%A0%84%EC%84%9D"
   },
   {
-   "rank": 6,
+   "rank": 5,
    "keyword": "아모레퍼시픽 오리지널 컬렉션 금목서…",
-   "change": "same",
-   "diff": 0,
+   "change": "up",
+   "diff": 1,
    "articles": 9,
    "link": "https://www.thepowernews.co.kr/view.php?ud=202612171107295322de3f0aa1be_7",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%95%84%EB%AA%A8%EB%A0%88%ED%8D%BC%EC%8B%9C%ED%94%BD%20%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90%20%EC%BB%AC%EB%A0%89%EC%85%98%20%EA%B8%88%EB%AA%A9%EC%84%9C%E2%80%A6"
   },
   {
-   "rank": 7,
+   "rank": 6,
    "keyword": "삼성전자 북미 주방가전",
-   "change": "same",
-   "diff": 0,
+   "change": "up",
+   "diff": 1,
    "articles": 6,
    "link": "https://www.busan.com/view/busan/view.php?code=2026121708181630216",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%B6%81%EB%AF%B8%20%EC%A3%BC%EB%B0%A9%EA%B0%80%EC%A0%84"
   },
   {
-   "rank": 8,
+   "rank": 7,
    "keyword": "버거킹 신메뉴 성수",
    "change": "up",
    "diff": 1,
@@ -79,7 +70,7 @@
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%B2%84%EA%B1%B0%ED%82%B9%20%EC%8B%A0%EB%A9%94%EB%89%B4%20%EC%84%B1%EC%88%98"
   },
   {
-   "rank": 9,
+   "rank": 8,
    "keyword": "페스티벌 세븐나이츠 페스티벌",
    "change": "up",
    "diff": 1,
@@ -88,13 +79,22 @@
    "search": "https://search.naver.com/search.naver?where=news&query=%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20%EC%84%B8%EB%B8%90%EB%82%98%EC%9D%B4%EC%B8%A0%20%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C"
   },
   {
+   "rank": 9,
+   "keyword": "스타벅스 리치 밀크 카페 라떼",
+   "change": "new",
+   "diff": 0,
+   "articles": 4,
+   "link": "https://www.asiatime.co.kr/article/20261220500002",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%8A%A4%ED%83%80%EB%B2%85%EC%8A%A4%20%EB%A6%AC%EC%B9%98%20%EB%B0%80%ED%81%AC%20%EC%B9%B4%ED%8E%98%20%EB%9D%BC%EB%96%BC"
+  },
+  {
    "rank": 10,
-   "keyword": "무신사 개러지 세일",
-   "change": "down",
-   "diff": 2,
-   "articles": 5,
-   "link": "https://www.slist.kr/news/articleView.html?idxno=790405",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%AC%B4%EC%8B%A0%EC%82%AC%20%EA%B0%9C%EB%9F%AC%EC%A7%80%20%EC%84%B8%EC%9D%BC"
+   "keyword": "디즈니 어벤져스: 둠스데이",
+   "change": "new",
+   "diff": 0,
+   "articles": 4,
+   "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=6992",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%94%94%EC%A6%88%EB%8B%88%20%EC%96%B4%EB%B2%A4%EC%A0%B8%EC%8A%A4%3A%20%EB%91%A0%EC%8A%A4%EB%8D%B0%EC%9D%B4"
   }
  ],
  "events": [
@@ -150,9 +150,9 @@
     "기사 9건"
    ],
    "trend": {
-    "latest": 60.05,
-    "baseline": 55.08,
-    "ratio": 1.09
+    "latest": 58.59,
+    "baseline": 54.85,
+    "ratio": 1.07
    },
    "important": false
   },
@@ -207,9 +207,9 @@
     "기사 14건"
    ],
    "trend": {
-    "latest": 22.11,
-    "baseline": 26.07,
-    "ratio": 0.85
+    "latest": 17.3,
+    "baseline": 19.79,
+    "ratio": 0.87
    },
    "important": true
   },
@@ -264,20 +264,20 @@
     "기사 43건"
    ],
    "trend": {
-    "latest": 23.23,
-    "baseline": 29.11,
-    "ratio": 0.8
+    "latest": 35.32,
+    "baseline": 41.43,
+    "ratio": 0.85
    },
    "important": true
   },
   {
-   "id": "82461e2543",
-   "brand": "홍콩",
+   "id": "e12bc3c5a4",
+   "brand": "문별",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[홍콩] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
+   "title": "[문별] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
    "date": "2026-12-14",
    "end": null,
    "first_seen": "2026-12-09",
@@ -371,9 +371,9 @@
     "기사 7건"
    ],
    "trend": {
-    "latest": 8.34,
-    "baseline": 10.07,
-    "ratio": 0.83
+    "latest": 12.32,
+    "baseline": 14.15,
+    "ratio": 0.87
    },
    "important": false
   },
@@ -429,9 +429,9 @@
     "기사 16건"
    ],
    "trend": {
-    "latest": 23.23,
-    "baseline": 29.11,
-    "ratio": 0.8
+    "latest": 35.32,
+    "baseline": 41.43,
+    "ratio": 0.85
    },
    "important": true
   },
@@ -484,6 +484,11 @@
     "대형 IP·유통",
     "기사 14건"
    ],
+   "trend": {
+    "latest": 28.63,
+    "baseline": 27.02,
+    "ratio": 1.06
+   },
    "important": true
   },
   {
@@ -538,8 +543,8 @@
    ],
    "trend": {
     "latest": 11.52,
-    "baseline": 6.34,
-    "ratio": 1.82
+    "baseline": 6.39,
+    "ratio": 1.8
    },
    "important": true
   },
@@ -557,7 +562,7 @@
    "last_seen": "2026-12-16",
    "limited": "상시",
    "has_date": false,
-   "article_count": 14,
+   "article_count": 10,
    "link": "http://www.osen.co.kr/article/G1112923944",
    "articles": [
     {
@@ -587,9 +592,9 @@
    "recent_articles": 0,
    "signal": 0,
    "spread": false,
-   "score": 39,
+   "score": 35,
    "reasons": [
-    "기사 14건"
+    "기사 10건"
    ],
    "important": false
   },
@@ -677,7 +682,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 15,
+   "recent_articles": 13,
    "signal": 65,
    "spread": true,
    "score": 105,
@@ -688,8 +693,8 @@
     "기사 15건"
    ],
    "trend": {
-    "latest": 7.95,
-    "baseline": 6.74,
+    "latest": 8.01,
+    "baseline": 6.8,
     "ratio": 1.18
    },
    "important": true
@@ -746,9 +751,9 @@
     "기사 9건"
    ],
    "trend": {
-    "latest": 43.84,
-    "baseline": 55.05,
-    "ratio": 0.8
+    "latest": 28.52,
+    "baseline": 40.4,
+    "ratio": 0.71
    },
    "important": false
   },
@@ -801,9 +806,9 @@
     "기사 4건"
    ],
    "trend": {
-    "latest": 1.92,
-    "baseline": 1.99,
-    "ratio": 0.96
+    "latest": 1.7,
+    "baseline": 1.98,
+    "ratio": 0.86
    },
    "important": false
   },
@@ -859,9 +864,9 @@
     "기사 23건"
    ],
    "trend": {
-    "latest": 46.81,
-    "baseline": 48.82,
-    "ratio": 0.96
+    "latest": 32.55,
+    "baseline": 37.42,
+    "ratio": 0.87
    },
    "important": true
   },
@@ -917,7 +922,7 @@
    ],
    "trend": {
     "latest": 0.0,
-    "baseline": 4.14,
+    "baseline": 3.94,
     "ratio": 0.0
    },
    "important": true
@@ -974,7 +979,7 @@
    ],
    "trend": {
     "latest": 0.0,
-    "baseline": 4.14,
+    "baseline": 3.94,
     "ratio": 0.0
    },
    "important": false
@@ -1142,58 +1147,57 @@
    "ongoing": true
   },
   {
-   "id": "0cf90e1ad1",
-   "brand": "맘스터치",
+   "id": "499a7ecbef",
+   "brand": "스타벅스",
    "ip": null,
    "round": null,
    "group": "출시",
    "category": "유통·식음료",
-   "title": "[맘스터치] 블루 아카이브",
-   "date": "2026-12-01",
-   "end": "2026-12-27",
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
-   "limited": "수량한정",
-   "has_date": true,
-   "article_count": 7,
-   "link": "https://theviewers.co.kr/View.aspx?No=4337086",
+   "title": "[스타벅스] 리치 밀크 카페 라떼",
+   "date": "2026-12-20",
+   "end": null,
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 4,
+   "link": "https://www.asiatime.co.kr/article/20261220500002",
    "articles": [
     {
-     "title": "맘스터치, 블루 아카이브와 네 번째 협업…크리스마스 한정 굿즈 선보여",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065615871653912"
+     "title": "스타벅스 '리치 밀크 카페 라떼', 출시 첫날 전국 판매량 3위",
+     "link": "https://www.news1.kr/industry/distribution/6392620"
     },
     {
-     "title": "게임 팬심 잡는 맘스터치…블루 아카이브와 네 번째 협업",
-     "link": "https://www.sportsseoul.com/news/read/1653472?ref=naver"
+     "title": "스타벅스 ‘리치 밀크 카페 라떼’ 흥행…출시 3일 만에 15만잔 판매",
+     "link": "https://www.asiatime.co.kr/article/20261220500002"
     },
     {
-     "title": "아크릴 스탠드·LED 무드등·코롯토까지…맘스터치 블루 아카이브 협업...",
-     "link": "https://www.wikitree.co.kr/articles/1179302"
+     "title": "스타벅스 ‘리치 밀크 카페 라떼’, 출시 3일 만에 15만 잔 돌파",
+     "link": "https://www.viva100.com/article/20261220500065"
     },
     {
-     "title": "맘스터치, '블루 아카이브'와 네 번째 협업…크리스마스 한정판 굿즈 출...",
-     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90548"
-    },
-    {
-     "title": "맘스터치, 블루 아카이브 네 번째 협업…캐릭터 굿즈 4종 선보여",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141127"
+     "title": "스타벅스 '리치 밀크 카페 라떼' 출시 3일 만에 15만잔 판매",
+     "link": "https://www.etnews.com/20261220000009"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 0,
-   "signal": 40,
-   "spread": false,
-   "score": 70,
+   "recent_articles": 4,
+   "signal": 55,
+   "spread": true,
+   "score": 78,
    "reasons": [
-    "콜라보",
-    "한정",
-    "일정 확정",
-    "기사 7건"
+    "확산",
+    "대형 IP·유통",
+    "기사 4건"
    ],
-   "important": false,
-   "ongoing": true
+   "trend": {
+    "latest": 28.63,
+    "baseline": 27.02,
+    "ratio": 1.06
+   },
+   "important": false
   },
   {
    "id": "86a635708b",
@@ -1236,7 +1240,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 5,
+   "recent_articles": 2,
    "signal": 25,
    "spread": false,
    "score": 58,
@@ -1295,13 +1299,13 @@
    "important": false
   },
   {
-   "id": "0c3d3ebca1",
-   "brand": "만에",
+   "id": "e331b613cc",
+   "brand": "안효섭",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[만에] 안효섭, 2년 만에 국내 팬미팅 개최",
+   "title": "[안효섭] 2년 만에 국내 팬미팅 개최",
    "date": "2026-12-23",
    "end": null,
    "first_seen": "2026-12-16",
@@ -1480,20 +1484,20 @@
     "후속 차수"
    ],
    "trend": {
-    "latest": 0.02,
+    "latest": 0.01,
     "baseline": 0.02,
     "ratio": 0.03
    },
    "important": true
   },
   {
-   "id": "be30a682e6",
-   "brand": "전석",
+   "id": "f85af2069c",
+   "brand": "매진",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[전석] 변우석, 서울 앙코르 팬미팅도 전석 매진…강력한…",
+   "title": "[매진] 변우석, 서울 앙코르 팬미팅도 전석 매진…강력한…",
    "date": "2026-12-30",
    "end": null,
    "first_seen": "2026-11-13",
@@ -1536,58 +1540,6 @@
     "일정 확정",
     "기사 5건",
     "후속 차수"
-   ],
-   "important": false
-  },
-  {
-   "id": "3890018b54",
-   "brand": "전석",
-   "ip": null,
-   "round": null,
-   "group": "티켓팅",
-   "category": "공연·티켓",
-   "title": "[전석] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
-   "date": "2026-12-30",
-   "end": null,
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-12",
-   "limited": "상시",
-   "has_date": true,
-   "article_count": 7,
-   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296372",
-   "articles": [
-    {
-     "title": "몬스타엑스 기현, 너무 겸손했네…팬미팅 선예매로 ‘전석 매진’ [종합...",
-     "link": "https://sports.donga.com/ent/article/all/20261212/135188007/1"
-    },
-    {
-     "title": "김재원, 연말 팬미팅 예매 오픈 직후 전석 매진",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612110192"
-    },
-    {
-     "title": "박시우 홍콩 팬미팅, 예매 시작과 동시에 전석 매진",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296985"
-    },
-    {
-     "title": "변우석, 서울서 앵콜 팬미팅…선예매 전석 매진",
-     "link": "https://www.xportsnews.com/article/2227097"
-    },
-    {
-     "title": "변우석, 서울 앵콜 팬미팅 선예매 전석 매진",
-     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5066804"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 50,
-   "spread": true,
-   "score": 80,
-   "reasons": [
-    "확산",
-    "일정 확정",
-    "기사 7건"
    ],
    "important": false
   },
@@ -1691,6 +1643,11 @@
     "일정 확정",
     "기사 14건"
    ],
+   "trend": {
+    "latest": 1.7,
+    "baseline": 1.68,
+    "ratio": 1.01
+   },
    "important": true
   },
   {
@@ -1788,9 +1745,9 @@
     "기사 14건"
    ],
    "trend": {
-    "latest": 60.05,
-    "baseline": 55.08,
-    "ratio": 1.09
+    "latest": 58.59,
+    "baseline": 54.85,
+    "ratio": 1.07
    },
    "important": true
   },
@@ -1901,9 +1858,9 @@
     "기사 14건"
    ],
    "trend": {
-    "latest": 5.22,
-    "baseline": 4.16,
-    "ratio": 1.25
+    "latest": 4.75,
+    "baseline": 4.19,
+    "ratio": 1.14
    },
    "important": true
   },
@@ -1958,9 +1915,9 @@
     "기사 13건"
    ],
    "trend": {
-    "latest": 5.22,
-    "baseline": 4.16,
-    "ratio": 1.25
+    "latest": 4.75,
+    "baseline": 4.19,
+    "ratio": 1.14
    },
    "important": true
   },
@@ -2017,20 +1974,20 @@
     "후속 차수"
    ],
    "trend": {
-    "latest": 0.02,
+    "latest": 0.01,
     "baseline": 0.02,
     "ratio": 0.03
    },
    "important": true
   },
   {
-   "id": "1a3944553b",
-   "brand": "매진",
+   "id": "38f9c97386",
+   "brand": "가오슝",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
+   "title": "[가오슝] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
    "date": "2027-01-13",
    "end": null,
    "first_seen": "2026-12-17",
@@ -2059,18 +2016,17 @@
    "recent_articles": 3,
    "signal": 65,
    "spread": true,
-   "score": 105,
+   "score": 85,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건",
-    "후속 차수"
+    "기사 3건"
    ],
    "trend": {
-    "latest": 0.02,
-    "baseline": 0.02,
-    "ratio": 0.03
+    "latest": 8.45,
+    "baseline": 14.92,
+    "ratio": 0.57
    },
    "important": false
   },
@@ -2118,8 +2074,8 @@
     "기사 3건"
    ],
    "trend": {
-    "latest": 11.52,
-    "baseline": 12.77,
+    "latest": 16.37,
+    "baseline": 18.14,
     "ratio": 0.9
    },
    "important": false
