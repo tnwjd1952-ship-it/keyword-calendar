@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T12:36:59+09:00",
+ "updated_at": "2026-12-20T13:36:14+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -17,39 +17,39 @@
   },
   {
    "rank": 2,
+   "keyword": "스타벅스 리치 밀크 카페 라떼",
+   "change": "up",
+   "diff": 2,
+   "articles": 11,
+   "link": "https://www.asiatime.co.kr/article/20261220500002",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%8A%A4%ED%83%80%EB%B2%85%EC%8A%A4%20%EB%A6%AC%EC%B9%98%20%EB%B0%80%ED%81%AC%20%EC%B9%B4%ED%8E%98%20%EB%9D%BC%EB%96%BC"
+  },
+  {
+   "rank": 3,
    "keyword": "세븐일레븐 마키키",
-   "change": "same",
-   "diff": 0,
+   "change": "down",
+   "diff": 1,
    "articles": 11,
    "link": "https://www.slist.kr/news/articleView.html?idxno=789490",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90%20%EB%A7%88%ED%82%A4%ED%82%A4"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "keyword": "매진 아이브 매진",
-   "change": "new",
-   "diff": 0,
+   "change": "down",
+   "diff": 1,
    "articles": 10,
    "link": "http://www.breaknews.com/1261234",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20%EC%95%84%EC%9D%B4%EB%B8%8C%20%EB%A7%A4%EC%A7%84"
   },
   {
-   "rank": 4,
-   "keyword": "스타벅스 리치 밀크 카페 라떼",
-   "change": "same",
-   "diff": 0,
-   "articles": 9,
-   "link": "https://www.asiatime.co.kr/article/20261220500002",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%8A%A4%ED%83%80%EB%B2%85%EC%8A%A4%20%EB%A6%AC%EC%B9%98%20%EB%B0%80%ED%81%AC%20%EC%B9%B4%ED%8E%98%20%EB%9D%BC%EB%96%BC"
-  },
-  {
    "rank": 5,
-   "keyword": "삼성전자 북미 AI",
-   "change": "same",
-   "diff": 0,
-   "articles": 6,
-   "link": "https://www.seoultimes.news/news/article.html?no=2000103625",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%B6%81%EB%AF%B8%20AI"
+   "keyword": "삼성전자 비스포크 AI 콤보",
+   "change": "up",
+   "diff": 4,
+   "articles": 8,
+   "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=275743",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%B9%84%EC%8A%A4%ED%8F%AC%ED%81%AC%20AI%20%EC%BD%A4%EB%B3%B4"
   },
   {
    "rank": 6,
@@ -71,30 +71,30 @@
   },
   {
    "rank": 8,
-   "keyword": "아모레퍼시픽 오리지널 컬렉션 금목서…",
-   "change": "same",
+   "keyword": "삼성전자 주방가전 AI",
+   "change": "new",
    "diff": 0,
    "articles": 5,
+   "link": "https://www.seoultimes.news/news/article.html?no=2000103625",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EC%A3%BC%EB%B0%A9%EA%B0%80%EC%A0%84%20AI"
+  },
+  {
+   "rank": 9,
+   "keyword": "아모레퍼시픽 오리지널 컬렉션 금목서…",
+   "change": "down",
+   "diff": 1,
+   "articles": 4,
    "link": "https://www.thepowernews.co.kr/view.php?ud=202612171107295322de3f0aa1be_7",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%95%84%EB%AA%A8%EB%A0%88%ED%8D%BC%EC%8B%9C%ED%94%BD%20%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90%20%EC%BB%AC%EB%A0%89%EC%85%98%20%EA%B8%88%EB%AA%A9%EC%84%9C%E2%80%A6"
   },
   {
-   "rank": 9,
-   "keyword": "삼성전자 비스포크 AI 콤보",
-   "change": "up",
-   "diff": 1,
-   "articles": 5,
-   "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=275743",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%B9%84%EC%8A%A4%ED%8F%AC%ED%81%AC%20AI%20%EC%BD%A4%EB%B3%B4"
-  },
-  {
    "rank": 10,
-   "keyword": "롯데리아 리아 불고기 레드·두툼…",
-   "change": "down",
-   "diff": 1,
+   "keyword": "CU 리센느 먹거리",
+   "change": "new",
+   "diff": 0,
    "articles": 4,
-   "link": "https://www.econovill.com/news/articleView.html?idxno=761406",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A1%AF%EB%8D%B0%EB%A6%AC%EC%95%84%20%EB%A6%AC%EC%95%84%20%EB%B6%88%EA%B3%A0%EA%B8%B0%20%EB%A0%88%EB%93%9C%C2%B7%EB%91%90%ED%88%BC%E2%80%A6"
+   "link": "https://www.dailian.co.kr/news/view/1729479/?sc=Naver",
+   "search": "https://search.naver.com/search.naver?where=news&query=CU%20%EB%A6%AC%EC%84%BC%EB%8A%90%20%EB%A8%B9%EA%B1%B0%EB%A6%AC"
   }
  ],
  "events": [
@@ -112,9 +112,21 @@
    "last_seen": "2026-12-20",
    "limited": "상시",
    "has_date": false,
-   "article_count": 14,
+   "article_count": 17,
    "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=275743",
    "articles": [
+    {
+     "title": "삼성전자, 비스포크 AI 콤보 신제품 공개…의류 관리 영역 확대",
+     "link": "https://www.mediapen.com/news/view/1146055"
+    },
+    {
+     "title": "울·니트 세탁도 집에서…삼성전자, 'AI 콤보' 신제품 공개",
+     "link": "https://www.dailian.co.kr/news/view/1729515/?sc=Naver"
+    },
+    {
+     "title": "삼성전자, CES 2027서 '비스포크 AI 콤보' 신제품 공개",
+     "link": "http://www.inews24.com/view/9990073"
+    },
     {
      "title": "삼성전자, 울·등산복 관리 더한 '비스포크 AI 콤보' 신제품 공개",
      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=307776"
@@ -122,32 +134,20 @@
     {
      "title": "삼성전자, CES서 '비스포크 AI 콤보' 신제품 공개…의류 관리 기능 강화",
      "link": "https://www.fnnews.com/news/202612201111049881"
-    },
-    {
-     "title": "삼성전자, CES 2027서 ‘비스포크 AI 콤보’ 신제품 공개… 고급 의류 관...",
-     "link": "https://biz.chosun.com/it-science/ict/2026/12/20/EZHTJD72Z5EIHNRQ3PKLAUSX3A/?utm_source=naver&utm_medium=original&utm_campaign=biz"
-    },
-    {
-     "title": "삼성전자, '비스포크 AI 콤보' 신제품 공개...고급·기능성 의류 관리 기...",
-     "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=276896"
-    },
-    {
-     "title": "\"옷감 손상 최소화\"...삼성전자, CES서 '비스포크 AI 콤보' 신제품 공개",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322414"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 5,
+   "recent_articles": 8,
    "signal": 30,
    "spread": false,
-   "score": 79,
+   "score": 80,
    "reasons": [
     "대형 IP·유통",
     "대형 발표회",
     "테크",
-    "기사 14건"
+    "기사 17건"
    ],
    "trend": {
     "latest": 58.59,
@@ -271,13 +271,13 @@
    "important": true
   },
   {
-   "id": "82461e2543",
-   "brand": "홍콩",
+   "id": "e12bc3c5a4",
+   "brand": "문별",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[홍콩] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
+   "title": "[문별] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
    "date": "2026-12-14",
    "end": null,
    "first_seen": "2026-12-09",
@@ -682,7 +682,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 4,
+   "recent_articles": 3,
    "signal": 65,
    "spread": true,
    "score": 105,
@@ -713,9 +713,17 @@
    "last_seen": "2026-12-20",
    "limited": "상시",
    "has_date": true,
-   "article_count": 9,
+   "article_count": 11,
    "link": "https://www.asiatime.co.kr/article/20261220500002",
    "articles": [
+    {
+     "title": "스타벅스 ‘리치 밀크 카페 라떼’ 돌풍…출시 3일 만에 15만잔 판매",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=202612201323022365de3f0aa1be_7"
+    },
+    {
+     "title": "스타벅스, '리치 밀크 카페 라떼' 출시 3일 만에 15만잔...11월 '라떼' 관...",
+     "link": "https://www.thebigdata.co.kr/view.php?ud=202612201136034330d0a8833aad_23"
+    },
     {
      "title": "스타벅스, '리치 밀크 카페 라떼' 출시 3일 만에 15만 잔…전국 음료 판...",
      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=637866"
@@ -727,35 +735,27 @@
     {
      "title": "\"출시 첫날부터 3위\"…스벅 '리치 밀크 라떼' 사흘 만에 15만잔 돌파",
      "link": "https://www.mt.co.kr/living/2026/12/20/2026122009374369339"
-    },
-    {
-     "title": "스타벅스 '리치 밀크 라떼' 출시 3일 만에 15만 잔 판매",
-     "link": "https://www.ajunews.com/view/20261220101458678"
-    },
-    {
-     "title": "스타벅스 '리치 밀크 카페 라떼', 출시 3일 만에 15만 잔 판매",
-     "link": "http://www.breaknews.com/1261944"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 9,
+   "recent_articles": 11,
    "signal": 65,
    "spread": true,
-   "score": 98,
+   "score": 101,
    "reasons": [
     "확산",
     "대형 IP·유통",
     "일정 확정",
-    "기사 9건"
+    "기사 11건"
    ],
    "trend": {
     "latest": 28.63,
     "baseline": 27.02,
     "ratio": 1.06
    },
-   "important": false
+   "important": true
   },
   {
    "id": "0a1b0b1747",
@@ -798,7 +798,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 5,
+   "recent_articles": 4,
    "signal": 55,
    "spread": true,
    "score": 98,
@@ -1543,13 +1543,13 @@
    "important": true
   },
   {
-   "id": "f85af2069c",
-   "brand": "매진",
+   "id": "be30a682e6",
+   "brand": "전석",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] 변우석, 서울 앙코르 팬미팅도 전석 매진…강력한…",
+   "title": "[전석] 변우석, 서울 앙코르 팬미팅도 전석 매진…강력한…",
    "date": "2026-12-30",
    "end": null,
    "first_seen": "2026-11-13",
@@ -1592,6 +1592,58 @@
     "일정 확정",
     "기사 5건",
     "후속 차수"
+   ],
+   "important": false
+  },
+  {
+   "id": "3890018b54",
+   "brand": "전석",
+   "ip": null,
+   "round": null,
+   "group": "티켓팅",
+   "category": "공연·티켓",
+   "title": "[전석] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
+   "date": "2026-12-30",
+   "end": null,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-12",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 7,
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296372",
+   "articles": [
+    {
+     "title": "몬스타엑스 기현, 너무 겸손했네…팬미팅 선예매로 ‘전석 매진’ [종합...",
+     "link": "https://sports.donga.com/ent/article/all/20261212/135188007/1"
+    },
+    {
+     "title": "김재원, 연말 팬미팅 예매 오픈 직후 전석 매진",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612110192"
+    },
+    {
+     "title": "박시우 홍콩 팬미팅, 예매 시작과 동시에 전석 매진",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296985"
+    },
+    {
+     "title": "변우석, 서울서 앵콜 팬미팅…선예매 전석 매진",
+     "link": "https://www.xportsnews.com/article/2227097"
+    },
+    {
+     "title": "변우석, 서울 앵콜 팬미팅 선예매 전석 매진",
+     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5066804"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 0,
+   "signal": 50,
+   "spread": true,
+   "score": 80,
+   "reasons": [
+    "확산",
+    "일정 확정",
+    "기사 7건"
    ],
    "important": false
   },
@@ -1645,13 +1697,13 @@
    "important": false
   },
   {
-   "id": "392c230eaa",
-   "brand": "스트레이",
+   "id": "ac238f39db",
+   "brand": "키즈",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -1695,6 +1747,11 @@
     "일정 확정",
     "기사 14건"
    ],
+   "trend": {
+    "latest": 1.7,
+    "baseline": 1.68,
+    "ratio": 1.01
+   },
    "important": true
   },
   {
@@ -1781,7 +1838,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 6,
+   "recent_articles": 5,
    "signal": 40,
    "spread": false,
    "score": 89,
@@ -2010,7 +2067,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 3,
+   "recent_articles": 2,
    "signal": 65,
    "spread": true,
    "score": 123,
@@ -2080,13 +2137,13 @@
    "important": false
   },
   {
-   "id": "216777c3f6",
-   "brand": "키라스",
+   "id": "a75da9c08e",
+   "brand": "말레이시아",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키라스] 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[말레이시아] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -2122,6 +2179,11 @@
     "일정 확정",
     "기사 3건"
    ],
+   "trend": {
+    "latest": 16.37,
+    "baseline": 18.14,
+    "ratio": 0.9
+   },
    "important": false
   }
  ]
