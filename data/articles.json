@@ -1,7 +1,528 @@
 {
- "updated_at": "2026-12-21T07:40:05+09:00",
- "count": 14619,
+ "updated_at": "2026-12-21T08:34:18+09:00",
+ "count": 14666,
  "articles": [
+  {
+   "title": "삼성전자, CES 2027 앞두고 차세대 TV 예고…AI 혁신 강조",
+   "link": "https://www.etoday.co.kr/news/view/2663186",
+   "published_at": "2026-12-21T08:34:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, '더 퍼스트 룩 2027' 예고 영상 공개…차세대 AI TV 시대 연다",
+   "link": "https://www.pointe.co.kr/news/articleView.html?idxno=89560",
+   "published_at": "2026-12-21T08:34:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": "2027-01-21",
+   "event_end": null
+  },
+  {
+   "title": "맘스터치, '옛날통닭·로스트치킨' 출시…치킨 라인업 확대",
+   "link": "https://www.cstimes.com/news/articleView.html?idxno=732688",
+   "published_at": "2026-12-21T08:34:00+09:00",
+   "queries": [
+    "신메뉴 출시"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": "2026-12-21",
+   "event_end": null
+  },
+  {
+   "title": "[김대호 진단] 이상한 산타랠리",
+   "link": "https://www.g-enews.com/view.php?ud=20261221083058719906806b77b_1",
+   "published_at": "2026-12-21T08:34:00+09:00",
+   "queries": [
+    "블랙프라이데이",
+    "연말 세일"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[집중분석] 축구팬 실어 나르는 ‘1994’ 버스… 전주 지역경제 활성화...",
+   "link": "https://www.viva100.com/article/20261221500006",
+   "published_at": "2026-12-21T08:34:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'TV의 다음 시대를 열다'…삼성전자, 차세대 AI TV 예고",
+   "link": "https://www.news1.kr/industry/general-industry/6393082",
+   "published_at": "2026-12-21T08:33:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "9세 연하 남편과 '혼전 임신'… 유산 아픔까지 전부 고백한 연예인",
+   "link": "https://www.wikitree.co.kr/articles/1184908",
+   "published_at": "2026-12-21T08:32:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, '더 퍼스트 룩 2027' 앞두고 TV 신제품 예고 영상 공개",
+   "link": "https://hbnpress.com/news/view/1065569306730619",
+   "published_at": "2026-12-21T08:32:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "무주 스키장 재개장 일정, 12월 중 다시 문 열까?",
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787927",
+   "published_at": "2026-12-21T08:30:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": "2027-01-01",
+   "event_end": null
+  },
+  {
+   "title": "대화 기억하고 먼저 말 거는 버추얼 펫…엔트레씨 ‘펫비’ 출시",
+   "link": "https://zdnet.co.kr/view/?no=20261220232824",
+   "published_at": "2026-12-21T08:30:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES 2027서 차세대 AI TV 공개 예고…무엇이 달라질까",
+   "link": "https://www.kizmom.com/news/articleView.html?idxno=114772",
+   "published_at": "2026-12-21T08:27:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES 2027서 차세대 AI TV 예고…'더 퍼스트 룩' 영상 공개",
+   "link": "https://www.etnews.com/20261221000006",
+   "published_at": "2026-12-21T08:26:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "TV의 다음 시대는…삼성전자, '더 퍼스트 룩'서 TV 신제품 공개",
+   "link": "https://view.asiae.co.kr/article/2026122108261431007",
+   "published_at": "2026-12-21T08:26:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "롯데마트 제타, 연말 맞아 크리스마스 먹거리·생활용품 할인 행사",
+   "link": "https://www.lawissue.co.kr/view.php?ud=202612210824043956204ead0791_12",
+   "published_at": "2026-12-21T08:26:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 차세대 AI TV 공개 예고…CES 2027서 미래 비전 제시",
+   "link": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526761",
+   "published_at": "2026-12-21T08:24:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": "2026-12-21",
+   "event_end": null
+  },
+  {
+   "title": "동서식품, '맥심플랜트' 겨울 산장 콘셉트로 새단장…계절 체험 넓힌다",
+   "link": "https://www.theguru.co.kr/news/article.html?no=111310",
+   "published_at": "2026-12-21T08:24:00+09:00",
+   "queries": [
+    "신메뉴 출시",
+    "한정 메뉴 출시",
+    "커피 신메뉴"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "W컨셉 '이어 엔드 세일'서 올해 인기∙단독상품 선봬",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=791262",
+   "published_at": "2026-12-21T08:24:00+09:00",
+   "queries": [
+    "연말 세일"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": "2026-12-21",
+   "event_end": "2026-12-31"
+  },
+  {
+   "title": "대상 정원e샵, 연말결산 프로모션 돌입",
+   "link": "http://www.amnews.co.kr/news/articleView.html?idxno=76292",
+   "published_at": "2026-12-21T08:24:00+09:00",
+   "queries": [
+    "연말 세일"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "케이크 할인부터 해외여행 포인트까지…SKT, 연말 혜택은",
+   "link": "https://www.dailian.co.kr/news/view/1729615/?sc=Naver",
+   "published_at": "2026-12-21T08:22:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "서울장수, 공식 홈페이지 개편…젊은 세대와 접점 확대",
+   "link": "https://www.dailian.co.kr/news/view/1729621/?sc=Naver",
+   "published_at": "2026-12-21T08:22:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": null,
+   "event_end": "2027-01-03"
+  },
+  {
+   "title": "삼성전자, 차세대 AI TV 예고…'더 퍼스트 룩 2027' 영상 공개",
+   "link": "https://www.dailian.co.kr/news/view/1729618/?sc=Naver",
+   "published_at": "2026-12-21T08:20:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
+  {
+   "title": "크리스마스부터 해외여행까지… SKT, 연말연시 고객 혜택 풍성",
+   "link": "https://www.eroun.net/news/articleView.html?idxno=99750",
+   "published_at": "2026-12-21T08:20:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"TV의 다음 시대를 열다\"…삼성전자, 내달 CES 앞두고 티 공개",
+   "link": "https://www.ajunews.com/view/20261221081055944",
+   "published_at": "2026-12-21T08:18:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "신세계몰, 연말 결산 행사 '굿바이 2026, 헬로 신세계'…최대 75% 할인",
+   "link": "https://www.news1.kr/industry/distribution/6393064",
+   "published_at": "2026-12-21T08:18:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "부산콘서트홀 내년 기획공연 공개…세계적 음악가 무대 선다",
+   "link": "https://www.yna.co.kr/view/AKR20261221017100051?input=1195m",
+   "published_at": "2026-12-21T08:18:00+09:00",
+   "queries": [
+    "페스티벌 라인업"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "대상 정원e샵, '2026 연말결산' 진행…청정원·종가 인기 제품 할인",
+   "link": "https://www.news1.kr/industry/distribution/6393055",
+   "published_at": "2026-12-21T08:17:00+09:00",
+   "queries": [
+    "연말 세일"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES 2027서 차세대 AI TV 공개 예고…혁신 역사 담아",
+   "link": "https://www.g-enews.com/view.php?ud=20261221081222177927fa31d75c_1",
+   "published_at": "2026-12-21T08:16:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "SKT “크리스마스부터 연말까지 에이닷올”…멤버십 혜택 늘렸다",
+   "link": "https://biz.heraldcorp.com/article/10975414?ref=naver",
+   "published_at": "2026-12-21T08:16:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "온앤오프, 콘서트 온라인 티켓 오픈",
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612210088",
+   "published_at": "2026-12-21T08:16:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": "2026-12-18",
+   "event_end": null
+  },
+  {
+   "title": "'성전'이 필요한 신천지, '돈과 표'가 필요한 정치권의 '잘못된 만남'",
+   "link": "https://www.pressian.com/pages/articles/2026121821425953288?utm_source=naver&utm_medium=search",
+   "published_at": "2026-12-21T08:16:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "한해 인기 먹거리 총집합…대상 정원e샵, '2026 연말결산' 연다",
+   "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98280",
+   "published_at": "2026-12-21T08:14:00+09:00",
+   "queries": [
+    "연말 세일"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "부산역에 관광기념품 판매 '부산슈퍼' 개소",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516123",
+   "published_at": "2026-12-21T08:14:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "보이스루, 여성향 AI 캐릭터챗 매들랭 한일 동시 출시",
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896397",
+   "published_at": "2026-12-21T08:10:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": null,
+   "event_end": "2027-01-15"
+  },
+  {
+   "title": "중고나라, 우체국과 ‘문앞택배’ 개편…개인정보 노출 우려 줄인다",
+   "link": "https://www.socialvalue.kr/news/view/1065567850025504",
+   "published_at": "2026-12-21T08:06:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": null,
+   "event_end": "2027-01-10"
+  },
+  {
+   "title": "'TV의 다음 시대' 연다…삼성전자, 차세대 AI TV 출격 초읽기",
+   "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98278",
+   "published_at": "2026-12-21T08:06:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[Startup’s Story #552] \"우리를 IT 팀으로 써 달라\" 운동 커뮤니티 운영...",
+   "link": "https://platum.kr/archives/301660",
+   "published_at": "2026-12-21T08:06:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "송아지 장수와 장수 막걸리의 만남…‘정가네’ 이색 협업 이벤트 진행",
+   "link": "https://sports.donga.com/ent/article/all/20261221/135235754/1",
+   "published_at": "2026-12-21T08:05:00+09:00",
+   "queries": [
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "교보증권 \"시프트업, 신작 스피릿츠 내년 2분기 공개 기대…2028년 영업...",
+   "link": "http://www.popcornnews.net/news/articleView.html?idxno=144860",
+   "published_at": "2026-12-21T08:02:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "BBQ, ‘대한민국 100대 브랜드’ 21위로 한 계단 상승",
+   "link": "https://biz.chosun.com/distribution/food/2026/12/21/3YLFRVFEARD5TPEZF3MDHWSXBI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "published_at": "2026-12-21T08:01:00+09:00",
+   "queries": [
+    "신메뉴 출시"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "블리쉐던, 신세계백화점 본점 푸드마켓 팝업스토어 운영…연말 분위기...",
+   "link": "https://www.itbiznews.com/news/articleView.html?idxno=234998",
+   "published_at": "2026-12-21T08:00:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": null,
+   "event_end": "2026-12-24"
+  },
+  {
+   "title": "롯데호텔앤리조트, 미셸 들라크루아 전시 연계 숙박 패키지 출시",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516116",
+   "published_at": "2026-12-21T08:00:00+09:00",
+   "queries": [
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[기업 DNA 대해부] 무신사 ② '10조 IPO' 문턱서 멈춘 시계···'라펠·직...",
+   "link": "https://www.smartbizn.com/news/articleView.html?idxno=162642",
+   "published_at": "2026-12-21T08:00:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "GS리테일 ‘시니어 우친’ 누적 배달 30만건 돌파… 시니어 일자리 모델...",
+   "link": "https://www.viva100.com/article/20261221500047",
+   "published_at": "2026-12-21T07:56:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "롯데마트 제타, 23일까지 한우 등심 반값 할인",
+   "link": "https://view.asiae.co.kr/article/2026122107503607545",
+   "published_at": "2026-12-21T07:53:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "마이크론은 되고 '삼전닉스'는 안 되는 이유 [반도체 특별과외]",
+   "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295309&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+   "published_at": "2026-12-21T07:51:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "W컨셉 “1~11월 최다 판매 품목은 ‘티셔츠’…34초당 1장씩”",
+   "link": "https://biz.heraldcorp.com/article/10975390?ref=naver",
+   "published_at": "2026-12-21T07:48:00+09:00",
+   "queries": [
+    "연말 세일"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": "2026-12-21",
+   "event_end": "2026-12-31"
+  },
+  {
+   "title": "디어유, 신규 시장의 '버블' 구독자 확보 관건…'매수'-상상인",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01325126645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "published_at": "2026-12-21T07:45:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "팝업스토어 오픈 예정"
+   ],
+   "collected_at": "2026-12-21T08:34:18+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
   {
    "title": "롯데마트 제타, 올해 마지막 ‘월간제타’… 연말 장보기 최대 반값 할...",
    "link": "https://www.viva100.com/article/20261221500040",
