@@ -1,7 +1,371 @@
 {
- "updated_at": "2026-12-20T15:06:36+09:00",
- "count": 14451,
+ "updated_at": "2026-12-20T16:28:13+09:00",
+ "count": 14483,
  "articles": [
+  {
+   "title": "\"7년 만에 음악회를 열다\"…'소녀전선2: 망명' 지휘관들의 축제가 열렸...",
+   "link": "https://www.apnews.kr/news/articleView.html?idxno=3054415",
+   "published_at": "2026-12-20T16:26:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-20T16:28:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "탐정님, 오늘의 수사 현장은 PC방입니다! '실버 팰리스' 신논현 테마매...",
+   "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229347",
+   "published_at": "2026-12-20T16:20:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "협업 굿즈 출시",
+    "팝업스토어 오픈 예정",
+    "한정 메뉴 출시",
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-20T16:28:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "“전작보다 200g 덜었다”… 국내 첫 ‘1kg 벽’ 깬 LG 그램 프로",
+   "link": "https://www.kmib.co.kr/article/20261220500831",
+   "published_at": "2026-12-20T16:20:00+09:00",
+   "queries": [
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-20T16:28:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "힙합·R&B·재즈 어우러진 46곡이 빚어낸 빈틈없는 서사…뮤지컬 ‘해밀...",
+   "link": "https://www.joongang.co.kr/article/25489164",
+   "published_at": "2026-12-20T16:17:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-20T16:28:13+09:00",
+   "event_start": "2027-01-21",
+   "event_end": null
+  },
+  {
+   "title": "매경 PLUS 구독하면 커피쿠폰 드려요",
+   "link": "https://www.mk.co.kr/article/12238614",
+   "published_at": "2026-12-20T16:09:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-20T16:28:13+09:00",
+   "event_start": "2026-12-11",
+   "event_end": "2027-01-31"
+  },
+  {
+   "title": "'홍련 : 신살 스카잔'부터 '도로롱 가습기'·'스노우볼'까지! '승리의 여...",
+   "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229346",
+   "published_at": "2026-12-20T16:02:00+09:00",
+   "queries": [
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-20T16:28:13+09:00",
+   "event_start": null,
+   "event_end": "2027-01-07"
+  },
+  {
+   "title": "[人사이트] 이하나 번개장터 본부장 “'목적조직' 신설…신사업 속도 높...",
+   "link": "https://www.etnews.com/20261218000213",
+   "published_at": "2026-12-20T16:01:00+09:00",
+   "queries": [
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-20T16:28:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "CU, 리센느 협업 상품 14종 추가…'800만개 판매' 흥행 잇는다",
+   "link": "http://www.inews24.com/view/9990087",
+   "published_at": "2026-12-20T16:01:00+09:00",
+   "queries": [
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-20T16:28:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "스벅코리아 '韓 단독 개발' 리치 밀크 카페 라떼, 3일 만에 15만 잔 돌파",
+   "link": "https://www.globale.co.kr/news/articleView.html?idxno=42372",
+   "published_at": "2026-12-20T16:00:00+09:00",
+   "queries": [
+    "신메뉴 출시",
+    "한정 메뉴 출시",
+    "커피 신메뉴"
+   ],
+   "collected_at": "2026-12-20T16:28:13+09:00",
+   "event_start": "2026-12-17",
+   "event_end": null
+  },
+  {
+   "title": "2026년 여행플러스가 돌아본 한국 여행업계 키워드 '마부작침'",
+   "link": "https://www.mk.co.kr/article/12238610",
+   "published_at": "2026-12-20T16:00:00+09:00",
+   "queries": [
+    "한정 메뉴 출시",
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-20T16:28:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "테슬라 사이버트럭의 '반전'…생산 중단 발표 후 중고차 가격 21%↑",
+   "link": "https://www.news1.kr/world/usa-canada/6392831",
+   "published_at": "2026-12-20T15:58:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-20T16:28:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "포켓몬 좋아했던 어른들 광주로…실제 공룡 화석과 만나는 특별한 전시",
+   "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095242",
+   "published_at": "2026-12-20T15:55:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-20T16:28:13+09:00",
+   "event_start": null,
+   "event_end": "2026-08-31"
+  },
+  {
+   "title": "스타벅스, 우유부터 차별화…'리치 밀크 카페 라떼' 3일 만 15만잔",
+   "link": "http://www.inews24.com/view/9990082",
+   "published_at": "2026-12-20T15:54:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-20T16:28:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "실버니아가 현실에 찾아왔던 사흘간의 추억…엘리멘타 '실버 팰리스', A...",
+   "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229345",
+   "published_at": "2026-12-20T15:52:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-20T16:28:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "“먹지 마세요. 피부에 양보하세요” 식품업계, 화장품 사업 속도",
+   "link": "https://www.metroseoul.co.kr/article/20261220500434",
+   "published_at": "2026-12-20T15:48:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-20T16:28:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "양구군, 사과시래기축제 방문객 외지인 비율 약 72%",
+   "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1324352",
+   "published_at": "2026-12-20T15:46:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-20T16:28:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "K-마크 붙인 첫 제품 나왔다…16개국 수출",
+   "link": "https://www.ggilbo.com/news/articleView.html?idxno=1200642",
+   "published_at": "2026-12-20T15:42:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시",
+    "LG생활건강 출시"
+   ],
+   "collected_at": "2026-12-20T16:28:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "호빵·삼김·스낵까지... CU, 리센느 협업 먹거리 14종 추가 출시",
+   "link": "https://www.insight.co.kr/news/586837",
+   "published_at": "2026-12-20T15:42:00+09:00",
+   "queries": [
+    "협업 굿즈 출시",
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-20T16:28:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "16형 화면에 990g… LG 그램 프로, 노트북 '1kg의 벽' 아래로",
+   "link": "http://www.kdfnews.com/news/articleView.html?idxno=192527",
+   "published_at": "2026-12-20T15:30:00+09:00",
+   "queries": [
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-20T16:28:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "테슬라 사이버트럭 단종 계획에 제동 걸리나…머스크, 생산 지속 가능성...",
+   "link": "https://www.jemin.com/news/articleView.html?idxno=853582",
+   "published_at": "2026-12-20T15:28:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-20T16:28:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "우유 풍미 높인 스타벅스 새 라떼, 사흘 만에 15만잔 팔렸다",
+   "link": "https://www.sedaily.com/article/20128868?ref=naver",
+   "published_at": "2026-12-20T15:26:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-20T16:28:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "LG전자, 16형 노트북도 1kg 벽 깼다..초경량에 온디바이스 AI 더한 '그램...",
+   "link": "https://kpenews.com/View.aspx?No=4366839",
+   "published_at": "2026-12-20T15:24:00+09:00",
+   "queries": [
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-20T16:28:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"라떼의 승부는 우유\"… 스타벅스 '리치 밀크 카페 라떼' 사흘 만에 15만...",
+   "link": "http://www.kdfnews.com/news/articleView.html?idxno=192526",
+   "published_at": "2026-12-20T15:24:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-20T16:28:13+09:00",
+   "event_start": "2026-12-17",
+   "event_end": null
+  },
+  {
+   "title": "40만명 몰렸던 ‘음악중심 인 재팬’ 19시간만 엑스 170만, 티켓전쟁 예...",
+   "link": "https://www.newsen.com/news_view.php?uid=202612201520313210",
+   "published_at": "2026-12-20T15:24:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-20T16:28:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "“말 못 하는 아픔 읽는다”…AI로 반려동물 이상신호 포착",
+   "link": "https://www.mk.co.kr/article/12238590",
+   "published_at": "2026-12-20T15:22:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-20T16:28:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "AI 가전부터 로봇까지…삼성·LG 등 ‘CES 2027’서 혁신 기술 적용 신제...",
+   "link": "https://www.donga.com/news/Economy/article/all/20261220/135232142/1",
+   "published_at": "2026-12-20T15:21:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-20T16:28:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "BBQ, 대한민국 100대 브랜드 21위⋯프랜차이즈 11년 연속 1위",
+   "link": "https://www.etoday.co.kr/news/view/2663085",
+   "published_at": "2026-12-20T15:18:00+09:00",
+   "queries": [
+    "신메뉴 출시"
+   ],
+   "collected_at": "2026-12-20T16:28:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "아이브, 월드 투어 앙코르 콘서트 3회 전석 매진",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16305231",
+   "published_at": "2026-12-20T15:18:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-20T16:28:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES서 세탁건조기 신제품 공개…“울·니트 수축 걱정 줄여”",
+   "link": "https://www.sedaily.com/article/20128860?ref=naver",
+   "published_at": "2026-12-20T15:14:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-20T16:28:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "CU, 리센느 콜라보 800만개 팔렸다… 호빵·삼각김밥·스낵 먹거리 확대",
+   "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364742",
+   "published_at": "2026-12-20T15:12:00+09:00",
+   "queries": [
+    "콜라보 출시",
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-20T16:28:13+09:00",
+   "event_start": "2027-01-23",
+   "event_end": null
+  },
+  {
+   "title": "[포토] 신세계백화점,'빵없는 빵집' 팝업스토어 오픈",
+   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097255",
+   "published_at": "2026-12-20T15:08:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "팝업스토어 오픈 예정"
+   ],
+   "collected_at": "2026-12-20T16:28:13+09:00",
+   "event_start": null,
+   "event_end": "2026-12-31"
+  },
+  {
+   "title": "[오늘의 신상] 롯데는 파자마, 신세계는 '빵 없는 빵집'… 백화점 연말...",
+   "link": "http://www.kdfnews.com/news/articleView.html?idxno=192524",
+   "published_at": "2026-12-20T15:08:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-20T16:28:13+09:00",
+   "event_start": null,
+   "event_end": "2026-12-31"
+  },
   {
    "title": "빨강·초록·파랑만으론 부족?…LG가 더한 '청록 빛' 정체는",
    "link": "https://news.bizwatch.co.kr/article/industry/2026/12/18/0032",
