@@ -1,7 +1,129 @@
 {
- "updated_at": "2026-12-21T05:46:09+09:00",
- "count": 14591,
+ "updated_at": "2026-12-21T06:42:17+09:00",
+ "count": 14601,
  "articles": [
+  {
+   "title": "[AI 청구서] 폰·가전 덮친 칩플레이션…AI 유료화도 딜레마",
+   "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003677",
+   "published_at": "2026-12-21T06:30:00+09:00",
+   "queries": [
+    "애플 신제품 발표"
+   ],
+   "collected_at": "2026-12-21T06:42:17+09:00",
+   "event_start": "2026-11-02",
+   "event_end": null
+  },
+  {
+   "title": "넥시스디자인그룹, 톤첼리 상표권 인수 기반으로 글로벌 확장 시동",
+   "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612181503136970970",
+   "published_at": "2026-12-21T06:22:00+09:00",
+   "queries": [
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-21T06:42:17+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'발견'은 알고리즘, '확인'은 공연장…J-팝 10년의 현재진행형 '스포티파...",
+   "link": "https://www.newsis.com/view/NISX20261221_0003916662",
+   "published_at": "2026-12-21T06:07:00+09:00",
+   "queries": [
+    "페스티벌 라인업"
+   ],
+   "collected_at": "2026-12-21T06:42:17+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "옥·다이아몬드로 장식한 미니밴… 지크르, 中 럭셔리 전기차 자존심 걸...",
+   "link": "https://www.g-enews.com/view.php?ud=2026122016585484260c8c1c064d_1",
+   "published_at": "2026-12-21T06:06:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-21T06:42:17+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[단독] 싸이커스 “무대 끝나고 숨이 차야 우리답죠…KGMA 대상 받는 날...",
+   "link": "https://isplus.com/article/view/isp202612200033",
+   "published_at": "2026-12-21T06:05:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-21T06:42:17+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "AI 가전 앞세운 삼성… 최첨단 TV·노트북 선보인 LG",
+   "link": "https://www.segye.com/newsView/20261220508353?OutUrl=naver",
+   "published_at": "2026-12-21T06:02:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-21T06:42:17+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "조수미 OST·전통주·굿즈까지…‘문무’ IP 수익화 본격 시동",
+   "link": "https://www.newstopkorea.com/ko-kr/articles/49824",
+   "published_at": "2026-12-21T06:02:00+09:00",
+   "queries": [
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-21T06:42:17+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "동서식품 ‘카누 바리스타’, 머신·캡슐 라인업 확대로 홈카페 시장 공...",
+   "link": "https://www.viva100.com/article/20261220500444",
+   "published_at": "2026-12-21T06:02:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-21T06:42:17+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "동방명주 앞 레드카펫에 쑨양도 출동…中 ‘3억’ 전기차 초호화 데뷔현...",
+   "link": "https://www.sedaily.com/article/20128874?ref=naver",
+   "published_at": "2026-12-21T06:01:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-21T06:42:17+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "공사 지연 속출하자… AI 데이터센터도 컨테이너로 배달한다",
+   "link": "https://www.chosun.com/economy/tech_it/2026/12/21/JA2H5OL7INDMRMM4HK72TVPZWE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "published_at": "2026-12-21T06:01:00+09:00",
+   "queries": [
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-21T06:42:17+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "롯데마트 제타, 올해 마지막 '월간제타'…한우·오리구이 반값 할인",
+   "link": "https://www.news1.kr/industry/distribution/6392859",
+   "published_at": "2026-12-21T06:00:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-21T06:42:17+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "[핌 포커스] 초대형 흥행작 '해밀턴' 상륙, 부산·경남 공연 거점 확대 ...",
    "link": "https://www.newspim.com/news/view/20261218000462",
@@ -160148,22 +160270,6 @@
    "published_at": "2026-09-22T09:02:00+09:00",
    "queries": [
     "포켓몬 콜라보"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00",
-   "event_start": null,
-   "event_end": null
-  },
-  {
-   "title": "[유통소식] 신세계百, 추석 연휴 기간 즐길거리 가득",
-   "link": "http://www.4th.kr/news/articleView.html?idxno=2118495",
-   "published_at": "2026-09-22T06:00:00+09:00",
-   "queries": [
-    "헬로키티 콜라보",
-    "산리오 콜라보",
-    "마이멜로디 콜라보",
-    "화장품 콜라보 출시",
-    "스타벅스 콜라보",
-    "출시 예정 콜라보"
    ],
    "collected_at": "2026-12-03T21:51:14+09:00",
    "event_start": null,

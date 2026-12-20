@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T05:48:03+09:00",
+ "updated_at": "2026-12-21T06:44:10+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -541,13 +541,13 @@
    "important": false
   },
   {
-   "id": "99c6049964",
-   "brand": "KSPO",
+   "id": "25614ddb72",
+   "brand": "아이브",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[KSPO] 아이브, 2027년 KSPO 돔 앙코르 콘서트…",
+   "title": "[아이브] 2027년 KSPO 돔 앙코르 콘서트…",
    "date": "2026-12-16",
    "end": "2026-12-31",
    "first_seen": "2026-12-11",
@@ -1353,13 +1353,13 @@
    "important": false
   },
   {
-   "id": "0c3d3ebca1",
-   "brand": "만에",
+   "id": "e331b613cc",
+   "brand": "안효섭",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[만에] 안효섭, 2년 만에 국내 팬미팅 개최",
+   "title": "[안효섭] 2년 만에 국내 팬미팅 개최",
    "date": "2026-12-23",
    "end": null,
    "first_seen": "2026-12-16",
@@ -1400,13 +1400,13 @@
    "important": false
   },
   {
-   "id": "4009bc9661",
-   "brand": "뮤지컬",
+   "id": "9576c4aa9b",
+   "brand": "마지막",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[뮤지컬] 겨울왕국",
+   "title": "[마지막] 겨울왕국",
    "date": "2026-12-23",
    "end": "2027-03-01",
    "first_seen": "2026-12-14",
@@ -1443,13 +1443,13 @@
    "important": false
   },
   {
-   "id": "b02dd04a84",
-   "brand": "크리스마스",
+   "id": "60d25c53fc",
+   "brand": "양준일",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
+   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
    "date": "2026-12-25",
    "end": null,
    "first_seen": "2026-11-17",
@@ -1545,13 +1545,13 @@
    "important": true
   },
   {
-   "id": "be30a682e6",
-   "brand": "전석",
+   "id": "f85af2069c",
+   "brand": "매진",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[전석] 변우석, 서울 앙코르 팬미팅도 전석 매진…강력한…",
+   "title": "[매진] 변우석, 서울 앙코르 팬미팅도 전석 매진…강력한…",
    "date": "2026-12-30",
    "end": null,
    "first_seen": "2026-11-13",
@@ -1594,58 +1594,6 @@
     "일정 확정",
     "기사 5건",
     "후속 차수"
-   ],
-   "important": false
-  },
-  {
-   "id": "3890018b54",
-   "brand": "전석",
-   "ip": null,
-   "round": null,
-   "group": "티켓팅",
-   "category": "공연·티켓",
-   "title": "[전석] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
-   "date": "2026-12-30",
-   "end": null,
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-12",
-   "limited": "상시",
-   "has_date": true,
-   "article_count": 7,
-   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296372",
-   "articles": [
-    {
-     "title": "몬스타엑스 기현, 너무 겸손했네…팬미팅 선예매로 ‘전석 매진’ [종합...",
-     "link": "https://sports.donga.com/ent/article/all/20261212/135188007/1"
-    },
-    {
-     "title": "김재원, 연말 팬미팅 예매 오픈 직후 전석 매진",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612110192"
-    },
-    {
-     "title": "박시우 홍콩 팬미팅, 예매 시작과 동시에 전석 매진",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296985"
-    },
-    {
-     "title": "변우석, 서울서 앵콜 팬미팅…선예매 전석 매진",
-     "link": "https://www.xportsnews.com/article/2227097"
-    },
-    {
-     "title": "변우석, 서울 앵콜 팬미팅 선예매 전석 매진",
-     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5066804"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 50,
-   "spread": true,
-   "score": 80,
-   "reasons": [
-    "확산",
-    "일정 확정",
-    "기사 7건"
    ],
    "important": false
   },
@@ -1800,13 +1748,13 @@
    "important": false
   },
   {
-   "id": "935d843775",
+   "id": "de602e76e7",
    "brand": "삼성전자",
    "ip": null,
    "round": null,
-   "group": "발표",
+   "group": "출시",
    "category": "테크",
-   "title": "[삼성전자] CES 2027서 북미 특화 주방가전…",
+   "title": "[삼성전자] CES 2027",
    "date": "2027-01-04",
    "end": null,
    "first_seen": "2026-12-17",
@@ -1814,39 +1762,38 @@
    "limited": "상시",
    "has_date": true,
    "article_count": 14,
-   "link": "https://www.seoultimes.news/news/article.html?no=2000103625",
+   "link": "https://www.busan.com/view/busan/view.php?code=2026121708181630216",
    "articles": [
     {
-     "title": "삼성전자, CES 2027서 북미 특화 주방가전 신제품 공개…'AI 비전' 기술로...",
-     "link": "https://www.consumernews.co.kr/news/articleView.html?idxno=770776"
+     "title": "[Tech뷰] 삼성전자, 북미 시장 특화 주방가전 선보여",
+     "link": "https://theviewers.co.kr/View.aspx?No=4363570"
     },
     {
-     "title": "삼성전자, 북미 주방가전 시장 정조준…CES서 AI 신제품 공개",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065597015512349"
+     "title": "[전자는 지금] 삼성전자, CES 2027서 북미 특화 주방가전 선보여 外",
+     "link": "https://dealsite.co.kr/articles/174855"
     },
     {
-     "title": "삼성·LG전자, 'CES 2027'서 AI 기술 적용 신제품 공개",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369150"
+     "title": "삼성전자, ‘CES 2027’서 ‘북미 맞춤형 주방가전’ 선보인다",
+     "link": "https://www.viva100.com/article/20261217500647"
     },
     {
-     "title": "삼성전자, 북미 맞춤형 주방가전 확대…CES 2027서 신제품 공개",
-     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330434"
+     "title": "삼성전자, CES 2027서 북미 특화 주방가전 선보여",
+     "link": "https://www.betanews.net/article/view/beta202612170047"
     },
     {
-     "title": "삼성전자, 북미 주방가전 공략…CES서 AI 신제품 공개",
-     "link": "https://www.metroseoul.co.kr/article/20261217500718"
+     "title": "삼성전자 CES 2027서 북미 특화 주방가전 선보인다 : AI가 보관 목록 관...",
+     "link": "https://www.huffingtonpost.kr/article/262992"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
    "recent_articles": 0,
-   "signal": 40,
+   "signal": 25,
    "spread": false,
-   "score": 89,
+   "score": 74,
    "reasons": [
     "대형 IP·유통",
-    "대형 발표회",
     "테크",
     "일정 확정",
     "기사 14건"
