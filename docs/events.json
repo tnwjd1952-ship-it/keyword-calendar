@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T09:41:50+09:00",
+ "updated_at": "2026-12-20T10:44:15+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -8,15 +8,6 @@
  "trending": [
   {
    "rank": 1,
-   "keyword": "롯데리아 리아 불고기 레드·두툼…",
-   "change": "up",
-   "diff": 1,
-   "articles": 13,
-   "link": "https://www.econovill.com/news/articleView.html?idxno=761406",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A1%AF%EB%8D%B0%EB%A6%AC%EC%95%84%20%EB%A6%AC%EC%95%84%20%EB%B6%88%EA%B3%A0%EA%B8%B0%20%EB%A0%88%EB%93%9C%C2%B7%EB%91%90%ED%88%BC%E2%80%A6"
-  },
-  {
-   "rank": 2,
    "keyword": "신세계 신면세일",
    "change": "up",
    "diff": 1,
@@ -25,7 +16,7 @@
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%8B%A0%EC%84%B8%EA%B3%84%20%EC%8B%A0%EB%A9%B4%EC%84%B8%EC%9D%BC"
   },
   {
-   "rank": 3,
+   "rank": 2,
    "keyword": "세븐일레븐 마키키",
    "change": "up",
    "diff": 1,
@@ -34,37 +25,46 @@
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90%20%EB%A7%88%ED%82%A4%ED%82%A4"
   },
   {
-   "rank": 4,
-   "keyword": "매진 아이브 전석",
+   "rank": 3,
+   "keyword": "매진 아이브 매진",
    "change": "new",
    "diff": 0,
    "articles": 10,
    "link": "http://www.breaknews.com/1261234",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20%EC%95%84%EC%9D%B4%EB%B8%8C%20%EC%A0%84%EC%84%9D"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20%EC%95%84%EC%9D%B4%EB%B8%8C%20%EB%A7%A4%EC%A7%84"
+  },
+  {
+   "rank": 4,
+   "keyword": "롯데리아 리아 불고기 레드·두툼…",
+   "change": "down",
+   "diff": 3,
+   "articles": 8,
+   "link": "https://www.econovill.com/news/articleView.html?idxno=761406",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A1%AF%EB%8D%B0%EB%A6%AC%EC%95%84%20%EB%A6%AC%EC%95%84%20%EB%B6%88%EA%B3%A0%EA%B8%B0%20%EB%A0%88%EB%93%9C%C2%B7%EB%91%90%ED%88%BC%E2%80%A6"
   },
   {
    "rank": 5,
    "keyword": "아모레퍼시픽 오리지널 컬렉션 금목서…",
-   "change": "up",
-   "diff": 1,
-   "articles": 9,
+   "change": "same",
+   "diff": 0,
+   "articles": 8,
    "link": "https://www.thepowernews.co.kr/view.php?ud=202612171107295322de3f0aa1be_7",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%95%84%EB%AA%A8%EB%A0%88%ED%8D%BC%EC%8B%9C%ED%94%BD%20%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90%20%EC%BB%AC%EB%A0%89%EC%85%98%20%EA%B8%88%EB%AA%A9%EC%84%9C%E2%80%A6"
   },
   {
    "rank": 6,
-   "keyword": "삼성전자 북미 주방가전",
+   "keyword": "스타벅스 리치 밀크 카페 라떼",
    "change": "up",
-   "diff": 1,
+   "diff": 3,
    "articles": 6,
-   "link": "https://www.busan.com/view/busan/view.php?code=2026121708181630216",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%B6%81%EB%AF%B8%20%EC%A3%BC%EB%B0%A9%EA%B0%80%EC%A0%84"
+   "link": "https://www.asiatime.co.kr/article/20261220500002",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%8A%A4%ED%83%80%EB%B2%85%EC%8A%A4%20%EB%A6%AC%EC%B9%98%20%EB%B0%80%ED%81%AC%20%EC%B9%B4%ED%8E%98%20%EB%9D%BC%EB%96%BC"
   },
   {
    "rank": 7,
    "keyword": "버거킹 신메뉴 성수",
-   "change": "up",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 6,
    "link": "https://www.slist.kr/news/articleView.html?idxno=790717",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%B2%84%EA%B1%B0%ED%82%B9%20%EC%8B%A0%EB%A9%94%EB%89%B4%20%EC%84%B1%EC%88%98"
@@ -72,25 +72,25 @@
   {
    "rank": 8,
    "keyword": "페스티벌 세븐나이츠 페스티벌",
-   "change": "up",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 6,
    "link": "https://gamefocus.co.kr/detail.php?number=181428",
    "search": "https://search.naver.com/search.naver?where=news&query=%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20%EC%84%B8%EB%B8%90%EB%82%98%EC%9D%B4%EC%B8%A0%20%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C"
   },
   {
    "rank": 9,
-   "keyword": "스타벅스 리치 밀크 카페 라떼",
-   "change": "new",
-   "diff": 0,
-   "articles": 4,
-   "link": "https://www.asiatime.co.kr/article/20261220500002",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%8A%A4%ED%83%80%EB%B2%85%EC%8A%A4%20%EB%A6%AC%EC%B9%98%20%EB%B0%80%ED%81%AC%20%EC%B9%B4%ED%8E%98%20%EB%9D%BC%EB%96%BC"
+   "keyword": "삼성전자 북미 주방가전",
+   "change": "down",
+   "diff": 3,
+   "articles": 5,
+   "link": "https://www.busan.com/view/busan/view.php?code=2026121708181630216",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%B6%81%EB%AF%B8%20%EC%A3%BC%EB%B0%A9%EA%B0%80%EC%A0%84"
   },
   {
    "rank": 10,
    "keyword": "디즈니 어벤져스: 둠스데이",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 4,
    "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=6992",
@@ -99,22 +99,34 @@
  ],
  "events": [
   {
-   "id": "7e978f205d",
+   "id": "90d230c393",
    "brand": "삼성전자",
    "ip": null,
    "round": null,
    "group": "발표",
    "category": "테크",
-   "title": "[삼성전자] CES 2027서 '비스포크 AI 키…",
+   "title": "[삼성전자] 비스포크 AI 콤보",
    "date": "2026-12-13",
    "end": null,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-20",
    "limited": "상시",
    "has_date": false,
-   "article_count": 9,
+   "article_count": 12,
    "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=275743",
    "articles": [
+    {
+     "title": "삼성전자, CES 2027서 ‘비스포크 AI 콤보’ 신제품 공개… 고급 의류 관...",
+     "link": "https://biz.chosun.com/it-science/ict/2026/12/20/EZHTJD72Z5EIHNRQ3PKLAUSX3A/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+    },
+    {
+     "title": "삼성전자, '비스포크 AI 콤보' 신제품 공개...고급·기능성 의류 관리 기...",
+     "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=276896"
+    },
+    {
+     "title": "\"옷감 손상 최소화\"...삼성전자, CES서 '비스포크 AI 콤보' 신제품 공개",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322414"
+    },
     {
      "title": "떨어진 식재료 알아서 제안해준다…삼성 ‘AI 냉장고’ 신제품 공개",
      "link": "https://www.sedaily.com/article/20127799?ref=naver"
@@ -122,39 +134,27 @@
     {
      "title": "삼성 702L 냉장고·LG 로봇 얼굴…CES 신제품 공개",
      "link": "https://www.cstimes.com/news/articleView.html?idxno=731856"
-    },
-    {
-     "title": "삼성전자, CES 2027서 '비스포크 AI 냉장고' 신제품 공개…용량 더 커진...",
-     "link": "https://view.asiae.co.kr/article/2026121310191547755"
-    },
-    {
-     "title": "삼성전자, CES 2027서 '비스포크 AI 키친핏 냉장고' 신제품 공개",
-     "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=275743"
-    },
-    {
-     "title": "삼성전자, 단열 기술 진화 앞세워 '702L급 키친핏 냉장고' 신제품 공개",
-     "link": "http://www.popcornnews.net/news/articleView.html?idxno=143875"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 1,
+   "recent_articles": 3,
    "signal": 30,
    "spread": false,
-   "score": 73,
+   "score": 77,
    "reasons": [
     "대형 IP·유통",
     "대형 발표회",
     "테크",
-    "기사 9건"
+    "기사 12건"
    ],
    "trend": {
     "latest": 58.59,
     "baseline": 54.85,
     "ratio": 1.07
    },
-   "important": false
+   "important": true
   },
   {
    "id": "fb10bb492a",
@@ -271,13 +271,13 @@
    "important": true
   },
   {
-   "id": "e12bc3c5a4",
-   "brand": "문별",
+   "id": "82461e2543",
+   "brand": "홍콩",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[문별] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
+   "title": "[홍콩] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
    "date": "2026-12-14",
    "end": null,
    "first_seen": "2026-12-09",
@@ -562,7 +562,7 @@
    "last_seen": "2026-12-16",
    "limited": "상시",
    "has_date": false,
-   "article_count": 10,
+   "article_count": 14,
    "link": "http://www.osen.co.kr/article/G1112923944",
    "articles": [
     {
@@ -592,9 +592,9 @@
    "recent_articles": 0,
    "signal": 0,
    "spread": false,
-   "score": 35,
+   "score": 39,
    "reasons": [
-    "기사 10건"
+    "기사 14건"
    ],
    "important": false
   },
@@ -682,7 +682,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 13,
+   "recent_articles": 8,
    "signal": 65,
    "spread": true,
    "score": 105,
@@ -740,7 +740,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 9,
+   "recent_articles": 8,
    "signal": 55,
    "spread": true,
    "score": 98,
@@ -758,57 +758,60 @@
    "important": false
   },
   {
-   "id": "15937c689f",
-   "brand": null,
-   "ip": "디즈니",
+   "id": "499a7ecbef",
+   "brand": "스타벅스",
+   "ip": null,
    "round": null,
    "group": "출시",
-   "category": "캐릭터",
-   "title": "[디즈니] 어벤져스: 둠스데이",
+   "category": "유통·식음료",
+   "title": "[스타벅스] 리치 밀크 카페 라떼",
    "date": "2026-12-17",
    "end": null,
-   "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
-   "limited": "수량한정",
-   "has_date": false,
-   "article_count": 4,
-   "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=6992",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 6,
+   "link": "https://www.asiatime.co.kr/article/20261220500002",
    "articles": [
     {
-     "title": "아웃백-디즈니 협업 '어벤져스: 둠스데이' 한정판 굿즈 눈길… 희소성과...",
-     "link": "http://www.queen.co.kr/news/articleView.html?idxno=468119"
+     "title": "스타벅스 '리치 밀크 라떼' 출시 3일 만에 15만 잔 판매",
+     "link": "https://www.ajunews.com/view/20261220101458678"
     },
     {
-     "title": "아웃백, 디즈니와 협업 확대…'어벤져스: 둠스데이' 한정 굿즈 출시",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=157415"
+     "title": "스타벅스 '리치 밀크 카페 라떼', 출시 3일 만에 15만 잔 판매",
+     "link": "http://www.breaknews.com/1261944"
     },
     {
-     "title": "아웃백, 디즈니코리아와 '어벤져스: 둠스데이' 세 번째 협업 굿즈 출시",
-     "link": "https://www.pointe.co.kr/news/articleView.html?idxno=89461"
+     "title": "스타벅스 '리치 밀크 카페 라떼', 출시 첫날 전국 판매량 3위",
+     "link": "https://www.news1.kr/industry/distribution/6392620"
     },
     {
-     "title": "아웃백, 디즈니코리아 협업 '어벤져스: 둠스데이' 새 테마 굿즈 출시",
-     "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=6992"
+     "title": "스타벅스 ‘리치 밀크 카페 라떼’ 흥행…출시 3일 만에 15만잔 판매",
+     "link": "https://www.asiatime.co.kr/article/20261220500002"
+    },
+    {
+     "title": "스타벅스 ‘리치 밀크 카페 라떼’, 출시 3일 만에 15만 잔 돌파",
+     "link": "https://www.viva100.com/article/20261220500065"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 4,
-   "signal": 45,
-   "spread": false,
-   "score": 78,
+   "recent_articles": 6,
+   "signal": 65,
+   "spread": true,
+   "score": 93,
    "reasons": [
-    "콜라보",
-    "한정",
+    "확산",
     "대형 IP·유통",
-    "캐릭터",
-    "기사 4건"
+    "일정 확정",
+    "기사 6건"
    ],
    "trend": {
-    "latest": 1.7,
-    "baseline": 1.98,
-    "ratio": 0.86
+    "latest": 28.63,
+    "baseline": 27.02,
+    "ratio": 1.06
    },
    "important": false
   },
@@ -1147,57 +1150,58 @@
    "ongoing": true
   },
   {
-   "id": "499a7ecbef",
-   "brand": "스타벅스",
+   "id": "0cf90e1ad1",
+   "brand": "맘스터치",
    "ip": null,
    "round": null,
    "group": "출시",
    "category": "유통·식음료",
-   "title": "[스타벅스] 리치 밀크 카페 라떼",
-   "date": "2026-12-20",
-   "end": null,
-   "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 4,
-   "link": "https://www.asiatime.co.kr/article/20261220500002",
+   "title": "[맘스터치] 블루 아카이브",
+   "date": "2026-12-01",
+   "end": "2026-12-27",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "limited": "수량한정",
+   "has_date": true,
+   "article_count": 7,
+   "link": "https://theviewers.co.kr/View.aspx?No=4337086",
    "articles": [
     {
-     "title": "스타벅스 '리치 밀크 카페 라떼', 출시 첫날 전국 판매량 3위",
-     "link": "https://www.news1.kr/industry/distribution/6392620"
+     "title": "맘스터치, 블루 아카이브와 네 번째 협업…크리스마스 한정 굿즈 선보여",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065615871653912"
     },
     {
-     "title": "스타벅스 ‘리치 밀크 카페 라떼’ 흥행…출시 3일 만에 15만잔 판매",
-     "link": "https://www.asiatime.co.kr/article/20261220500002"
+     "title": "게임 팬심 잡는 맘스터치…블루 아카이브와 네 번째 협업",
+     "link": "https://www.sportsseoul.com/news/read/1653472?ref=naver"
     },
     {
-     "title": "스타벅스 ‘리치 밀크 카페 라떼’, 출시 3일 만에 15만 잔 돌파",
-     "link": "https://www.viva100.com/article/20261220500065"
+     "title": "아크릴 스탠드·LED 무드등·코롯토까지…맘스터치 블루 아카이브 협업...",
+     "link": "https://www.wikitree.co.kr/articles/1179302"
     },
     {
-     "title": "스타벅스 '리치 밀크 카페 라떼' 출시 3일 만에 15만잔 판매",
-     "link": "https://www.etnews.com/20261220000009"
+     "title": "맘스터치, '블루 아카이브'와 네 번째 협업…크리스마스 한정판 굿즈 출...",
+     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90548"
+    },
+    {
+     "title": "맘스터치, 블루 아카이브 네 번째 협업…캐릭터 굿즈 4종 선보여",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141127"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 4,
-   "signal": 55,
-   "spread": true,
-   "score": 78,
+   "recent_articles": 0,
+   "signal": 40,
+   "spread": false,
+   "score": 70,
    "reasons": [
-    "확산",
-    "대형 IP·유통",
-    "기사 4건"
+    "콜라보",
+    "한정",
+    "일정 확정",
+    "기사 7건"
    ],
-   "trend": {
-    "latest": 28.63,
-    "baseline": 27.02,
-    "ratio": 1.06
-   },
-   "important": false
+   "important": false,
+   "ongoing": true
   },
   {
    "id": "86a635708b",
@@ -1346,13 +1350,13 @@
    "important": false
   },
   {
-   "id": "41fdd06916",
-   "brand": "겨울왕국",
+   "id": "9576c4aa9b",
+   "brand": "마지막",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[겨울왕국] 겨울왕국",
+   "title": "[마지막] 겨울왕국",
    "date": "2026-12-23",
    "end": "2027-03-01",
    "first_seen": "2026-12-14",
@@ -1734,7 +1738,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 6,
+   "recent_articles": 5,
    "signal": 25,
    "spread": false,
    "score": 74,
@@ -1981,13 +1985,13 @@
    "important": true
   },
   {
-   "id": "38f9c97386",
-   "brand": "가오슝",
+   "id": "1a3944553b",
+   "brand": "매진",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[가오슝] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
+   "title": "[매진] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
    "date": "2027-01-13",
    "end": null,
    "first_seen": "2026-12-17",
@@ -2016,28 +2020,29 @@
    "recent_articles": 3,
    "signal": 65,
    "spread": true,
-   "score": 85,
+   "score": 105,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건"
+    "기사 3건",
+    "후속 차수"
    ],
    "trend": {
-    "latest": 8.45,
-    "baseline": 14.92,
-    "ratio": 0.57
+    "latest": 0.01,
+    "baseline": 0.02,
+    "ratio": 0.03
    },
    "important": false
   },
   {
-   "id": "a75da9c08e",
-   "brand": "말레이시아",
+   "id": "216777c3f6",
+   "brand": "키라스",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[말레이시아] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[키라스] 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -2073,11 +2078,6 @@
     "일정 확정",
     "기사 3건"
    ],
-   "trend": {
-    "latest": 16.37,
-    "baseline": 18.14,
-    "ratio": 0.9
-   },
    "important": false
   }
  ]
