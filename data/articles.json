@@ -1,7 +1,31 @@
 {
- "updated_at": "2026-12-20T22:47:50+09:00",
- "count": 14551,
+ "updated_at": "2026-12-20T23:43:22+09:00",
+ "count": 14553,
  "articles": [
+  {
+   "title": "글로벌 매출 70% 이상이 PC인데… 엘리멘타 '실버 팰리스', 첫 주말 국내...",
+   "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229349",
+   "published_at": "2026-12-20T23:28:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "팝업스토어 오픈 예정",
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-20T23:43:22+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "현대차그룹 10조원 AI 투자…車 경쟁력, 생산서 학습으로",
+   "link": "https://sateconomy.co.kr/news/view/1065619691445263",
+   "published_at": "2026-12-20T23:00:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-20T23:43:22+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "삼성전자, 세탁건조기 기능 확장… 고급 의류 세탁·발수 성능 복원",
    "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46557",
