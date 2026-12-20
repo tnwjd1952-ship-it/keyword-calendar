@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T20:01:01+09:00",
+ "updated_at": "2026-12-20T20:34:52+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -11,7 +11,7 @@
    "keyword": "스타벅스 리치 밀크 카페 라떼",
    "change": "same",
    "diff": 0,
-   "articles": 15,
+   "articles": 16,
    "link": "https://www.asiatime.co.kr/article/20261220500002",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%8A%A4%ED%83%80%EB%B2%85%EC%8A%A4%20%EB%A6%AC%EC%B9%98%20%EB%B0%80%ED%81%AC%20%EC%B9%B4%ED%8E%98%20%EB%9D%BC%EB%96%BC"
   },
@@ -271,13 +271,13 @@
    "important": true
   },
   {
-   "id": "82461e2543",
-   "brand": "홍콩",
+   "id": "e12bc3c5a4",
+   "brand": "문별",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[홍콩] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
+   "title": "[문별] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
    "date": "2026-12-14",
    "end": null,
    "first_seen": "2026-12-09",
@@ -562,7 +562,7 @@
    "last_seen": "2026-12-16",
    "limited": "상시",
    "has_date": false,
-   "article_count": 10,
+   "article_count": 14,
    "link": "http://www.osen.co.kr/article/G1112923944",
    "articles": [
     {
@@ -592,9 +592,9 @@
    "recent_articles": 0,
    "signal": 0,
    "spread": false,
-   "score": 35,
+   "score": 39,
    "reasons": [
-    "기사 10건"
+    "기사 14건"
    ],
    "important": false
   },
@@ -655,9 +655,13 @@
    "last_seen": "2026-12-20",
    "limited": "상시",
    "has_date": true,
-   "article_count": 15,
+   "article_count": 16,
    "link": "https://www.asiatime.co.kr/article/20261220500002",
    "articles": [
+    {
+     "title": "출시 첫날 판매량 3위…스타벅스, ‘리치 밀크 카페 라떼’ 돌풍",
+     "link": "https://www.ddaily.co.kr/page/view/2026122020004497362"
+    },
     {
      "title": "스타벅스, ‘리치 밀크 카페 라떼’ 출시",
      "link": "https://sports.donga.com/economy/article/all/20261220/135231005/1"
@@ -673,16 +677,12 @@
     {
      "title": "스타벅스 ‘리치 밀크 카페 라떼’, 출시 3일 만에 15만잔 판매",
      "link": "https://www.metroseoul.co.kr/article/20261220500347"
-    },
-    {
-     "title": "스타벅스 ‘리치 밀크 카페 라떼’ 돌풍…출시 3일 만에 15만잔 판매",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=202612201323022365de3f0aa1be_7"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 15,
+   "recent_articles": 16,
    "signal": 65,
    "spread": true,
    "score": 105,
@@ -690,7 +690,7 @@
     "확산",
     "대형 IP·유통",
     "일정 확정",
-    "기사 15건"
+    "기사 16건"
    ],
    "trend": {
     "latest": 28.63,
@@ -1439,13 +1439,13 @@
    "important": false
   },
   {
-   "id": "b02dd04a84",
-   "brand": "크리스마스",
+   "id": "60d25c53fc",
+   "brand": "양준일",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
+   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
    "date": "2026-12-25",
    "end": null,
    "first_seen": "2026-11-17",
@@ -1695,13 +1695,13 @@
    "important": false
   },
   {
-   "id": "ac238f39db",
-   "brand": "키즈",
+   "id": "392c230eaa",
+   "brand": "스트레이",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -1745,11 +1745,6 @@
     "일정 확정",
     "기사 14건"
    ],
-   "trend": {
-    "latest": 1.7,
-    "baseline": 1.68,
-    "ratio": 1.01
-   },
    "important": true
   },
   {
