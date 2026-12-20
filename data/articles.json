@@ -1,7 +1,53 @@
 {
- "updated_at": "2026-12-21T03:42:13+09:00",
- "count": 14572,
+ "updated_at": "2026-12-21T04:36:01+09:00",
+ "count": 14580,
  "articles": [
+  {
+   "title": "“와, 최애 캐릭터다” 5000원의 도파민… 가챠에 빠진 2030",
+   "link": "https://www.donga.com/news/Society/article/all/20261221/135235261/2",
+   "published_at": "2026-12-21T04:32:00+09:00",
+   "queries": [
+    "해피밀 출시"
+   ],
+   "collected_at": "2026-12-21T04:36:01+09:00",
+   "event_start": "2026-12-28",
+   "event_end": null
+  },
+  {
+   "title": "뉴욕 직관의 대안이지만, '맥더프'는 사라졌다… 한국 온 뮤지컬 '해밀...",
+   "link": "https://www.hankookilbo.com/news/article/A2026121922520002882?did=NA",
+   "published_at": "2026-12-21T04:30:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-21T04:36:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "샤브올데이, '나폴리 맛피아'와 만든 겨울 신메뉴 주목 받아…'19일만에...",
+   "link": "http://www.bizwnews.com/news/articleView.html?idxno=155733",
+   "published_at": "2026-12-21T04:28:00+09:00",
+   "queries": [
+    "신메뉴 출시"
+   ],
+   "collected_at": "2026-12-21T04:36:01+09:00",
+   "event_start": null,
+   "event_end": "2027-01-14"
+  },
+  {
+   "title": "[권오용의 행복한 경영 이야기] 경제도 살리고 기부도 활성화하는 기빙...",
+   "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891380",
+   "published_at": "2026-12-21T04:00:00+09:00",
+   "queries": [
+    "블랙프라이데이",
+    "쇼핑 축제",
+    "코리아세일페스타"
+   ],
+   "collected_at": "2026-12-21T04:36:01+09:00",
+   "event_start": "2026-11-27",
+   "event_end": null
+  },
   {
    "title": "봉신계획 이후 등장한 새로운 강적! '봉신연의 리저렉션', 후지사키 류가...",
    "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229356",
@@ -3139,6 +3185,17 @@
    "event_end": null
   },
   {
+   "title": "\"출시 첫날부터 3위\"…스벅 '리치 밀크 라떼' 사흘 만에 15만잔 돌파",
+   "link": "https://www.mt.co.kr/living/2026/12/21/2026122009374369339",
+   "published_at": "2026-12-20T10:45:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-21T04:36:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
    "title": "[포토] 신세계 강남점에 빵 좋아하는 빵고미 굿즈가 '풍성'",
    "link": "https://www.econovill.com/news/articleView.html?idxno=761581",
    "published_at": "2026-12-20T10:44:00+09:00",
@@ -3937,6 +3994,29 @@
    "event_end": null
   },
   {
+   "title": "고급 의류도 집에서 세탁..삼성전자 '비스포크 AI 콤보' 신모델 공개",
+   "link": "https://www.mt.co.kr/industry/2026/12/21/2026122009005370904",
+   "published_at": "2026-12-20T10:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-21T04:36:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "LG전자 16형 노트북 '1㎏의 벽' 깼다..CES서 신제품 공개",
+   "link": "https://www.mt.co.kr/industry/2026/12/21/2026122009385271601",
+   "published_at": "2026-12-20T10:00:00+09:00",
+   "queries": [
+    "LG전자 신제품 공개",
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-21T04:36:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
    "title": "단종 앞두고 귀해진 사이버트럭…중고 가격이 신차 추월",
    "link": "https://www.sentv.co.kr/article/view/sentv202612200013",
    "published_at": "2026-12-20T09:58:00+09:00",
@@ -4519,6 +4599,17 @@
     "신차 공개"
    ],
    "collected_at": "2026-12-20T08:26:14+09:00",
+   "event_start": "2026-12-02",
+   "event_end": null
+  },
+  {
+   "title": "한라공조 팔았던 美기업…행동주의 펀드에 피습에 주가급등 조짐",
+   "link": "https://www.mt.co.kr/stock/2026/12/21/2026121923021455271",
+   "published_at": "2026-12-20T08:19:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-21T04:36:01+09:00",
    "event_start": "2026-12-02",
    "event_end": null
   },
