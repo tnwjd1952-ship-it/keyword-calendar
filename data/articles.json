@@ -1,7 +1,63 @@
 {
- "updated_at": "2026-12-21T00:31:16+09:00",
- "count": 14565,
+ "updated_at": "2026-12-21T01:49:57+09:00",
+ "count": 14570,
  "articles": [
+  {
+   "title": "고물가서 '거지맵' 찾는 청년 현실…9900원 '서울 든든 보울' 나온다",
+   "link": "https://www.apnews.kr/news/articleView.html?idxno=3054421",
+   "published_at": "2026-12-21T01:24:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-21T01:49:57+09:00",
+   "event_start": "2027-01-04",
+   "event_end": "2027-01-10"
+  },
+  {
+   "title": "‘해밀턴’, 힙합으로 본 ‘건국의 아버지’들과 가려진 여성들",
+   "link": "https://www.womennews.co.kr/news/articleView.html?idxno=285918",
+   "published_at": "2026-12-21T01:23:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-21T01:49:57+09:00",
+   "event_start": "2027-01-21",
+   "event_end": null
+  },
+  {
+   "title": "부산서 막 오른 ‘해밀턴’… 힙합 비트로 전하는 미국 건국사",
+   "link": "https://www.kmib.co.kr/article/20261220501200",
+   "published_at": "2026-12-21T01:05:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-21T01:49:57+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "“성탄절에 ‘빵고미’ 만나보세요”",
+   "link": "https://www.donga.com/news/Economy/article/all/20261220/135234104/2",
+   "published_at": "2026-12-21T00:31:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-21T01:49:57+09:00",
+   "event_start": null,
+   "event_end": "2026-12-31"
+  },
+  {
+   "title": "삼성, ‘울-등산복도 집에서 척척’ 세탁건조기 공개… LG, 무게 1kg 미만...",
+   "link": "https://www.donga.com/news/Economy/article/all/20261220/135233587/2",
+   "published_at": "2026-12-21T00:31:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-21T01:49:57+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "국립과학관에서 다채로운 과학체험 즐겨보세요",
    "link": "http://www.ikoreanspirit.com/news/articleView.html?idxno=88882",
