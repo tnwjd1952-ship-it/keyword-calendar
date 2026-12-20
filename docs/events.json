@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T04:37:51+09:00",
+ "updated_at": "2026-12-21T05:48:03+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -213,13 +213,13 @@
    "important": true
   },
   {
-   "id": "82461e2543",
-   "brand": "홍콩",
+   "id": "e12bc3c5a4",
+   "brand": "문별",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[홍콩] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
+   "title": "[문별] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
    "date": "2026-12-14",
    "end": null,
    "first_seen": "2026-12-09",
@@ -1400,13 +1400,13 @@
    "important": false
   },
   {
-   "id": "9576c4aa9b",
-   "brand": "마지막",
+   "id": "4009bc9661",
+   "brand": "뮤지컬",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[마지막] 겨울왕국",
+   "title": "[뮤지컬] 겨울왕국",
    "date": "2026-12-23",
    "end": "2027-03-01",
    "first_seen": "2026-12-14",
@@ -1443,13 +1443,13 @@
    "important": false
   },
   {
-   "id": "60d25c53fc",
-   "brand": "양준일",
+   "id": "b02dd04a84",
+   "brand": "크리스마스",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
+   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
    "date": "2026-12-25",
    "end": null,
    "first_seen": "2026-11-17",
@@ -1699,13 +1699,13 @@
    "important": false
   },
   {
-   "id": "392c230eaa",
-   "brand": "스트레이",
+   "id": "ac238f39db",
+   "brand": "키즈",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -1749,6 +1749,11 @@
     "일정 확정",
     "기사 14건"
    ],
+   "trend": {
+    "latest": 1.7,
+    "baseline": 1.68,
+    "ratio": 1.01
+   },
    "important": true
   },
   {
@@ -2083,13 +2088,13 @@
    "important": true
   },
   {
-   "id": "1a3944553b",
-   "brand": "매진",
+   "id": "38f9c97386",
+   "brand": "가오슝",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
+   "title": "[가오슝] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
    "date": "2027-01-13",
    "end": null,
    "first_seen": "2026-12-17",
@@ -2118,29 +2123,28 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 105,
+   "score": 85,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건",
-    "후속 차수"
+    "기사 3건"
    ],
    "trend": {
-    "latest": 0.01,
-    "baseline": 0.02,
-    "ratio": 0.03
+    "latest": 8.45,
+    "baseline": 14.92,
+    "ratio": 0.57
    },
    "important": false
   },
   {
-   "id": "216777c3f6",
-   "brand": "키라스",
+   "id": "a75da9c08e",
+   "brand": "말레이시아",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키라스] 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[말레이시아] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -2176,6 +2180,11 @@
     "일정 확정",
     "기사 3건"
    ],
+   "trend": {
+    "latest": 16.37,
+    "baseline": 18.14,
+    "ratio": 0.9
+   },
    "important": false
   }
  ]

@@ -1,7 +1,129 @@
 {
- "updated_at": "2026-12-21T04:36:01+09:00",
- "count": 14580,
+ "updated_at": "2026-12-21T05:46:09+09:00",
+ "count": 14591,
  "articles": [
+  {
+   "title": "[핌 포커스] 초대형 흥행작 '해밀턴' 상륙, 부산·경남 공연 거점 확대 ...",
+   "link": "https://www.newspim.com/news/view/20261218000462",
+   "published_at": "2026-12-21T05:39:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-21T05:46:09+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[현장영상] \"대체불가 존재감\"...스트레이 키즈, 올해 마지막 공항 모먼...",
+   "link": "http://www.dispatch.co.kr/2352421",
+   "published_at": "2026-12-21T05:39:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-21T05:46:09+09:00",
+   "event_start": "2027-01-01",
+   "event_end": null
+  },
+  {
+   "title": "상의 탈의부터 청계천 산책까지…BTS 뷔, 소탈 그 자체 '일상 모음' [★...",
+   "link": "https://www.xportsnews.com/article/2230635",
+   "published_at": "2026-12-21T05:37:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-21T05:46:09+09:00",
+   "event_start": "2027-04-28",
+   "event_end": null
+  },
+  {
+   "title": "세탁소 같은 삼성 세탁기… 1㎏ 벽 깬 LG 노트북",
+   "link": "https://www.seoul.co.kr/news/economy/industry/2026/12/21/20261221032005?wlog_tag3=naver",
+   "published_at": "2026-12-21T05:06:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-21T05:46:09+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "“중국차라도 만들어 팔아야”… 자동차 종주국 독일의 눈물",
+   "link": "https://www.seoul.co.kr/news/economy/car/2026/12/21/20261221029002?wlog_tag3=naver",
+   "published_at": "2026-12-21T05:05:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-21T05:46:09+09:00",
+   "event_start": "2026-12-18",
+   "event_end": "2027-01-01"
+  },
+  {
+   "title": "강남구민 누구나 ‘체력왕’",
+   "link": "https://www.seoul.co.kr/news/publicnews/seoul_local/news_seoul/2026/12/21/20261221020003?wlog_tag3=naver",
+   "published_at": "2026-12-21T05:04:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-21T05:46:09+09:00",
+   "event_start": "2027-01-16",
+   "event_end": null
+  },
+  {
+   "title": "마스크팩의 상식 깬 하우스오브비…올영 만나 글로벌 무대로 [사장님 레...",
+   "link": "https://www.etoday.co.kr/news/view/2662256",
+   "published_at": "2026-12-21T05:02:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-21T05:46:09+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "랩 배틀·힙합…눈은 바쁘고 귀는 즐겁다",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01115206645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "published_at": "2026-12-21T05:02:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-21T05:46:09+09:00",
+   "event_start": null,
+   "event_end": "2027-01-16"
+  },
+  {
+   "title": "상시 할인에 무너진 1년의 성적표…나이키, 중국 유통망 5곳으로 줄인다",
+   "link": "https://www.g-enews.com/view.php?ud=202612201421473442fda4f5ab74_1",
+   "published_at": "2026-12-21T05:00:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-21T05:46:09+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "칼바람 대신 ‘실내’로… 올인원 겨울 호캉스의 정석 ‘인스파이어 리...",
+   "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/20/2026122080018.html",
+   "published_at": "2026-12-21T05:00:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-21T05:46:09+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "“우린 종편 안 한다”…MB 퇴짜놨던 신문사, 3년 뒤 벌어진 일",
+   "link": "https://www.joongang.co.kr/article/25489272",
+   "published_at": "2026-12-21T04:56:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-21T05:46:09+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "“와, 최애 캐릭터다” 5000원의 도파민… 가챠에 빠진 2030",
    "link": "https://www.donga.com/news/Society/article/all/20261221/135235261/2",
