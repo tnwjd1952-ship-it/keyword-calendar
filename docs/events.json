@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T02:38:54+09:00",
+ "updated_at": "2026-12-22T03:42:07+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -80,12 +80,12 @@
   },
   {
    "rank": 9,
-   "keyword": "적발 강제 취소",
-   "change": "same",
+   "keyword": "변우석 강제 취소",
+   "change": "new",
    "diff": 0,
    "articles": 7,
    "link": "https://www.mk.co.kr/article/12239281",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%81%EB%B0%9C%20%EA%B0%95%EC%A0%9C%20%EC%B7%A8%EC%86%8C"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%B3%80%EC%9A%B0%EC%84%9D%20%EA%B0%95%EC%A0%9C%20%EC%B7%A8%EC%86%8C"
   },
   {
    "rank": 10,
@@ -338,7 +338,7 @@
    "last_seen": "2026-12-16",
    "limited": "상시",
    "has_date": false,
-   "article_count": 10,
+   "article_count": 14,
    "link": "http://www.osen.co.kr/article/G1112923944",
    "articles": [
     {
@@ -368,20 +368,20 @@
    "recent_articles": 0,
    "signal": 0,
    "spread": false,
-   "score": 35,
+   "score": 39,
    "reasons": [
-    "기사 10건"
+    "기사 14건"
    ],
    "important": false
   },
   {
-   "id": "25614ddb72",
-   "brand": "아이브",
+   "id": "99c6049964",
+   "brand": "KSPO",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아이브] 2027년 KSPO 돔 앙코르 콘서트…",
+   "title": "[KSPO] 아이브, 2027년 KSPO 돔 앙코르 콘서트…",
    "date": "2026-12-16",
    "end": "2026-12-31",
    "first_seen": "2026-12-11",
@@ -1252,13 +1252,13 @@
    "important": false
   },
   {
-   "id": "e331b613cc",
-   "brand": "안효섭",
+   "id": "0c3d3ebca1",
+   "brand": "만에",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[안효섭] 2년 만에 국내 팬미팅 개최",
+   "title": "[만에] 안효섭, 2년 만에 국내 팬미팅 개최",
    "date": "2026-12-23",
    "end": null,
    "first_seen": "2026-12-16",
@@ -1299,13 +1299,13 @@
    "important": false
   },
   {
-   "id": "41fdd06916",
-   "brand": "겨울왕국",
+   "id": "4009bc9661",
+   "brand": "뮤지컬",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[겨울왕국] 겨울왕국",
+   "title": "[뮤지컬] 겨울왕국",
    "date": "2026-12-23",
    "end": "2027-03-01",
    "first_seen": "2026-12-14",
@@ -1342,13 +1342,13 @@
    "important": false
   },
   {
-   "id": "b02dd04a84",
-   "brand": "크리스마스",
+   "id": "60d25c53fc",
+   "brand": "양준일",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
+   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
    "date": "2026-12-25",
    "end": null,
    "first_seen": "2026-11-17",
@@ -1496,13 +1496,13 @@
    "important": true
   },
   {
-   "id": "be30a682e6",
-   "brand": "전석",
+   "id": "f85af2069c",
+   "brand": "매진",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[전석] 변우석, 서울 앙코르 팬미팅도 전석 매진…강력한…",
+   "title": "[매진] 변우석, 서울 앙코르 팬미팅도 전석 매진…강력한…",
    "date": "2026-12-30",
    "end": null,
    "first_seen": "2026-11-13",
@@ -1650,13 +1650,13 @@
    "important": false
   },
   {
-   "id": "392c230eaa",
-   "brand": "스트레이",
+   "id": "ac238f39db",
+   "brand": "키즈",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -1700,6 +1700,11 @@
     "일정 확정",
     "기사 14건"
    ],
+   "trend": {
+    "latest": 2.59,
+    "baseline": 2.25,
+    "ratio": 1.15
+   },
    "important": true
   },
   {
