@@ -1,7 +1,51 @@
 {
- "updated_at": "2026-12-22T03:40:15+09:00",
- "count": 15790,
+ "updated_at": "2026-12-22T04:39:50+09:00",
+ "count": 15796,
  "articles": [
+  {
+   "title": "부산역에 관광기념품 판매점 ‘부산슈퍼’ 오픈",
+   "link": "https://www.donga.com/news/Society/article/all/20261221/135242048/2",
+   "published_at": "2026-12-22T04:33:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-22T04:39:50+09:00",
+   "event_start": "2026-12-21",
+   "event_end": null
+  },
+  {
+   "title": "[패트롤] 광명시-김포시-부천시-시흥시-안양시",
+   "link": "https://www.ekn.kr/web/view.php?key=20261222027366388",
+   "published_at": "2026-12-22T04:12:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-22T04:39:50+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'서든어택' QWER, '탈출전' 사전 등록 열기 올린다…새해 시범 서비스 시...",
+   "link": "https://www.xportsnews.com/article/2230793",
+   "published_at": "2026-12-22T04:00:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-22T04:39:50+09:00",
+   "event_start": "2027-01-01",
+   "event_end": null
+  },
+  {
+   "title": "K-뷰티 매장, 여행지가 된다···몽클로스 한남, 일본 방송서 주목",
+   "link": "https://sports.khan.co.kr/article/202612220353003?pt=nv",
+   "published_at": "2026-12-22T03:54:00+09:00",
+   "queries": [
+    "페스티벌 라인업"
+   ],
+   "collected_at": "2026-12-22T04:39:50+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "같은 카드라도 누가 사용하느냐가 중요하다! 턴제 카드 RPG '트링킷!' 출...",
    "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229403",
@@ -5487,6 +5531,17 @@
    "event_end": null
   },
   {
+   "title": "신세계몰, 연말 행사…\"옷·화장품·리빙 할인전\"",
+   "link": "https://www.mt.co.kr/living/2026/12/22/2026122114262281250",
+   "published_at": "2026-12-21T14:40:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-22T04:39:50+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
    "title": "삼성·SK, 메모리 고점론 '정면돌파'…설비투자·R&D 속도전",
    "link": "https://zdnet.co.kr/view/?no=20261215175353",
    "published_at": "2026-12-21T14:39:00+09:00",
@@ -10566,6 +10621,17 @@
     "월드투어 서울 공연"
    ],
    "collected_at": "2026-12-21T10:09:21+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "LG전자, 상업용 시스템에어컨 '멀티 브이' 정부서 AI 제품·서비스 확인",
+   "link": "https://www.mt.co.kr/industry/2026/12/22/2026122108365925786",
+   "published_at": "2026-12-21T10:00:00+09:00",
+   "queries": [
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-22T04:39:50+09:00",
    "event_start": null,
    "event_end": null
   },
