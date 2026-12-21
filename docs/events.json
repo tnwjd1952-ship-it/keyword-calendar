@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T13:31:07+09:00",
+ "updated_at": "2026-12-21T14:35:15+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -35,21 +35,21 @@
   },
   {
    "rank": 4,
-   "keyword": "세븐일레븐 마키키",
-   "change": "same",
-   "diff": 0,
-   "articles": 11,
-   "link": "https://www.slist.kr/news/articleView.html?idxno=789490",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90%20%EB%A7%88%ED%82%A4%ED%82%A4"
-  },
-  {
-   "rank": 5,
    "keyword": "삼성전자 비스포크 AI 콤보",
-   "change": "same",
-   "diff": 0,
+   "change": "up",
+   "diff": 1,
    "articles": 10,
    "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=275743",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%B9%84%EC%8A%A4%ED%8F%AC%ED%81%AC%20AI%20%EC%BD%A4%EB%B3%B4"
+  },
+  {
+   "rank": 5,
+   "keyword": "세븐일레븐 마키키",
+   "change": "down",
+   "diff": 1,
+   "articles": 7,
+   "link": "https://www.slist.kr/news/articleView.html?idxno=789490",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90%20%EB%A7%88%ED%82%A4%ED%82%A4"
   },
   {
    "rank": 6,
@@ -62,17 +62,17 @@
   },
   {
    "rank": 7,
-   "keyword": "신세계 신면세일",
-   "change": "same",
+   "keyword": "롯데백화점 듀오링고",
+   "change": "new",
    "diff": 0,
    "articles": 6,
-   "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307409",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%8B%A0%EC%84%B8%EA%B3%84%20%EC%8B%A0%EB%A9%B4%EC%84%B8%EC%9D%BC"
+   "link": "https://www.yna.co.kr/view/PYH20261221125200013?input=1196m",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A1%AF%EB%8D%B0%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%93%80%EC%98%A4%EB%A7%81%EA%B3%A0"
   },
   {
    "rank": 8,
    "keyword": "페스티벌 2026 던파 페스티벌",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 5,
    "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307519",
@@ -81,8 +81,8 @@
   {
    "rank": 9,
    "keyword": "CU 리센느 먹거리",
-   "change": "down",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 5,
    "link": "https://www.dailian.co.kr/news/view/1729479/?sc=Naver",
    "search": "https://search.naver.com/search.naver?where=news&query=CU%20%EB%A6%AC%EC%84%BC%EB%8A%90%20%EB%A8%B9%EA%B1%B0%EB%A6%AC"
@@ -90,8 +90,8 @@
   {
    "rank": 10,
    "keyword": "LG전자 1kg 벽",
-   "change": "down",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 5,
    "link": "https://www.mt.co.kr/industry/2026/12/20/2026122009385271601",
    "search": "https://search.naver.com/search.naver?where=news&query=LG%EC%A0%84%EC%9E%90%201kg%20%EB%B2%BD"
@@ -504,7 +504,7 @@
    "last_seen": "2026-12-16",
    "limited": "상시",
    "has_date": false,
-   "article_count": 10,
+   "article_count": 14,
    "link": "http://www.osen.co.kr/article/G1112923944",
    "articles": [
     {
@@ -534,20 +534,20 @@
    "recent_articles": 0,
    "signal": 0,
    "spread": false,
-   "score": 35,
+   "score": 39,
    "reasons": [
-    "기사 10건"
+    "기사 14건"
    ],
    "important": false
   },
   {
-   "id": "25614ddb72",
-   "brand": "아이브",
+   "id": "99c6049964",
+   "brand": "KSPO",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아이브] 2027년 KSPO 돔 앙코르 콘서트…",
+   "title": "[KSPO] 아이브, 2027년 KSPO 돔 앙코르 콘서트…",
    "date": "2026-12-16",
    "end": "2026-12-31",
    "first_seen": "2026-12-11",
@@ -798,7 +798,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 11,
+   "recent_articles": 7,
    "signal": 50,
    "spread": false,
    "score": 90,
@@ -1260,13 +1260,13 @@
    "important": false
   },
   {
-   "id": "0c3d3ebca1",
-   "brand": "만에",
+   "id": "e331b613cc",
+   "brand": "안효섭",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[만에] 안효섭, 2년 만에 국내 팬미팅 개최",
+   "title": "[안효섭] 2년 만에 국내 팬미팅 개최",
    "date": "2026-12-23",
    "end": null,
    "first_seen": "2026-12-16",
@@ -1307,13 +1307,13 @@
    "important": false
   },
   {
-   "id": "4009bc9661",
-   "brand": "뮤지컬",
+   "id": "9576c4aa9b",
+   "brand": "마지막",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[뮤지컬] 겨울왕국",
+   "title": "[마지막] 겨울왕국",
    "date": "2026-12-23",
    "end": "2027-03-01",
    "first_seen": "2026-12-14",
@@ -1504,13 +1504,65 @@
    "important": true
   },
   {
-   "id": "f85af2069c",
+   "id": "5a67ae7e29",
    "brand": "매진",
+   "ip": null,
+   "round": null,
+   "group": "티켓팅",
+   "category": "공연·티켓",
+   "title": "[매진] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
+   "date": "2026-12-30",
+   "end": null,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-12",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 7,
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296372",
+   "articles": [
+    {
+     "title": "몬스타엑스 기현, 너무 겸손했네…팬미팅 선예매로 ‘전석 매진’ [종합...",
+     "link": "https://sports.donga.com/ent/article/all/20261212/135188007/1"
+    },
+    {
+     "title": "김재원, 연말 팬미팅 예매 오픈 직후 전석 매진",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612110192"
+    },
+    {
+     "title": "박시우 홍콩 팬미팅, 예매 시작과 동시에 전석 매진",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296985"
+    },
+    {
+     "title": "변우석, 서울서 앵콜 팬미팅…선예매 전석 매진",
+     "link": "https://www.xportsnews.com/article/2227097"
+    },
+    {
+     "title": "변우석, 서울 앵콜 팬미팅 선예매 전석 매진",
+     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5066804"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 0,
+   "signal": 50,
+   "spread": true,
+   "score": 80,
+   "reasons": [
+    "확산",
+    "일정 확정",
+    "기사 7건"
+   ],
+   "important": false
+  },
+  {
+   "id": "be30a682e6",
+   "brand": "전석",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] 변우석, 서울 앙코르 팬미팅도 전석 매진…강력한…",
+   "title": "[전석] 변우석, 서울 앙코르 팬미팅도 전석 매진…강력한…",
    "date": "2026-12-30",
    "end": null,
    "first_seen": "2026-11-13",
@@ -1547,12 +1599,11 @@
    "recent_articles": 0,
    "signal": 50,
    "spread": true,
-   "score": 96,
+   "score": 76,
    "reasons": [
     "확산",
     "일정 확정",
-    "기사 5건",
-    "후속 차수"
+    "기사 5건"
    ],
    "important": false
   },
@@ -1606,13 +1657,13 @@
    "important": false
   },
   {
-   "id": "ac238f39db",
-   "brand": "키즈",
+   "id": "392c230eaa",
+   "brand": "스트레이",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -1656,11 +1707,6 @@
     "일정 확정",
     "기사 14건"
    ],
-   "trend": {
-    "latest": 2.59,
-    "baseline": 2.25,
-    "ratio": 1.15
-   },
    "important": true
   },
   {
@@ -2099,13 +2145,13 @@
    "important": true
   },
   {
-   "id": "1a3944553b",
-   "brand": "매진",
+   "id": "38f9c97386",
+   "brand": "가오슝",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
+   "title": "[가오슝] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
    "date": "2027-01-13",
    "end": null,
    "first_seen": "2026-12-17",
@@ -2134,29 +2180,28 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 105,
+   "score": 85,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건",
-    "후속 차수"
+    "기사 3건"
    ],
    "trend": {
-    "latest": 0.01,
-    "baseline": 0.02,
-    "ratio": 0.02
+    "latest": 0.12,
+    "baseline": 0.2,
+    "ratio": 0.24
    },
    "important": false
   },
   {
-   "id": "95e390cf76",
-   "brand": "매진",
+   "id": "a75da9c08e",
+   "brand": "말레이시아",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[말레이시아] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -2185,19 +2230,13 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 105,
+   "score": 85,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건",
-    "후속 차수"
+    "기사 3건"
    ],
-   "trend": {
-    "latest": 0.01,
-    "baseline": 0.02,
-    "ratio": 0.02
-   },
    "important": false
   },
   {
