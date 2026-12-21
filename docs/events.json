@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T19:49:11+09:00",
+ "updated_at": "2026-12-21T20:43:44+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -80,12 +80,12 @@
   },
   {
    "rank": 9,
-   "keyword": "변우석 변우석 적발",
-   "change": "same",
+   "keyword": "적발 강제 취소",
+   "change": "new",
    "diff": 0,
-   "articles": 6,
+   "articles": 7,
    "link": "https://www.mk.co.kr/article/12239281",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%B3%80%EC%9A%B0%EC%84%9D%20%EB%B3%80%EC%9A%B0%EC%84%9D%20%EC%A0%81%EB%B0%9C"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%81%EB%B0%9C%20%EA%B0%95%EC%A0%9C%20%EC%B7%A8%EC%86%8C"
   },
   {
    "rank": 10,
@@ -504,7 +504,7 @@
    "last_seen": "2026-12-16",
    "limited": "상시",
    "has_date": false,
-   "article_count": 10,
+   "article_count": 14,
    "link": "http://www.osen.co.kr/article/G1112923944",
    "articles": [
     {
@@ -534,9 +534,9 @@
    "recent_articles": 0,
    "signal": 0,
    "spread": false,
-   "score": 35,
+   "score": 39,
    "reasons": [
-    "기사 10건"
+    "기사 14건"
    ],
    "important": false
   },
@@ -798,7 +798,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 2,
+   "recent_articles": 0,
    "signal": 50,
    "spread": false,
    "score": 90,
@@ -1313,13 +1313,13 @@
    "important": false
   },
   {
-   "id": "0c3d3ebca1",
-   "brand": "만에",
+   "id": "e331b613cc",
+   "brand": "안효섭",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[만에] 안효섭, 2년 만에 국내 팬미팅 개최",
+   "title": "[안효섭] 2년 만에 국내 팬미팅 개최",
    "date": "2026-12-23",
    "end": null,
    "first_seen": "2026-12-16",
@@ -1610,22 +1610,26 @@
    "important": false
   },
   {
-   "id": "4fdfba333a",
-   "brand": "변우석",
+   "id": "c9380763a7",
+   "brand": "적발",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[변우석] 사전 안내 없이 강제 취소",
+   "title": "[적발] 사전 안내 없이 강제 취소",
    "date": "2026-12-30",
    "end": null,
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
    "limited": "상시",
    "has_date": true,
-   "article_count": 6,
+   "article_count": 7,
    "link": "https://www.mk.co.kr/article/12239281",
    "articles": [
+    {
+     "title": "변우석 팬미팅 티켓 부정 거래 적발…소속사 \"강제 취소\" [공식]",
+     "link": "http://www.stoo.com/article.php?aid=110466954085"
+    },
     {
      "title": "변우석 팬미팅, 부정 예매 적발… 해당 티켓 취소 조치",
      "link": "https://www.hankookilbo.com/news/article/A2026122117540005012?did=NA"
@@ -1641,22 +1645,18 @@
     {
      "title": "변우석 팬미팅 부정 예매 적발…소속사 \"사전 안내 없이 강제 취소\" [공...",
      "link": "https://mhnse.com/news/articleView.html?idxno=1744474"
-    },
-    {
-     "title": "변우석, 결국 칼 빼들었다…팬미팅 불법 거래 적발→15석 강제 취소",
-     "link": "https://www.mydaily.co.kr/page/view/2026122115403658851"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 6,
+   "recent_articles": 7,
    "signal": 10,
    "spread": false,
-   "score": 38,
+   "score": 40,
    "reasons": [
     "일정 확정",
-    "기사 6건"
+    "기사 7건"
    ],
    "important": false
   },
@@ -1710,13 +1710,13 @@
    "important": false
   },
   {
-   "id": "ac238f39db",
-   "brand": "키즈",
+   "id": "392c230eaa",
+   "brand": "스트레이",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -1760,11 +1760,6 @@
     "일정 확정",
     "기사 14건"
    ],
-   "trend": {
-    "latest": 2.59,
-    "baseline": 2.25,
-    "ratio": 1.15
-   },
    "important": true
   },
   {
@@ -2145,6 +2140,50 @@
    "important": true
   },
   {
+   "id": "2c670eba84",
+   "brand": "부산콘서트홀",
+   "ip": null,
+   "round": 1,
+   "group": "공연",
+   "category": "공연·티켓",
+   "title": "[부산콘서트홀] 아티스트 큐레이션",
+   "date": "2027-01-09",
+   "end": null,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 3,
+   "link": "https://www.sedaily.com/article/20129039?ref=naver",
+   "articles": [
+    {
+     "title": "부산콘서트홀, 2027년 기획공연 라인업 공개 '아티스트 큐레이션' 신설",
+     "link": "https://www.gnnews.co.kr/news/articleView.html?idxno=652004"
+    },
+    {
+     "title": "거장들의 선율부터 지역 협업까지… 부산콘서트홀, 2027년 기획공연 공...",
+     "link": "https://www.tournews21.com/news/articleView.html?idxno=150887"
+    },
+    {
+     "title": "부산콘서트홀, ‘아티스트 큐레이션’ 신설…거장부터 지역 교류까지",
+     "link": "https://www.sedaily.com/article/20129039?ref=naver"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 3,
+   "signal": 25,
+   "spread": false,
+   "score": 45,
+   "reasons": [
+    "콜라보",
+    "일정 확정",
+    "기사 3건"
+   ],
+   "important": false
+  },
+  {
    "id": "0781ca37aa",
    "brand": "매진",
    "ip": null,
@@ -2255,13 +2294,13 @@
    "important": false
   },
   {
-   "id": "95e390cf76",
-   "brand": "매진",
+   "id": "a75da9c08e",
+   "brand": "말레이시아",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[말레이시아] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -2290,19 +2329,13 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 105,
+   "score": 85,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건",
-    "후속 차수"
+    "기사 3건"
    ],
-   "trend": {
-    "latest": 0.01,
-    "baseline": 0.02,
-    "ratio": 0.02
-   },
    "important": false
   },
   {
