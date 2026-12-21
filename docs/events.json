@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T18:54:14+09:00",
+ "updated_at": "2026-12-21T19:49:11+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -45,7 +45,7 @@
   {
    "rank": 5,
    "keyword": "페스티벌 세븐나이츠 리버스",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 9,
    "link": "https://gamefocus.co.kr/detail.php?number=181428",
@@ -56,15 +56,15 @@
    "keyword": "페스티벌 2026 던파 페스티벌",
    "change": "same",
    "diff": 0,
-   "articles": 7,
+   "articles": 8,
    "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307519",
    "search": "https://search.naver.com/search.naver?where=news&query=%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%202026%20%EB%8D%98%ED%8C%8C%20%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C"
   },
   {
    "rank": 7,
    "keyword": "롯데백화점 듀오링고",
-   "change": "up",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 7,
    "link": "https://www.yna.co.kr/view/PYH20261221125200013?input=1196m",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%A1%AF%EB%8D%B0%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%93%80%EC%98%A4%EB%A7%81%EA%B3%A0"
@@ -72,8 +72,8 @@
   {
    "rank": 8,
    "keyword": "잔망루피 텐퍼센트커피 딸기",
-   "change": "down",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 7,
    "link": "http://www.beyondpost.co.kr/view.php?ud=20261221103538390218ef25b590_30",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%9E%94%EB%A7%9D%EB%A3%A8%ED%94%BC%20%ED%85%90%ED%8D%BC%EC%84%BC%ED%8A%B8%EC%BB%A4%ED%94%BC%20%EB%94%B8%EA%B8%B0"
@@ -81,7 +81,7 @@
   {
    "rank": 9,
    "keyword": "변우석 변우석 적발",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 6,
    "link": "https://www.mk.co.kr/article/12239281",
@@ -90,8 +90,8 @@
   {
    "rank": 10,
    "keyword": "CU 리센느 먹거리",
-   "change": "down",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 5,
    "link": "https://www.dailian.co.kr/news/view/1729479/?sc=Naver",
    "search": "https://search.naver.com/search.naver?where=news&query=CU%20%EB%A6%AC%EC%84%BC%EB%8A%90%20%EB%A8%B9%EA%B1%B0%EB%A6%AC"
@@ -213,13 +213,13 @@
    "important": true
   },
   {
-   "id": "e12bc3c5a4",
-   "brand": "문별",
+   "id": "82461e2543",
+   "brand": "홍콩",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[문별] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
+   "title": "[홍콩] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
    "date": "2026-12-14",
    "end": null,
    "first_seen": "2026-12-09",
@@ -1360,13 +1360,13 @@
    "important": false
   },
   {
-   "id": "41fdd06916",
-   "brand": "겨울왕국",
+   "id": "4009bc9661",
+   "brand": "뮤지컬",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[겨울왕국] 겨울왕국",
+   "title": "[뮤지컬] 겨울왕국",
    "date": "2026-12-23",
    "end": "2027-03-01",
    "first_seen": "2026-12-14",
@@ -1459,9 +1459,13 @@
    "last_seen": "2026-12-21",
    "limited": "기간한정",
    "has_date": true,
-   "article_count": 7,
+   "article_count": 8,
    "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307519",
    "articles": [
+    {
+     "title": "넥슨, '2026 던파 페스티벌'서 신규 시즌 '제국 전쟁' 공개...11월 '던파'...",
+     "link": "https://www.thebigdata.co.kr/view.php?ud=202612211525328092d0a8833aad_23"
+    },
     {
      "title": "'2026 던파 페스티벌' 폐막…내년 1월 28일 '제국 전쟁' 개막",
      "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=94212"
@@ -1477,23 +1481,19 @@
     {
      "title": "넥슨, 2026던파 페스티벌 마무리…입장권 1만2000여 석 1분 만에 매진",
      "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307519"
-    },
-    {
-     "title": "넥슨, '2026 던파 페스티벌'서 신규 시즌 '제국 전쟁' 공개",
-     "link": "http://www.newsdream.kr/news/articleView.html?idxno=124854"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 7,
+   "recent_articles": 8,
    "signal": 50,
    "spread": true,
-   "score": 80,
+   "score": 82,
    "reasons": [
     "확산",
     "일정 확정",
-    "기사 7건"
+    "기사 8건"
    ],
    "important": false
   },
@@ -1557,13 +1557,13 @@
    "important": true
   },
   {
-   "id": "be30a682e6",
-   "brand": "전석",
+   "id": "f85af2069c",
+   "brand": "매진",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[전석] 변우석, 서울 앙코르 팬미팅도 전석 매진…강력한…",
+   "title": "[매진] 변우석, 서울 앙코르 팬미팅도 전석 매진…강력한…",
    "date": "2026-12-30",
    "end": null,
    "first_seen": "2026-11-13",
@@ -1610,54 +1610,53 @@
    "important": false
   },
   {
-   "id": "3890018b54",
-   "brand": "전석",
+   "id": "4fdfba333a",
+   "brand": "변우석",
    "ip": null,
-   "round": null,
-   "group": "티켓팅",
+   "round": 1,
+   "group": "공연",
    "category": "공연·티켓",
-   "title": "[전석] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
+   "title": "[변우석] 사전 안내 없이 강제 취소",
    "date": "2026-12-30",
    "end": null,
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-12",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
    "limited": "상시",
    "has_date": true,
-   "article_count": 7,
-   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296372",
+   "article_count": 6,
+   "link": "https://www.mk.co.kr/article/12239281",
    "articles": [
     {
-     "title": "몬스타엑스 기현, 너무 겸손했네…팬미팅 선예매로 ‘전석 매진’ [종합...",
-     "link": "https://sports.donga.com/ent/article/all/20261212/135188007/1"
+     "title": "변우석 팬미팅, 부정 예매 적발… 해당 티켓 취소 조치",
+     "link": "https://www.hankookilbo.com/news/article/A2026122117540005012?did=NA"
     },
     {
-     "title": "김재원, 연말 팬미팅 예매 오픈 직후 전석 매진",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612110192"
+     "title": "변우석 팬미팅서 불법 거래 한 팬들 적발… 소속사 측 “강제 취소” [...",
+     "link": "https://isplus.com/article/view/isp202612210146"
     },
     {
-     "title": "박시우 홍콩 팬미팅, 예매 시작과 동시에 전석 매진",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296985"
+     "title": "변우석 측, 팬미팅 부정 거래 적발.. \"티켓 취소하고 판매석 전환\"",
+     "link": "https://www.tvreport.co.kr/star/article/1100306/"
     },
     {
-     "title": "변우석, 서울서 앵콜 팬미팅…선예매 전석 매진",
-     "link": "https://www.xportsnews.com/article/2227097"
+     "title": "변우석 팬미팅 부정 예매 적발…소속사 \"사전 안내 없이 강제 취소\" [공...",
+     "link": "https://mhnse.com/news/articleView.html?idxno=1744474"
     },
     {
-     "title": "변우석, 서울 앵콜 팬미팅 선예매 전석 매진",
-     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5066804"
+     "title": "변우석, 결국 칼 빼들었다…팬미팅 불법 거래 적발→15석 강제 취소",
+     "link": "https://www.mydaily.co.kr/page/view/2026122115403658851"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 0,
-   "signal": 50,
-   "spread": true,
-   "score": 80,
+   "recent_articles": 6,
+   "signal": 10,
+   "spread": false,
+   "score": 38,
    "reasons": [
-    "확산",
     "일정 확정",
-    "기사 7건"
+    "기사 6건"
    ],
    "important": false
   },
@@ -1711,13 +1710,13 @@
    "important": false
   },
   {
-   "id": "392c230eaa",
-   "brand": "스트레이",
+   "id": "ac238f39db",
+   "brand": "키즈",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -1761,6 +1760,11 @@
     "일정 확정",
     "기사 14건"
    ],
+   "trend": {
+    "latest": 2.59,
+    "baseline": 2.25,
+    "ratio": 1.15
+   },
    "important": true
   },
   {
@@ -2251,13 +2255,13 @@
    "important": false
   },
   {
-   "id": "216777c3f6",
-   "brand": "키라스",
+   "id": "95e390cf76",
+   "brand": "매진",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키라스] 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[매진] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -2286,13 +2290,19 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 85,
+   "score": 105,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건"
+    "기사 3건",
+    "후속 차수"
    ],
+   "trend": {
+    "latest": 0.01,
+    "baseline": 0.02,
+    "ratio": 0.02
+   },
    "important": false
   },
   {

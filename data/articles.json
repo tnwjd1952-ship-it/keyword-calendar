@@ -1,7 +1,119 @@
 {
- "updated_at": "2026-12-21T18:52:29+09:00",
- "count": 15720,
+ "updated_at": "2026-12-21T19:47:25+09:00",
+ "count": 15730,
  "articles": [
+  {
+   "title": "[게임 앤 플랫폼] 게임사들, 주말 쇼케이스·이용자 행사서 2027년 계획 ...",
+   "link": "https://www.seoultimes.news/news/article.html?no=2000103829",
+   "published_at": "2026-12-21T19:47:00+09:00",
+   "queries": [
+    "연말 세일"
+   ],
+   "collected_at": "2026-12-21T19:47:25+09:00",
+   "event_start": null,
+   "event_end": "2027-01-03"
+  },
+  {
+   "title": "안경만두·꺅두기 사우나 팝업, 사전 예약 'D-2'",
+   "link": "https://www.ggilbo.com/news/articleView.html?idxno=1200927",
+   "published_at": "2026-12-21T19:42:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-21T19:47:25+09:00",
+   "event_start": "2026-12-23",
+   "event_end": null
+  },
+  {
+   "title": "미국 일상 파고드는 K-뷰티…CJ올리브영, 어바인에 3호점",
+   "link": "http://www.segyebiz.com/newsView/20261221517261?OutUrl=naver",
+   "published_at": "2026-12-21T19:40:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-21T19:47:25+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[유통] 현대그린푸드·롯데마트, 홈파티 먹거리·생활용품 할인 / 신세계...",
+   "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2425321",
+   "published_at": "2026-12-21T19:36:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-21T19:47:25+09:00",
+   "event_start": "2026-12-21",
+   "event_end": "2026-12-23"
+  },
+  {
+   "title": "맥심 모카골드, 출시 37주년…한정판·팝업으로 일상 접점 넓혀",
+   "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204644",
+   "published_at": "2026-12-21T19:20:00+09:00",
+   "queries": [
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-21T19:47:25+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[MD여행레저] 하나투어, 고객 만족도 반영 ‘2026 올해의 상품’ 29개 선...",
+   "link": "https://www.mydaily.co.kr/page/view/2026122117513009257",
+   "published_at": "2026-12-21T19:12:00+09:00",
+   "queries": [
+    "협업 굿즈 출시",
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-21T19:47:25+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "넥슨, '2026 던파 페스티벌'서 신규 시즌 '제국 전쟁' 공개...11월 '던파'...",
+   "link": "https://www.thebigdata.co.kr/view.php?ud=202612211525328092d0a8833aad_23",
+   "published_at": "2026-12-21T19:10:00+09:00",
+   "queries": [
+    "협업 굿즈 출시",
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-21T19:47:25+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[신차공개] 제네시스 ‘G80 하이브리드’·렉서스 ‘뉴 RZ 500e’ 출시",
+   "link": "https://it.donga.com/110210/",
+   "published_at": "2026-12-21T19:02:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-21T19:47:25+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "대상 정원e샵, 연말결산 프로모션…인기 제품 최대 60% 할인",
+   "link": "https://www.thepublic.kr/news/articleView.html?idxno=332542",
+   "published_at": "2026-12-21T19:00:00+09:00",
+   "queries": [
+    "연말 세일"
+   ],
+   "collected_at": "2026-12-21T19:47:25+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "변우석 팬미팅 취소표 예매 언제?",
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612210301",
+   "published_at": "2026-12-21T18:54:00+09:00",
+   "queries": [
+    "팬미팅 예매"
+   ],
+   "collected_at": "2026-12-21T19:47:25+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "크리스마스엔? 넥슨뮤지엄 '성탄 맞이 시즌 행사' 연다",
    "link": "https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1786059",
