@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T12:25:26+09:00",
+ "updated_at": "2026-12-21T13:31:07+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -54,7 +54,7 @@
   {
    "rank": 6,
    "keyword": "페스티벌 페스티벌 세븐나이츠",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 7,
    "link": "https://gamefocus.co.kr/detail.php?number=181428",
@@ -63,38 +63,38 @@
   {
    "rank": 7,
    "keyword": "신세계 신면세일",
-   "change": "down",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 6,
    "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307409",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%8B%A0%EC%84%B8%EA%B3%84%20%EC%8B%A0%EB%A9%B4%EC%84%B8%EC%9D%BC"
   },
   {
    "rank": 8,
-   "keyword": "CU 리센느 먹거리",
-   "change": "same",
+   "keyword": "페스티벌 2026 던파 페스티벌",
+   "change": "new",
    "diff": 0,
+   "articles": 5,
+   "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307519",
+   "search": "https://search.naver.com/search.naver?where=news&query=%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%202026%20%EB%8D%98%ED%8C%8C%20%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C"
+  },
+  {
+   "rank": 9,
+   "keyword": "CU 리센느 먹거리",
+   "change": "down",
+   "diff": 1,
    "articles": 5,
    "link": "https://www.dailian.co.kr/news/view/1729479/?sc=Naver",
    "search": "https://search.naver.com/search.naver?where=news&query=CU%20%EB%A6%AC%EC%84%BC%EB%8A%90%20%EB%A8%B9%EA%B1%B0%EB%A6%AC"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "keyword": "LG전자 1kg 벽",
-   "change": "same",
-   "diff": 0,
+   "change": "down",
+   "diff": 1,
    "articles": 5,
    "link": "https://www.mt.co.kr/industry/2026/12/20/2026122009385271601",
    "search": "https://search.naver.com/search.naver?where=news&query=LG%EC%A0%84%EC%9E%90%201kg%20%EB%B2%BD"
-  },
-  {
-   "rank": 10,
-   "keyword": "삼성전자 TV 예고",
-   "change": "same",
-   "diff": 0,
-   "articles": 4,
-   "link": "https://www.segye.com/newsView/20261220508353?OutUrl=naver",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20TV%20%EC%98%88%EA%B3%A0"
   }
  ],
  "events": [
@@ -1260,13 +1260,13 @@
    "important": false
   },
   {
-   "id": "e331b613cc",
-   "brand": "안효섭",
+   "id": "0c3d3ebca1",
+   "brand": "만에",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[안효섭] 2년 만에 국내 팬미팅 개최",
+   "title": "[만에] 안효섭, 2년 만에 국내 팬미팅 개최",
    "date": "2026-12-23",
    "end": null,
    "first_seen": "2026-12-16",
@@ -1307,13 +1307,13 @@
    "important": false
   },
   {
-   "id": "9576c4aa9b",
-   "brand": "마지막",
+   "id": "4009bc9661",
+   "brand": "뮤지컬",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[마지막] 겨울왕국",
+   "title": "[뮤지컬] 겨울왕국",
    "date": "2026-12-23",
    "end": "2027-03-01",
    "first_seen": "2026-12-14",
@@ -1393,22 +1393,30 @@
    "important": false
   },
   {
-   "id": "e9ef348abb",
-   "brand": "제국",
+   "id": "cd3aaf3cb5",
+   "brand": "페스티벌",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[제국] 2026 던파 페스티벌",
+   "title": "[페스티벌] 2026 던파 페스티벌",
    "date": "2026-12-26",
    "end": "2027-01-28",
    "first_seen": "2026-12-19",
    "last_seen": "2026-12-21",
    "limited": "기간한정",
    "has_date": true,
-   "article_count": 3,
-   "link": "https://www.fomos.kr/redirect/news_view?news_cate_id=7&entry_id=158371",
+   "article_count": 5,
+   "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307519",
    "articles": [
+    {
+     "title": "넥슨, '2026 던파 페스티벌'에 1만2000명 찾아",
+     "link": "http://www.inews24.com/view/9990347"
+    },
+    {
+     "title": "넥슨, 2026던파 페스티벌 마무리…입장권 1만2000여 석 1분 만에 매진",
+     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307519"
+    },
     {
      "title": "넥슨, '2026 던파 페스티벌'서 신규 시즌 '제국 전쟁' 공개",
      "link": "http://www.newsdream.kr/news/articleView.html?idxno=124854"
@@ -1425,13 +1433,14 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 3,
-   "signal": 10,
-   "spread": false,
-   "score": 30,
+   "recent_articles": 5,
+   "signal": 50,
+   "spread": true,
+   "score": 76,
    "reasons": [
+    "확산",
     "일정 확정",
-    "기사 3건"
+    "기사 5건"
    ],
    "important": false
   },
@@ -2189,6 +2198,50 @@
     "baseline": 0.02,
     "ratio": 0.02
    },
+   "important": false
+  },
+  {
+   "id": "599f76b255",
+   "brand": "공차",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "유통·식음료",
+   "title": "[공차] 허니 오미자배티",
+   "date": "2027-01-16",
+   "end": null,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "limited": "수량한정",
+   "has_date": true,
+   "article_count": 3,
+   "link": "http://www.beyondpost.co.kr/view.php?ud=20261221095343219346a9e4dd7f_30",
+   "articles": [
+    {
+     "title": "공차코리아, 겨울 신메뉴 '허니 오미자배티' 출시",
+     "link": "https://www.bizwork.co.kr/news/articleView.html?idxno=421964"
+    },
+    {
+     "title": "공차, '허니 오미자배티'→아영FBC, 디아블로 양띠 한정판 출시",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=791319"
+    },
+    {
+     "title": "공차코리아, 겨울 시즌 한정 메뉴 ‘허니 오미자배티’ 출시",
+     "link": "http://www.beyondpost.co.kr/view.php?ud=20261221095343219346a9e4dd7f_30"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 3,
+   "signal": 25,
+   "spread": false,
+   "score": 45,
+   "reasons": [
+    "한정",
+    "일정 확정",
+    "기사 3건"
+   ],
    "important": false
   }
  ]
