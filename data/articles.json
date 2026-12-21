@@ -1,7 +1,29 @@
 {
- "updated_at": "2026-12-22T04:39:50+09:00",
- "count": 15796,
+ "updated_at": "2026-12-22T05:34:40+09:00",
+ "count": 15798,
  "articles": [
+  {
+   "title": "아트뮤, 충전 성능과 사용 편의성 높인 ‘Qi2 25W 3in1 무선 충전기’ 2종...",
+   "link": "https://sports.khan.co.kr/article/202612220510003?pt=nv",
+   "published_at": "2026-12-22T05:11:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-22T05:34:40+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[경제 단신] 현대차 ‘수소전기 광역버스’ 출시 외",
+   "link": "https://www.segye.com/newsView/20261221514991?OutUrl=naver",
+   "published_at": "2026-12-22T05:02:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-22T05:34:40+09:00",
+   "event_start": "2027-01-21",
+   "event_end": null
+  },
   {
    "title": "부산역에 관광기념품 판매점 ‘부산슈퍼’ 오픈",
    "link": "https://www.donga.com/news/Society/article/all/20261221/135242048/2",
