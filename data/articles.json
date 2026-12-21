@@ -1,7 +1,289 @@
 {
- "updated_at": "2026-12-22T06:34:55+09:00",
- "count": 15814,
+ "updated_at": "2026-12-22T07:35:10+09:00",
+ "count": 15839,
  "articles": [
+  {
+   "title": "누에라, 'TOAST' 첫 콘셉트 포토 공개…복고풍 스트리트 패션",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=791503",
+   "published_at": "2026-12-22T07:34:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-22T07:35:10+09:00",
+   "event_start": "2027-02-21",
+   "event_end": null
+  },
+  {
+   "title": "블랙핑크 지수, 가까이서 보니 완전 란제리룩…뒤 돌면 또 반전 ‘헉’",
+   "link": "https://www.heraldmuse.com/article/10976358?ref=naver",
+   "published_at": "2026-12-22T07:30:00+09:00",
+   "queries": [
+    "페스티벌 라인업"
+   ],
+   "collected_at": "2026-12-22T07:35:10+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "5·18 기념일 당일 '탱크데이'…고교야구까지 번진 스벅 폄훼 파문",
+   "link": "https://www.news1.kr/local/gwangju-jeonnam/6393665",
+   "published_at": "2026-12-22T07:30:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-22T07:35:10+09:00",
+   "event_start": "2027-05-18",
+   "event_end": null
+  },
+  {
+   "title": "최원준 삼성 MX 사장 \"갤럭시 12억 고객 재구매가 최우선\"",
+   "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003892",
+   "published_at": "2026-12-22T07:18:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-22T07:35:10+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 인도 전자레인지 판매 중단…5월 OEM 전환 방침 첫 적용",
+   "link": "https://www.the-today.com/news/articleView.html?idxno=95548",
+   "published_at": "2026-12-22T07:16:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-22T07:35:10+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "누에라, 새 미니앨범 'TOAST' 첫 콘셉트 포토 공개",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16306520",
+   "published_at": "2026-12-22T07:12:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-22T07:35:10+09:00",
+   "event_start": "2027-02-21",
+   "event_end": null
+  },
+  {
+   "title": "방탄소년단 진, 6개월 연속 아이돌픽 베스트 아티스트 선정..위클리 10주...",
+   "link": "https://www.starnewskorea.com/music/2026/12/22/2026122207110171460",
+   "published_at": "2026-12-22T07:12:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-22T07:35:10+09:00",
+   "event_start": "2026-12-31",
+   "event_end": "2027-01-02"
+  },
+  {
+   "title": "누에라, 신보 콘셉트 포토 공개",
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612220025",
+   "published_at": "2026-12-22T07:08:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-22T07:35:10+09:00",
+   "event_start": "2027-02-21",
+   "event_end": null
+  },
+  {
+   "title": "로꼬, 첫 연말 콘서트 'EASY!' 성료",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16306517",
+   "published_at": "2026-12-22T07:06:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-22T07:35:10+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "로꼬, 데뷔 첫 연말 콘서트 성료",
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612220022",
+   "published_at": "2026-12-22T07:06:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-22T07:35:10+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'양아연·정슬기·김희지 3인 유럽행'…LET Q스쿨 나란히 통과",
+   "link": "https://www.jemin.com/news/articleView.html?idxno=854132",
+   "published_at": "2026-12-22T07:04:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-22T07:35:10+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[더벨][현대모비스 램프사업 매각] 6000억에 팔고 1.6조 되산다…명분·...",
+   "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612181124018800107659",
+   "published_at": "2026-12-22T07:02:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-22T07:35:10+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "물려받은 가게가 요즘 ‘핫플’이 된 이유",
+   "link": "https://woman.donga.com/3/all/12/6509485/1",
+   "published_at": "2026-12-22T07:02:00+09:00",
+   "queries": [
+    "커피 신메뉴"
+   ],
+   "collected_at": "2026-12-22T07:35:10+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[분석] 'CES 2027' 전면에 선 피지컬 AI·로보틱스… 이재용·최태원·정...",
+   "link": "https://www.greened.kr/news/articleView.html?idxno=358192",
+   "published_at": "2026-12-22T07:01:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-22T07:35:10+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
+  {
+   "title": "CU, 2027년 전략 키워드로 'BOUNCE' 제시… 세분화·온오프·글로벌 축 확...",
+   "link": "http://www.popcornnews.net/news/articleView.html?idxno=145008",
+   "published_at": "2026-12-22T07:00:00+09:00",
+   "queries": [
+    "포켓몬 콜라보",
+    "편의점 콜라보 한정",
+    "한정판 콜라보",
+    "뷰티 콜라보",
+    "콜라보 메뉴"
+   ],
+   "collected_at": "2026-12-22T07:35:10+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "반도체 없어서 못 파는데…삼성전자, 공장부터 짓고 장비는 나중에 들이...",
+   "link": "https://view.asiae.co.kr/article/2026122117052718157",
+   "published_at": "2026-12-22T07:00:00+09:00",
+   "queries": [
+    "애플 신제품 발표"
+   ],
+   "collected_at": "2026-12-22T07:35:10+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[2026 산업결산] 관세 버틴 K자동차, ESS로 돌린 K배터리…내년은 '본업...",
+   "link": "http://www.inews24.com/view/2038242",
+   "published_at": "2026-12-22T07:00:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-22T07:35:10+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "무극의 패왕 태오부터 '심연 레이드'까지…'세나 리버스', 연말연시 '세...",
+   "link": "https://www.xportsnews.com/article/2230828",
+   "published_at": "2026-12-22T07:00:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-22T07:35:10+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'카스온라인' 최진혁 디렉터 \"연말에 이용자 여러분 다시 만나 뜻깊어…...",
+   "link": "https://www.xportsnews.com/article/2230823",
+   "published_at": "2026-12-22T07:00:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-22T07:35:10+09:00",
+   "event_start": null,
+   "event_end": "2027-01-07"
+  },
+  {
+   "title": "뮤지컬 '겨울왕국', 오늘 종연 티켓 선예매…막공 스케줄?",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16306407",
+   "published_at": "2026-12-22T07:00:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-22T07:35:10+09:00",
+   "event_start": "2027-02-28",
+   "event_end": null
+  },
+  {
+   "title": "도브가 지킨 바디워시 브랜드 1위…이솝·해피바스도 상승세",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516519",
+   "published_at": "2026-12-22T06:58:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시",
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-22T07:35:10+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "킥플립, 데뷔 첫 투어 ‘KICK OFF THE WALL’ 서울 공연 선예매 티켓 오픈",
+   "link": "https://sports.khan.co.kr/article/202612220654003?pt=nv",
+   "published_at": "2026-12-22T06:55:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-22T07:35:10+09:00",
+   "event_start": "2027-01-29",
+   "event_end": null
+  },
+  {
+   "title": "“우와, 죽이네”…‘한국차 최초 2억원대’ 제네시스 GV90, 역대급 존재...",
+   "link": "https://www.mk.co.kr/article/12239597",
+   "published_at": "2026-12-22T06:46:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-22T07:35:10+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "연말 가족 나들이 어디로? … LA 무료 빛 축제·송년 행사 눈길",
+   "link": "https://www.radiokorea.com/news/article.php?uid=513347",
+   "published_at": "2026-12-22T06:40:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-22T07:35:10+09:00",
+   "event_start": null,
+   "event_end": "2026-12-31"
+  },
+  {
+   "title": "대중 반도체 규제 우려에 관련주 약세…극장·구리주는 강세-[美증시 특...",
+   "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612220002&t=NN",
+   "published_at": "2026-12-22T06:37:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-22T07:35:10+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "\"새 갤럭시 살 이유 만들 것\"…삼성 MX 새 수장의 각오[모닝폰]",
    "link": "https://www.edaily.co.kr/News/Read?newsId=02013926645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
