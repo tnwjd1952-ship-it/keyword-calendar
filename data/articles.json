@@ -1,7 +1,106 @@
 {
- "updated_at": "2026-12-21T23:48:45+09:00",
- "count": 15772,
+ "updated_at": "2026-12-22T00:43:52+09:00",
+ "count": 15780,
  "articles": [
+  {
+   "title": "랩·춤으로 써낸 美 건국사… 언어 너머 몸에 와닿는 뜨거운 드라마",
+   "link": "https://www.chosun.com/culture-life/performance-arts/2026/12/22/7FEODKBZKRDU7PEZ2WAWD25YYY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "published_at": "2026-12-22T00:41:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-22T00:43:52+09:00",
+   "event_start": "2027-01-21",
+   "event_end": null
+  },
+  {
+   "title": "“2주면 설치”… 컨테이너형 데이터센터 뜬다",
+   "link": "https://www.chosun.com/economy/tech_it/2026/12/22/PXSRBO5375CDNGTPIBQC5VZ7S4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "published_at": "2026-12-22T00:34:00+09:00",
+   "queries": [
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-22T00:43:52+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "‘듀오링고’ 팝업스토어 오픈",
+   "link": "https://www.donga.com/news/Economy/article/all/20261221/135241883/2",
+   "published_at": "2026-12-22T00:31:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-22T00:43:52+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "아너 매직9 프로 맥스 리뷰, 200MP 듀얼 카메라 합격점…초광각·야간 촬...",
+   "link": "https://www.wikitree.co.kr/articles/1185178",
+   "published_at": "2026-12-22T00:10:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-22T00:43:52+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"전륜 넘어 후륜구동 스포츠카 만든다\"… 현대차, GT 레이싱 진출·'Proj...",
+   "link": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93347",
+   "published_at": "2026-12-22T00:04:00+09:00",
+   "queries": [
+    "페스티벌 라인업"
+   ],
+   "collected_at": "2026-12-22T00:43:52+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "익숙한 국내무대 떠나 유럽행…양아연·정슬기 새해 당찬 도전",
+   "link": "https://www.joongang.co.kr/article/25489568",
+   "published_at": "2026-12-22T00:02:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-22T00:43:52+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[TF초점] 유닛·솔로 그리고…제로베이스원, 새로운 성장 방식",
+   "link": "https://news.tf.co.kr/read/entertain/2403949.htm",
+   "published_at": "2026-12-22T00:01:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-22T00:43:52+09:00",
+   "event_start": "2027-01-18",
+   "event_end": null
+  },
+  {
+   "title": "뜨거워진 빙상 팬덤, 쇼트트랙 전용경기장은 단 2곳? [이영규의 비욘더...",
+   "link": "https://news.tf.co.kr/read/sports/2403911.htm",
+   "published_at": "2026-12-22T00:01:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-22T00:43:52+09:00",
+   "event_start": "2026-12-20",
+   "event_end": "2026-12-22"
+  },
+  {
+   "title": "LG전자 상업용 시스템에어컨 '멀티 브이 아이', 정부 AI 기술 검증 통과",
+   "link": "http://www.bizwnews.com/news/articleView.html?idxno=156010",
+   "published_at": "2026-12-21T23:54:00+09:00",
+   "queries": [
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-22T00:43:52+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "울·앙고라 세탁부터 등산복 발수 기능 복원까지…삼성전자, 2027년형 비...",
    "link": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93342",
@@ -173448,17 +173547,6 @@
     "명품 뷰티 한정판"
    ],
    "collected_at": "2026-12-03T22:22:48+09:00",
-   "event_start": null,
-   "event_end": null
-  },
-  {
-   "title": "연극·서커스까지 하는 ‘클래식의 무법자들’",
-   "link": "https://www.chosun.com/culture-life/culture_general/2026/09/23/ZSNCNT7C4RFEPJQVZZ7CVOBKZY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-   "published_at": "2026-09-23T00:42:00+09:00",
-   "queries": [
-    "내한 공연 확정"
-   ],
-   "collected_at": "2026-12-11T21:21:25+09:00",
    "event_start": null,
    "event_end": null
   }
