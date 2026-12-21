@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T16:12:39+09:00",
+ "updated_at": "2026-12-21T17:39:29+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -44,57 +44,57 @@
   },
   {
    "rank": 5,
+   "keyword": "페스티벌 세븐나이츠 페스티벌",
+   "change": "new",
+   "diff": 0,
+   "articles": 8,
+   "link": "https://gamefocus.co.kr/detail.php?number=181428",
+   "search": "https://search.naver.com/search.naver?where=news&query=%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20%EC%84%B8%EB%B8%90%EB%82%98%EC%9D%B4%EC%B8%A0%20%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C"
+  },
+  {
+   "rank": 6,
    "keyword": "페스티벌 2026 던파 페스티벌",
-   "change": "up",
-   "diff": 3,
+   "change": "down",
+   "diff": 1,
    "articles": 7,
    "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307519",
    "search": "https://search.naver.com/search.naver?where=news&query=%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%202026%20%EB%8D%98%ED%8C%8C%20%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C"
   },
   {
-   "rank": 6,
-   "keyword": "페스티벌 페스티벌 세븐나이츠",
-   "change": "same",
-   "diff": 0,
-   "articles": 7,
-   "link": "https://gamefocus.co.kr/detail.php?number=181428",
-   "search": "https://search.naver.com/search.naver?where=news&query=%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20%EC%84%B8%EB%B8%90%EB%82%98%EC%9D%B4%EC%B8%A0"
-  },
-  {
    "rank": 7,
-   "keyword": "세븐일레븐 마키키",
-   "change": "down",
+   "keyword": "잔망루피 텐퍼센트커피 딸기",
+   "change": "up",
    "diff": 2,
-   "articles": 6,
-   "link": "https://www.slist.kr/news/articleView.html?idxno=789490",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90%20%EB%A7%88%ED%82%A4%ED%82%A4"
+   "articles": 7,
+   "link": "http://www.beyondpost.co.kr/view.php?ud=20261221103538390218ef25b590_30",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9E%94%EB%A7%9D%EB%A3%A8%ED%94%BC%20%ED%85%90%ED%8D%BC%EC%84%BC%ED%8A%B8%EC%BB%A4%ED%94%BC%20%EB%94%B8%EA%B8%B0"
   },
   {
    "rank": 8,
    "keyword": "롯데백화점 듀오링고",
-   "change": "down",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 6,
    "link": "https://www.yna.co.kr/view/PYH20261221125200013?input=1196m",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%A1%AF%EB%8D%B0%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%93%80%EC%98%A4%EB%A7%81%EA%B3%A0"
   },
   {
    "rank": 9,
-   "keyword": "잔망루피 텐퍼센트커피 딸기",
-   "change": "new",
-   "diff": 0,
-   "articles": 5,
-   "link": "http://www.beyondpost.co.kr/view.php?ud=20261221103538390218ef25b590_30",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9E%94%EB%A7%9D%EB%A3%A8%ED%94%BC%20%ED%85%90%ED%8D%BC%EC%84%BC%ED%8A%B8%EC%BB%A4%ED%94%BC%20%EB%94%B8%EA%B8%B0"
-  },
-  {
-   "rank": 10,
    "keyword": "CU 리센느 먹거리",
-   "change": "down",
+   "change": "up",
    "diff": 1,
    "articles": 5,
    "link": "https://www.dailian.co.kr/news/view/1729479/?sc=Naver",
    "search": "https://search.naver.com/search.naver?where=news&query=CU%20%EB%A6%AC%EC%84%BC%EB%8A%90%20%EB%A8%B9%EA%B1%B0%EB%A6%AC"
+  },
+  {
+   "rank": 10,
+   "keyword": "LG전자 1kg 벽",
+   "change": "new",
+   "diff": 0,
+   "articles": 5,
+   "link": "https://www.mt.co.kr/industry/2026/12/20/2026122009385271601",
+   "search": "https://search.naver.com/search.naver?where=news&query=LG%EC%A0%84%EC%9E%90%201kg%20%EB%B2%BD"
   }
  ],
  "events": [
@@ -213,13 +213,13 @@
    "important": true
   },
   {
-   "id": "82461e2543",
-   "brand": "홍콩",
+   "id": "e12bc3c5a4",
+   "brand": "문별",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[홍콩] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
+   "title": "[문별] 마마무 문별, 내년 1월 16일 홍콩 팬들과 재…",
    "date": "2026-12-14",
    "end": null,
    "first_seen": "2026-12-09",
@@ -504,7 +504,7 @@
    "last_seen": "2026-12-16",
    "limited": "상시",
    "has_date": false,
-   "article_count": 10,
+   "article_count": 14,
    "link": "http://www.osen.co.kr/article/G1112923944",
    "articles": [
     {
@@ -534,9 +534,9 @@
    "recent_articles": 0,
    "signal": 0,
    "spread": false,
-   "score": 35,
+   "score": 39,
    "reasons": [
-    "기사 10건"
+    "기사 14건"
    ],
    "important": false
   },
@@ -798,7 +798,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 6,
+   "recent_articles": 3,
    "signal": 50,
    "spread": false,
    "score": 90,
@@ -1216,9 +1216,17 @@
    "last_seen": "2026-12-21",
    "limited": "시즌반복",
    "has_date": true,
-   "article_count": 5,
+   "article_count": 7,
    "link": "http://www.beyondpost.co.kr/view.php?ud=20261221103538390218ef25b590_30",
    "articles": [
+    {
+     "title": "텐퍼센트커피, 잔망루피와 협업…겨울 딸기 시즌 음료 4종 출시",
+     "link": "https://www.mk.co.kr/article/12239451"
+    },
+    {
+     "title": "겨울 딸기 경쟁에 '잔망루피' 등판…텐퍼센트커피, 첫 캐릭터 협업",
+     "link": "https://www.greened.kr/news/articleView.html?idxno=358174"
+    },
     {
      "title": "텐퍼센트커피, '잔망루피'와 첫 캐릭터 협업…딸기 메뉴 5종 선봬",
      "link": "https://www.newsinside.kr/news/articleView.html?idxno=5076682"
@@ -1230,28 +1238,20 @@
     {
      "title": "텐퍼센트커피, 잔망루피 협업 겨울 딸기 음료 4종 선보여",
      "link": "https://www.lawissue.co.kr/view.php?ud=202612211447019702204ead0791_12"
-    },
-    {
-     "title": "텐퍼센트커피, '잔망루피' 협업 겨울 딸기 시즌 음료 선봬",
-     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=143052"
-    },
-    {
-     "title": "텐퍼센트커피-캐릭터 ‘잔망루피’ 협업... 딸기 메뉴 선봬",
-     "link": "http://www.beyondpost.co.kr/view.php?ud=20261221103538390218ef25b590_30"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 5,
+   "recent_articles": 7,
    "signal": 25,
    "spread": false,
-   "score": 61,
+   "score": 65,
    "reasons": [
     "콜라보",
     "캐릭터",
     "일정 확정",
-    "기사 5건"
+    "기사 7건"
    ],
    "important": false
   },
@@ -1360,13 +1360,13 @@
    "important": false
   },
   {
-   "id": "41fdd06916",
-   "brand": "겨울왕국",
+   "id": "9576c4aa9b",
+   "brand": "마지막",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[겨울왕국] 겨울왕국",
+   "title": "[마지막] 겨울왕국",
    "date": "2026-12-23",
    "end": "2027-03-01",
    "first_seen": "2026-12-14",
@@ -1777,9 +1777,13 @@
    "last_seen": "2026-12-21",
    "limited": "상시",
    "has_date": true,
-   "article_count": 7,
+   "article_count": 8,
    "link": "https://gamefocus.co.kr/detail.php?number=181428",
    "articles": [
+    {
+     "title": "넷마블 '세븐나이츠 리버스', '2026 세븐나이츠 페스티벌: 성야의 연회'...",
+     "link": "https://www.businessplus.kr/news/articleView.html?idxno=121844"
+    },
     {
      "title": "넷마블 '일곱 개의 대죄:그랜드 크로스', 신년 페스티벌 주인공은 '마엘...",
      "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229370"
@@ -1795,22 +1799,18 @@
     {
      "title": "21년의 저력, ‘2026 던파 페스티벌’ 현장을 가다",
      "link": "https://www.gameshot.net/common/con_view.php?code=GA6b2630b1bbdcb"
-    },
-    {
-     "title": "연말을 장식한 성야의 연회, 넷마블 '세븐나이츠 리버스' 페스티벌 현장",
-     "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229302"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 7,
+   "recent_articles": 8,
    "signal": 10,
    "spread": false,
-   "score": 40,
+   "score": 42,
    "reasons": [
     "일정 확정",
-    "기사 7건"
+    "기사 8건"
    ],
    "important": false
   },
@@ -1858,13 +1858,13 @@
    "important": false
   },
   {
-   "id": "935d843775",
+   "id": "de602e76e7",
    "brand": "삼성전자",
    "ip": null,
    "round": null,
-   "group": "발표",
+   "group": "출시",
    "category": "테크",
-   "title": "[삼성전자] CES 2027서 북미 특화 주방가전…",
+   "title": "[삼성전자] CES 2027",
    "date": "2027-01-04",
    "end": null,
    "first_seen": "2026-12-17",
@@ -1872,39 +1872,38 @@
    "limited": "상시",
    "has_date": true,
    "article_count": 14,
-   "link": "https://www.seoultimes.news/news/article.html?no=2000103625",
+   "link": "https://www.busan.com/view/busan/view.php?code=2026121708181630216",
    "articles": [
     {
-     "title": "삼성전자, CES 2027서 북미 특화 주방가전 신제품 공개…'AI 비전' 기술로...",
-     "link": "https://www.consumernews.co.kr/news/articleView.html?idxno=770776"
+     "title": "[Tech뷰] 삼성전자, 북미 시장 특화 주방가전 선보여",
+     "link": "https://theviewers.co.kr/View.aspx?No=4363570"
     },
     {
-     "title": "삼성전자, 북미 주방가전 시장 정조준…CES서 AI 신제품 공개",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065597015512349"
+     "title": "[전자는 지금] 삼성전자, CES 2027서 북미 특화 주방가전 선보여 外",
+     "link": "https://dealsite.co.kr/articles/174855"
     },
     {
-     "title": "삼성·LG전자, 'CES 2027'서 AI 기술 적용 신제품 공개",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369150"
+     "title": "삼성전자, ‘CES 2027’서 ‘북미 맞춤형 주방가전’ 선보인다",
+     "link": "https://www.viva100.com/article/20261217500647"
     },
     {
-     "title": "삼성전자, 북미 맞춤형 주방가전 확대…CES 2027서 신제품 공개",
-     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330434"
+     "title": "삼성전자, CES 2027서 북미 특화 주방가전 선보여",
+     "link": "https://www.betanews.net/article/view/beta202612170047"
     },
     {
-     "title": "삼성전자, 북미 주방가전 공략…CES서 AI 신제품 공개",
-     "link": "https://www.metroseoul.co.kr/article/20261217500718"
+     "title": "삼성전자 CES 2027서 북미 특화 주방가전 선보인다 : AI가 보관 목록 관...",
+     "link": "https://www.huffingtonpost.kr/article/262992"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
    "recent_articles": 0,
-   "signal": 40,
+   "signal": 25,
    "spread": false,
-   "score": 89,
+   "score": 74,
    "reasons": [
     "대형 IP·유통",
-    "대형 발표회",
     "테크",
     "일정 확정",
     "기사 14건"
@@ -2200,13 +2199,13 @@
    "important": true
   },
   {
-   "id": "38f9c97386",
-   "brand": "가오슝",
+   "id": "1a3944553b",
+   "brand": "매진",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[가오슝] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
+   "title": "[매진] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
    "date": "2027-01-13",
    "end": null,
    "first_seen": "2026-12-17",
@@ -2235,17 +2234,18 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 85,
+   "score": 105,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건"
+    "기사 3건",
+    "후속 차수"
    ],
    "trend": {
-    "latest": 0.12,
-    "baseline": 0.2,
-    "ratio": 0.24
+    "latest": 0.01,
+    "baseline": 0.02,
+    "ratio": 0.02
    },
    "important": false
   },
