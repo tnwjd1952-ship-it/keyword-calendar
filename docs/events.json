@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T08:36:08+09:00",
+ "updated_at": "2026-12-21T10:11:06+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -17,54 +17,54 @@
   },
   {
    "rank": 2,
-   "keyword": "신세계 신면세일",
-   "change": "same",
+   "keyword": "매진 전석 매진",
+   "change": "up",
+   "diff": 1,
+   "articles": 12,
+   "link": "http://www.breaknews.com/1261234",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20%EC%A0%84%EC%84%9D%20%EB%A7%A4%EC%A7%84"
+  },
+  {
+   "rank": 3,
+   "keyword": "신세계 빵고미 홀리데이 빵집",
+   "change": "new",
    "diff": 0,
+   "articles": 12,
+   "link": "https://www.slist.kr/news/articleView.html?idxno=791142",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%8B%A0%EC%84%B8%EA%B3%84%20%EB%B9%B5%EA%B3%A0%EB%AF%B8%20%ED%99%80%EB%A6%AC%EB%8D%B0%EC%9D%B4%20%EB%B9%B5%EC%A7%91"
+  },
+  {
+   "rank": 4,
+   "keyword": "신세계 신면세일",
+   "change": "down",
+   "diff": 2,
    "articles": 12,
    "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307409",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%8B%A0%EC%84%B8%EA%B3%84%20%EC%8B%A0%EB%A9%B4%EC%84%B8%EC%9D%BC"
   },
   {
-   "rank": 3,
-   "keyword": "매진 전석 매진",
-   "change": "same",
-   "diff": 0,
-   "articles": 11,
-   "link": "http://www.breaknews.com/1261234",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20%EC%A0%84%EC%84%9D%20%EB%A7%A4%EC%A7%84"
-  },
-  {
-   "rank": 4,
+   "rank": 5,
    "keyword": "세븐일레븐 마키키",
-   "change": "same",
-   "diff": 0,
+   "change": "down",
+   "diff": 1,
    "articles": 11,
    "link": "https://www.slist.kr/news/articleView.html?idxno=789490",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90%20%EB%A7%88%ED%82%A4%ED%82%A4"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "삼성전자 비스포크 AI 콤보",
-   "change": "same",
-   "diff": 0,
+   "change": "down",
+   "diff": 1,
    "articles": 10,
    "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=275743",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%B9%84%EC%8A%A4%ED%8F%AC%ED%81%AC%20AI%20%EC%BD%A4%EB%B3%B4"
   },
   {
-   "rank": 6,
-   "keyword": "신세계 빵고미",
-   "change": "same",
-   "diff": 0,
-   "articles": 10,
-   "link": "https://www.slist.kr/news/articleView.html?idxno=791142",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%8B%A0%EC%84%B8%EA%B3%84%20%EB%B9%B5%EA%B3%A0%EB%AF%B8"
-  },
-  {
    "rank": 7,
    "keyword": "페스티벌 세븐나이츠 페스티벌",
-   "change": "up",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 6,
    "link": "https://gamefocus.co.kr/detail.php?number=181428",
    "search": "https://search.naver.com/search.naver?where=news&query=%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20%EC%84%B8%EB%B8%90%EB%82%98%EC%9D%B4%EC%B8%A0%20%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C"
@@ -72,8 +72,8 @@
   {
    "rank": 8,
    "keyword": "CU 리센느 먹거리",
-   "change": "up",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 5,
    "link": "https://www.dailian.co.kr/news/view/1729479/?sc=Naver",
    "search": "https://search.naver.com/search.naver?where=news&query=CU%20%EB%A6%AC%EC%84%BC%EB%8A%90%20%EB%A8%B9%EA%B1%B0%EB%A6%AC"
@@ -81,8 +81,8 @@
   {
    "rank": 9,
    "keyword": "LG전자 1kg 벽",
-   "change": "up",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 5,
    "link": "https://www.mt.co.kr/industry/2026/12/20/2026122009385271601",
    "search": "https://search.naver.com/search.naver?where=news&query=LG%EC%A0%84%EC%9E%90%201kg%20%EB%B2%BD"
@@ -90,9 +90,9 @@
   {
    "rank": 10,
    "keyword": "버거킹 신메뉴 성수",
-   "change": "down",
-   "diff": 3,
-   "articles": 5,
+   "change": "same",
+   "diff": 0,
+   "articles": 3,
    "link": "https://www.slist.kr/news/articleView.html?idxno=790717",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%B2%84%EA%B1%B0%ED%82%B9%20%EC%8B%A0%EB%A9%94%EB%89%B4%20%EC%84%B1%EC%88%98"
   }
@@ -149,9 +149,9 @@
     "기사 14건"
    ],
    "trend": {
-    "latest": 17.3,
-    "baseline": 19.79,
-    "ratio": 0.87
+    "latest": 23.53,
+    "baseline": 26.66,
+    "ratio": 0.88
    },
    "important": true
   },
@@ -206,8 +206,8 @@
     "기사 43건"
    ],
    "trend": {
-    "latest": 35.32,
-    "baseline": 41.43,
+    "latest": 0.49,
+    "baseline": 0.57,
     "ratio": 0.85
    },
    "important": true
@@ -313,9 +313,9 @@
     "기사 7건"
    ],
    "trend": {
-    "latest": 12.32,
-    "baseline": 14.15,
-    "ratio": 0.87
+    "latest": 0.18,
+    "baseline": 0.19,
+    "ratio": 0.36
    },
    "important": false
   },
@@ -371,8 +371,8 @@
     "기사 16건"
    ],
    "trend": {
-    "latest": 35.32,
-    "baseline": 41.43,
+    "latest": 0.49,
+    "baseline": 0.57,
     "ratio": 0.85
    },
    "important": true
@@ -427,8 +427,8 @@
     "기사 14건"
    ],
    "trend": {
-    "latest": 28.63,
-    "baseline": 27.02,
+    "latest": 20.44,
+    "baseline": 19.26,
     "ratio": 1.06
    },
    "important": true
@@ -484,9 +484,9 @@
     "기사 27건"
    ],
    "trend": {
-    "latest": 11.52,
-    "baseline": 6.39,
-    "ratio": 1.8
+    "latest": 47.06,
+    "baseline": 57.04,
+    "ratio": 0.82
    },
    "important": true
   },
@@ -504,7 +504,7 @@
    "last_seen": "2026-12-16",
    "limited": "상시",
    "has_date": false,
-   "article_count": 14,
+   "article_count": 10,
    "link": "http://www.osen.co.kr/article/G1112923944",
    "articles": [
     {
@@ -534,9 +534,9 @@
    "recent_articles": 0,
    "signal": 0,
    "spread": false,
-   "score": 39,
+   "score": 35,
    "reasons": [
-    "기사 14건"
+    "기사 10건"
    ],
    "important": false
   },
@@ -635,8 +635,8 @@
     "기사 17건"
    ],
    "trend": {
-    "latest": 28.63,
-    "baseline": 27.02,
+    "latest": 20.44,
+    "baseline": 19.26,
     "ratio": 1.06
    },
    "important": true
@@ -682,7 +682,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 2,
+   "recent_articles": 0,
    "signal": 65,
    "spread": true,
    "score": 105,
@@ -694,7 +694,7 @@
    ],
    "trend": {
     "latest": 8.01,
-    "baseline": 6.8,
+    "baseline": 6.81,
     "ratio": 1.18
    },
    "important": true
@@ -751,9 +751,9 @@
     "기사 9건"
    ],
    "trend": {
-    "latest": 28.52,
-    "baseline": 40.4,
-    "ratio": 0.71
+    "latest": 21.08,
+    "baseline": 53.6,
+    "ratio": 0.39
    },
    "important": false
   },
@@ -809,8 +809,8 @@
     "기사 23건"
    ],
    "trend": {
-    "latest": 32.55,
-    "baseline": 37.42,
+    "latest": 44.05,
+    "baseline": 50.79,
     "ratio": 0.87
    },
    "important": true
@@ -867,7 +867,7 @@
    ],
    "trend": {
     "latest": 0.0,
-    "baseline": 3.94,
+    "baseline": 3.76,
     "ratio": 0.0
    },
    "important": true
@@ -1020,63 +1020,12 @@
     "콜라보",
     "기사 4건"
    ],
-   "important": false
-  },
-  {
-   "id": "9fbcf19ca7",
-   "brand": "신세계",
-   "ip": null,
-   "round": null,
-   "group": "팝업",
-   "category": "유통·식음료",
-   "title": "[신세계] 빵고미",
-   "date": "2026-12-20",
-   "end": "2026-12-31",
-   "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
-   "limited": "기간한정",
-   "has_date": false,
-   "article_count": 10,
-   "link": "https://www.slist.kr/news/articleView.html?idxno=791142",
-   "articles": [
-    {
-     "title": "[포토] 신세계백화점,'빵없는 빵집' 팝업스토어 오픈",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097255"
-    },
-    {
-     "title": "빵 대신 곰인형 판다…신세계百 강남점, 팝업스토어 '빵고미 홀리데이 ...",
-     "link": "https://www.socialvalue.kr/news/view/1065578936615851"
-    },
-    {
-     "title": "신세계 강남점에 돌아온 '빵고미'…31일까지 팝업 스토어 운영",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=307784"
-    },
-    {
-     "title": "신세계백화점, 강남서 크리스마스 홀리데이 빵집 '빵고미' 팝업 열어",
-     "link": "https://www.newsis.com/view/NISI20261220_0021574379"
-    },
-    {
-     "title": "신세계백화점, 강남서 크리스마스 홀리데이 빵집 '빵고미' 팝업 열어",
-     "link": "https://www.newsis.com/view/NISI20261220_0021574378"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 10,
-   "signal": 25,
-   "spread": false,
-   "score": 60,
-   "reasons": [
-    "이벤트·발표",
-    "기사 10건"
-   ],
    "trend": {
-    "latest": 0.0,
-    "baseline": 3.94,
-    "ratio": 0.0
+    "latest": 3.47,
+    "baseline": 3.81,
+    "ratio": 0.91
    },
-   "important": true
+   "important": false
   },
   {
    "id": "af5602af93",
@@ -1128,9 +1077,9 @@
     "기사 5건"
    ],
    "trend": {
-    "latest": 4.75,
-    "baseline": 4.19,
-    "ratio": 1.14
+    "latest": 15.26,
+    "baseline": 36.53,
+    "ratio": 0.42
    },
    "important": false
   },
@@ -1247,58 +1196,61 @@
    "ongoing": true
   },
   {
-   "id": "0cf90e1ad1",
-   "brand": "맘스터치",
+   "id": "9fbcf19ca7",
+   "brand": "신세계",
    "ip": null,
    "round": null,
-   "group": "출시",
+   "group": "팝업",
    "category": "유통·식음료",
-   "title": "[맘스터치] 블루 아카이브",
-   "date": "2026-12-01",
-   "end": "2026-12-27",
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
-   "limited": "수량한정",
+   "title": "[신세계] 빵고미",
+   "date": "2026-12-21",
+   "end": "2026-12-31",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
+   "limited": "기간한정",
    "has_date": true,
-   "article_count": 7,
-   "link": "https://theviewers.co.kr/View.aspx?No=4337086",
+   "article_count": 12,
+   "link": "https://www.slist.kr/news/articleView.html?idxno=791142",
    "articles": [
     {
-     "title": "맘스터치, 블루 아카이브와 네 번째 협업…크리스마스 한정 굿즈 선보여",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065615871653912"
+     "title": "신세계百 강남점 '빵고미 홀리데이 빵집'…31일까지 팝업",
+     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307473"
     },
     {
-     "title": "게임 팬심 잡는 맘스터치…블루 아카이브와 네 번째 협업",
-     "link": "https://www.sportsseoul.com/news/read/1653472?ref=naver"
+     "title": "신세계백화점 강남점, 크리스마스 맞아 '빵고미 홀리데이 빵집' 팝업",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126032"
     },
     {
-     "title": "아크릴 스탠드·LED 무드등·코롯토까지…맘스터치 블루 아카이브 협업...",
-     "link": "https://www.wikitree.co.kr/articles/1179302"
+     "title": "[포토] 신세계백화점,'빵없는 빵집' 팝업스토어 오픈",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097255"
     },
     {
-     "title": "맘스터치, '블루 아카이브'와 네 번째 협업…크리스마스 한정판 굿즈 출...",
-     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90548"
+     "title": "빵 대신 곰인형 판다…신세계百 강남점, 팝업스토어 '빵고미 홀리데이 ...",
+     "link": "https://www.socialvalue.kr/news/view/1065578936615851"
     },
     {
-     "title": "맘스터치, 블루 아카이브 네 번째 협업…캐릭터 굿즈 4종 선보여",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141127"
+     "title": "신세계 강남점에 돌아온 '빵고미'…31일까지 팝업 스토어 운영",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=307784"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 0,
-   "signal": 40,
+   "recent_articles": 12,
+   "signal": 35,
    "spread": false,
-   "score": 70,
+   "score": 72,
    "reasons": [
-    "콜라보",
-    "한정",
+    "이벤트·발표",
     "일정 확정",
-    "기사 7건"
+    "기사 12건"
    ],
-   "important": false,
-   "ongoing": true
+   "trend": {
+    "latest": 0.0,
+    "baseline": 3.76,
+    "ratio": 0.0
+   },
+   "important": true
   },
   {
    "id": "fb09c8ce3c",
@@ -1350,16 +1302,21 @@
     "일정 확정",
     "기사 5건"
    ],
+   "trend": {
+    "latest": 3.47,
+    "baseline": 3.81,
+    "ratio": 0.91
+   },
    "important": false
   },
   {
-   "id": "0c3d3ebca1",
-   "brand": "만에",
+   "id": "e331b613cc",
+   "brand": "안효섭",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[만에] 안효섭, 2년 만에 국내 팬미팅 개최",
+   "title": "[안효섭] 2년 만에 국내 팬미팅 개최",
    "date": "2026-12-23",
    "end": null,
    "first_seen": "2026-12-16",
@@ -1400,13 +1357,13 @@
    "important": false
   },
   {
-   "id": "4009bc9661",
-   "brand": "뮤지컬",
+   "id": "41fdd06916",
+   "brand": "겨울왕국",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[뮤지컬] 겨울왕국",
+   "title": "[겨울왕국] 겨울왕국",
    "date": "2026-12-23",
    "end": "2027-03-01",
    "first_seen": "2026-12-14",
@@ -1540,18 +1497,18 @@
    "trend": {
     "latest": 0.01,
     "baseline": 0.02,
-    "ratio": 0.03
+    "ratio": 0.02
    },
    "important": true
   },
   {
-   "id": "be30a682e6",
-   "brand": "전석",
+   "id": "f85af2069c",
+   "brand": "매진",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[전석] 변우석, 서울 앙코르 팬미팅도 전석 매진…강력한…",
+   "title": "[매진] 변우석, 서울 앙코르 팬미팅도 전석 매진…강력한…",
    "date": "2026-12-30",
    "end": null,
    "first_seen": "2026-11-13",
@@ -1750,9 +1707,9 @@
     "기사 14건"
    ],
    "trend": {
-    "latest": 1.7,
-    "baseline": 1.68,
-    "ratio": 1.01
+    "latest": 2.59,
+    "baseline": 2.25,
+    "ratio": 1.15
    },
    "important": true
   },
@@ -1852,9 +1809,9 @@
     "기사 14건"
    ],
    "trend": {
-    "latest": 58.59,
-    "baseline": 54.85,
-    "ratio": 1.07
+    "latest": 8.96,
+    "baseline": 54.27,
+    "ratio": 0.17
    },
    "important": true
   },
@@ -1965,9 +1922,9 @@
     "기사 14건"
    ],
    "trend": {
-    "latest": 4.75,
-    "baseline": 4.19,
-    "ratio": 1.14
+    "latest": 15.26,
+    "baseline": 36.53,
+    "ratio": 0.42
    },
    "important": true
   },
@@ -2022,9 +1979,9 @@
     "기사 13건"
    ],
    "trend": {
-    "latest": 4.75,
-    "baseline": 4.19,
-    "ratio": 1.14
+    "latest": 15.26,
+    "baseline": 36.53,
+    "ratio": 0.42
    },
    "important": true
   },
@@ -2083,7 +2040,7 @@
    "trend": {
     "latest": 0.01,
     "baseline": 0.02,
-    "ratio": 0.03
+    "ratio": 0.02
    },
    "important": true
   },
@@ -2131,9 +2088,9 @@
     "기사 3건"
    ],
    "trend": {
-    "latest": 8.45,
-    "baseline": 14.92,
-    "ratio": 0.57
+    "latest": 0.12,
+    "baseline": 0.2,
+    "ratio": 0.24
    },
    "important": false
   },
@@ -2184,7 +2141,7 @@
    "trend": {
     "latest": 0.01,
     "baseline": 0.02,
-    "ratio": 0.03
+    "ratio": 0.02
    },
    "important": false
   }
