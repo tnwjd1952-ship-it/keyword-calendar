@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T17:01:23+09:00",
+ "updated_at": "2026-12-22T17:56:37+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -35,30 +35,30 @@
   },
   {
    "rank": 4,
+   "keyword": "페스티벌 RF 온라인 넥스트",
+   "change": "up",
+   "diff": 2,
+   "articles": 12,
+   "link": "https://gamefocus.co.kr/detail.php?number=181428",
+   "search": "https://search.naver.com/search.naver?where=news&query=%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20RF%20%EC%98%A8%EB%9D%BC%EC%9D%B8%20%EB%84%A5%EC%8A%A4%ED%8A%B8"
+  },
+  {
+   "rank": 5,
    "keyword": "삼성전자 비스포크 AI 콤보",
-   "change": "same",
-   "diff": 0,
+   "change": "down",
+   "diff": 1,
    "articles": 11,
    "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=275743",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%B9%84%EC%8A%A4%ED%8F%AC%ED%81%AC%20AI%20%EC%BD%A4%EB%B3%B4"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "잔망루피 텐퍼센트커피 딸기",
-   "change": "up",
+   "change": "down",
    "diff": 1,
    "articles": 9,
    "link": "http://www.beyondpost.co.kr/view.php?ud=20261221103538390218ef25b590_30",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%9E%94%EB%A7%9D%EB%A3%A8%ED%94%BC%20%ED%85%90%ED%8D%BC%EC%84%BC%ED%8A%B8%EC%BB%A4%ED%94%BC%20%EB%94%B8%EA%B8%B0"
-  },
-  {
-   "rank": 6,
-   "keyword": "페스티벌 RF 온라인 넥스트",
-   "change": "down",
-   "diff": 1,
-   "articles": 9,
-   "link": "https://gamefocus.co.kr/detail.php?number=181428",
-   "search": "https://search.naver.com/search.naver?where=news&query=%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20RF%20%EC%98%A8%EB%9D%BC%EC%9D%B8%20%EB%84%A5%EC%8A%A4%ED%8A%B8"
   },
   {
    "rank": 7,
@@ -80,12 +80,12 @@
   },
   {
    "rank": 9,
-   "keyword": "적발 강제 취소",
-   "change": "same",
+   "keyword": "변우석 강제 취소",
+   "change": "new",
    "diff": 0,
    "articles": 7,
    "link": "https://www.mk.co.kr/article/12239281",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%81%EB%B0%9C%20%EA%B0%95%EC%A0%9C%20%EC%B7%A8%EC%86%8C"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%B3%80%EC%9A%B0%EC%84%9D%20%EA%B0%95%EC%A0%9C%20%EC%B7%A8%EC%86%8C"
   },
   {
    "rank": 10,
@@ -1298,13 +1298,13 @@
    "important": false
   },
   {
-   "id": "41fdd06916",
-   "brand": "겨울왕국",
+   "id": "4009bc9661",
+   "brand": "뮤지컬",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[겨울왕국] 겨울왕국",
+   "title": "[뮤지컬] 겨울왕국",
    "date": "2026-12-23",
    "end": "2027-03-01",
    "first_seen": "2026-12-14",
@@ -1392,13 +1392,13 @@
    "important": false
   },
   {
-   "id": "60d25c53fc",
-   "brand": "양준일",
+   "id": "b02dd04a84",
+   "brand": "크리스마스",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
+   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
    "date": "2026-12-25",
    "end": null,
    "first_seen": "2026-11-17",
