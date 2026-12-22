@@ -1,7 +1,185 @@
 {
- "updated_at": "2026-12-23T05:37:56+09:00",
- "count": 16997,
+ "updated_at": "2026-12-23T06:29:35+09:00",
+ "count": 17012,
  "articles": [
+  {
+   "title": "[N2 모닝 경제 브리핑-12월 23일] 美 증시, 반도체 수출통제 우려에 3대...",
+   "link": "https://www.news2day.co.kr/article/20261222500044",
+   "published_at": "2026-12-23T06:24:00+09:00",
+   "queries": [
+    "삼성전자 발표회"
+   ],
+   "collected_at": "2026-12-23T06:29:35+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "이마트, 창립 33주년 2차 할인전… 연말 홈파티 수요 공략",
+   "link": "https://www.viva100.com/article/20261222501213",
+   "published_at": "2026-12-23T06:02:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-23T06:29:35+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "뷰티·패션 품고 날았다... 다이소, 사상 첫 연매출 5조 ‘눈앞’",
+   "link": "https://www.viva100.com/article/20261222501003",
+   "published_at": "2026-12-23T06:02:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시",
+    "LG생활건강 출시"
+   ],
+   "collected_at": "2026-12-23T06:29:35+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[2026 식음료·유통 10대 뉴스] 개인정보 유출에 조단위 과징금까지…내...",
+   "link": "https://www.news2day.co.kr/article/20261221500284",
+   "published_at": "2026-12-23T06:02:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-23T06:29:35+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "성탄절 한파에 ‘몰캉스’ 기대감…복합쇼핑몰 연말 특수 노린다",
+   "link": "https://www.kukinews.com/article/view/kuk202612220138?mtm_campaign=naver",
+   "published_at": "2026-12-23T06:02:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-23T06:29:35+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "이마트, 창립 33주년 2차 행사...연말 홈파티부터 크리스마스 선물까지...",
+   "link": "http://www.popcornnews.net/news/articleView.html?idxno=145166",
+   "published_at": "2026-12-23T06:00:00+09:00",
+   "queries": [
+    "헬로키티 한정",
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-23T06:29:35+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "이마트, 창립 33주년 2차 할인전 … 한우·모둠회·케이크 최대 50% 할인",
+   "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=94297",
+   "published_at": "2026-12-23T06:00:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-23T06:29:35+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[유통소식] 이마트, 창립 33주년 2차 할인 행사",
+   "link": "http://www.4th.kr/news/articleView.html?idxno=2124714",
+   "published_at": "2026-12-23T06:00:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-23T06:29:35+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "이마트, 연말 홈파티 수요 잡는다…창립 33주년 2차 할인 행사",
+   "link": "https://www.newsis.com/view/NISX20261222_0003919959",
+   "published_at": "2026-12-23T06:00:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-23T06:29:35+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "이마트, 창립 33주년 2차 할인 행사…연말 홈파티 먹거리 최대 50% 할인",
+   "link": "https://www.thepublic.kr/news/articleView.html?idxno=332725",
+   "published_at": "2026-12-23T06:00:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-23T06:29:35+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "이마트, 24~30일 창립 33주년 2차 할인…한우·회·케이크 판매",
+   "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307622",
+   "published_at": "2026-12-23T06:00:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-23T06:29:35+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[2027 모빌리티 전망] 현대차·대한항공이 여는 미래 이동…육·공 영토...",
+   "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308151",
+   "published_at": "2026-12-23T06:00:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-23T06:29:35+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "돈은 3배 쓰는데 여행 만족도는 '글쎄'…10번 중 6번은 '당일치기'",
+   "link": "https://www.news1.kr/industry/hotel-tourism/6395016",
+   "published_at": "2026-12-23T06:00:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-23T06:29:35+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "﻿중국 디지털 위안의 선불금 실험 ﻿[박지민의 중국과 미래]",
+   "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003890",
+   "published_at": "2026-12-23T06:00:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-23T06:29:35+09:00",
+   "event_start": "2026-12-01",
+   "event_end": null
+  },
+  {
+   "title": "제주신화월드서 만나는 가장 따뜻한 동화",
+   "link": "https://www.jejudomin.co.kr/news/articleView.html?idxno=403639",
+   "published_at": "2026-12-23T06:00:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-23T06:29:35+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "이마트, 창립 33주년 할인전 2차 돌입…연말 먹거리 최대 50% 할인",
+   "link": "https://thetracker.co.kr/View.aspx?No=4370296",
+   "published_at": "2026-12-23T05:58:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-23T06:29:35+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "내수 급감 위기, ‘해외 전용 픽업’ 역수입으로 뚫는다… BYD의 생존 전...",
    "link": "https://www.g-enews.com/view.php?ud=2026122217580555480c8c1c064d_1",
@@ -187296,17 +187474,6 @@
     "명품 뷰티 한정판"
    ],
    "collected_at": "2026-12-03T22:22:48+09:00",
-   "event_start": null,
-   "event_end": null
-  },
-  {
-   "title": "270만 뷰 '터졌다'...광고도 없이 품절 대란 난 '서울 모자' 정체",
-   "link": "https://www.fnnews.com/news/202609231600503376",
-   "published_at": "2026-09-24T06:01:00+09:00",
-   "queries": [
-    "굿즈 품절 대란"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00",
    "event_start": null,
    "event_end": null
   }
