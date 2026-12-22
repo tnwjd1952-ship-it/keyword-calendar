@@ -1,7 +1,136 @@
 {
- "updated_at": "2026-12-22T22:55:55+09:00",
- "count": 16966,
+ "updated_at": "2026-12-22T23:46:25+09:00",
+ "count": 16977,
  "articles": [
+  {
+   "title": "[시사천국] '700만' 국중박 열풍…\"계몽 아닌 경험의 공간으로\"",
+   "link": "https://news.cpbc.co.kr/article/1177928?division=NAVER",
+   "published_at": "2026-12-22T23:34:00+09:00",
+   "queries": [
+    "굿즈 오픈런"
+   ],
+   "collected_at": "2026-12-22T23:46:25+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[인천대학교 사회적기업 경영지원사업] 소량 생산 OEM·ODM과 자체 브랜...",
+   "link": "https://magazine.hankyung.com/job-joy/article/202612226493d",
+   "published_at": "2026-12-22T23:28:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-22T23:46:25+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "무신사 뷰티, 첫 구매자 2배↑…무신사, 롱패딩 검색량 2.4배",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=791776",
+   "published_at": "2026-12-22T23:22:00+09:00",
+   "queries": [
+    "연말 세일"
+   ],
+   "collected_at": "2026-12-22T23:46:25+09:00",
+   "event_start": null,
+   "event_end": "2026-12-28"
+  },
+  {
+   "title": "12월 4주 주요 제조업 전망",
+   "link": "https://www.laborplus.co.kr/news/articleView.html?idxno=42035",
+   "published_at": "2026-12-22T23:19:00+09:00",
+   "queries": [
+    "삼성전자 발표회"
+   ],
+   "collected_at": "2026-12-22T23:46:25+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "롯데免, 제주공항 샤넬 입점…신라免, 창이공항 사업권 2년 연장",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=791775",
+   "published_at": "2026-12-22T23:18:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "팝업스토어 오픈 예정"
+   ],
+   "collected_at": "2026-12-22T23:46:25+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "노태문의 삼성전자, CES 2027서 3단 입체음향 사운드바 'HW-Q1000J' 공개",
+   "link": "http://www.paxetv.com/news/articleView.html?idxno=290119",
+   "published_at": "2026-12-22T23:18:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-22T23:46:25+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[HOT 마켓 트렌드] CU, '2027년 BOUNCE 전략' 공개…외국인 타깃 마케팅부...",
+   "link": "http://www.bizwnews.com/news/articleView.html?idxno=156147",
+   "published_at": "2026-12-22T23:16:00+09:00",
+   "queries": [
+    "포켓몬 콜라보",
+    "편의점 콜라보 한정",
+    "한정판 콜라보",
+    "뷰티 콜라보",
+    "콜라보 메뉴"
+   ],
+   "collected_at": "2026-12-22T23:46:25+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자 노태문, 내년 TV·가전·폰에 에이전틱 AI 탑재…맡길 범위는...",
+   "link": "https://www.wikitree.co.kr/articles/1185541",
+   "published_at": "2026-12-22T23:10:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-22T23:46:25+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
+  {
+   "title": "만리장성 보며 스키… 中 산시성 겨울관광 특수",
+   "link": "https://www.the-today.com/news/articleView.html?idxno=95585",
+   "published_at": "2026-12-22T23:08:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-22T23:46:25+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[글로벌 현장을 가다/황인찬]‘치이카와 빵’ 사러 90분 대기, 굿즈 구하...",
+   "link": "https://www.donga.com/news/Opinion/article/all/20261222/135250953/2",
+   "published_at": "2026-12-22T23:07:00+09:00",
+   "queries": [
+    "헬로키티 콜라보",
+    "포켓몬 콜라보",
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-22T23:46:25+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "하이닉스도 노렸던 손정의…AI 올인이 초래한 최대 위기, 생존 전망은",
+   "link": "https://www.dongponews.net/news/articleView.html?idxno=62463",
+   "published_at": "2026-12-22T23:06:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-22T23:46:25+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "예매 오픈마다 1위…'해밀턴' 12월 30일 서울 2차 예매",
    "link": "https://www.econovill.com/news/articleView.html?idxno=761951",

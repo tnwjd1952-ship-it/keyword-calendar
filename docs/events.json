@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T22:59:35+09:00",
+ "updated_at": "2026-12-22T23:48:20+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -89,12 +89,12 @@
   },
   {
    "rank": 10,
-   "keyword": "적발 강제 취소",
-   "change": "same",
+   "keyword": "변우석 강제 취소",
+   "change": "new",
    "diff": 0,
    "articles": 7,
    "link": "https://www.mk.co.kr/article/12239281",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%81%EB%B0%9C%20%EA%B0%95%EC%A0%9C%20%EC%B7%A8%EC%86%8C"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%B3%80%EC%9A%B0%EC%84%9D%20%EA%B0%95%EC%A0%9C%20%EC%B7%A8%EC%86%8C"
   }
  ],
  "events": [
@@ -1298,13 +1298,13 @@
    "important": false
   },
   {
-   "id": "85424a35de",
-   "brand": "겨울왕국",
+   "id": "5980ccbf15",
+   "brand": "뮤지컬",
    "ip": null,
    "round": 2,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[겨울왕국] 겨울왕국",
+   "title": "[뮤지컬] 겨울왕국",
    "date": "2026-12-23",
    "end": "2027-03-01",
    "first_seen": "2026-12-14",
@@ -1551,13 +1551,13 @@
    "important": true
   },
   {
-   "id": "3c75fee565",
-   "brand": "전석",
+   "id": "016944c911",
+   "brand": "매진",
    "ip": null,
    "round": 2,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[전석] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
+   "title": "[매진] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
    "date": "2026-12-30",
    "end": null,
    "first_seen": "2026-12-08",
@@ -1594,63 +1594,68 @@
    "recent_articles": 0,
    "signal": 50,
    "spread": true,
-   "score": 82,
+   "score": 102,
    "reasons": [
     "확산",
     "일정 확정",
-    "기사 8건"
+    "기사 8건",
+    "후속 차수"
    ],
+   "trend": {
+    "latest": 0.03,
+    "baseline": 0.02,
+    "ratio": 0.06
+   },
    "important": false
   },
   {
-   "id": "be30a682e6",
-   "brand": "전석",
+   "id": "4fdfba333a",
+   "brand": "변우석",
    "ip": null,
-   "round": 2,
+   "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[전석] 변우석, 서울 앙코르 팬미팅도 전석 매진…강력한…",
+   "title": "[변우석] 사전 안내 없이 강제 취소",
    "date": "2026-12-30",
    "end": null,
-   "first_seen": "2026-11-13",
-   "last_seen": "2026-12-08",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
    "limited": "상시",
    "has_date": true,
-   "article_count": 5,
-   "link": "https://enter.etoday.co.kr/news/view/305164",
+   "article_count": 7,
+   "link": "https://www.mk.co.kr/article/12239281",
    "articles": [
     {
-     "title": "변우석, 서울 앙코르 팬미팅도 전석 매진…강력한 티켓 파워",
-     "link": "https://www.news1.kr/entertain/celebrity-topic/6379529"
+     "title": "변우석 팬미팅 티켓 부정 거래 적발…소속사 \"강제 취소\" [공식]",
+     "link": "http://www.stoo.com/article.php?aid=110466954085"
     },
     {
-     "title": "변우석 ‘2026 MBC 연기대상’ 불참→시상식 당일 개최 팬미팅 전석 매진",
-     "link": "https://www.newsen.com/news_view.php?uid=202612081105250310"
+     "title": "변우석 팬미팅, 부정 예매 적발… 해당 티켓 취소 조치",
+     "link": "https://www.hankookilbo.com/news/article/A2026122117540005012?did=NA"
     },
     {
-     "title": "변우석, 서울 앙코르 팬미팅 전석 매진…시제석까지 '완판'",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=788087"
+     "title": "변우석 팬미팅서 불법 거래 한 팬들 적발… 소속사 측 “강제 취소” [...",
+     "link": "https://isplus.com/article/view/isp202612210146"
     },
     {
-     "title": "DAY6, 연말 360도 콘서트 ‘The Present' 전석 매진 [공식]",
-     "link": "http://www.osen.co.kr/article/G1112913320"
+     "title": "변우석 측, 팬미팅 부정 거래 적발.. \"티켓 취소하고 판매석 전환\"",
+     "link": "https://www.tvreport.co.kr/star/article/1100306/"
     },
     {
-     "title": "성시경, 연말 콘서트 ‘성시경’ 전석 매진 \"티켓 파워\"",
-     "link": "https://enter.etoday.co.kr/news/view/305164"
+     "title": "변우석 팬미팅 부정 예매 적발…소속사 \"사전 안내 없이 강제 취소\" [공...",
+     "link": "https://mhnse.com/news/articleView.html?idxno=1744474"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 0,
-   "signal": 50,
-   "spread": true,
-   "score": 76,
+   "recent_articles": 7,
+   "signal": 10,
+   "spread": false,
+   "score": 40,
    "reasons": [
-    "확산",
     "일정 확정",
-    "기사 5건"
+    "기사 7건"
    ],
    "important": false
   },
