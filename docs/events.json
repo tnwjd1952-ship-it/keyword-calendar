@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T21:50:54+09:00",
+ "updated_at": "2026-12-22T22:59:35+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -47,7 +47,7 @@
    "keyword": "페스티벌 RF 온라인 넥스트",
    "change": "same",
    "diff": 0,
-   "articles": 11,
+   "articles": 10,
    "link": "https://gamefocus.co.kr/detail.php?number=181428",
    "search": "https://search.naver.com/search.naver?where=news&query=%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20RF%20%EC%98%A8%EB%9D%BC%EC%9D%B8%20%EB%84%A5%EC%8A%A4%ED%8A%B8"
   },
@@ -63,8 +63,8 @@
   {
    "rank": 7,
    "keyword": "현대자동차 2026 자동차인",
-   "change": "up",
-   "diff": 2,
+   "change": "same",
+   "diff": 0,
    "articles": 8,
    "link": "https://zdnet.co.kr/view/?no=20261222182548",
    "search": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EC%9E%90%EB%8F%99%EC%B0%A8%202026%20%EC%9E%90%EB%8F%99%EC%B0%A8%EC%9D%B8"
@@ -72,8 +72,8 @@
   {
    "rank": 8,
    "keyword": "매진 KOLLECTIVE,…",
-   "change": "down",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 7,
    "link": "http://www.breaknews.com/1261234",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20KOLLECTIVE%2C%E2%80%A6"
@@ -81,8 +81,8 @@
   {
    "rank": 9,
    "keyword": "롯데백화점 듀오링고",
-   "change": "down",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 7,
    "link": "https://www.yna.co.kr/view/PYH20261221125200013?input=1196m",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%A1%AF%EB%8D%B0%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%93%80%EC%98%A4%EB%A7%81%EA%B3%A0"
@@ -90,7 +90,7 @@
   {
    "rank": 10,
    "keyword": "적발 강제 취소",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 7,
    "link": "https://www.mk.co.kr/article/12239281",
@@ -320,10 +320,10 @@
    "important": true
   },
   {
-   "id": "692d3e1ce7",
+   "id": "3e975e2d2c",
    "brand": "이영지",
    "ip": null,
-   "round": null,
+   "round": 2,
    "group": "티켓팅",
    "category": "공연·티켓",
    "title": "[이영지] 이번 티켓팅도 다 죽자",
@@ -1298,13 +1298,13 @@
    "important": false
   },
   {
-   "id": "4009bc9661",
-   "brand": "뮤지컬",
+   "id": "85424a35de",
+   "brand": "겨울왕국",
    "ip": null,
-   "round": null,
+   "round": 2,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[뮤지컬] 겨울왕국",
+   "title": "[겨울왕국] 겨울왕국",
    "date": "2026-12-23",
    "end": "2027-03-01",
    "first_seen": "2026-12-14",
@@ -1345,13 +1345,13 @@
    "important": false
   },
   {
-   "id": "e331b613cc",
-   "brand": "안효섭",
+   "id": "0c3d3ebca1",
+   "brand": "만에",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[안효섭] 2년 만에 국내 팬미팅 개최",
+   "title": "[만에] 안효섭, 2년 만에 국내 팬미팅 개최",
    "date": "2026-12-23",
    "end": null,
    "first_seen": "2026-12-16",
@@ -1551,6 +1551,58 @@
    "important": true
   },
   {
+   "id": "3c75fee565",
+   "brand": "전석",
+   "ip": null,
+   "round": 2,
+   "group": "티켓팅",
+   "category": "공연·티켓",
+   "title": "[전석] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
+   "date": "2026-12-30",
+   "end": null,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 8,
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296372",
+   "articles": [
+    {
+     "title": "변우석, 선예매부터 전석 매진…스타트렌드서 인기 폭발",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=571234"
+    },
+    {
+     "title": "몬스타엑스 기현, 너무 겸손했네…팬미팅 선예매로 ‘전석 매진’ [종합...",
+     "link": "https://sports.donga.com/ent/article/all/20261212/135188007/1"
+    },
+    {
+     "title": "김재원, 연말 팬미팅 예매 오픈 직후 전석 매진",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612110192"
+    },
+    {
+     "title": "박시우 홍콩 팬미팅, 예매 시작과 동시에 전석 매진",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296985"
+    },
+    {
+     "title": "변우석, 서울서 앵콜 팬미팅…선예매 전석 매진",
+     "link": "https://www.xportsnews.com/article/2227097"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 0,
+   "signal": 50,
+   "spread": true,
+   "score": 82,
+   "reasons": [
+    "확산",
+    "일정 확정",
+    "기사 8건"
+   ],
+   "important": false
+  },
+  {
    "id": "be30a682e6",
    "brand": "전석",
    "ip": null,
@@ -1594,64 +1646,11 @@
    "recent_articles": 0,
    "signal": 50,
    "spread": true,
-   "score": 96,
+   "score": 76,
    "reasons": [
     "확산",
     "일정 확정",
-    "기사 5건",
-    "후속 차수"
-   ],
-   "important": false
-  },
-  {
-   "id": "3890018b54",
-   "brand": "전석",
-   "ip": null,
-   "round": null,
-   "group": "티켓팅",
-   "category": "공연·티켓",
-   "title": "[전석] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
-   "date": "2026-12-30",
-   "end": null,
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-12",
-   "limited": "상시",
-   "has_date": true,
-   "article_count": 7,
-   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296372",
-   "articles": [
-    {
-     "title": "몬스타엑스 기현, 너무 겸손했네…팬미팅 선예매로 ‘전석 매진’ [종합...",
-     "link": "https://sports.donga.com/ent/article/all/20261212/135188007/1"
-    },
-    {
-     "title": "김재원, 연말 팬미팅 예매 오픈 직후 전석 매진",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612110192"
-    },
-    {
-     "title": "박시우 홍콩 팬미팅, 예매 시작과 동시에 전석 매진",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296985"
-    },
-    {
-     "title": "변우석, 서울서 앵콜 팬미팅…선예매 전석 매진",
-     "link": "https://www.xportsnews.com/article/2227097"
-    },
-    {
-     "title": "변우석, 서울 앵콜 팬미팅 선예매 전석 매진",
-     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5066804"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 50,
-   "spread": true,
-   "score": 80,
-   "reasons": [
-    "확산",
-    "일정 확정",
-    "기사 7건"
+    "기사 5건"
    ],
    "important": false
   },
@@ -2248,13 +2247,13 @@
    "important": false
   },
   {
-   "id": "95e390cf76",
-   "brand": "매진",
+   "id": "216777c3f6",
+   "brand": "키라스",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[키라스] 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -2283,19 +2282,13 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 105,
+   "score": 85,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건",
-    "후속 차수"
+    "기사 3건"
    ],
-   "trend": {
-    "latest": 0.03,
-    "baseline": 0.02,
-    "ratio": 0.06
-   },
    "important": false
   },
   {

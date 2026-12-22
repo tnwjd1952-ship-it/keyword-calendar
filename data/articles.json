@@ -1,7 +1,76 @@
 {
- "updated_at": "2026-12-22T21:49:08+09:00",
- "count": 16960,
+ "updated_at": "2026-12-22T22:55:55+09:00",
+ "count": 16966,
  "articles": [
+  {
+   "title": "예매 오픈마다 1위…'해밀턴' 12월 30일 서울 2차 예매",
+   "link": "https://www.econovill.com/news/articleView.html?idxno=761951",
+   "published_at": "2026-12-22T22:56:00+09:00",
+   "queries": [
+    "티켓 오픈",
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-22T22:55:55+09:00",
+   "event_start": "2026-11-11",
+   "event_end": null
+  },
+  {
+   "title": "[마켓 HOT 뉴스] 롯데웰푸드, '빼빼로 미국 아마존 3위 기록'…틱톡 마케...",
+   "link": "http://www.bizwnews.com/news/articleView.html?idxno=156082",
+   "published_at": "2026-12-22T22:32:00+09:00",
+   "queries": [
+    "블랙프라이데이"
+   ],
+   "collected_at": "2026-12-22T22:55:55+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "빼빼로, 미국 아마존 초콜릿 쿠키 3위…판매 시작 7주 만",
+   "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=73017",
+   "published_at": "2026-12-22T22:22:00+09:00",
+   "queries": [
+    "블랙프라이데이",
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-22T22:55:55+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "애플, 표적 공격에 악용된 아이폰 제로데이 올해 세 번째 차단…hotd0g는...",
+   "link": "https://www.wikitree.co.kr/articles/1185535",
+   "published_at": "2026-12-22T22:10:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-22T22:55:55+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "美 럭셔리 캐주얼 '제임스펄스', 올해 매출 170억 예상",
+   "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229817",
+   "published_at": "2026-12-22T22:02:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "팝업스토어 오픈 예정"
+   ],
+   "collected_at": "2026-12-22T22:55:55+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "소속사 이적 성리, 영화 개봉 언제?",
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612220337",
+   "published_at": "2026-12-22T21:56:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-22T22:55:55+09:00",
+   "event_start": "2027-01-13",
+   "event_end": null
+  },
   {
    "title": "올해 패션시장 키워드 'ALCHEMISTS'...연금술사처럼 가치 창조",
    "link": "https://www.slist.kr/news/articleView.html?idxno=791765",
