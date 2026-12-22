@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T19:45:13+09:00",
+ "updated_at": "2026-12-22T20:40:51+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -80,21 +80,21 @@
   },
   {
    "rank": 9,
-   "keyword": "적발 강제 취소",
-   "change": "same",
+   "keyword": "현대자동차 2026 자동차인",
+   "change": "new",
    "diff": 0,
    "articles": 7,
-   "link": "https://www.mk.co.kr/article/12239281",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%81%EB%B0%9C%20%EA%B0%95%EC%A0%9C%20%EC%B7%A8%EC%86%8C"
+   "link": "https://zdnet.co.kr/view/?no=20261222182548",
+   "search": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EC%9E%90%EB%8F%99%EC%B0%A8%202026%20%EC%9E%90%EB%8F%99%EC%B0%A8%EC%9D%B8"
   },
   {
    "rank": 10,
-   "keyword": "페스티벌 2026 던파 페스티벌",
-   "change": "same",
+   "keyword": "변우석 강제 취소",
+   "change": "new",
    "diff": 0,
-   "articles": 6,
-   "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307519",
-   "search": "https://search.naver.com/search.naver?where=news&query=%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%202026%20%EB%8D%98%ED%8C%8C%20%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C"
+   "articles": 7,
+   "link": "https://www.mk.co.kr/article/12239281",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%B3%80%EC%9A%B0%EC%84%9D%20%EA%B0%95%EC%A0%9C%20%EC%B7%A8%EC%86%8C"
   }
  ],
  "events": [
@@ -370,13 +370,13 @@
    "important": false
   },
   {
-   "id": "25614ddb72",
-   "brand": "아이브",
+   "id": "99c6049964",
+   "brand": "KSPO",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아이브] 2027년 KSPO 돔 앙코르 콘서트…",
+   "title": "[KSPO] 아이브, 2027년 KSPO 돔 앙코르 콘서트…",
    "date": "2026-12-16",
    "end": "2026-12-31",
    "first_seen": "2026-12-11",
@@ -1298,13 +1298,13 @@
    "important": false
   },
   {
-   "id": "4009bc9661",
-   "brand": "뮤지컬",
+   "id": "41fdd06916",
+   "brand": "겨울왕국",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[뮤지컬] 겨울왕국",
+   "title": "[겨울왕국] 겨울왕국",
    "date": "2026-12-23",
    "end": "2027-03-01",
    "first_seen": "2026-12-14",
@@ -1345,13 +1345,13 @@
    "important": false
   },
   {
-   "id": "e331b613cc",
-   "brand": "안효섭",
+   "id": "0c3d3ebca1",
+   "brand": "만에",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[안효섭] 2년 만에 국내 팬미팅 개최",
+   "title": "[만에] 안효섭, 2년 만에 국내 팬미팅 개최",
    "date": "2026-12-23",
    "end": null,
    "first_seen": "2026-12-16",
@@ -1604,13 +1604,13 @@
    "important": false
   },
   {
-   "id": "c9380763a7",
-   "brand": "적발",
+   "id": "4fdfba333a",
+   "brand": "변우석",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[적발] 사전 안내 없이 강제 취소",
+   "title": "[변우석] 사전 안내 없이 강제 취소",
    "date": "2026-12-30",
    "end": null,
    "first_seen": "2026-12-21",
@@ -1704,13 +1704,13 @@
    "important": false
   },
   {
-   "id": "392c230eaa",
-   "brand": "스트레이",
+   "id": "ac238f39db",
+   "brand": "키즈",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -1754,11 +1754,6 @@
     "일정 확정",
     "기사 14건"
    ],
-   "trend": {
-    "latest": 0.55,
-    "baseline": 0.54,
-    "ratio": 1.02
-   },
    "important": true
   },
   {
@@ -2196,13 +2191,13 @@
    "important": true
   },
   {
-   "id": "38f9c97386",
-   "brand": "가오슝",
+   "id": "1a3944553b",
+   "brand": "매진",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[가오슝] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
+   "title": "[매진] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
    "date": "2027-01-13",
    "end": null,
    "first_seen": "2026-12-17",
@@ -2231,28 +2226,29 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 85,
+   "score": 105,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건"
+    "기사 3건",
+    "후속 차수"
    ],
    "trend": {
-    "latest": 0.12,
-    "baseline": 0.2,
-    "ratio": 0.24
+    "latest": 0.03,
+    "baseline": 0.02,
+    "ratio": 0.06
    },
    "important": false
   },
   {
-   "id": "216777c3f6",
-   "brand": "키라스",
+   "id": "95e390cf76",
+   "brand": "매진",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키라스] 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[매진] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -2281,13 +2277,19 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 85,
+   "score": 105,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건"
+    "기사 3건",
+    "후속 차수"
    ],
+   "trend": {
+    "latest": 0.03,
+    "baseline": 0.02,
+    "ratio": 0.06
+   },
    "important": false
   },
   {

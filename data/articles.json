@@ -1,7 +1,118 @@
 {
- "updated_at": "2026-12-22T19:43:19+09:00",
- "count": 16938,
+ "updated_at": "2026-12-22T20:39:01+09:00",
+ "count": 16948,
  "articles": [
+  {
+   "title": "삼성전자, CES 2027서 3단 입체음향 사운드바 'HW-Q1000J' 공개",
+   "link": "https://www.gpkorea.com/news/articleView.html?idxno=149861",
+   "published_at": "2026-12-22T20:36:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-22T20:39:01+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
+  {
+   "title": "유노윤호·트와이스 나연, ‘2027 쇼! 음악중심 in JAPAN’ MC 발탁",
+   "link": "https://sports.khan.co.kr/article/202612222034003?pt=nv",
+   "published_at": "2026-12-22T20:35:00+09:00",
+   "queries": [
+    "페스티벌 라인업"
+   ],
+   "collected_at": "2026-12-22T20:39:01+09:00",
+   "event_start": "2027-03-13",
+   "event_end": null
+  },
+  {
+   "title": "\"카드지갑 어디 뒀더라\"…스마트폰으로 찾는다, 벨킨 크리스마스 선물 ...",
+   "link": "https://www.gpkorea.com/news/articleView.html?idxno=149877",
+   "published_at": "2026-12-22T20:32:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-22T20:39:01+09:00",
+   "event_start": "2026-12-22",
+   "event_end": null
+  },
+  {
+   "title": "트와이스 런던 콘서트 실황 영화, 내년 2월 개봉",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16307095",
+   "published_at": "2026-12-22T20:32:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-22T20:39:01+09:00",
+   "event_start": "2027-02-10",
+   "event_end": null
+  },
+  {
+   "title": "\"얼죽아 넘어 얼죽디?\"…한겨울에도 아이스 디저트 열풍",
+   "link": "https://www.gpkorea.com/news/articleView.html?idxno=149862",
+   "published_at": "2026-12-22T20:30:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-22T20:39:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "id 소프트웨어 총괄, 퍼펙트 다크 콘셉트 탐색 인정…“폴아웃 FPS는 만...",
+   "link": "https://www.wikitree.co.kr/articles/1185515",
+   "published_at": "2026-12-22T20:22:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-22T20:39:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "박민우 현대차 AVP본부 사장, '2026 자동차인' 혁신상 수상",
+   "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/22/2026122250368.html",
+   "published_at": "2026-12-22T20:06:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-22T20:39:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[2026 광주·전남 스포츠 7대 뉴스] KIA는 뜨거웠고, 수퍼스는 뜨거워진...",
+   "link": "http://www.kwangju.co.kr/article.php?aid=1797937200806597008",
+   "published_at": "2026-12-22T20:06:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-22T20:39:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "하나증권, '하나증권V' 출시 이벤트 성료…8만9000명 참여",
+   "link": "https://www.thepublic.kr/news/articleView.html?idxno=332774",
+   "published_at": "2026-12-22T20:00:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-22T20:39:01+09:00",
+   "event_start": "2026-09-16",
+   "event_end": "2026-11-17"
+  },
+  {
+   "title": "유노윤호·나연 '쇼! 음악중심 in JAPAN' MC 발탁",
+   "link": "https://news.jtbc.co.kr/article/NB12334354?influxDiv=NAVER",
+   "published_at": "2026-12-22T20:00:00+09:00",
+   "queries": [
+    "페스티벌 라인업"
+   ],
+   "collected_at": "2026-12-22T20:39:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "'2026 자동차인'에 박민우·정대진 등 4명 선정",
    "link": "https://www.busan.com/view/busan/view.php?code=2026122216044484796",
