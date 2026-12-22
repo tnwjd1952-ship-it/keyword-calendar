@@ -1,7 +1,206 @@
 {
- "updated_at": "2026-12-23T06:29:35+09:00",
- "count": 17012,
+ "updated_at": "2026-12-23T07:14:13+09:00",
+ "count": 17030,
  "articles": [
+  {
+   "title": "발밑 소리까지 살렸다…삼성전자, CES서 '3단 입체음향' 사운드바 신제...",
+   "link": "https://www.thepublic.kr/news/articleView.html?idxno=332788",
+   "published_at": "2026-12-23T07:14:00+09:00",
+   "queries": [
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-23T07:14:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "에반, 첫 팬 라이브 투어 홍콩 공연 전석 매진… \"프로듀싱 주도했다\"",
+   "link": "https://mhnse.com/news/articleView.html?idxno=1746737",
+   "published_at": "2026-12-23T07:07:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-23T07:14:13+09:00",
+   "event_start": "2026-12-21",
+   "event_end": "2026-12-22"
+  },
+  {
+   "title": "[2026 유통 결산㊦] K-라면 날고 백화점 4조 시대 열고…격변하는 유통시...",
+   "link": "https://www.socialvalue.kr/news/view/1065588397964444",
+   "published_at": "2026-12-23T07:06:00+09:00",
+   "queries": [
+    "올리브영 단독 출시"
+   ],
+   "collected_at": "2026-12-23T07:14:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "에반, 첫 홍콩 팬 라이브 전석 매진",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16307321",
+   "published_at": "2026-12-23T07:06:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-23T07:14:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "누에라, 유럽 4개국 월드투어 확정",
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612230013",
+   "published_at": "2026-12-23T07:06:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-23T07:14:13+09:00",
+   "event_start": "2027-02-21",
+   "event_end": null
+  },
+  {
+   "title": "누에라, 유럽 4개국 5개 도시 투어 확정",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16307319",
+   "published_at": "2026-12-23T07:06:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-23T07:14:13+09:00",
+   "event_start": "2027-02-21",
+   "event_end": null
+  },
+  {
+   "title": "[AI 라이프] 한 달 취약점이 작년보다 많다…‘아크’ 브라우저 종료",
+   "link": "http://coinreaders.com/280602",
+   "published_at": "2026-12-23T07:04:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-23T07:14:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[Who Is ?] 양경훈 코미팜 각자대표이사 회장",
+   "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454607",
+   "published_at": "2026-12-23T07:02:00+09:00",
+   "queries": [
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-23T07:14:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[AI 비서 전쟁] 상품 팔고도 고객 잃는다…AI 비서에 흔들리는 플랫폼 질...",
+   "link": "https://dealsite.co.kr/articles/174902",
+   "published_at": "2026-12-23T07:02:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-23T07:14:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "연말 케이크 시장 양극화 속 '소용량·캐릭터' 공략… 세븐일레븐, '헬로...",
+   "link": "http://www.popcornnews.net/news/articleView.html?idxno=145179",
+   "published_at": "2026-12-23T07:00:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-23T07:14:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[CES 2027] 삼성·LG전자, AI 가전 경쟁 2라운드…주방부터 게임까지",
+   "link": "http://www.popcornnews.net/news/articleView.html?idxno=144837",
+   "published_at": "2026-12-23T07:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-23T07:14:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "하나증권, '하나증권V' 출시 기념 경품 페스티벌 성료 外",
+   "link": "https://www.rcast.co.kr/news/articleView.html?idxno=32389",
+   "published_at": "2026-12-23T07:00:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-23T07:14:13+09:00",
+   "event_start": "2026-09-16",
+   "event_end": "2026-11-17"
+  },
+  {
+   "title": "몬스타엑스 기현, 팬 파티 ‘키키 타운’ 앞두고 콘셉트 포토 오픈",
+   "link": "https://sports.khan.co.kr/article/202612230652003?pt=nv",
+   "published_at": "2026-12-23T06:53:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-23T07:14:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "이마트, 창립 33주년 2차 행사…연말 먹거리·완구 할인",
+   "link": "https://www.lawissue.co.kr/view.php?ud=202612221816551946204ead0791_12",
+   "published_at": "2026-12-23T06:52:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-23T07:14:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "대구어린이세상, 크리스마스부터 겨울방학까지 즐길 거리 풍성",
+   "link": "https://biz.heraldcorp.com/article/10977791?ref=naver",
+   "published_at": "2026-12-23T06:48:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-23T07:14:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "현대차 독일 판매총괄 “경영 정상화”…전기차 비중 34%·2030년 4% 겨냥",
+   "link": "https://www.g-enews.com/view.php?ud=2026122306275390832bd56fbc3c_1",
+   "published_at": "2026-12-23T06:36:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-23T07:14:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[OTT] \"12월 쿠플 제대로 작정했다\"… 연말연시 역대급 콘텐츠 총출동",
+   "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=605026",
+   "published_at": "2026-12-23T06:36:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-23T07:14:13+09:00",
+   "event_start": "2026-12-20",
+   "event_end": null
+  },
+  {
+   "title": "[2026 전자 10대 뉴스] 반도체부터 로봇까지…AI가 바꾼 사업 지형도",
+   "link": "https://www.news2day.co.kr/article/20261222500309",
+   "published_at": "2026-12-23T06:32:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-23T07:14:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "[N2 모닝 경제 브리핑-12월 23일] 美 증시, 반도체 수출통제 우려에 3대...",
    "link": "https://www.news2day.co.kr/article/20261222500044",
