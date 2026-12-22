@@ -1,7 +1,29 @@
 {
- "updated_at": "2026-12-23T03:42:22+09:00",
- "count": 16988,
+ "updated_at": "2026-12-23T04:45:22+09:00",
+ "count": 16989,
  "articles": [
+  {
+   "title": "“싱가포르는 서울 밖 K팝 본부” 음향시스템까지 바꿔",
+   "link": "https://www.donga.com/news/Culture/article/all/20261223/135251296/2",
+   "published_at": "2026-12-23T04:36:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-23T04:45:22+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "반도체부터 AI-핀테크까지… ‘세계 혁신 기업’ 한국에 모인다",
+   "link": "https://www.donga.com/news/Economy/article/all/20261222/135241706/2",
+   "published_at": "2026-12-23T04:33:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-23T04:45:22+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "최초 혼돈형 등장, 세븐나이츠 리버스 로드맵 정리",
    "link": "https://www.gameple.co.kr/news/articleView.html?idxno=217348",
@@ -187199,17 +187221,6 @@
    "collected_at": "2026-12-03T21:51:14+09:00",
    "event_start": null,
    "event_end": null
-  },
-  {
-   "title": "\"달토끼부터 T1 전시까지\"…롯데월드타워·몰서 추석 연휴 즐기세요~",
-   "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=319639",
-   "published_at": "2026-09-24T03:50:00+09:00",
-   "queries": [
-    "산리오 콜라보"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00",
-   "event_start": null,
-   "event_end": "2026-11-29"
   }
  ]
 }
