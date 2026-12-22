@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T23:48:20+09:00",
+ "updated_at": "2026-12-23T00:44:43+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -90,7 +90,7 @@
   {
    "rank": 10,
    "keyword": "변우석 강제 취소",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 7,
    "link": "https://www.mk.co.kr/article/12239281",
@@ -98,175 +98,6 @@
   }
  ],
  "events": [
-  {
-   "id": "d24677adfb",
-   "brand": null,
-   "ip": "헬로키티",
-   "round": null,
-   "group": "출시",
-   "category": "캐릭터",
-   "title": "[헬로키티] 챠미키티",
-   "date": "2026-12-15",
-   "end": null,
-   "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "limited": "수량한정",
-   "has_date": false,
-   "article_count": 7,
-   "link": "https://www.insight.co.kr/news/586157",
-   "articles": [
-    {
-     "title": "\"곰손도 금손처럼\" 포레스트 서울, 챠미키티 한정판에 꾸미기 굿즈 얹었...",
-     "link": "https://www.catchnews.kr/news/articleView.html?idxno=131727"
-    },
-    {
-     "title": "유한킴벌리 포레스트 서울, '챠미키티' 한정판 출시…스킨케어·선케어...",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142338"
-    },
-    {
-     "title": "유한킴벌리 '포레스트 서울', '챠미키티' 협업 한정판 출시",
-     "link": "https://www.yna.co.kr/view/AKR20261215045600030?input=1195m"
-    },
-    {
-     "title": "챠미키티 덕후 위한 한정판... 유한킴벌리, 선크림부터 세럼까지 화장품...",
-     "link": "https://www.insight.co.kr/news/586157"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 45,
-   "spread": false,
-   "score": 85,
-   "reasons": [
-    "콜라보",
-    "한정",
-    "대형 IP·유통",
-    "캐릭터",
-    "기사 7건"
-   ],
-   "trend": {
-    "latest": 0.18,
-    "baseline": 0.19,
-    "ratio": 0.36
-   },
-   "important": false
-  },
-  {
-   "id": "2e5170bb5a",
-   "brand": "이디야",
-   "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "유통·식음료",
-   "title": "[이디야] 데못죽",
-   "date": "2026-12-15",
-   "end": null,
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-15",
-   "limited": "수량한정",
-   "has_date": true,
-   "article_count": 16,
-   "link": "http://www.newsdream.kr/news/articleView.html?idxno=123539",
-   "articles": [
-    {
-     "title": "이디야커피, 크리스마스 겨냥 '메리베리 말차·애플뱅쇼' 출시",
-     "link": "http://www.newsdream.kr/news/articleView.html?idxno=124371"
-    },
-    {
-     "title": "이디야커피, '데못죽' 두 번째 협업…청려 합류·크리스마스 굿즈 4종 출...",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092752"
-    },
-    {
-     "title": "이디야커피, '데못죽'과 협업 시즌2…크리스마스 감성 더한 한정판 굿즈...",
-     "link": "https://www.updownnews.co.kr/news/articleView.html?idxno=319864"
-    },
-    {
-     "title": "이디야커피, 데못죽과 두 번째 협업..한정판 포토카드·굿즈 선보여",
-     "link": "https://www.hg-times.com/news/articleView.html?idxno=307582"
-    },
-    {
-     "title": "이디야커피, 인기 IP '데못죽'과 두 번째 협업…연말 크리스마스 감성 ...",
-     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328588"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 40,
-   "spread": false,
-   "score": 80,
-   "reasons": [
-    "콜라보",
-    "한정",
-    "일정 확정",
-    "기사 16건"
-   ],
-   "trend": {
-    "latest": 2.92,
-    "baseline": 3.18,
-    "ratio": 0.92
-   },
-   "important": true
-  },
-  {
-   "id": "7fad66d645",
-   "brand": "스타벅스",
-   "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "유통·식음료",
-   "title": "[스타벅스] 럭키 쉽 케이크",
-   "date": "2026-12-15",
-   "end": "2026-12-23",
-   "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16",
-   "limited": "기간한정",
-   "has_date": false,
-   "article_count": 14,
-   "link": "https://www.yna.co.kr/view/AKR20261215032500030?input=1195m",
-   "articles": [
-    {
-     "title": "스벅코리아, 붉은 양의 해 기념 신년 '럭키 쉽 케이크' 출시",
-     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42280"
-    },
-    {
-     "title": "스타벅스, 신년 홀케이크 출시",
-     "link": "https://cooknchefnews.com/news/view/1065576362439919"
-    },
-    {
-     "title": "스타벅스, 새해 기념 첫 홀케이크 출시…'럭키 쉽 케이크' 예약 판매",
-     "link": "https://www.etnews.com/20261215000165"
-    },
-    {
-     "title": "스타벅스, 신년 홀케이크 ‘럭키 쉽 케이크’ 출시...관심도 상승",
-     "link": "https://www.thebigdata.co.kr/view.php?ud=202612151039172780df3c2a17b7_23"
-    },
-    {
-     "title": "스타벅스, 첫 신년 홀케이크 ‘럭키 쉽 케이크’ 출시",
-     "link": "https://www.segye.com/newsView/20261215506814?OutUrl=naver"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 15,
-   "spread": false,
-   "score": 54,
-   "reasons": [
-    "대형 IP·유통",
-    "기사 14건"
-   ],
-   "trend": {
-    "latest": 19.44,
-    "baseline": 19.26,
-    "ratio": 1.01
-   },
-   "important": true
-  },
   {
    "id": "d310b468d0",
    "brand": "현대자동차",
@@ -333,7 +164,7 @@
    "last_seen": "2026-12-16",
    "limited": "상시",
    "has_date": false,
-   "article_count": 14,
+   "article_count": 10,
    "link": "http://www.osen.co.kr/article/G1112923944",
    "articles": [
     {
@@ -363,20 +194,20 @@
    "recent_articles": 0,
    "signal": 0,
    "spread": false,
-   "score": 39,
+   "score": 35,
    "reasons": [
-    "기사 14건"
+    "기사 10건"
    ],
    "important": false
   },
   {
-   "id": "25614ddb72",
-   "brand": "아이브",
+   "id": "99c6049964",
+   "brand": "KSPO",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아이브] 2027년 KSPO 돔 앙코르 콘서트…",
+   "title": "[KSPO] 아이브, 2027년 KSPO 돔 앙코르 콘서트…",
    "date": "2026-12-16",
    "end": "2026-12-31",
    "first_seen": "2026-12-11",
@@ -1075,6 +906,154 @@
    "important": false
   },
   {
+   "id": "4014ac8cf4",
+   "brand": null,
+   "ip": "잔망루피",
+   "round": null,
+   "group": "출시",
+   "category": "캐릭터",
+   "title": "[잔망루피] 텐퍼센트커피, 잔망루피 협업 겨울 딸기 음료 4…",
+   "date": "2026-12-22",
+   "end": null,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "limited": "시즌반복",
+   "has_date": true,
+   "article_count": 9,
+   "link": "http://www.beyondpost.co.kr/view.php?ud=20261221103538390218ef25b590_30",
+   "articles": [
+    {
+     "title": "잔망루피가 카페 알바생으로... 텐퍼센트커피, 겨울 딸기 시즌 메뉴 출...",
+     "link": "https://www.insight.co.kr/news/587107"
+    },
+    {
+     "title": "텐퍼센트커피, '잔망루피' 협업 겨울 딸기 시즌 메뉴 출시",
+     "link": "https://www.handmk.com/news/articleView.html?idxno=46239"
+    },
+    {
+     "title": "텐퍼센트커피, 잔망루피와 협업…겨울 딸기 시즌 음료 4종 출시",
+     "link": "https://www.mk.co.kr/article/12239451"
+    },
+    {
+     "title": "겨울 딸기 경쟁에 '잔망루피' 등판…텐퍼센트커피, 첫 캐릭터 협업",
+     "link": "https://www.greened.kr/news/articleView.html?idxno=358174"
+    },
+    {
+     "title": "텐퍼센트커피, '잔망루피'와 첫 캐릭터 협업…딸기 메뉴 5종 선봬",
+     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5076682"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 9,
+   "signal": 25,
+   "spread": false,
+   "score": 68,
+   "reasons": [
+    "콜라보",
+    "캐릭터",
+    "일정 확정",
+    "기사 9건"
+   ],
+   "important": false
+  },
+  {
+   "id": "d0206482c4",
+   "brand": "현대자동차",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "테크",
+   "title": "[현대자동차] 2026 자동차인",
+   "date": "2026-12-22",
+   "end": null,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 8,
+   "link": "https://zdnet.co.kr/view/?no=20261222182548",
+   "articles": [
+    {
+     "title": "박민우 현대차·기아 AVP본부장 사장, '2026 자동차인' 산업부문 혁신상",
+     "link": "http://www.inews24.com/view/9991043"
+    },
+    {
+     "title": "박민우 현대차 AVP본부 사장, '2026 자동차인' 혁신상 수상",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/22/2026122250368.html"
+    },
+    {
+     "title": "자동차기자협회, 올해의 혁신상에 박민우 현대차그룹 AVP본부 사장 선정",
+     "link": "https://www.hankyung.com/article/202612225484g"
+    },
+    {
+     "title": "박민우 현대차그룹 AVP본부장 ‘올해의 자동차인’ 혁신상 수상",
+     "link": "https://www.kukinews.com/article/view/kuk202612220057?mtm_campaign=naver"
+    },
+    {
+     "title": "“산업 혁신상, 박민우 현대차그룹 사장”…‘2026 자동차인’ 4명은",
+     "link": "https://www.mk.co.kr/article/12239999"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 8,
+   "signal": 0,
+   "spread": false,
+   "score": 42,
+   "reasons": [
+    "테크",
+    "기사 8건"
+   ],
+   "important": false
+  },
+  {
+   "id": "c9721edafa",
+   "brand": "기아",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "테크",
+   "title": "[기아] PV5 카고 하이루프",
+   "date": "2026-12-22",
+   "end": null,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 3,
+   "link": "https://www.dizzotv.com/site/data/html_dir/2026/12/22/2026122280039.html",
+   "articles": [
+    {
+     "title": "기아, 적재공간 키운 'PV5 카고 하이루프' 출시",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065593336419373"
+    },
+    {
+     "title": "기아, 성인 남성도 서서 작업하는 'PV5 카고 하이루프' 출시",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2033949"
+    },
+    {
+     "title": "기아, 적재 용량 5165L 'PV5 카고 하이루프' 출시…전기 상용차 시장 공...",
+     "link": "https://www.dizzotv.com/site/data/html_dir/2026/12/22/2026122280039.html"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 3,
+   "signal": 10,
+   "spread": false,
+   "score": 40,
+   "reasons": [
+    "테크",
+    "일정 확정",
+    "기사 3건"
+   ],
+   "important": false
+  },
+  {
    "id": "8cd53db338",
    "brand": "스타벅스",
    "ip": "헬로키티",
@@ -1127,61 +1106,6 @@
     "캐릭터",
     "일정 확정",
     "기사 23건"
-   ],
-   "important": true,
-   "ongoing": true
-  },
-  {
-   "id": "45c5d799e6",
-   "brand": "아모레퍼시픽",
-   "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "뷰티",
-   "title": "[아모레퍼시픽] 아세페",
-   "date": "2026-12-07",
-   "end": "2026-12-22",
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07",
-   "limited": "수량한정",
-   "has_date": false,
-   "article_count": 26,
-   "link": "https://www.yna.co.kr/view/AKR20261207038900030?input=1195m",
-   "articles": [
-    {
-     "title": "아모레퍼시픽, 연말 쇼핑 수요 잡는다…헌터 협업·주 7일 배송",
-     "link": "https://www.thedailypost.kr/news/articleView.html?idxno=117689"
-    },
-    {
-     "title": "아모레몰, 헌터 협업 상품부터 주 7일 배송까지…온라인 경쟁력 강화",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215766"
-    },
-    {
-     "title": "헌터 한정판부터 단독 상품 84종까지… 아모레몰, 연말 쇼핑 수요 공략",
-     "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=6401"
-    },
-    {
-     "title": "아모레몰, 22일까지 '아세페'…헌터 협업 상품·단독 기획 84종",
-     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=141930"
-    },
-    {
-     "title": "아모레퍼시픽 '아모레몰', 겨울 정기 할인전 '아세페' 개막...헌터 협업...",
-     "link": "http://www.popcornnews.net/news/articleView.html?idxno=143049"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 45,
-   "spread": false,
-   "score": 95,
-   "reasons": [
-    "콜라보",
-    "한정",
-    "대형 IP·유통",
-    "뷰티",
-    "기사 26건"
    ],
    "important": true,
    "ongoing": true
@@ -1241,155 +1165,54 @@
    "ongoing": true
   },
   {
-   "id": "fb09c8ce3c",
-   "brand": "CU",
+   "id": "d4b405c002",
+   "brand": "버거킹",
    "ip": null,
    "round": null,
    "group": "출시",
    "category": "유통·식음료",
-   "title": "[CU] 리센느 데뷔 1000일 기념 협업 먹거리…",
-   "date": "2026-12-23",
-   "end": null,
-   "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
-   "limited": "상시",
-   "has_date": true,
-   "article_count": 5,
-   "link": "https://www.dailian.co.kr/news/view/1729479/?sc=Naver",
-   "articles": [
-    {
-     "title": "CU, 리센느 협업 상품 800만개 돌파…호빵 등 먹거리 14종 출시",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095453"
-    },
-    {
-     "title": "CU, 리센느 협업 먹거리 800만개 판매…팬덤 마케팅 확대",
-     "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=134353"
-    },
-    {
-     "title": "CU, 리센느 '데뷔 1000일' 기념 간편식 14종 출시",
-     "link": "https://www.mt.co.kr/living/2026/12/20/2026122009580729595"
-    },
-    {
-     "title": "CU, 리센느 데뷔 1000일 기념 협업 먹거리 14종 순차 출시",
-     "link": "https://www.etnews.com/20261220000027"
-    },
-    {
-     "title": "3개월 만에 800만개 팔렸다…CU, 리센느 협업 먹거리 확대",
-     "link": "https://www.dailian.co.kr/news/view/1729479/?sc=Naver"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 5,
-   "signal": 25,
-   "spread": false,
-   "score": 51,
-   "reasons": [
-    "콜라보",
-    "일정 확정",
-    "기사 5건"
-   ],
-   "trend": {
-    "latest": 3.85,
-    "baseline": 3.79,
-    "ratio": 1.02
-   },
-   "important": false
-  },
-  {
-   "id": "5980ccbf15",
-   "brand": "뮤지컬",
-   "ip": null,
-   "round": 2,
-   "group": "티켓팅",
-   "category": "공연·티켓",
-   "title": "[뮤지컬] 겨울왕국",
-   "date": "2026-12-23",
-   "end": "2027-03-01",
-   "first_seen": "2026-12-14",
-   "last_seen": "2026-12-22",
+   "title": "[버거킹] \"와퍼로 해장하세요\"…버거킹, 최자와 협업한 신…",
+   "date": "2026-12-07",
+   "end": "2027-01-05",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-08",
    "limited": "기간한정",
    "has_date": true,
    "article_count": 4,
-   "link": "https://www.bntnews.co.kr/article/view/bnt202612140123",
+   "link": "http://www.newsdream.kr/news/articleView.html?idxno=123647",
    "articles": [
     {
-     "title": "뮤지컬 '겨울왕국', 오늘 종연 티켓 선예매…막공 스케줄?",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16306407"
+     "title": "커플 데이트 성지 된 버거킹 '불맛 연구소'... 신메뉴 산실 '익선동 플레...",
+     "link": "https://www.insight.co.kr/news/585314"
     },
     {
-     "title": "뮤지컬 '겨울왕국' 서울 마지막 티켓 오픈…12월 23일 오후 2시",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780870"
+     "title": "\"내가 만든 와퍼가 신메뉴로?\"…버거킹 연구소 가보니 [현장]",
+     "link": "http://www.inews24.com/view/2035154"
     },
     {
-     "title": "뮤지컬 '겨울왕국', 23일 서울 마지막 티켓 오픈",
-     "link": "http://www.stoo.com/article.php?aid=110355438675"
+     "title": "\"와퍼로 해장하세요\"…버거킹, 최자와 협업한 신메뉴 출시",
+     "link": "https://news.tf.co.kr/read/economy/2396908.htm"
     },
     {
-     "title": "뮤지컬 겨울왕국, 마지막 티켓 오픈",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612140123"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 1,
-   "signal": 10,
-   "spread": false,
-   "score": 33,
-   "reasons": [
-    "일정 확정",
-    "기사 4건"
-   ],
-   "important": false
-  },
-  {
-   "id": "0c3d3ebca1",
-   "brand": "만에",
-   "ip": null,
-   "round": 2,
-   "group": "공연",
-   "category": "공연·티켓",
-   "title": "[만에] 안효섭, 2년 만에 국내 팬미팅 개최",
-   "date": "2026-12-23",
-   "end": null,
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
-   "limited": "상시",
-   "has_date": true,
-   "article_count": 4,
-   "link": "https://sports.donga.com/ent/article/all/20261216/135209156/1",
-   "articles": [
-    {
-     "title": "안효섭, 2년 2개월 만에 국내 팬미팅…팬과 새해 연다",
-     "link": "https://ent.sbs.co.kr/news/article.do?article_id=E10010326030&plink=ORI&cooper=NAVER"
-    },
-    {
-     "title": "안효섭, 2년 만에 국내 팬미팅 개최",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612160152"
-    },
-    {
-     "title": "안효섭, 2년 2개월 만에 서울 팬미팅 개최…내년 1월 30일 국내 팬 만난...",
-     "link": "https://sports.donga.com/ent/article/all/20261216/135209124/1"
-    },
-    {
-     "title": "[공식] 안효섭, 2년 2개월 만에 서울팬미팅…27년 첫 공식 일정",
-     "link": "https://sports.donga.com/ent/article/all/20261216/135209156/1"
+     "title": "버거킹, 가수 최자 협업 '최자의 해장 와퍼' 한정 출시",
+     "link": "http://www.newsdream.kr/news/articleView.html?idxno=123647"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
    "recent_articles": 0,
-   "signal": 10,
+   "signal": 40,
    "spread": false,
-   "score": 33,
+   "score": 63,
    "reasons": [
+    "콜라보",
+    "한정",
     "일정 확정",
     "기사 4건"
    ],
-   "important": false
+   "important": false,
+   "ongoing": true
   },
   {
    "id": "60d25c53fc",
@@ -1551,13 +1374,13 @@
    "important": true
   },
   {
-   "id": "016944c911",
-   "brand": "매진",
+   "id": "3c75fee565",
+   "brand": "전석",
    "ip": null,
    "round": 2,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[매진] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
+   "title": "[전석] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
    "date": "2026-12-30",
    "end": null,
    "first_seen": "2026-12-08",
@@ -1594,68 +1417,63 @@
    "recent_articles": 0,
    "signal": 50,
    "spread": true,
-   "score": 102,
+   "score": 82,
    "reasons": [
     "확산",
     "일정 확정",
-    "기사 8건",
-    "후속 차수"
+    "기사 8건"
    ],
-   "trend": {
-    "latest": 0.03,
-    "baseline": 0.02,
-    "ratio": 0.06
-   },
    "important": false
   },
   {
-   "id": "4fdfba333a",
-   "brand": "변우석",
+   "id": "be30a682e6",
+   "brand": "전석",
    "ip": null,
-   "round": 1,
+   "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[변우석] 사전 안내 없이 강제 취소",
+   "title": "[전석] 변우석, 서울 앙코르 팬미팅도 전석 매진…강력한…",
    "date": "2026-12-30",
    "end": null,
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "first_seen": "2026-11-13",
+   "last_seen": "2026-12-08",
    "limited": "상시",
    "has_date": true,
-   "article_count": 7,
-   "link": "https://www.mk.co.kr/article/12239281",
+   "article_count": 5,
+   "link": "https://enter.etoday.co.kr/news/view/305164",
    "articles": [
     {
-     "title": "변우석 팬미팅 티켓 부정 거래 적발…소속사 \"강제 취소\" [공식]",
-     "link": "http://www.stoo.com/article.php?aid=110466954085"
+     "title": "변우석, 서울 앙코르 팬미팅도 전석 매진…강력한 티켓 파워",
+     "link": "https://www.news1.kr/entertain/celebrity-topic/6379529"
     },
     {
-     "title": "변우석 팬미팅, 부정 예매 적발… 해당 티켓 취소 조치",
-     "link": "https://www.hankookilbo.com/news/article/A2026122117540005012?did=NA"
+     "title": "변우석 ‘2026 MBC 연기대상’ 불참→시상식 당일 개최 팬미팅 전석 매진",
+     "link": "https://www.newsen.com/news_view.php?uid=202612081105250310"
     },
     {
-     "title": "변우석 팬미팅서 불법 거래 한 팬들 적발… 소속사 측 “강제 취소” [...",
-     "link": "https://isplus.com/article/view/isp202612210146"
+     "title": "변우석, 서울 앙코르 팬미팅 전석 매진…시제석까지 '완판'",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=788087"
     },
     {
-     "title": "변우석 측, 팬미팅 부정 거래 적발.. \"티켓 취소하고 판매석 전환\"",
-     "link": "https://www.tvreport.co.kr/star/article/1100306/"
+     "title": "DAY6, 연말 360도 콘서트 ‘The Present' 전석 매진 [공식]",
+     "link": "http://www.osen.co.kr/article/G1112913320"
     },
     {
-     "title": "변우석 팬미팅 부정 예매 적발…소속사 \"사전 안내 없이 강제 취소\" [공...",
-     "link": "https://mhnse.com/news/articleView.html?idxno=1744474"
+     "title": "성시경, 연말 콘서트 ‘성시경’ 전석 매진 \"티켓 파워\"",
+     "link": "https://enter.etoday.co.kr/news/view/305164"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 7,
-   "signal": 10,
-   "spread": false,
-   "score": 40,
+   "recent_articles": 0,
+   "signal": 50,
+   "spread": true,
+   "score": 76,
    "reasons": [
+    "확산",
     "일정 확정",
-    "기사 7건"
+    "기사 5건"
    ],
    "important": false
   },
@@ -1709,13 +1527,13 @@
    "important": false
   },
   {
-   "id": "392c230eaa",
-   "brand": "스트레이",
+   "id": "ac238f39db",
+   "brand": "키즈",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -1759,11 +1577,6 @@
     "일정 확정",
     "기사 14건"
    ],
-   "trend": {
-    "latest": 0.55,
-    "baseline": 0.54,
-    "ratio": 1.02
-   },
    "important": true
   },
   {
@@ -2201,13 +2014,13 @@
    "important": true
   },
   {
-   "id": "1a3944553b",
-   "brand": "매진",
+   "id": "38f9c97386",
+   "brand": "가오슝",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
+   "title": "[가오슝] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
    "date": "2027-01-13",
    "end": null,
    "first_seen": "2026-12-17",
@@ -2236,18 +2049,17 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 105,
+   "score": 85,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건",
-    "후속 차수"
+    "기사 3건"
    ],
    "trend": {
-    "latest": 0.03,
-    "baseline": 0.02,
-    "ratio": 0.06
+    "latest": 0.12,
+    "baseline": 0.2,
+    "ratio": 0.24
    },
    "important": false
   },
