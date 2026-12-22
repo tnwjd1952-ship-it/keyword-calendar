@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T14:46:06+09:00",
+ "updated_at": "2026-12-22T15:55:33+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -9,17 +9,17 @@
   {
    "rank": 1,
    "keyword": "삼성전자 CES 사운드바",
-   "change": "up",
-   "diff": 1,
-   "articles": 19,
+   "change": "same",
+   "diff": 0,
+   "articles": 20,
    "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82884",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20CES%20%EC%82%AC%EC%9A%B4%EB%93%9C%EB%B0%94"
   },
   {
    "rank": 2,
    "keyword": "스타벅스 리치 밀크 카페 라떼",
-   "change": "down",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 18,
    "link": "https://www.asiatime.co.kr/article/20261220500002",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%8A%A4%ED%83%80%EB%B2%85%EC%8A%A4%20%EB%A6%AC%EC%B9%98%20%EB%B0%80%ED%81%AC%20%EC%B9%B4%ED%8E%98%20%EB%9D%BC%EB%96%BC"
@@ -44,48 +44,48 @@
   },
   {
    "rank": 5,
-   "keyword": "잔망루피 텐퍼센트커피 딸기",
-   "change": "same",
+   "keyword": "페스티벌 RF 온라인 넥스트",
+   "change": "new",
    "diff": 0,
+   "articles": 10,
+   "link": "https://gamefocus.co.kr/detail.php?number=181428",
+   "search": "https://search.naver.com/search.naver?where=news&query=%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20RF%20%EC%98%A8%EB%9D%BC%EC%9D%B8%20%EB%84%A5%EC%8A%A4%ED%8A%B8"
+  },
+  {
+   "rank": 6,
+   "keyword": "잔망루피 텐퍼센트커피 딸기",
+   "change": "down",
+   "diff": 1,
    "articles": 9,
    "link": "http://www.beyondpost.co.kr/view.php?ud=20261221103538390218ef25b590_30",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%9E%94%EB%A7%9D%EB%A3%A8%ED%94%BC%20%ED%85%90%ED%8D%BC%EC%84%BC%ED%8A%B8%EC%BB%A4%ED%94%BC%20%EB%94%B8%EA%B8%B0"
   },
   {
-   "rank": 6,
-   "keyword": "매진 전석 매진",
-   "change": "up",
-   "diff": 1,
+   "rank": 7,
+   "keyword": "매진 KOLLECTIVE,…",
+   "change": "new",
+   "diff": 0,
    "articles": 7,
    "link": "http://www.breaknews.com/1261234",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20%EC%A0%84%EC%84%9D%20%EB%A7%A4%EC%A7%84"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20KOLLECTIVE%2C%E2%80%A6"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "롯데백화점 듀오링고",
-   "change": "up",
+   "change": "down",
    "diff": 1,
    "articles": 7,
    "link": "https://www.yna.co.kr/view/PYH20261221125200013?input=1196m",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%A1%AF%EB%8D%B0%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%93%80%EC%98%A4%EB%A7%81%EA%B3%A0"
   },
   {
-   "rank": 8,
-   "keyword": "페스티벌 세븐나이츠 리버스",
-   "change": "down",
-   "diff": 2,
-   "articles": 7,
-   "link": "https://gamefocus.co.kr/detail.php?number=181428",
-   "search": "https://search.naver.com/search.naver?where=news&query=%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20%EC%84%B8%EB%B8%90%EB%82%98%EC%9D%B4%EC%B8%A0%20%EB%A6%AC%EB%B2%84%EC%8A%A4"
-  },
-  {
    "rank": 9,
-   "keyword": "변우석 강제 취소",
-   "change": "same",
+   "keyword": "적발 강제 취소",
+   "change": "new",
    "diff": 0,
    "articles": 7,
    "link": "https://www.mk.co.kr/article/12239281",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%B3%80%EC%9A%B0%EC%84%9D%20%EA%B0%95%EC%A0%9C%20%EC%B7%A8%EC%86%8C"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%81%EB%B0%9C%20%EA%B0%95%EC%A0%9C%20%EC%B7%A8%EC%86%8C"
   },
   {
    "rank": 10,
@@ -333,7 +333,7 @@
    "last_seen": "2026-12-16",
    "limited": "상시",
    "has_date": false,
-   "article_count": 10,
+   "article_count": 14,
    "link": "http://www.osen.co.kr/article/G1112923944",
    "articles": [
     {
@@ -363,9 +363,9 @@
    "recent_articles": 0,
    "signal": 0,
    "spread": false,
-   "score": 35,
+   "score": 39,
    "reasons": [
-    "기사 10건"
+    "기사 14건"
    ],
    "important": false
   },
@@ -1298,13 +1298,13 @@
    "important": false
   },
   {
-   "id": "41fdd06916",
-   "brand": "겨울왕국",
+   "id": "4009bc9661",
+   "brand": "뮤지컬",
    "ip": null,
    "round": null,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[겨울왕국] 겨울왕국",
+   "title": "[뮤지컬] 겨울왕국",
    "date": "2026-12-23",
    "end": "2027-03-01",
    "first_seen": "2026-12-14",
@@ -1345,13 +1345,13 @@
    "important": false
   },
   {
-   "id": "0c3d3ebca1",
-   "brand": "만에",
+   "id": "e331b613cc",
+   "brand": "안효섭",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[만에] 안효섭, 2년 만에 국내 팬미팅 개최",
+   "title": "[안효섭] 2년 만에 국내 팬미팅 개최",
    "date": "2026-12-23",
    "end": null,
    "first_seen": "2026-12-16",
@@ -1392,13 +1392,13 @@
    "important": false
   },
   {
-   "id": "60d25c53fc",
-   "brand": "양준일",
+   "id": "b02dd04a84",
+   "brand": "크리스마스",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
+   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
    "date": "2026-12-25",
    "end": null,
    "first_seen": "2026-11-17",
@@ -1551,13 +1551,13 @@
    "important": true
   },
   {
-   "id": "f85af2069c",
-   "brand": "매진",
+   "id": "be30a682e6",
+   "brand": "전석",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] 변우석, 서울 앙코르 팬미팅도 전석 매진…강력한…",
+   "title": "[전석] 변우석, 서울 앙코르 팬미팅도 전석 매진…강력한…",
    "date": "2026-12-30",
    "end": null,
    "first_seen": "2026-11-13",
@@ -1604,51 +1604,52 @@
    "important": false
   },
   {
-   "id": "4fdfba333a",
-   "brand": "변우석",
+   "id": "3890018b54",
+   "brand": "전석",
    "ip": null,
-   "round": 1,
-   "group": "공연",
+   "round": null,
+   "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[변우석] 사전 안내 없이 강제 취소",
+   "title": "[전석] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
    "date": "2026-12-30",
    "end": null,
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-12",
    "limited": "상시",
    "has_date": true,
    "article_count": 7,
-   "link": "https://www.mk.co.kr/article/12239281",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296372",
    "articles": [
     {
-     "title": "변우석 팬미팅 티켓 부정 거래 적발…소속사 \"강제 취소\" [공식]",
-     "link": "http://www.stoo.com/article.php?aid=110466954085"
+     "title": "몬스타엑스 기현, 너무 겸손했네…팬미팅 선예매로 ‘전석 매진’ [종합...",
+     "link": "https://sports.donga.com/ent/article/all/20261212/135188007/1"
     },
     {
-     "title": "변우석 팬미팅, 부정 예매 적발… 해당 티켓 취소 조치",
-     "link": "https://www.hankookilbo.com/news/article/A2026122117540005012?did=NA"
+     "title": "김재원, 연말 팬미팅 예매 오픈 직후 전석 매진",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612110192"
     },
     {
-     "title": "변우석 팬미팅서 불법 거래 한 팬들 적발… 소속사 측 “강제 취소” [...",
-     "link": "https://isplus.com/article/view/isp202612210146"
+     "title": "박시우 홍콩 팬미팅, 예매 시작과 동시에 전석 매진",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296985"
     },
     {
-     "title": "변우석 측, 팬미팅 부정 거래 적발.. \"티켓 취소하고 판매석 전환\"",
-     "link": "https://www.tvreport.co.kr/star/article/1100306/"
+     "title": "변우석, 서울서 앵콜 팬미팅…선예매 전석 매진",
+     "link": "https://www.xportsnews.com/article/2227097"
     },
     {
-     "title": "변우석 팬미팅 부정 예매 적발…소속사 \"사전 안내 없이 강제 취소\" [공...",
-     "link": "https://mhnse.com/news/articleView.html?idxno=1744474"
+     "title": "변우석, 서울 앵콜 팬미팅 선예매 전석 매진",
+     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5066804"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 7,
-   "signal": 10,
-   "spread": false,
-   "score": 40,
+   "recent_articles": 0,
+   "signal": 50,
+   "spread": true,
+   "score": 80,
    "reasons": [
+    "확산",
     "일정 확정",
     "기사 7건"
    ],
@@ -1704,13 +1705,13 @@
    "important": false
   },
   {
-   "id": "ac238f39db",
-   "brand": "키즈",
+   "id": "392c230eaa",
+   "brand": "스트레이",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -1754,63 +1755,12 @@
     "일정 확정",
     "기사 14건"
    ],
-   "important": true
-  },
-  {
-   "id": "c37b3639f2",
-   "brand": "페스티벌",
-   "ip": null,
-   "round": 1,
-   "group": "공연",
-   "category": "공연·티켓",
-   "title": "[페스티벌] 세븐나이츠 리버스",
-   "date": "2027-01-01",
-   "end": null,
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-21",
-   "limited": "상시",
-   "has_date": true,
-   "article_count": 9,
-   "link": "https://gamefocus.co.kr/detail.php?number=181428",
-   "articles": [
-    {
-     "title": "넷마블 '세븐나이츠 리버스', '2026 세븐나이츠 페스티벌: 성야의 연회'...",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=638117"
-    },
-    {
-     "title": "넷마블 '세븐나이츠 리버스', '2026 세븐나이츠 페스티벌: 성야의 연회'...",
-     "link": "https://www.businessplus.kr/news/articleView.html?idxno=121844"
-    },
-    {
-     "title": "넷마블 '일곱 개의 대죄:그랜드 크로스', 신년 페스티벌 주인공은 '마엘...",
-     "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229370"
-    },
-    {
-     "title": "다른 세계 '태오' 온다, 세븐나이츠 리버스 연말 페스티벌",
-     "link": "https://www.gamemeca.com/mv.php?inflow=naver&gid=1786025"
-    },
-    {
-     "title": "[뉴스] 무극의 패왕 태오 온다! 2026 세븐나이츠 페스티벌 요약",
-     "link": "https://www.inven.co.kr/webzine/news/?news=324786"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 7,
-   "signal": 10,
-   "spread": false,
-   "score": 43,
-   "reasons": [
-    "일정 확정",
-    "기사 9건"
-   ],
    "trend": {
-    "latest": 0.03,
-    "baseline": 0.02,
-    "ratio": 0.05
+    "latest": 0.55,
+    "baseline": 0.54,
+    "ratio": 1.02
    },
-   "important": false
+   "important": true
   },
   {
    "id": "99f983be91",
@@ -1869,9 +1819,13 @@
    "last_seen": "2026-12-22",
    "limited": "상시",
    "has_date": true,
-   "article_count": 26,
+   "article_count": 27,
    "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82884",
    "articles": [
+    {
+     "title": "삼성전자, CES 2027서 3단 ﻿입체음향 사운드바 신제품 공개",
+     "link": "https://www.koit.co.kr/news/articleView.html?idxno=210602"
+    },
     {
      "title": "삼성전자, CES 2027서 '3단 입체음향 사운드바' 신제품 공개",
      "link": "http://www.techholic.co.kr/news/articleView.html?idxno=224167"
@@ -1887,16 +1841,12 @@
     {
      "title": "삼성전자, CES 2027서 3단 입체음향 사운드바 신제품 공개",
      "link": "https://www.businessplus.kr/news/articleView.html?idxno=121891"
-    },
-    {
-     "title": "삼성전자, CES 2027서 3단 입체음향 사운드바 신제품 공개",
-     "link": "http://www.breaknews.com/1262634"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 19,
+   "recent_articles": 20,
    "signal": 40,
    "spread": false,
    "score": 90,
@@ -1905,7 +1855,7 @@
     "대형 발표회",
     "테크",
     "일정 확정",
-    "기사 26건"
+    "기사 27건"
    ],
    "trend": {
     "latest": 6.7,
@@ -2247,13 +2197,13 @@
    "important": true
   },
   {
-   "id": "38f9c97386",
-   "brand": "가오슝",
+   "id": "1a3944553b",
+   "brand": "매진",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[가오슝] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
+   "title": "[매진] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
    "date": "2027-01-13",
    "end": null,
    "first_seen": "2026-12-17",
@@ -2282,28 +2232,29 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 85,
+   "score": 105,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건"
+    "기사 3건",
+    "후속 차수"
    ],
    "trend": {
-    "latest": 0.12,
-    "baseline": 0.2,
-    "ratio": 0.24
+    "latest": 0.03,
+    "baseline": 0.02,
+    "ratio": 0.06
    },
    "important": false
   },
   {
-   "id": "216777c3f6",
-   "brand": "키라스",
+   "id": "a75da9c08e",
+   "brand": "말레이시아",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키라스] 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[말레이시아] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -2339,6 +2290,11 @@
     "일정 확정",
     "기사 3건"
    ],
+   "trend": {
+    "latest": 0.3,
+    "baseline": 0.25,
+    "ratio": 0.59
+   },
    "important": false
   },
   {
