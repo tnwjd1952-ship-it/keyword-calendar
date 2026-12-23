@@ -1,134 +1,34 @@
 {
- "checked_on": "2026-12-22",
+ "checked_on": "2026-12-23",
  "period": [
-  "2026-11-22",
-  "2026-12-21"
+  "2026-11-23",
+  "2026-12-22"
  ],
  "results": {
-  "매진": {
-   "latest": 0.03,
-   "baseline": 0.02,
-   "ratio": 0.06
+  "롯데백화점": {
+   "latest": 13.14,
+   "baseline": 10.24,
+   "ratio": 1.28
   },
-  "맥도날드×치이카와": {
-   "latest": 3.44,
-   "baseline": 10.23,
-   "ratio": 0.34
+  "잔망루피": {
+   "latest": 1.02,
+   "baseline": 0.67,
+   "ratio": 1.53
   },
-  "치이카와": {
-   "latest": 13.02,
-   "baseline": 15.55,
-   "ratio": 0.84
-  },
-  "스타벅스": {
-   "latest": 19.44,
-   "baseline": 19.26,
-   "ratio": 1.01
-  },
-  "롯데리아": {
-   "latest": 7.39,
-   "baseline": 6.82,
-   "ratio": 1.08
-  },
-  "오뚜기": {
-   "latest": 11.51,
-   "baseline": 12.38,
-   "ratio": 0.93
-  },
-  "아모레퍼시픽": {
-   "latest": 41.76,
-   "baseline": 53.44,
-   "ratio": 0.78
-  },
-  "삼성전자 갤럭시": {
-   "latest": 24.16,
-   "baseline": 26.42,
-   "ratio": 0.91
-  },
-  "세븐일레븐": {
-   "latest": 40.66,
-   "baseline": 50.72,
-   "ratio": 0.8
-  },
-  "스트레이": {
-   "latest": 0.55,
-   "baseline": 0.54,
-   "ratio": 1.02
-  },
-  "삼성전자": {
-   "latest": 6.7,
-   "baseline": 53.95,
-   "ratio": 0.12
-  },
-  "헬로키티": {
-   "latest": 0.18,
-   "baseline": 0.19,
-   "ratio": 0.36
-  },
-  "말레이시아": {
-   "latest": 0.3,
-   "baseline": 0.25,
-   "ratio": 0.59
-  },
-  "가오슝": {
-   "latest": 0.12,
-   "baseline": 0.2,
-   "ratio": 0.24
-  },
-  "페스티벌": {
-   "latest": 0.03,
-   "baseline": 0.02,
-   "ratio": 0.05
+  "메가커피": {
+   "latest": 29.15,
+   "baseline": 27.43,
+   "ratio": 1.06
   },
   "이디야": {
-   "latest": 2.92,
-   "baseline": 3.18,
+   "latest": 3.49,
+   "baseline": 3.79,
    "ratio": 0.92
   },
-  "맥도날드": {
-   "latest": 19.05,
-   "baseline": 23.53,
-   "ratio": 0.81
-  },
-  "뚜레쥬르": {
-   "latest": 9.28,
-   "baseline": 6.87,
-   "ratio": 1.35
-  },
-  "CU": {
-   "latest": 3.85,
-   "baseline": 3.79,
-   "ratio": 1.02
-  },
-  "디즈니": {
-   "latest": 1.62,
-   "baseline": 1.92,
-   "ratio": 0.85
-  },
-  "신세계": {
-   "latest": 9.14,
-   "baseline": 8.7,
-   "ratio": 1.05
-  },
-  "컴포즈커피": {
-   "latest": 13.89,
-   "baseline": 13.87,
-   "ratio": 1.0
-  },
-  "스타벅스×헬로키티": {
-   "latest": 2.62,
-   "baseline": 17.2,
-   "ratio": 0.15
-  },
-  "LG전자": {
-   "latest": 79.73,
-   "baseline": 47.0,
-   "ratio": 1.7
-  },
-  "롯데백화점": {
-   "latest": 22.04,
-   "baseline": 17.25,
-   "ratio": 1.28
+  "현대자동차": {
+   "latest": 100.0,
+   "baseline": 44.56,
+   "ratio": 2.24
   }
  }
 }
