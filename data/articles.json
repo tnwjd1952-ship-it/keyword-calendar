@@ -1,7 +1,230 @@
 {
- "updated_at": "2026-12-23T18:46:20+09:00",
- "count": 18042,
+ "updated_at": "2026-12-23T19:44:04+09:00",
+ "count": 18063,
  "articles": [
+  {
+   "title": "구보다, 2027년 고기능 농기계 확대…밭작물 기계화 대응 강화",
+   "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=73060",
+   "published_at": "2026-12-23T19:40:00+09:00",
+   "queries": [
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-23T19:44:04+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "K-뷰티도 빠진 해리포터 마법… 호그와트 세계관 입은 소비재의 변신",
+   "link": "https://www.newscj.com/news/articleView.html?idxno=3459884",
+   "published_at": "2026-12-23T19:34:00+09:00",
+   "queries": [
+    "올리브영 한정판",
+    "뷰티 한정판 출시",
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-23T19:44:04+09:00",
+   "event_start": "2026-12-31",
+   "event_end": "2027-01-31"
+  },
+  {
+   "title": "차지, 서울 선릉·현대백화점 목동점에 신규 매장 개점",
+   "link": "https://www.lawissue.co.kr/view.php?ud=202612231931113288204ead0791_12",
+   "published_at": "2026-12-23T19:32:00+09:00",
+   "queries": [
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-23T19:44:04+09:00",
+   "event_start": "2027-01-01",
+   "event_end": null
+  },
+  {
+   "title": "로스트아크, 겨울 시즌 업데이트 '신들의 전쟁' 시작…신규 클래스 '트...",
+   "link": "https://www.todayeconomic.com/news/article.html?no=33421",
+   "published_at": "2026-12-23T19:28:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-23T19:44:04+09:00",
+   "event_start": null,
+   "event_end": "2027-04-14"
+  },
+  {
+   "title": "아이브, 日 국립경기장 입성…해외 아티스트 최단 기록",
+   "link": "https://sports.donga.com/ent/article/all/20261223/135258218/1",
+   "published_at": "2026-12-23T19:27:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-23T19:44:04+09:00",
+   "event_start": "2027-01-29",
+   "event_end": null
+  },
+  {
+   "title": "유에스엔케이, CES 2027서 로봇용 AI 청각 모듈 'AI 이어봇' 공개… 북미...",
+   "link": "https://kr.aving.net/news/articleView.html?idxno=1818454",
+   "published_at": "2026-12-23T19:26:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-23T19:44:04+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[체험기]KTX 잡아주고, 끝난 적금 권하고···'모두의 AI' 3사 써보니",
+   "link": "http://www.finomy.com/news/articleView.html?idxno=270923",
+   "published_at": "2026-12-23T19:20:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-23T19:44:04+09:00",
+   "event_start": "2026-12-22",
+   "event_end": null
+  },
+  {
+   "title": "삼성디스플레이, 초대형 QD-OLED 강화…83형 첫선",
+   "link": "https://www.m-i.kr/news/articleView.html?idxno=2034872",
+   "published_at": "2026-12-23T19:16:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-23T19:44:04+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "“치즈테마파크로 오세요”… 임실산타축제 내일 개막",
+   "link": "https://sjbnews.com/news/news.php?number=896260",
+   "published_at": "2026-12-23T19:14:00+09:00",
+   "queries": [
+    "사전 예약 시작",
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-23T19:44:04+09:00",
+   "event_start": "2026-12-25",
+   "event_end": null
+  },
+  {
+   "title": "대형 공연 수도권 투어…“돔구장, 격차 해소”",
+   "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746578&ref=A",
+   "published_at": "2026-12-23T19:12:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-23T19:44:04+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "창원 제조업계, 로봇 ‘액추에이터’ 시장 선점 경쟁 본격화",
+   "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1558288",
+   "published_at": "2026-12-23T19:06:00+09:00",
+   "queries": [
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-23T19:44:04+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "신화가 쏟아져 내리는 협곡…그 아래 뱃놀이 ‘신선 체험’",
+   "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1600&key=20261224.22010008030",
+   "published_at": "2026-12-23T19:06:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-23T19:44:04+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[리부트] 리노, 입대 발표 후 팬덤 시위-스키즈 투어 불참 결정→솔로 ...",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16307971",
+   "published_at": "2026-12-23T19:02:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-23T19:44:04+09:00",
+   "event_start": "2026-11-24",
+   "event_end": null
+  },
+  {
+   "title": "AI 한컷, 올해 내 사진첩에 가장 많이 나온 사람은?",
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3782022",
+   "published_at": "2026-12-23T19:00:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-23T19:44:04+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "KGM, 렉스턴 PHEV 4390만원부터…연 8만대 겨냥",
+   "link": "https://www.econovill.com/news/articleView.html?idxno=762069",
+   "published_at": "2026-12-23T18:58:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-23T19:44:04+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "어반자카파 ‘크리스마스’도 티켓파워 통했다…3회 공연 전석 매진",
+   "link": "https://isplus.com/article/view/isp202612230112",
+   "published_at": "2026-12-23T18:56:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-23T19:44:04+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "곽재선 회장 \"렉스턴 PHEV, 우리가 만든 우리 차\"…연 8만대 목표",
+   "link": "https://www.topdaily.kr/articles/113619",
+   "published_at": "2026-12-23T18:55:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-23T19:44:04+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "외국인 쇼핑 특수 전국으로…‘코리아그랜드세일’ 개막",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=05333286645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "published_at": "2026-12-23T18:54:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-23T19:44:04+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "성시경, 신곡 나온다…'사랑이 눈에 보이는 것보다 가까이 있음'",
+   "link": "https://www.newsis.com/view/NISX20261223_0003921933",
+   "published_at": "2026-12-23T18:52:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-23T19:44:04+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "넷마블 ‘신의 탑: 새로운 세계’, 신규 SSR+ 동료 ‘하츠’ 추가",
+   "link": "https://www.thepowernews.co.kr/view.php?ud=202612231516491406de3f0aa1be_7",
+   "published_at": "2026-12-23T18:50:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-23T19:44:04+09:00",
+   "event_start": null,
+   "event_end": "2027-01-06"
+  },
   {
    "title": "1078억 쌓은 김기원號…한국맥도날드 직영 출점 속도내나",
    "link": "https://www.newsway.co.kr/news/view?ud=2026122315544912662",
@@ -5182,6 +5405,17 @@
     "커피 신메뉴"
    ],
    "collected_at": "2026-12-23T14:44:34+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "신라면세점, 싱가포르 창이공항 화장품·향수 사업권 연장",
+   "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029565",
+   "published_at": "2026-12-23T13:58:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-23T19:44:04+09:00",
    "event_start": null,
    "event_end": null
   },
