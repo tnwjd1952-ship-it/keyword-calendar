@@ -1,7 +1,554 @@
 {
- "updated_at": "2026-12-24T07:35:06+09:00",
- "count": 18181,
+ "updated_at": "2026-12-24T08:31:53+09:00",
+ "count": 18230,
  "articles": [
+  {
+   "title": "하나증권 \"삼익제약, 공장 증설로 재도약…장기지속형 주사제 플랫폼 기...",
+   "link": "http://www.popcornnews.net/news/articleView.html?idxno=145376",
+   "published_at": "2026-12-24T08:32:00+09:00",
+   "queries": [
+    "화장품 신제품 출시",
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"기회 달라\" 선배들 쏟아진 글…\"줄 서세요\" 뜻밖의 상황",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907596&plink=ORI&cooper=NAVER",
+   "published_at": "2026-12-24T08:31:00+09:00",
+   "queries": [
+    "콘서트 티켓팅"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "박시우, APAN 스타어워즈 2관왕",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16308300",
+   "published_at": "2026-12-24T08:30:00+09:00",
+   "queries": [
+    "티켓 오픈",
+    "팬미팅 예매"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "갓세븐 제이비, 크리스마스 캐럴 커버 공개",
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612240081",
+   "published_at": "2026-12-24T08:30:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": "2026-10-27",
+   "event_end": null
+  },
+  {
+   "title": "스튜디오 톰보이, 성수동에 첫 플래그십…아시아 공략 거점으로",
+   "link": "https://www.newspim.com/news/view/20261224000100",
+   "published_at": "2026-12-24T08:29:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "대신증권 \"비에이치, 2027년 로봇 사업 본격화로 재평가 기대\"",
+   "link": "https://www.yna.co.kr/view/AKR20261224023900008?input=1195m",
+   "published_at": "2026-12-24T08:29:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "‘검사실의 제안’ 박시우, 인기상·베스트 커플상 APAN 2관왕...제대로...",
+   "link": "https://www.mk.co.kr/article/12241908",
+   "published_at": "2026-12-24T08:28:00+09:00",
+   "queries": [
+    "팬미팅 예매"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'검사실의 제안' 박시우, '2026 에이판 스타 어워즈' 2관왕",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=792135",
+   "published_at": "2026-12-24T08:26:00+09:00",
+   "queries": [
+    "팬미팅 예매"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "포켓몬 카드 580만원, 플스 거래 13배…하반기 한정판 시장 달군 IP",
+   "link": "https://view.asiae.co.kr/article/2026122408251886808",
+   "published_at": "2026-12-24T08:25:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개",
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "스트레이 키즈, 31일 美 CNN 새해 특집 방송 출격..스페셜 퍼포먼스 예고",
+   "link": "https://www.ize.co.kr/news/articleView.html?idxno=83854",
+   "published_at": "2026-12-24T08:25:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": "2027-01-01",
+   "event_end": null
+  },
+  {
+   "title": "김우석, 에스콰이어가 꼽은 새해 주목할 배우…화보 공개",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=792132",
+   "published_at": "2026-12-24T08:24:00+09:00",
+   "queries": [
+    "팬미팅 예매"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "GOT7 JAY B, 크리스마스 캐럴 커버..글로벌 팬들에 깜짝 선물",
+   "link": "https://www.starnewskorea.com/music/2026/12/24/2026122408185960110",
+   "published_at": "2026-12-24T08:24:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": "2026-10-27",
+   "event_end": null
+  },
+  {
+   "title": "[오늘의신상] 세븐일레븐, 하정우와 협업한 '마키키 와인' 신제품 2종 출...",
+   "link": "https://view.asiae.co.kr/article/2026122408224877245",
+   "published_at": "2026-12-24T08:22:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": null,
+   "event_end": "2027-01-31"
+  },
+  {
+   "title": "스트레이 키즈, 세계 시청자와 새해 맞는다…美 CNN 특집 방송 출격",
+   "link": "https://www.tenasia.co.kr/article/2026122495394",
+   "published_at": "2026-12-24T08:21:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": "2027-01-01",
+   "event_end": "2027-01-02"
+  },
+  {
+   "title": "넷마블 '일곱 개의 대죄' 신년 페스티벌 업데이트...'몬길: STAR DIVE' 신규...",
+   "link": "https://www.wsobi.com/news/articleView.html?idxno=400840",
+   "published_at": "2026-12-24T08:18:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": "2026-12-23",
+   "event_end": null
+  },
+  {
+   "title": "리노, 솔로 앨범 'KNOW' 트레일러 전세계 1위",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16308288",
+   "published_at": "2026-12-24T08:18:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": "2027-01-01",
+   "event_end": null
+  },
+  {
+   "title": "김우석, 에스콰이어 선정 2027년 주목할 배우",
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612240065",
+   "published_at": "2026-12-24T08:16:00+09:00",
+   "queries": [
+    "팬미팅 예매"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "스키즈, 美 CNN 특집 출격…'뉴 이어스 라이브' 참석",
+   "link": "http://www.dispatch.co.kr/2352557",
+   "published_at": "2026-12-24T08:16:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": "2027-01-01",
+   "event_end": "2027-01-02"
+  },
+  {
+   "title": "제로베이스원, 새 미니앨범 ‘파인 컨트롤’ 첫 번째 콘셉트 공개",
+   "link": "https://www.swtvnews.com/news/newsview.php?ncode=1065567453354781",
+   "published_at": "2026-12-24T08:16:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "카리나 산타의상 논란 수위조절",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16308271",
+   "published_at": "2026-12-24T08:16:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": "2026-11-28",
+   "event_end": null
+  },
+  {
+   "title": "LG전자 사내벤처 출신 신선고, 투자·보증 45억원 확보…보냉백에서 AI ...",
+   "link": "https://www.venturesquare.net/1139794/",
+   "published_at": "2026-12-24T08:14:00+09:00",
+   "queries": [
+    "LG전자 신제품 공개",
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "비에이치, '글로벌 휴머노이드 TOP 3' 확보…'로봇 핵심' 무선충전에 손...",
+   "link": "http://www.newsprime.co.kr/news/article.html?no=760593",
+   "published_at": "2026-12-24T08:12:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "존박, 어벤져스·에스파 동시 인터뷰",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16308270",
+   "published_at": "2026-12-24T08:12:00+09:00",
+   "queries": [
+    "콜라보 출시"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "스트레이 키즈, 美 CNN 새해 전야 특집 방송 출격(공식)",
+   "link": "http://www.joynews24.com/view/9991643",
+   "published_at": "2026-12-24T08:12:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": "2027-01-01",
+   "event_end": null
+  },
+  {
+   "title": "[메세나브리핑-12월4주] 씨네큐브, '배리어프리 영화 상영회' 성료 외",
+   "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372756",
+   "published_at": "2026-12-24T08:12:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "김우석, '2027년 주목할 배우' 선정… \"첫 단추 끼웠다 생각\"",
+   "link": "https://mhnse.com/news/articleView.html?idxno=1748935",
+   "published_at": "2026-12-24T08:11:00+09:00",
+   "queries": [
+    "팬미팅 예매"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "스타벅스 후폭풍…'경영 전면' 정용진 시험대 [이슈파이팅]",
+   "link": "https://news.mtn.co.kr/article/2026122408082536563",
+   "published_at": "2026-12-24T08:10:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[生기업TALK] 年매출 5조 청신호…글로벌 진출 안착 '코웨이'",
+   "link": "http://www.sisacast.kr/news/articleView.html?idxno=103593",
+   "published_at": "2026-12-24T08:10:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "스트레이 키즈 리노, 'KNOW' 트레일러 유튜브 MV 트렌딩 세계 1위",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=792116",
+   "published_at": "2026-12-24T08:10:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": "2027-01-01",
+   "event_end": null
+  },
+  {
+   "title": "부산시, 남포동에 상설 웰컴센터 운영…관광객 맞춤형 서비스 제공",
+   "link": "https://www.newspim.com/news/view/20261224000049",
+   "published_at": "2026-12-24T08:10:00+09:00",
+   "queries": [
+    "연말 세일",
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": "2026-12-28",
+   "event_end": "2026-12-31"
+  },
+  {
+   "title": "레노버 윈도우 11 폴더블 콘셉트, 11.6인치 화면이 449g 미만…주름 없다...",
+   "link": "https://www.wikitree.co.kr/articles/1185976",
+   "published_at": "2026-12-24T08:08:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "2027년 '신차 라인업', 렉스턴 PHEV부터 BMW i3까지 5",
+   "link": "https://www.esquirekorea.co.kr/article/1915468",
+   "published_at": "2026-12-24T08:08:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "신세계백화점, 부산 센텀시티에 '신인감독 김연경2' 팝업스토어 오픈",
+   "link": "https://www.betanews.net/article/view/beta202612230176",
+   "published_at": "2026-12-24T08:06:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": "2027-01-01",
+   "event_end": null
+  },
+  {
+   "title": "[삼성vsLG 로봇 전쟁] 돌파구 휴머노이드 첫 공개…노태문 차별화 전략",
+   "link": "https://news.dealsitetv.com/articles/180344",
+   "published_at": "2026-12-24T08:02:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "대신증권 \"비에이치, 내년 로봇 매출 가시화…목표가 유지\"",
+   "link": "https://www.jasm.co.kr/news/view/329042/?sc=Naver",
+   "published_at": "2026-12-24T08:02:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[현장] 4000만원대 가격·1191km 주행... KGM의 승부수 ‘렉스턴 PHEV’",
+   "link": "http://www.segyebiz.com/newsView/20261223515403?OutUrl=naver",
+   "published_at": "2026-12-24T08:02:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "스트레이 키즈 리노, 유튜브 월드와이드 1위",
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612240049",
+   "published_at": "2026-12-24T08:02:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": "2027-01-01",
+   "event_end": null
+  },
+  {
+   "title": "연예인 대신 옷 만든 대표가 나섰다…달라진 라이브커머스의 구매 공식...",
+   "link": "https://www.donga.com/news/Economy/article/all/20261223/135257034/2",
+   "published_at": "2026-12-24T08:01:00+09:00",
+   "queries": [
+    "블랙프라이데이"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "우노헬스케어, 칼슘단백쌀 육아 서포터즈 '튼튼크루' 2기 출범",
+   "link": "https://kids.donga.com/news/articleView.html?idxno=170653",
+   "published_at": "2026-12-24T08:00:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[평가와전망: 에이전틱 네트워킹] \"네트워크 운영 인터페이스, 에이전트...",
+   "link": "https://www.datanet.co.kr/news/articleView.html?idxno=301605",
+   "published_at": "2026-12-24T08:00:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "부산시, 중구 광복로에 웰컴센터 열고 외국인 관광객 맞이",
+   "link": "https://www.yna.co.kr/view/AKR20261224019000051?input=1195m",
+   "published_at": "2026-12-24T08:00:00+09:00",
+   "queries": [
+    "연말 세일",
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": "2026-12-28",
+   "event_end": "2027-02-13"
+  },
+  {
+   "title": "‘솔클’이라도 괜찮아, 혼자 보내는 연말을 위한 영화 7",
+   "link": "https://www.gqkorea.co.kr/2026/12/24/%ec%86%94%ed%81%b4%ec%9d%b4%eb%9d%bc%eb%8f%84-%ea%b4%9c%ec%b0%ae%ec%95%84-%ed%98%bc%ec%9e%90-%eb%b3%b4%eb%82%b4%eb%8a%94-%ec%97%b0%eb%a7%90%ec%9d%84-%ec%9c%84%ed%95%9c-%ec%98%81/?utm_source=naver&utm_medium=partnership",
+   "published_at": "2026-12-24T08:00:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "누에라, 'TOAST' 두 번째 콘셉트 포토 'TWIST' 공개",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=792102",
+   "published_at": "2026-12-24T07:58:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": "2027-02-21",
+   "event_end": null
+  },
+  {
+   "title": "여에스더, 주지훈 보려고 수천만원 플렉스…\"티켓 200장 구매\" [라스]",
+   "link": "https://www.mydaily.co.kr/page/view/2026122323575993039",
+   "published_at": "2026-12-24T07:49:00+09:00",
+   "queries": [
+    "콘서트 티켓팅"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "보성군, 기본소득·민생지원으로 군민 생활 안정에 초점",
+   "link": "http://www.newsmaker.or.kr/news/articleView.html?idxno=188158",
+   "published_at": "2026-12-24T07:48:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "명동·강남역·DDP·남산…서울 연말 ‘인파와의 전쟁’, 자치구 안전관...",
+   "link": "https://biz.heraldcorp.com/article/10979179?ref=naver",
+   "published_at": "2026-12-24T07:42:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성D, 5200니트·83형 QD-OLED 승부수…초대형 OLED 시장 공략",
+   "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322648",
+   "published_at": "2026-12-24T07:38:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[Tech Insight] AI판 안드로이드 전략?...중국이 모델을 공개하는 이유",
+   "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725154",
+   "published_at": "2026-12-24T07:38:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[오늘의 AI] LGU+, KGM용 AI 비서 '익시 드라이빙' 출시...챗GPT, 회의 따...",
+   "link": "https://www.thebigdata.co.kr/view.php?ud=202612240723328916d0a8833aad_23",
+   "published_at": "2026-12-24T07:38:00+09:00",
+   "queries": [
+    "아이폰 공개",
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-24T08:31:53+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "'신인감독 김연경2' 부산 뜬다...신세계百 팝업 오픈",
    "link": "https://www.slist.kr/news/articleView.html?idxno=792087",
