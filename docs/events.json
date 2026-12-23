@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T05:35:21+09:00",
+ "updated_at": "2026-12-24T06:33:22+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -2067,13 +2067,13 @@
    "important": true
   },
   {
-   "id": "1a3944553b",
-   "brand": "매진",
+   "id": "38f9c97386",
+   "brand": "가오슝",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
+   "title": "[가오슝] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
    "date": "2027-01-13",
    "end": null,
    "first_seen": "2026-12-17",
@@ -2102,13 +2102,12 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 105,
+   "score": 85,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건",
-    "후속 차수"
+    "기사 3건"
    ],
    "important": false
   },

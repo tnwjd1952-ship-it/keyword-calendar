@@ -1,7 +1,210 @@
 {
- "updated_at": "2026-12-24T05:33:38+09:00",
- "count": 18141,
+ "updated_at": "2026-12-24T06:31:30+09:00",
+ "count": 18159,
  "articles": [
+  {
+   "title": "1000만원 명품도 클릭 한 번에…백화점 명품 경쟁 온라인으로",
+   "link": "https://www.news1.kr/industry/distribution/6396717",
+   "published_at": "2026-12-24T06:30:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-24T06:31:30+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[카제나] 시즌6 개막 에테아와 콘텐츠 개편으로 새 판 짠다",
+   "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=114281",
+   "published_at": "2026-12-24T06:24:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-24T06:31:30+09:00",
+   "event_start": null,
+   "event_end": "2027-01-13"
+  },
+  {
+   "title": "[2026 히트상품] 아모레퍼시픽 ‘일리윤’, 쉽게 건조해지고 각질 두꺼...",
+   "link": "https://www.sportsseoul.com/news/read/1658420?ref=naver",
+   "published_at": "2026-12-24T06:21:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-24T06:31:30+09:00",
+   "event_start": "2026-12-07",
+   "event_end": null
+  },
+  {
+   "title": "TV 화질 더 밝게… 삼성D의 기술 혁신",
+   "link": "https://www.segye.com/newsView/20261223516083?OutUrl=naver",
+   "published_at": "2026-12-24T06:03:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-24T06:31:30+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "1만원대 케이크부터 60만원까지⋯ 연말 소비 양극화 현상 뚜렷",
+   "link": "https://www.viva100.com/article/20261222500998",
+   "published_at": "2026-12-24T06:02:00+09:00",
+   "queries": [
+    "헬로키티 한정",
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-24T06:31:30+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "연말·연초 PHEV 격돌…GM은 뷰익, KGM은 렉스턴 승부수",
+   "link": "https://www.kukinews.com/article/view/kuk202612230152?mtm_campaign=naver",
+   "published_at": "2026-12-24T06:02:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-24T06:31:30+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"갤레기 써요?\" 놀림받았는데…20대 '아이폰 감성' 벽 깼다 [뒤집힌 폰심...",
+   "link": "https://www.hankyung.com/article/202612238249g",
+   "published_at": "2026-12-24T06:01:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-24T06:31:30+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[AI 비서 ①] 한 달 새 17배…챗GPT보다 빠른 AI 에이전트 확산",
+   "link": "https://www.ddaily.co.kr/page/view/2026122217064977652",
+   "published_at": "2026-12-24T06:01:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-24T06:31:30+09:00",
+   "event_start": "2027-05-25",
+   "event_end": null
+  },
+  {
+   "title": "테슬라 '건식 생산 전략’ 바뀌나… 수혜 기대하는 K-배터리",
+   "link": "https://biz.chosun.com/industry/company/2026/12/24/CIVR6ULF6JGQJOXOXJOZGVCNYA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "published_at": "2026-12-24T06:01:00+09:00",
+   "queries": [
+    "테슬라 로드스터",
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-24T06:31:30+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"책처럼 펴고 모래 피하라\"…500만원짜리 아이폰 듀오, '상전 모시기'",
+   "link": "https://www.newsis.com/view/NISX20261223_0003921268",
+   "published_at": "2026-12-24T06:00:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-24T06:31:30+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "이마트 노브랜드, 세스크멘슬과 협업…샤퀴테리 활용 간편식·스낵 7종...",
+   "link": "http://www.econonews.co.kr/news/articleView.html?idxno=449120",
+   "published_at": "2026-12-24T06:00:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-24T06:31:30+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "노브랜드, 성수동 샤퀴테리 브랜드와 협업...홈파티 간편식 7종 출시",
+   "link": "http://www.popcornnews.net/news/articleView.html?idxno=145349",
+   "published_at": "2026-12-24T06:00:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-24T06:31:30+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "더 빨리 더 크게 모이는 대학가, ‘종강·리더십 공백’ 넘어 투쟁 동력...",
+   "link": "https://www.khan.co.kr/article/202612240600021",
+   "published_at": "2026-12-24T06:00:00+09:00",
+   "queries": [
+    "콘서트 티켓팅"
+   ],
+   "collected_at": "2026-12-24T06:31:30+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "유아, 새해 글로벌 팬들과 특별한 만남! 첫 아시아 단독 팬미팅 투어 ‘...",
+   "link": "https://sports.khan.co.kr/article/202612240555003?pt=nv",
+   "published_at": "2026-12-24T05:56:00+09:00",
+   "queries": [
+    "팬미팅 예매"
+   ],
+   "collected_at": "2026-12-24T06:31:30+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'따뜻한 겨울' 패딩 매장엔 '찬 바람'만",
+   "link": "https://www.fnnews.com/news/202612240549031152",
+   "published_at": "2026-12-24T05:54:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-24T06:31:30+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "코리아그랜드세일 개막…\"관광객 유치 총력\"",
+   "link": "http://www.yonhapnewstv.co.kr/news/MYH20261224055029ogA",
+   "published_at": "2026-12-24T05:51:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-24T06:31:30+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "연말선물 사려 새벽 5시 배송길…미국인 3명 중 1명은 부업 뛴다[박시진...",
+   "link": "https://www.sedaily.com/article/20130355?ref=naver",
+   "published_at": "2026-12-24T05:41:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-24T06:31:30+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "스타벅스, 1년 준비한 ‘헬로키티’로 고객 되찾았다… 산리오 설득한 ...",
+   "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612231024119850550",
+   "published_at": "2026-12-24T05:40:00+09:00",
+   "queries": [
+    "헬로키티 한정",
+    "스타벅스 증정",
+    "리유저블컵 증정",
+    "프리퀀시 증정"
+   ],
+   "collected_at": "2026-12-24T06:31:30+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "신차보다 비싸진 테슬라 사이버트럭… 생산 줄이자 중고값 뛴 이유?",
    "link": "https://www.ggilbo.com/news/articleView.html?idxno=1200683",
