@@ -1,7 +1,76 @@
 {
- "updated_at": "2026-12-24T04:42:08+09:00",
- "count": 18135,
+ "updated_at": "2026-12-24T05:33:38+09:00",
+ "count": 18141,
  "articles": [
+  {
+   "title": "신차보다 비싸진 테슬라 사이버트럭… 생산 줄이자 중고값 뛴 이유?",
+   "link": "https://www.ggilbo.com/news/articleView.html?idxno=1200683",
+   "published_at": "2026-12-24T05:16:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-24T05:33:38+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "모다모다, 12월 올영세일 매출 200% 증가···‘블랙샴푸10’ 품절 행렬",
+   "link": "https://sports.khan.co.kr/article/202612240511003?pt=nv",
+   "published_at": "2026-12-24T05:12:00+09:00",
+   "queries": [
+    "올영세일"
+   ],
+   "collected_at": "2026-12-24T05:33:38+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성디스플레이, 세계 최고 밝기 TV용 OLED 공개",
+   "link": "https://www.seoul.co.kr/news/economy/industry/2026/12/24/20261224031009?wlog_tag3=naver",
+   "published_at": "2026-12-24T05:05:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-24T05:33:38+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "K뷰티, 유럽 5개국에서 ‘아마존 1위’ 올랐다",
+   "link": "https://www.seoul.co.kr/news/economy/distribution/2026/12/24/20261224030001?wlog_tag3=naver",
+   "published_at": "2026-12-24T05:05:00+09:00",
+   "queries": [
+    "블랙프라이데이"
+   ],
+   "collected_at": "2026-12-24T05:33:38+09:00",
+   "event_start": "2027-01-01",
+   "event_end": null
+  },
+  {
+   "title": "'먼작귀' 줄선 소비자들 해리포터에도 지갑 열까…아이스크림·차로 맛...",
+   "link": "https://www.newsis.com/view/NISX20261223_0003921688",
+   "published_at": "2026-12-24T05:00:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시",
+    "협업 굿즈 출시",
+    "신메뉴 출시",
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-24T05:33:38+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'로스트아크', 신규 궁수 '트레이서'·'동료 시스템' 도입…2부 스토리 ...",
+   "link": "https://www.xportsnews.com/article/2231456",
+   "published_at": "2026-12-24T05:00:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-24T05:33:38+09:00",
+   "event_start": null,
+   "event_end": "2027-04-14"
+  },
   {
    "title": "넷마블 '몬길: STAR DIVE', 신규 5성 '데이지: 블루밍 윈터'·'결속의 전...",
    "link": "https://www.xportsnews.com/article/2231458",
