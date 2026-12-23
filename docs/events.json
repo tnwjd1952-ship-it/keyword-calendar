@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T14:46:31+09:00",
+ "updated_at": "2026-12-23T15:55:22+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -20,7 +20,7 @@
    "keyword": "세븐일레븐×헬로키티",
    "change": "same",
    "diff": 0,
-   "articles": 10,
+   "articles": 11,
    "link": "https://www.newsis.com/view/NISX20261223_0003920361",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90%20%ED%97%AC%EB%A1%9C%ED%82%A4%ED%8B%B0"
   },
@@ -36,8 +36,8 @@
   {
    "rank": 4,
    "keyword": "잔망루피 텐퍼센트커피 딸기",
-   "change": "up",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 9,
    "link": "http://www.beyondpost.co.kr/view.php?ud=20261221103538390218ef25b590_30",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%9E%94%EB%A7%9D%EB%A3%A8%ED%94%BC%20%ED%85%90%ED%8D%BC%EC%84%BC%ED%8A%B8%EC%BB%A4%ED%94%BC%20%EB%94%B8%EA%B8%B0"
@@ -45,26 +45,26 @@
   {
    "rank": 5,
    "keyword": "현대자동차 2026 자동차인",
-   "change": "up",
-   "diff": 2,
+   "change": "same",
+   "diff": 0,
    "articles": 8,
    "link": "https://zdnet.co.kr/view/?no=20261222182548",
    "search": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EC%9E%90%EB%8F%99%EC%B0%A8%202026%20%EC%9E%90%EB%8F%99%EC%B0%A8%EC%9D%B8"
   },
   {
    "rank": 6,
-   "keyword": "매진 KOLLECTIVE,…",
-   "change": "same",
-   "diff": 0,
+   "keyword": "올리브영 해리포터",
+   "change": "up",
+   "diff": 4,
    "articles": 7,
-   "link": "http://www.breaknews.com/1261234",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20KOLLECTIVE%2C%E2%80%A6"
+   "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450941",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0"
   },
   {
    "rank": 7,
    "keyword": "롯데백화점 듀오링고",
-   "change": "up",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 7,
    "link": "https://www.yna.co.kr/view/PYH20261221125200013?input=1196m",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%A1%AF%EB%8D%B0%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%93%80%EC%98%A4%EB%A7%81%EA%B3%A0"
@@ -72,8 +72,8 @@
   {
    "rank": 8,
    "keyword": "무신사 IP 거래액",
-   "change": "up",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 7,
    "link": "https://kpenews.com/View.aspx?No=4370950",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%AC%B4%EC%8B%A0%EC%82%AC%20IP%20%EA%B1%B0%EB%9E%98%EC%95%A1"
@@ -81,20 +81,20 @@
   {
    "rank": 9,
    "keyword": "변우석 강제 취소",
-   "change": "up",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 7,
    "link": "https://www.mk.co.kr/article/12239281",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%B3%80%EC%9A%B0%EC%84%9D%20%EA%B0%95%EC%A0%9C%20%EC%B7%A8%EC%86%8C"
   },
   {
    "rank": 10,
-   "keyword": "올리브영 해리포터",
-   "change": "new",
-   "diff": 0,
+   "keyword": "매진 KOLLECTIVE,…",
+   "change": "down",
+   "diff": 4,
    "articles": 6,
-   "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450941",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0"
+   "link": "http://www.breaknews.com/1261234",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20KOLLECTIVE%2C%E2%80%A6"
   }
  ],
  "events": [
@@ -206,13 +206,13 @@
    "important": false
   },
   {
-   "id": "25614ddb72",
-   "brand": "아이브",
+   "id": "99c6049964",
+   "brand": "KSPO",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아이브] 2027년 KSPO 돔 앙코르 콘서트…",
+   "title": "[KSPO] 아이브, 2027년 KSPO 돔 앙코르 콘서트…",
    "date": "2026-12-16",
    "end": "2026-12-31",
    "first_seen": "2026-12-11",
@@ -289,7 +289,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 5,
+   "recent_articles": 4,
    "signal": 65,
    "spread": true,
    "score": 105,
@@ -745,7 +745,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 3,
+   "recent_articles": 2,
    "signal": 35,
    "spread": false,
    "score": 72,
@@ -1094,9 +1094,13 @@
    "last_seen": "2026-12-23",
    "limited": "상시",
    "has_date": false,
-   "article_count": 10,
+   "article_count": 11,
    "link": "https://www.newsis.com/view/NISX20261223_0003920361",
    "articles": [
+    {
+     "title": "세븐일레븐, 헬로키티 케이크 2만 5000개 완판...크리스마스 수요 공략",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142970"
+    },
     {
      "title": "세븐일레븐 헬로키티 케이크, 사전예약 2만5000개 소진...현장 판매 돌입",
      "link": "https://www.thepowernews.co.kr/view.php?ud=202612230826089397204ead0791_7"
@@ -1112,26 +1116,22 @@
     {
      "title": "세븐일레븐, 헬로키티 콜라보 크리스마스 케이크 선봬",
      "link": "http://www.newslock.co.kr/news/articleView.html?idxno=143226"
-    },
-    {
-     "title": "세븐일레븐, 헬로키티 크리스마스 케이크 현장 판매",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2034387"
     }
    ],
    "verified": true,
    "collab": true,
    "label_ok": false,
-   "recent_articles": 10,
+   "recent_articles": 11,
    "signal": 85,
    "spread": true,
-   "score": 130,
+   "score": 131,
    "reasons": [
     "확산",
     "콜라보",
     "한정",
     "대형 IP·유통",
     "캐릭터",
-    "기사 10건"
+    "기사 11건"
    ],
    "important": true
   },
@@ -1186,13 +1186,13 @@
    "important": false
   },
   {
-   "id": "b02dd04a84",
-   "brand": "크리스마스",
+   "id": "60d25c53fc",
+   "brand": "양준일",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
+   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
    "date": "2026-12-25",
    "end": null,
    "first_seen": "2026-11-17",
@@ -1281,6 +1281,53 @@
    "important": false
   },
   {
+   "id": "af2d3c0b8a",
+   "brand": "제로베이스원",
+   "ip": null,
+   "round": 1,
+   "group": "공연",
+   "category": "공연·티켓",
+   "title": "[제로베이스원] INTO THE V",
+   "date": "2026-12-29",
+   "end": null,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 4,
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612230204",
+   "articles": [
+    {
+     "title": "제로베이스원, 내년 2월 서울서 월드투어 포문…첫 북미투어",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=791982"
+    },
+    {
+     "title": "제로베이스원, 월드투어 'INTO THE V' 포문..메인 포스터 공개",
+     "link": "https://www.starnewskorea.com/music/2026/12/23/2026122315232112729"
+    },
+    {
+     "title": "제로베이스원, 월드투어 'INTO THE V' 메인 포스터 공개",
+     "link": "https://news.jtbc.co.kr/article/NB12334465?influxDiv=NAVER"
+    },
+    {
+     "title": "제로베이스원, 월드투어 포스터 공개",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612230204"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 4,
+   "signal": 10,
+   "spread": false,
+   "score": 33,
+   "reasons": [
+    "일정 확정",
+    "기사 4건"
+   ],
+   "important": false
+  },
+  {
    "id": "e58925453a",
    "brand": "매진",
    "ip": null,
@@ -1335,13 +1382,13 @@
    "important": true
   },
   {
-   "id": "016944c911",
-   "brand": "매진",
+   "id": "3c75fee565",
+   "brand": "전석",
    "ip": null,
    "round": 2,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[매진] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
+   "title": "[전석] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
    "date": "2026-12-30",
    "end": null,
    "first_seen": "2026-12-08",
@@ -1378,63 +1425,63 @@
    "recent_articles": 0,
    "signal": 50,
    "spread": true,
-   "score": 102,
+   "score": 82,
    "reasons": [
     "확산",
     "일정 확정",
-    "기사 8건",
-    "후속 차수"
+    "기사 8건"
    ],
    "important": false
   },
   {
-   "id": "4fdfba333a",
-   "brand": "변우석",
+   "id": "be30a682e6",
+   "brand": "전석",
    "ip": null,
-   "round": 1,
+   "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[변우석] 사전 안내 없이 강제 취소",
+   "title": "[전석] 변우석, 서울 앙코르 팬미팅도 전석 매진…강력한…",
    "date": "2026-12-30",
    "end": null,
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "first_seen": "2026-11-13",
+   "last_seen": "2026-12-08",
    "limited": "상시",
    "has_date": true,
-   "article_count": 7,
-   "link": "https://www.mk.co.kr/article/12239281",
+   "article_count": 5,
+   "link": "https://enter.etoday.co.kr/news/view/305164",
    "articles": [
     {
-     "title": "변우석 팬미팅 티켓 부정 거래 적발…소속사 \"강제 취소\" [공식]",
-     "link": "http://www.stoo.com/article.php?aid=110466954085"
+     "title": "변우석, 서울 앙코르 팬미팅도 전석 매진…강력한 티켓 파워",
+     "link": "https://www.news1.kr/entertain/celebrity-topic/6379529"
     },
     {
-     "title": "변우석 팬미팅, 부정 예매 적발… 해당 티켓 취소 조치",
-     "link": "https://www.hankookilbo.com/news/article/A2026122117540005012?did=NA"
+     "title": "변우석 ‘2026 MBC 연기대상’ 불참→시상식 당일 개최 팬미팅 전석 매진",
+     "link": "https://www.newsen.com/news_view.php?uid=202612081105250310"
     },
     {
-     "title": "변우석 팬미팅서 불법 거래 한 팬들 적발… 소속사 측 “강제 취소” [...",
-     "link": "https://isplus.com/article/view/isp202612210146"
+     "title": "변우석, 서울 앙코르 팬미팅 전석 매진…시제석까지 '완판'",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=788087"
     },
     {
-     "title": "변우석 측, 팬미팅 부정 거래 적발.. \"티켓 취소하고 판매석 전환\"",
-     "link": "https://www.tvreport.co.kr/star/article/1100306/"
+     "title": "DAY6, 연말 360도 콘서트 ‘The Present' 전석 매진 [공식]",
+     "link": "http://www.osen.co.kr/article/G1112913320"
     },
     {
-     "title": "변우석 팬미팅 부정 예매 적발…소속사 \"사전 안내 없이 강제 취소\" [공...",
-     "link": "https://mhnse.com/news/articleView.html?idxno=1744474"
+     "title": "성시경, 연말 콘서트 ‘성시경’ 전석 매진 \"티켓 파워\"",
+     "link": "https://enter.etoday.co.kr/news/view/305164"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 7,
-   "signal": 10,
-   "spread": false,
-   "score": 40,
+   "recent_articles": 0,
+   "signal": 50,
+   "spread": true,
+   "score": 76,
    "reasons": [
+    "확산",
     "일정 확정",
-    "기사 7건"
+    "기사 5건"
    ],
    "important": false
   },
@@ -1452,9 +1499,13 @@
    "last_seen": "2026-12-23",
    "limited": "기간한정",
    "has_date": true,
-   "article_count": 6,
+   "article_count": 7,
    "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450941",
    "articles": [
+    {
+     "title": "\"올리브영에서 만나는 해리포터\"… 글로벌 IP와 새해 첫 컬래버",
+     "link": "http://www.bokuennews.com/news/article.html?no=289168"
+    },
     {
      "title": "“마법 같은 초대” CJ올리브영, ‘해리포터’와 새해 첫 컬래버",
      "link": "https://www.metroseoul.co.kr/article/20261223500513"
@@ -1470,26 +1521,22 @@
     {
      "title": "올리브영, '해리포터'와 새해 첫 협업..50여개 브랜드 참여",
      "link": "http://www.breaknews.com/1263081"
-    },
-    {
-     "title": "올리브영, 해리포터 IP 콜라보 선봬",
-     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331047"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 6,
+   "recent_articles": 7,
    "signal": 55,
    "spread": false,
-   "score": 93,
+   "score": 95,
    "reasons": [
     "콜라보",
     "한정",
     "대형 IP·유통",
     "뷰티",
     "일정 확정",
-    "기사 6건"
+    "기사 7건"
    ],
    "important": false
   },
@@ -2050,13 +2097,13 @@
    "important": false
   },
   {
-   "id": "216777c3f6",
-   "brand": "키라스",
+   "id": "95e390cf76",
+   "brand": "매진",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키라스] 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[매진] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -2085,12 +2132,13 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 85,
+   "score": 105,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건"
+    "기사 3건",
+    "후속 차수"
    ],
    "important": false
   },
