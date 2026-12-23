@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T12:47:56+09:00",
+ "updated_at": "2026-12-23T13:49:46+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -17,12 +17,12 @@
   },
   {
    "rank": 2,
-   "keyword": "신세계 빵고미 홀리데이 빵집",
-   "change": "same",
-   "diff": 0,
+   "keyword": "세븐일레븐×헬로키티",
+   "change": "up",
+   "diff": 2,
    "articles": 10,
-   "link": "https://www.slist.kr/news/articleView.html?idxno=791142",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%8B%A0%EC%84%B8%EA%B3%84%20%EB%B9%B5%EA%B3%A0%EB%AF%B8%20%ED%99%80%EB%A6%AC%EB%8D%B0%EC%9D%B4%20%EB%B9%B5%EC%A7%91"
+   "link": "https://www.newsis.com/view/NISX20261223_0003920361",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90%20%ED%97%AC%EB%A1%9C%ED%82%A4%ED%8B%B0"
   },
   {
    "rank": 3,
@@ -35,51 +35,42 @@
   },
   {
    "rank": 4,
-   "keyword": "세븐일레븐×헬로키티",
-   "change": "up",
-   "diff": 1,
+   "keyword": "신세계 빵고미 홀리데이 빵집",
+   "change": "down",
+   "diff": 2,
    "articles": 9,
-   "link": "https://www.newsis.com/view/NISX20261223_0003920361",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90%20%ED%97%AC%EB%A1%9C%ED%82%A4%ED%8B%B0"
+   "link": "https://www.slist.kr/news/articleView.html?idxno=791142",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%8B%A0%EC%84%B8%EA%B3%84%20%EB%B9%B5%EA%B3%A0%EB%AF%B8%20%ED%99%80%EB%A6%AC%EB%8D%B0%EC%9D%B4%20%EB%B9%B5%EC%A7%91"
   },
   {
    "rank": 5,
    "keyword": "잔망루피 텐퍼센트커피 딸기",
-   "change": "down",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 9,
    "link": "http://www.beyondpost.co.kr/view.php?ud=20261221103538390218ef25b590_30",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%9E%94%EB%A7%9D%EB%A3%A8%ED%94%BC%20%ED%85%90%ED%8D%BC%EC%84%BC%ED%8A%B8%EC%BB%A4%ED%94%BC%20%EB%94%B8%EA%B8%B0"
   },
   {
    "rank": 6,
-   "keyword": "현대자동차 2026 자동차인",
+   "keyword": "매진 KOLLECTIVE,…",
    "change": "up",
+   "diff": 2,
+   "articles": 8,
+   "link": "http://www.breaknews.com/1261234",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20KOLLECTIVE%2C%E2%80%A6"
+  },
+  {
+   "rank": 7,
+   "keyword": "현대자동차 2026 자동차인",
+   "change": "down",
    "diff": 1,
    "articles": 8,
    "link": "https://zdnet.co.kr/view/?no=20261222182548",
    "search": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EC%9E%90%EB%8F%99%EC%B0%A8%202026%20%EC%9E%90%EB%8F%99%EC%B0%A8%EC%9D%B8"
   },
   {
-   "rank": 7,
-   "keyword": "스타벅스 리치 밀크 카페 라떼",
-   "change": "down",
-   "diff": 1,
-   "articles": 7,
-   "link": "https://www.asiatime.co.kr/article/20261220500002",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%8A%A4%ED%83%80%EB%B2%85%EC%8A%A4%20%EB%A6%AC%EC%B9%98%20%EB%B0%80%ED%81%AC%20%EC%B9%B4%ED%8E%98%20%EB%9D%BC%EB%96%BC"
-  },
-  {
    "rank": 8,
-   "keyword": "매진 KOLLECTIVE,…",
-   "change": "same",
-   "diff": 0,
-   "articles": 7,
-   "link": "http://www.breaknews.com/1261234",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20KOLLECTIVE%2C%E2%80%A6"
-  },
-  {
-   "rank": 9,
    "keyword": "롯데백화점 듀오링고",
    "change": "up",
    "diff": 1,
@@ -88,9 +79,18 @@
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%A1%AF%EB%8D%B0%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%93%80%EC%98%A4%EB%A7%81%EA%B3%A0"
   },
   {
+   "rank": 9,
+   "keyword": "무신사 IP 거래액",
+   "change": "new",
+   "diff": 0,
+   "articles": 7,
+   "link": "https://kpenews.com/View.aspx?No=4370950",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%AC%B4%EC%8B%A0%EC%82%AC%20IP%20%EA%B1%B0%EB%9E%98%EC%95%A1"
+  },
+  {
    "rank": 10,
    "keyword": "변우석 강제 취소",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 7,
    "link": "https://www.mk.co.kr/article/12239281",
@@ -206,13 +206,13 @@
    "important": false
   },
   {
-   "id": "25614ddb72",
-   "brand": "아이브",
+   "id": "99c6049964",
+   "brand": "KSPO",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아이브] 2027년 KSPO 돔 앙코르 콘서트…",
+   "title": "[KSPO] 아이브, 2027년 KSPO 돔 앙코르 콘서트…",
    "date": "2026-12-16",
    "end": "2026-12-31",
    "first_seen": "2026-12-11",
@@ -289,7 +289,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 7,
+   "recent_articles": 6,
    "signal": 65,
    "spread": true,
    "score": 105,
@@ -642,7 +642,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 3,
+   "recent_articles": 1,
    "signal": 55,
    "spread": true,
    "score": 78,
@@ -694,7 +694,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 2,
+   "recent_articles": 1,
    "signal": 0,
    "spread": false,
    "score": 36,
@@ -745,7 +745,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 10,
+   "recent_articles": 9,
    "signal": 35,
    "spread": false,
    "score": 72,
@@ -1094,9 +1094,13 @@
    "last_seen": "2026-12-23",
    "limited": "상시",
    "has_date": false,
-   "article_count": 9,
+   "article_count": 10,
    "link": "https://www.newsis.com/view/NISX20261223_0003920361",
    "articles": [
+    {
+     "title": "세븐일레븐 헬로키티 케이크, 사전예약 2만5000개 소진...현장 판매 돌입",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=202612230826089397204ead0791_7"
+    },
     {
      "title": "세븐일레븐, 1만원대 헬로키티 케이크 출시…크리스마스 수요 공략",
      "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=134497"
@@ -1112,27 +1116,24 @@
     {
      "title": "세븐일레븐, 헬로키티 크리스마스 케이크 현장 판매",
      "link": "https://www.m-i.kr/news/articleView.html?idxno=2034387"
-    },
-    {
-     "title": "1만원대 헬로키티 케이크 인기…세븐일레븐, 2만5000개 완판",
-     "link": "https://www.newsis.com/view/NISX20261223_0003920361"
     }
    ],
    "verified": true,
    "collab": true,
    "label_ok": false,
-   "recent_articles": 9,
-   "signal": 70,
+   "recent_articles": 10,
+   "signal": 85,
    "spread": true,
-   "score": 113,
+   "score": 130,
    "reasons": [
     "확산",
     "콜라보",
+    "한정",
     "대형 IP·유통",
     "캐릭터",
-    "기사 9건"
+    "기사 10건"
    ],
-   "important": false
+   "important": true
   },
   {
    "id": "2db671f7cb",
@@ -2004,13 +2005,13 @@
    "important": true
   },
   {
-   "id": "1a3944553b",
-   "brand": "매진",
+   "id": "38f9c97386",
+   "brand": "가오슝",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
+   "title": "[가오슝] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
    "date": "2027-01-13",
    "end": null,
    "first_seen": "2026-12-17",
@@ -2039,13 +2040,12 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 105,
+   "score": 85,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건",
-    "후속 차수"
+    "기사 3건"
    ],
    "important": false
   },
