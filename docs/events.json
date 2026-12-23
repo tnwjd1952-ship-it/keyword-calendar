@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T17:01:16+09:00",
+ "updated_at": "2026-12-23T17:56:03+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -20,7 +20,7 @@
    "keyword": "세븐일레븐×헬로키티",
    "change": "same",
    "diff": 0,
-   "articles": 12,
+   "articles": 13,
    "link": "https://www.newsis.com/view/NISX20261223_0003920361",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90%20%ED%97%AC%EB%A1%9C%ED%82%A4%ED%8B%B0"
   },
@@ -35,24 +35,33 @@
   },
   {
    "rank": 4,
+   "keyword": "올리브영 해리포터",
+   "change": "up",
+   "diff": 3,
+   "articles": 9,
+   "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450941",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0"
+  },
+  {
+   "rank": 5,
    "keyword": "잔망루피 텐퍼센트커피 딸기",
-   "change": "same",
-   "diff": 0,
+   "change": "down",
+   "diff": 1,
    "articles": 9,
    "link": "http://www.beyondpost.co.kr/view.php?ud=20261221103538390218ef25b590_30",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%9E%94%EB%A7%9D%EB%A3%A8%ED%94%BC%20%ED%85%90%ED%8D%BC%EC%84%BC%ED%8A%B8%EC%BB%A4%ED%94%BC%20%EB%94%B8%EA%B8%B0"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "무신사 IP 거래액",
-   "change": "up",
-   "diff": 3,
+   "change": "down",
+   "diff": 1,
    "articles": 8,
    "link": "https://kpenews.com/View.aspx?No=4370950",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%AC%B4%EC%8B%A0%EC%82%AC%20IP%20%EA%B1%B0%EB%9E%98%EC%95%A1"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "현대자동차 2026 자동차인",
    "change": "down",
    "diff": 1,
@@ -61,19 +70,10 @@
    "search": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EC%9E%90%EB%8F%99%EC%B0%A8%202026%20%EC%9E%90%EB%8F%99%EC%B0%A8%EC%9D%B8"
   },
   {
-   "rank": 7,
-   "keyword": "올리브영 해리포터",
-   "change": "down",
-   "diff": 1,
-   "articles": 7,
-   "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450941",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0"
-  },
-  {
    "rank": 8,
    "keyword": "롯데백화점 듀오링고",
-   "change": "down",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 7,
    "link": "https://www.yna.co.kr/view/PYH20261221125200013?input=1196m",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%A1%AF%EB%8D%B0%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%93%80%EC%98%A4%EB%A7%81%EA%B3%A0"
@@ -81,7 +81,7 @@
   {
    "rank": 9,
    "keyword": "적발 강제 취소",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 7,
    "link": "https://www.mk.co.kr/article/12239281",
@@ -89,12 +89,12 @@
   },
   {
    "rank": 10,
-   "keyword": "매진 KOLLECTIVE,…",
-   "change": "same",
+   "keyword": "제로베이스원 INTO THE V",
+   "change": "new",
    "diff": 0,
-   "articles": 6,
-   "link": "http://www.breaknews.com/1261234",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20KOLLECTIVE%2C%E2%80%A6"
+   "articles": 7,
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612230204",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%9C%EB%A1%9C%EB%B2%A0%EC%9D%B4%EC%8A%A4%EC%9B%90%20INTO%20THE%20V"
   }
  ],
  "events": [
@@ -169,7 +169,7 @@
    "last_seen": "2026-12-16",
    "limited": "상시",
    "has_date": false,
-   "article_count": 10,
+   "article_count": 14,
    "link": "http://www.osen.co.kr/article/G1112923944",
    "articles": [
     {
@@ -199,9 +199,9 @@
    "recent_articles": 0,
    "signal": 0,
    "spread": false,
-   "score": 35,
+   "score": 39,
    "reasons": [
-    "기사 10건"
+    "기사 14건"
    ],
    "important": false
   },
@@ -289,7 +289,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 4,
+   "recent_articles": 3,
    "signal": 65,
    "spread": true,
    "score": 105,
@@ -705,6 +705,63 @@
    "important": false
   },
   {
+   "id": "14d0018725",
+   "brand": "롯데백화점",
+   "ip": null,
+   "round": 2,
+   "group": "팝업",
+   "category": "유통·식음료",
+   "title": "[롯데백화점] 듀오링고",
+   "date": "2026-12-21",
+   "end": "2026-12-30",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "limited": "기간한정",
+   "has_date": true,
+   "article_count": 12,
+   "link": "https://www.yna.co.kr/view/PYH20261221125200013?input=1196m",
+   "articles": [
+    {
+     "title": "롯데백화점, 잠실 롯데월드몰서 '듀오링고' 팝업스토어 운영",
+     "link": "http://www.kdfnews.com/news/articleView.html?idxno=192603"
+    },
+    {
+     "title": "롯데백화점, 국내 최초 '듀오링고' 팝업스토어 오픈",
+     "link": "https://www.yna.co.kr/view/PYH20261221128100013?input=1196m"
+    },
+    {
+     "title": "롯데백화점, 국내 최초 '듀오링고' 팝업스토어 오픈",
+     "link": "https://www.yna.co.kr/view/PYH20261221126800013?input=1196m"
+    },
+    {
+     "title": "롯데백화점, 국내 최초 '듀오링고' 팝업스토어 오픈",
+     "link": "https://www.yna.co.kr/view/PYH20261221125300013?input=1196m"
+    },
+    {
+     "title": "롯데백화점, 국내 최초 '듀오링고' 팝업스토어 오픈",
+     "link": "https://www.yna.co.kr/view/PYH20261221125200013?input=1196m"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 7,
+   "signal": 35,
+   "spread": false,
+   "score": 72,
+   "reasons": [
+    "이벤트·발표",
+    "일정 확정",
+    "기사 12건"
+   ],
+   "trend": {
+    "latest": 13.14,
+    "baseline": 10.24,
+    "ratio": 1.28
+   },
+   "important": true
+  },
+  {
    "id": "9fbcf19ca7",
    "brand": "신세계",
    "ip": null,
@@ -754,63 +811,6 @@
     "일정 확정",
     "기사 12건"
    ],
-   "important": true
-  },
-  {
-   "id": "14d0018725",
-   "brand": "롯데백화점",
-   "ip": null,
-   "round": 2,
-   "group": "팝업",
-   "category": "유통·식음료",
-   "title": "[롯데백화점] 듀오링고",
-   "date": "2026-12-21",
-   "end": "2026-12-30",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "limited": "기간한정",
-   "has_date": true,
-   "article_count": 11,
-   "link": "https://www.yna.co.kr/view/PYH20261221125200013?input=1196m",
-   "articles": [
-    {
-     "title": "롯데백화점, 잠실 롯데월드몰서 '듀오링고' 팝업스토어 운영",
-     "link": "http://www.kdfnews.com/news/articleView.html?idxno=192603"
-    },
-    {
-     "title": "롯데백화점, 국내 최초 '듀오링고' 팝업스토어 오픈",
-     "link": "https://www.yna.co.kr/view/PYH20261221128100013?input=1196m"
-    },
-    {
-     "title": "롯데백화점, 국내 최초 '듀오링고' 팝업스토어 오픈",
-     "link": "https://www.yna.co.kr/view/PYH20261221126800013?input=1196m"
-    },
-    {
-     "title": "롯데백화점, 국내 최초 '듀오링고' 팝업스토어 오픈",
-     "link": "https://www.yna.co.kr/view/PYH20261221125300013?input=1196m"
-    },
-    {
-     "title": "롯데백화점, 국내 최초 '듀오링고' 팝업스토어 오픈",
-     "link": "https://www.yna.co.kr/view/PYH20261221125200013?input=1196m"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 7,
-   "signal": 35,
-   "spread": false,
-   "score": 71,
-   "reasons": [
-    "이벤트·발표",
-    "일정 확정",
-    "기사 11건"
-   ],
-   "trend": {
-    "latest": 13.14,
-    "baseline": 10.24,
-    "ratio": 1.28
-   },
    "important": true
   },
   {
@@ -1094,9 +1094,13 @@
    "last_seen": "2026-12-23",
    "limited": "기간한정",
    "has_date": false,
-   "article_count": 12,
+   "article_count": 13,
    "link": "https://www.newsis.com/view/NISX20261223_0003920361",
    "articles": [
+    {
+     "title": "세븐일레븐, 헬로키티 크리스마스 케이크 판매…깨먹는 하트 티라미수에...",
+     "link": "https://www.consumernews.co.kr/news/articleView.html?idxno=771248"
+    },
     {
      "title": "세븐일레븐, 헬로키티 협업 케이크로 크리스마스 수요 공략",
      "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=94348"
@@ -1112,26 +1116,22 @@
     {
      "title": "세븐일레븐, 1만원대 헬로키티 케이크 출시…크리스마스 수요 공략",
      "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=134497"
-    },
-    {
-     "title": "세븐일레븐, 헬로키티 소용량 프리미엄 케이크 출시",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126625"
     }
    ],
    "verified": true,
    "collab": true,
    "label_ok": false,
-   "recent_articles": 12,
+   "recent_articles": 13,
    "signal": 85,
    "spread": true,
-   "score": 132,
+   "score": 133,
    "reasons": [
     "확산",
     "콜라보",
     "한정",
     "대형 IP·유통",
     "캐릭터",
-    "기사 12건"
+    "기사 13건"
    ],
    "important": true
   },
@@ -1293,14 +1293,22 @@
    "category": "공연·티켓",
    "title": "[제로베이스원] INTO THE V",
    "date": "2026-12-29",
-   "end": null,
+   "end": "2027-01-07",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-23",
-   "limited": "상시",
+   "limited": "기간한정",
    "has_date": true,
-   "article_count": 5,
+   "article_count": 7,
    "link": "https://www.bntnews.co.kr/article/view/bnt202612230204",
    "articles": [
+    {
+     "title": "제로베이스원, 월드투어 ‘INTO THE V’ 포스터 공개..데뷔 첫 북미투어",
+     "link": "http://www.breaknews.com/1263403"
+    },
+    {
+     "title": "제로베이스원, 월드투어 ‘INTO THE V’ 본격 카운트다운..메인 포스터 ...",
+     "link": "http://www.osen.co.kr/article/G1112926618"
+    },
     {
      "title": "제로베이스원, 내년 2월 서울서 월드투어 시작…본격 카운트다운",
      "link": "https://www.xportsnews.com/article/2231460"
@@ -1312,26 +1320,18 @@
     {
      "title": "제로베이스원, 월드투어 'INTO THE V' 포문..메인 포스터 공개",
      "link": "https://www.starnewskorea.com/music/2026/12/23/2026122315232112729"
-    },
-    {
-     "title": "제로베이스원, 월드투어 'INTO THE V' 메인 포스터 공개",
-     "link": "https://news.jtbc.co.kr/article/NB12334465?influxDiv=NAVER"
-    },
-    {
-     "title": "제로베이스원, 월드투어 포스터 공개",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612230204"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 5,
+   "recent_articles": 7,
    "signal": 10,
    "spread": false,
-   "score": 36,
+   "score": 40,
    "reasons": [
     "일정 확정",
-    "기사 5건"
+    "기사 7건"
    ],
    "important": false
   },
@@ -1507,9 +1507,17 @@
    "last_seen": "2026-12-23",
    "limited": "기간한정",
    "has_date": true,
-   "article_count": 7,
+   "article_count": 9,
    "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450941",
    "articles": [
+    {
+     "title": "CJ올리브영, '해리포터' 협업 상품 230종 선보여…성수에 호그와트 신년...",
+     "link": "https://www.consumernews.co.kr/news/articleView.html?idxno=771246"
+    },
+    {
+     "title": "[SV 유통 단신] 올리브영, 해리포터와 새해 협업…230종 상품 출시 外",
+     "link": "https://www.socialvalue.kr/news/view/1065599941672289"
+    },
     {
      "title": "\"올리브영에서 만나는 해리포터\"… 글로벌 IP와 새해 첫 컬래버",
      "link": "http://www.bokuennews.com/news/article.html?no=289168"
@@ -1521,30 +1529,22 @@
     {
      "title": "CJ올리브영, 해리포터와 새해 첫 컬래버…50여 브랜드 230종 출시",
      "link": "http://www.newsdream.kr/news/articleView.html?idxno=125077"
-    },
-    {
-     "title": "애프터 블로우, 올리브영 해리포터 콜라보 캠페인 참여… 한정 향수 기...",
-     "link": "https://www.fashionbiz.co.kr/article/232027"
-    },
-    {
-     "title": "올리브영, '해리포터'와 새해 첫 협업..50여개 브랜드 참여",
-     "link": "http://www.breaknews.com/1263081"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 7,
+   "recent_articles": 9,
    "signal": 55,
    "spread": false,
-   "score": 95,
+   "score": 98,
    "reasons": [
     "콜라보",
     "한정",
     "대형 IP·유통",
     "뷰티",
     "일정 확정",
-    "기사 7건"
+    "기사 9건"
    ],
    "important": false
   },
