@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T23:48:20+09:00",
+ "updated_at": "2026-12-24T00:44:29+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -80,12 +80,12 @@
   },
   {
    "rank": 9,
-   "keyword": "적발 강제 취소",
-   "change": "same",
+   "keyword": "변우석 강제 취소",
+   "change": "new",
    "diff": 0,
    "articles": 7,
    "link": "https://www.mk.co.kr/article/12239281",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%81%EB%B0%9C%20%EA%B0%95%EC%A0%9C%20%EC%B7%A8%EC%86%8C"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%B3%80%EC%9A%B0%EC%84%9D%20%EA%B0%95%EC%A0%9C%20%EC%B7%A8%EC%86%8C"
   },
   {
    "rank": 10,
@@ -98,156 +98,6 @@
   }
  ],
  "events": [
-  {
-   "id": "d310b468d0",
-   "brand": "현대자동차",
-   "ip": null,
-   "round": null,
-   "group": "발표",
-   "category": "테크",
-   "title": "[현대자동차] 더 뉴 싼타페",
-   "date": "2026-12-16",
-   "end": null,
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-16",
-   "limited": "상시",
-   "has_date": true,
-   "article_count": 27,
-   "link": "https://www.lawissue.co.kr/view.php?ud=20261203090519577867191f6c6e_12",
-   "articles": [
-    {
-     "title": "H-엣지 라이팅에 '스테이 모드'까지…현대차, 더 뉴 싼타페 첫 공개",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=732129"
-    },
-    {
-     "title": "중형 SUV 새 얼굴 예고… 현대차, '더 뉴 싼타페' 티저 첫 공개",
-     "link": "https://kr.aving.net/news/articleView.html?idxno=1817874"
-    },
-    {
-     "title": "현대차, '더 뉴 싼타페' 티저 이미지 첫 공개",
-     "link": "http://www.breaknews.com/1256668"
-    },
-    {
-     "title": "현대차, 부분변경 '더 뉴 싼타페' 전·후면 티저 이미지 첫 공개",
-     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55510"
-    },
-    {
-     "title": "현대차 '더 뉴 싼타페' 첫 공개…H자 조명 바꾸고 디자인 다듬었다",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321480"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 10,
-   "spread": false,
-   "score": 60,
-   "reasons": [
-    "테크",
-    "일정 확정",
-    "기사 27건"
-   ],
-   "trend": {
-    "latest": 100.0,
-    "baseline": 44.56,
-    "ratio": 2.24
-   },
-   "important": true
-  },
-  {
-   "id": "3e975e2d2c",
-   "brand": "이영지",
-   "ip": null,
-   "round": 2,
-   "group": "티켓팅",
-   "category": "공연·티켓",
-   "title": "[이영지] 이번 티켓팅도 다 죽자",
-   "date": "2026-12-16",
-   "end": null,
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 10,
-   "link": "http://www.osen.co.kr/article/G1112923944",
-   "articles": [
-    {
-     "title": "이영지, 서울 앙코르 콘서트 앞두고 암표상에 \"이번 티켓팅도 다 죽자\"...",
-     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62292"
-    },
-    {
-     "title": "이영지, 콘서트 앞두고 암표상에 경고…“이번 티켓팅도 다 죽자”",
-     "link": "https://isplus.com/article/view/isp202612160080"
-    },
-    {
-     "title": "이영지, 암표상과 전쟁 선포 “이번 티켓팅도 다 죽자” [셀럽톡]",
-     "link": "http://www.celuvmedia.com/article.php?aid=1797399896532707005"
-    },
-    {
-     "title": "이영지, 콘서트 티켓 암표상 향한 경고… \"이번 티켓팅도 다 죽자\"",
-     "link": "https://www.hankookilbo.com/news/article/A2026121613340003170?did=NA"
-    },
-    {
-     "title": "이영지, 티켓팅 시작 전부터 암표상에 선전포고…\"이번에도 다 죽자\"",
-     "link": "https://www.tenasia.co.kr/article/2026121639024"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 0,
-   "spread": false,
-   "score": 35,
-   "reasons": [
-    "기사 10건"
-   ],
-   "important": false
-  },
-  {
-   "id": "25614ddb72",
-   "brand": "아이브",
-   "ip": null,
-   "round": 2,
-   "group": "공연",
-   "category": "공연·티켓",
-   "title": "[아이브] 2027년 KSPO 돔 앙코르 콘서트…",
-   "date": "2026-12-16",
-   "end": "2026-12-31",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
-   "limited": "기간한정",
-   "has_date": true,
-   "article_count": 3,
-   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298833",
-   "articles": [
-    {
-     "title": "아이브, KSPO DOME서 월드투어 피날레…앙코르 공연 개최",
-     "link": "https://enter.etoday.co.kr/news/view/306531"
-    },
-    {
-     "title": "아이브, 내년 1월 KSPO DOME 재입성…월드투어 앙코르 3일간 개최",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=789085"
-    },
-    {
-     "title": "아이브, 2027년 KSPO 돔 앙코르 콘서트 연다",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298833"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 10,
-   "spread": false,
-   "score": 30,
-   "reasons": [
-    "일정 확정",
-    "기사 3건"
-   ],
-   "important": false
-  },
   {
    "id": "499a7ecbef",
    "brand": "스타벅스",
@@ -1024,63 +874,6 @@
    "important": false
   },
   {
-   "id": "8cd53db338",
-   "brand": "스타벅스",
-   "ip": "헬로키티",
-   "round": null,
-   "group": "출시",
-   "category": "캐릭터",
-   "title": "[스타벅스×헬로키티] MD 출시",
-   "date": "2026-11-19",
-   "end": "2026-12-31",
-   "first_seen": "2026-11-16",
-   "last_seen": "2026-11-25",
-   "limited": "기간한정",
-   "has_date": true,
-   "article_count": 23,
-   "link": "https://www.insight.co.kr/news/582211",
-   "articles": [
-    {
-     "title": "헬로키티와 손잡은 스타벅스 … \"연말 한정음료·굿즈 즐기세요\"",
-     "link": "https://www.mk.co.kr/article/12218224"
-    },
-    {
-     "title": "스타벅스, 헬로키티와 만났다... 크리스마스 한정 라인업은?",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1193418"
-    },
-    {
-     "title": "\"1분 만에 품절\"...스타벅스 헬로키티 굿즈, 오픈런에 리셀까지",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=321956"
-    },
-    {
-     "title": "스타벅스-헬로키티 협업, 품절대란과 '리셀' 열풍으로 뜨겁다",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=886452"
-    },
-    {
-     "title": "인기 되찾은 스타벅스 굿즈...'헬로키티 굿즈'에 오픈런",
-     "link": "https://www.livebiz.today/news/articleView.html?idxno=206688"
-    }
-   ],
-   "verified": true,
-   "collab": true,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 95,
-   "spread": true,
-   "score": 145,
-   "reasons": [
-    "확산",
-    "콜라보",
-    "한정",
-    "대형 IP·유통",
-    "캐릭터",
-    "일정 확정",
-    "기사 23건"
-   ],
-   "important": true,
-   "ongoing": true
-  },
-  {
    "id": "c9f6854a17",
    "brand": "세븐일레븐",
    "ip": "헬로키티",
@@ -1188,6 +981,220 @@
     "기사 5건"
    ],
    "important": false
+  },
+  {
+   "id": "71a4aecc46",
+   "brand": "삼성전자",
+   "ip": null,
+   "round": null,
+   "group": "발표",
+   "category": "테크",
+   "title": "[삼성전자] 삼성디스플레이, ‘CES 2027’서 최대 밝기…",
+   "date": "2026-12-23",
+   "end": null,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 5,
+   "link": "https://www.yna.co.kr/view/AKR20261223026900003?input=1195m",
+   "articles": [
+    {
+     "title": "삼성디스플레이, ‘CES 2027’서 최대 밝기 5200니트 TV용 QD-OLED 첫 공개",
+     "link": "https://www.mk.co.kr/article/12241127"
+    },
+    {
+     "title": "삼성디스플레이 5200니트급 'TV용 QD-OLED' 첫 공개",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724838"
+    },
+    {
+     "title": "삼성디스플레이, CES서 '밝기 16%↑' QD-OLED 신제품 공개",
+     "link": "https://www.mt.co.kr/industry/2026/12/23/2026122310145434618"
+    },
+    {
+     "title": "삼성디스플레이, 최대 5200니트 QD-OLED 첫 공개…83형 라인업도 추가",
+     "link": "https://www.mk.co.kr/article/12241029"
+    },
+    {
+     "title": "삼성D, CES 2027서 최대 밝기 5천200니트 TV용 QD-OLED 첫 공개",
+     "link": "https://www.yna.co.kr/view/AKR20261223026900003?input=1195m"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 5,
+   "signal": 30,
+   "spread": false,
+   "score": 66,
+   "reasons": [
+    "대형 IP·유통",
+    "대형 발표회",
+    "테크",
+    "기사 5건"
+   ],
+   "important": false
+  },
+  {
+   "id": "8cd53db338",
+   "brand": "스타벅스",
+   "ip": "헬로키티",
+   "round": null,
+   "group": "출시",
+   "category": "캐릭터",
+   "title": "[스타벅스×헬로키티] MD 출시",
+   "date": "2026-11-19",
+   "end": "2026-12-31",
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-25",
+   "limited": "기간한정",
+   "has_date": true,
+   "article_count": 23,
+   "link": "https://www.insight.co.kr/news/582211",
+   "articles": [
+    {
+     "title": "헬로키티와 손잡은 스타벅스 … \"연말 한정음료·굿즈 즐기세요\"",
+     "link": "https://www.mk.co.kr/article/12218224"
+    },
+    {
+     "title": "스타벅스, 헬로키티와 만났다... 크리스마스 한정 라인업은?",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1193418"
+    },
+    {
+     "title": "\"1분 만에 품절\"...스타벅스 헬로키티 굿즈, 오픈런에 리셀까지",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=321956"
+    },
+    {
+     "title": "스타벅스-헬로키티 협업, 품절대란과 '리셀' 열풍으로 뜨겁다",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=886452"
+    },
+    {
+     "title": "인기 되찾은 스타벅스 굿즈...'헬로키티 굿즈'에 오픈런",
+     "link": "https://www.livebiz.today/news/articleView.html?idxno=206688"
+    }
+   ],
+   "verified": true,
+   "collab": true,
+   "label_ok": true,
+   "recent_articles": 0,
+   "signal": 95,
+   "spread": true,
+   "score": 145,
+   "reasons": [
+    "확산",
+    "콜라보",
+    "한정",
+    "대형 IP·유통",
+    "캐릭터",
+    "일정 확정",
+    "기사 23건"
+   ],
+   "important": true,
+   "ongoing": true
+  },
+  {
+   "id": "0cf90e1ad1",
+   "brand": "맘스터치",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "유통·식음료",
+   "title": "[맘스터치] 블루 아카이브",
+   "date": "2026-12-01",
+   "end": "2026-12-27",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "limited": "수량한정",
+   "has_date": true,
+   "article_count": 7,
+   "link": "https://theviewers.co.kr/View.aspx?No=4337086",
+   "articles": [
+    {
+     "title": "맘스터치, 블루 아카이브와 네 번째 협업…크리스마스 한정 굿즈 선보여",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065615871653912"
+    },
+    {
+     "title": "게임 팬심 잡는 맘스터치…블루 아카이브와 네 번째 협업",
+     "link": "https://www.sportsseoul.com/news/read/1653472?ref=naver"
+    },
+    {
+     "title": "아크릴 스탠드·LED 무드등·코롯토까지…맘스터치 블루 아카이브 협업...",
+     "link": "https://www.wikitree.co.kr/articles/1179302"
+    },
+    {
+     "title": "맘스터치, '블루 아카이브'와 네 번째 협업…크리스마스 한정판 굿즈 출...",
+     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90548"
+    },
+    {
+     "title": "맘스터치, 블루 아카이브 네 번째 협업…캐릭터 굿즈 4종 선보여",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141127"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 0,
+   "signal": 40,
+   "spread": false,
+   "score": 70,
+   "reasons": [
+    "콜라보",
+    "한정",
+    "일정 확정",
+    "기사 7건"
+   ],
+   "important": false,
+   "ongoing": true
+  },
+  {
+   "id": "d4b405c002",
+   "brand": "버거킹",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "유통·식음료",
+   "title": "[버거킹] \"와퍼로 해장하세요\"…버거킹, 최자와 협업한 신…",
+   "date": "2026-12-07",
+   "end": "2027-01-05",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-08",
+   "limited": "기간한정",
+   "has_date": true,
+   "article_count": 4,
+   "link": "http://www.newsdream.kr/news/articleView.html?idxno=123647",
+   "articles": [
+    {
+     "title": "커플 데이트 성지 된 버거킹 '불맛 연구소'... 신메뉴 산실 '익선동 플레...",
+     "link": "https://www.insight.co.kr/news/585314"
+    },
+    {
+     "title": "\"내가 만든 와퍼가 신메뉴로?\"…버거킹 연구소 가보니 [현장]",
+     "link": "http://www.inews24.com/view/2035154"
+    },
+    {
+     "title": "\"와퍼로 해장하세요\"…버거킹, 최자와 협업한 신메뉴 출시",
+     "link": "https://news.tf.co.kr/read/economy/2396908.htm"
+    },
+    {
+     "title": "버거킹, 가수 최자 협업 '최자의 해장 와퍼' 한정 출시",
+     "link": "http://www.newsdream.kr/news/articleView.html?idxno=123647"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 0,
+   "signal": 40,
+   "spread": false,
+   "score": 63,
+   "reasons": [
+    "콜라보",
+    "한정",
+    "일정 확정",
+    "기사 4건"
+   ],
+   "important": false,
+   "ongoing": true
   },
   {
    "id": "60d25c53fc",
@@ -1598,13 +1605,13 @@
    "important": false
   },
   {
-   "id": "ac238f39db",
-   "brand": "키즈",
+   "id": "392c230eaa",
+   "brand": "스트레이",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -2106,13 +2113,13 @@
    "important": false
   },
   {
-   "id": "216777c3f6",
-   "brand": "키라스",
+   "id": "95e390cf76",
+   "brand": "매진",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키라스] 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[매진] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -2141,12 +2148,13 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 85,
+   "score": 105,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건"
+    "기사 3건",
+    "후속 차수"
    ],
    "important": false
   },

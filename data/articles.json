@@ -1,7 +1,135 @@
 {
- "updated_at": "2026-12-23T23:46:34+09:00",
- "count": 18103,
+ "updated_at": "2026-12-24T00:42:34+09:00",
+ "count": 18114,
  "articles": [
+  {
+   "title": "스카이다이브, 영어 음성으로 다이소 재고 찾고 PDF 3개 정리…외국인 ...",
+   "link": "https://www.wikitree.co.kr/articles/1185919",
+   "published_at": "2026-12-24T00:30:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-24T00:42:34+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성-오우라 스마트링 특허분쟁, 1차결론 발표 1월로 연기",
+   "link": "https://zdnet.co.kr/view/?no=20261224000445",
+   "published_at": "2026-12-24T00:16:00+09:00",
+   "queries": [
+    "갤럭시 언팩"
+   ],
+   "collected_at": "2026-12-24T00:42:34+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성디스플레이 QD-OLED, 나노갭 구조로 5200니트까지 16% 밝아져…83형...",
+   "link": "https://www.wikitree.co.kr/articles/1185918",
+   "published_at": "2026-12-24T00:08:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-24T00:42:34+09:00",
+   "event_start": "2027-01-06",
+   "event_end": "2027-01-09"
+  },
+  {
+   "title": "태백산 눈축제, 설 연휴 품은 11일간의 은빛 설원 펼친다",
+   "link": "https://www.kwnews.co.kr/article/20261223500648",
+   "published_at": "2026-12-24T00:07:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-24T00:42:34+09:00",
+   "event_start": "2027-01-17",
+   "event_end": null
+  },
+  {
+   "title": "호텔 케익 등 크리스마스 케이크 추천",
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612230201",
+   "published_at": "2026-12-24T00:02:00+09:00",
+   "queries": [
+    "헬로키티 한정",
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-24T00:42:34+09:00",
+   "event_start": "2026-12-23",
+   "event_end": null
+  },
+  {
+   "title": "커피향 아닌 어묵탕 냄새가…분식집 닮아가는 커피 프랜차이즈 반응은...",
+   "link": "https://news.tf.co.kr/read/economy/2404727.htm",
+   "published_at": "2026-12-24T00:01:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-24T00:42:34+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "국내 외식 프랜차이즈 '경쟁 방식·M&A 공식'이 바뀌었다",
+   "link": "https://www.junggi.co.kr/news/articleView.html?idxno=39015",
+   "published_at": "2026-12-24T00:00:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "협업 굿즈 출시",
+    "신메뉴 출시",
+    "한정 메뉴 출시",
+    "버거 신메뉴",
+    "커피 신메뉴"
+   ],
+   "collected_at": "2026-12-24T00:42:34+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "사전 등록부터 서울 팬미팅까지…반다이남코, 건담 게임 2종 깜짝 연말...",
+   "link": "https://www.xportsnews.com/article/2231445",
+   "published_at": "2026-12-24T00:00:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-24T00:42:34+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"어묵탕 한 잔이요\"...커피전문점의 이유 있는 분식 열풍",
+   "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322623",
+   "published_at": "2026-12-24T00:00:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-24T00:42:34+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'예수님 포카'에 '천국네컷'까지…성탄을 기념하는 새로운 방식",
+   "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000097117",
+   "published_at": "2026-12-24T00:00:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-24T00:42:34+09:00",
+   "event_start": "2026-12-24",
+   "event_end": null
+  },
+  {
+   "title": "부산콘서트홀 2027년 기획공연 공개…김선욱·손열음, 베토벤 서거 200주...",
+   "link": "https://www.withinnews.co.kr/news/view.html?section=148&category=150&item=&no=41378",
+   "published_at": "2026-12-23T23:50:00+09:00",
+   "queries": [
+    "페스티벌 라인업"
+   ],
+   "collected_at": "2026-12-24T00:42:34+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "[비즈+]KGM, 첫 플러그인 하이브리드 '렉스턴 PHEV' 공개…4390만원부터",
    "link": "https://www.businessplus.kr/news/articleView.html?idxno=122008",
