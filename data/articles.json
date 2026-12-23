@@ -1,7 +1,250 @@
 {
- "updated_at": "2026-12-24T06:31:30+09:00",
- "count": 18159,
+ "updated_at": "2026-12-24T07:35:06+09:00",
+ "count": 18181,
  "articles": [
+  {
+   "title": "'신인감독 김연경2' 부산 뜬다...신세계百 팝업 오픈",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=792087",
+   "published_at": "2026-12-24T07:34:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-24T07:35:06+09:00",
+   "event_start": "2026-12-26",
+   "event_end": "2027-01-03"
+  },
+  {
+   "title": "[2026결산⑦/크립토] 비트코인 '잃어버린 1년'...과세·토큰증권·양자 ...",
+   "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723964",
+   "published_at": "2026-12-24T07:30:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-24T07:35:06+09:00",
+   "event_start": "2026-07-04",
+   "event_end": null
+  },
+  {
+   "title": "스트레이 키즈, 美 CNN 새해 전야 특집 방송 출연",
+   "link": "https://swtvnews.com/news/newsview.php?ncode=1065564942510750",
+   "published_at": "2026-12-24T07:28:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-24T07:35:06+09:00",
+   "event_start": "2027-01-01",
+   "event_end": null
+  },
+  {
+   "title": "이마트, '창립 33주년 연말 초특가'…한우·와규·완구까지 대규모 할인",
+   "link": "http://www.bizwnews.com/news/articleView.html?idxno=156277",
+   "published_at": "2026-12-24T07:22:00+09:00",
+   "queries": [
+    "헬로키티 한정"
+   ],
+   "collected_at": "2026-12-24T07:35:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "한국구보다, '2027년도 대리점 총회' 성료",
+   "link": "http://www.amnews.co.kr/news/articleView.html?idxno=76342",
+   "published_at": "2026-12-24T07:20:00+09:00",
+   "queries": [
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-24T07:35:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "스트레이 키즈, 美 CNN 무대 새해 연다",
+   "link": "https://sports.khan.co.kr/article/202612240715003?pt=nv",
+   "published_at": "2026-12-24T07:16:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-24T07:35:06+09:00",
+   "event_start": "2027-01-01",
+   "event_end": null
+  },
+  {
+   "title": "준희, 내년 3월 두 번째 유럽 투어",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16308234",
+   "published_at": "2026-12-24T07:14:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-24T07:35:06+09:00",
+   "event_start": "2026-11-27",
+   "event_end": null
+  },
+  {
+   "title": "스트레이 키즈, 2027년 시작도 뜨겁게..美 CNN 새해 전야 특집 방송 출격",
+   "link": "https://www.starnewskorea.com/music/2026/12/24/2026122407032465758",
+   "published_at": "2026-12-24T07:14:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-24T07:35:06+09:00",
+   "event_start": "2027-01-01",
+   "event_end": null
+  },
+  {
+   "title": "스트레이 키즈, 美 CNN 특집 출격",
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612240018",
+   "published_at": "2026-12-24T07:14:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-24T07:35:06+09:00",
+   "event_start": "2027-01-01",
+   "event_end": null
+  },
+  {
+   "title": "누에라, 신보 콘셉트 공개",
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612240015",
+   "published_at": "2026-12-24T07:12:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-24T07:35:06+09:00",
+   "event_start": "2027-02-21",
+   "event_end": null
+  },
+  {
+   "title": "'수출 150억달러' 앞둔 K뷰티…글로벌 규제 '새장벽'",
+   "link": "https://view.asiae.co.kr/article/2026122207303869561",
+   "published_at": "2026-12-24T07:10:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-24T07:35:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "스트레이 키즈, CNN 새해 방송 출연…31일 오전 7시 '2027년 카운트다운...",
+   "link": "https://mhnse.com/news/articleView.html?idxno=1748910",
+   "published_at": "2026-12-24T07:07:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-24T07:35:06+09:00",
+   "event_start": "2027-01-01",
+   "event_end": null
+  },
+  {
+   "title": "한국인에겐 무조건 ‘특별대우’…‘SUV 명가’ JLR, 차량도 서비스도 ...",
+   "link": "https://www.mk.co.kr/article/12241501",
+   "published_at": "2026-12-24T07:06:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-24T07:35:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "누에라, 미니앨범 'TOAST' TWIST 포토 공개",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16308225",
+   "published_at": "2026-12-24T07:06:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-24T07:35:06+09:00",
+   "event_start": "2027-02-21",
+   "event_end": null
+  },
+  {
+   "title": "스키즈, 美CNN 새해 전야 특집방송서 스페셜 퍼포먼스",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=792075",
+   "published_at": "2026-12-24T07:06:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-24T07:35:06+09:00",
+   "event_start": "2027-01-01",
+   "event_end": "2027-01-02"
+  },
+  {
+   "title": "스트레이 키즈, CNN 새해 특집 퍼포먼스",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16308222",
+   "published_at": "2026-12-24T07:04:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-24T07:35:06+09:00",
+   "event_start": "2027-01-01",
+   "event_end": null
+  },
+  {
+   "title": "[경제인사이드] CES 2027 '피지컬 AI' 양산·수익성 검증대에 오르다",
+   "link": "https://www.newscj.com/news/articleView.html?idxno=3459935",
+   "published_at": "2026-12-24T07:02:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-24T07:35:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 내년부터 TV·가전·스마트폰에 ‘에이전틱 AI’ 적용",
+   "link": "https://weekly.donga.com/3/all/11/6512020/1",
+   "published_at": "2026-12-24T07:02:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-24T07:35:06+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
+  {
+   "title": "바이오 기술이전 가르는 한 끗…김필호 변리사 “‘청구범위 1항’부터...",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=02230406645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "published_at": "2026-12-24T07:02:00+09:00",
+   "queries": [
+    "LG생활건강 출시"
+   ],
+   "collected_at": "2026-12-24T07:35:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[AI 비서 전쟁] 고객 잡아도 거래는 장담 못해…네카오 흔드는 AI 비서",
+   "link": "https://dealsite.co.kr/articles/174956",
+   "published_at": "2026-12-24T07:02:00+09:00",
+   "queries": [
+    "블랙프라이데이"
+   ],
+   "collected_at": "2026-12-24T07:35:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[2026 송년기획] 낮에는 추억, 밤에는 낭만… 대구 교동골목의 새로운 전...",
+   "link": "https://www.newscj.com/news/articleView.html?idxno=3459770",
+   "published_at": "2026-12-24T07:02:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-24T07:35:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "치킨 영양성분 표시 의무화…가격 인상 불씨 되나",
+   "link": "https://www.dailian.co.kr/news/view/1731176/?sc=Naver",
+   "published_at": "2026-12-24T06:33:00+09:00",
+   "queries": [
+    "신메뉴 출시"
+   ],
+   "collected_at": "2026-12-24T07:35:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "1000만원 명품도 클릭 한 번에…백화점 명품 경쟁 온라인으로",
    "link": "https://www.news1.kr/industry/distribution/6396717",
