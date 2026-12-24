@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T01:43:26+09:00",
+ "updated_at": "2026-12-25T02:38:39+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -89,12 +89,12 @@
   },
   {
    "rank": 10,
-   "keyword": "삼성전자 삼성디스플레이 OLED",
-   "change": "same",
+   "keyword": "삼성전자 QD OLED",
+   "change": "new",
    "diff": 0,
    "articles": 6,
    "link": "https://www.yna.co.kr/view/AKR20261223026900003?input=1195m",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EC%82%BC%EC%84%B1%EB%94%94%EC%8A%A4%ED%94%8C%EB%A0%88%EC%9D%B4%20OLED"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20QD%20OLED"
   }
  ],
  "events": [
