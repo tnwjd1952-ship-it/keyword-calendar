@@ -1,7 +1,75 @@
 {
- "updated_at": "2026-12-24T19:48:15+09:00",
- "count": 19095,
+ "updated_at": "2026-12-24T20:41:22+09:00",
+ "count": 19101,
  "articles": [
+  {
+   "title": "컴투스홀딩스 ‘소울 스트라이크’, 신규 시즌 보스 공개…캐릭터 성장...",
+   "link": "https://www.dailyt.co.kr/article/view/dlt202612240022",
+   "published_at": "2026-12-24T20:20:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-24T20:41:22+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[光클릭] 일동제약ㆍLG전자ㆍ교원투어ㆍ시몬스ㆍ빙그레",
+   "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51751",
+   "published_at": "2026-12-24T20:18:00+09:00",
+   "queries": [
+    "LG전자 신제품 공개",
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-24T20:41:22+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "코스맥스, 자외선을 가시광선으로 변환하는 선케어 신소재 'HA QD' 개발",
+   "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51752",
+   "published_at": "2026-12-24T20:18:00+09:00",
+   "queries": [
+    "화장품 신제품 출시",
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-24T20:41:22+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "애플은 가성비, 메타는 AI…2026년 IT 업계를 달군 주역 6선",
+   "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725275",
+   "published_at": "2026-12-24T20:06:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-24T20:41:22+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "스트레이 키즈, 美 CNN 새해맞이 특집 방송 출연…스페셜 무대 예고",
+   "link": "https://www.ppss.kr/news/articleView.html?idxno=328555",
+   "published_at": "2026-12-24T20:00:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-24T20:41:22+09:00",
+   "event_start": "2027-01-01",
+   "event_end": null
+  },
+  {
+   "title": "스트레이 키즈 리노, 솔로 앨범 'KNOW' 트레일러 유튜브 월드와이드 1위",
+   "link": "https://www.ppss.kr/news/articleView.html?idxno=328550",
+   "published_at": "2026-12-24T19:50:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-24T20:41:22+09:00",
+   "event_start": "2027-01-01",
+   "event_end": null
+  },
   {
    "title": "블랙핑크 지수, 첫 정규앨범 'blun' 티저",
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16308832",
