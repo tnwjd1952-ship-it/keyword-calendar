@@ -1,7 +1,40 @@
 {
- "updated_at": "2026-12-25T02:36:45+09:00",
- "count": 19136,
+ "updated_at": "2026-12-25T03:39:23+09:00",
+ "count": 19139,
  "articles": [
+  {
+   "title": "호텔은 60만원, 집에서는 실속형…크리스마스 소비 양극화",
+   "link": "http://www.issuenbiz.com/news/articleView.html?idxno=83012",
+   "published_at": "2026-12-25T03:40:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-25T03:39:23+09:00",
+   "event_start": "2027-01-01",
+   "event_end": null
+  },
+  {
+   "title": "올림픽 종합 1위 못해도 양궁은 10연패… AI도 그렇게 하자",
+   "link": "https://www.chosun.com/economy/tech_it/2026/12/25/BQMSWARQ4FHDDPBFURHXBE2O2Y/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "published_at": "2026-12-25T03:01:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-25T03:39:23+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "카카오게임즈 '도깨비의세계', 1월엔 '일상초월'! '도깨비전' 쇼케이스...",
+   "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229585",
+   "published_at": "2026-12-25T02:52:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-25T03:39:23+09:00",
+   "event_start": null,
+   "event_end": "2027-01-06"
+  },
   {
    "title": "갤럭시 S27 가격 유출, 기본·플러스는 S26보다 100달러 낮고 울트라는 ...",
    "link": "https://www.wikitree.co.kr/articles/1186283",
