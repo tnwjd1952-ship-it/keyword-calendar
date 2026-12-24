@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T17:01:50+09:00",
+ "updated_at": "2026-12-24T17:57:55+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -29,7 +29,7 @@
    "keyword": "올리브영 해리포터 콜라보 에디션",
    "change": "same",
    "diff": 0,
-   "articles": 15,
+   "articles": 16,
    "link": "https://www.medipana.com/news/articleView.html?idxno=425005",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0%20%EC%BD%9C%EB%9D%BC%EB%B3%B4%20%EC%97%90%EB%94%94%EC%85%98"
   },
@@ -47,15 +47,15 @@
    "keyword": "페스티벌 RF 온라인 넥스트",
    "change": "same",
    "diff": 0,
-   "articles": 10,
+   "articles": 9,
    "link": "https://gamefocus.co.kr/detail.php?number=181428",
    "search": "https://search.naver.com/search.naver?where=news&query=%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20RF%20%EC%98%A8%EB%9D%BC%EC%9D%B8%20%EB%84%A5%EC%8A%A4%ED%8A%B8"
   },
   {
    "rank": 6,
    "keyword": "하이트진로 하이트진로음료 진로토닉…",
-   "change": "up",
-   "diff": 3,
+   "change": "same",
+   "diff": 0,
    "articles": 8,
    "link": "https://www.news1.kr/industry/distribution/6397456",
    "search": "https://search.naver.com/search.naver?where=news&query=%ED%95%98%EC%9D%B4%ED%8A%B8%EC%A7%84%EB%A1%9C%20%ED%95%98%EC%9D%B4%ED%8A%B8%EC%A7%84%EB%A1%9C%EC%9D%8C%EB%A3%8C%20%EC%A7%84%EB%A1%9C%ED%86%A0%EB%8B%89%E2%80%A6"
@@ -63,8 +63,8 @@
   {
    "rank": 7,
    "keyword": "무신사 IP 거래액",
-   "change": "down",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 8,
    "link": "https://kpenews.com/View.aspx?No=4370950",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%AC%B4%EC%8B%A0%EC%82%AC%20IP%20%EA%B1%B0%EB%9E%98%EC%95%A1"
@@ -72,8 +72,8 @@
   {
    "rank": 8,
    "keyword": "현대자동차 2026 자동차인",
-   "change": "down",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 8,
    "link": "https://zdnet.co.kr/view/?no=20261222182548",
    "search": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EC%9E%90%EB%8F%99%EC%B0%A8%202026%20%EC%9E%90%EB%8F%99%EC%B0%A8%EC%9D%B8"
@@ -81,20 +81,20 @@
   {
    "rank": 9,
    "keyword": "제로베이스원 INTO THE V",
-   "change": "down",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 7,
    "link": "https://www.bntnews.co.kr/article/view/bnt202612230204",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%9C%EB%A1%9C%EB%B2%A0%EC%9D%B4%EC%8A%A4%EC%9B%90%20INTO%20THE%20V"
   },
   {
    "rank": 10,
-   "keyword": "삼성전자 삼성디스플레이 QD",
+   "keyword": "삼성전자 QD OLED",
    "change": "new",
    "diff": 0,
    "articles": 6,
    "link": "https://www.yna.co.kr/view/AKR20261223026900003?input=1195m",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EC%82%BC%EC%84%B1%EB%94%94%EC%8A%A4%ED%94%8C%EB%A0%88%EC%9D%B4%20QD"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20QD%20OLED"
   }
  ],
  "events": [
@@ -1250,13 +1250,13 @@
    "ongoing": true
   },
   {
-   "id": "cfd6b1385e",
-   "brand": "아이유",
+   "id": "5aa5e26c00",
+   "brand": "크러쉬",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아이유] 크러쉬, 아이유 6집 작곡·연말 콘서트",
+   "title": "[크러쉬] 아이유 6집 작곡·연말 콘서트",
    "date": "2026-12-25",
    "end": "2026-12-27",
    "first_seen": "2026-12-22",
@@ -1293,13 +1293,13 @@
    "important": false
   },
   {
-   "id": "b02dd04a84",
-   "brand": "크리스마스",
+   "id": "60d25c53fc",
+   "brand": "양준일",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
+   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
    "date": "2026-12-25",
    "end": null,
    "first_seen": "2026-11-17",
@@ -1638,7 +1638,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 5,
+   "recent_articles": 3,
    "signal": 10,
    "spread": false,
    "score": 40,
@@ -1662,9 +1662,13 @@
    "last_seen": "2026-12-24",
    "limited": "수량한정",
    "has_date": true,
-   "article_count": 20,
+   "article_count": 21,
    "link": "https://www.medipana.com/news/articleView.html?idxno=425005",
    "articles": [
+    {
+     "title": "휴젤 웰라쥬, 올리브영과 협업해 '해리포터 콜라보 에디션' 출시",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=365078"
+    },
     {
      "title": "휴젤 웰라쥬, '해리포터' 패트로누스 에디션 공개…올리브영 단독 출시",
      "link": "https://www.cnbnews.com/news/articleView.html?idxno=1030257"
@@ -1680,16 +1684,12 @@
     {
      "title": "다슈, 해리포터 콜라보 에디션 2종 올리브영서 선보여",
      "link": "https://www.globalepic.co.kr/view.php?ud=202612241336205509aeda69934_29"
-    },
-    {
-     "title": "토르홉, 올리브영 '해리포터 콜라보 에디션' 출시…한정판 배쓰밤·무드...",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=70227"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 15,
+   "recent_articles": 16,
    "signal": 55,
    "spread": false,
    "score": 105,
@@ -1699,7 +1699,7 @@
     "대형 IP·유통",
     "뷰티",
     "일정 확정",
-    "기사 20건"
+    "기사 21건"
    ],
    "trend": {
     "latest": 7.73,
@@ -1818,13 +1818,13 @@
    "important": false
   },
   {
-   "id": "ac238f39db",
-   "brand": "키즈",
+   "id": "392c230eaa",
+   "brand": "스트레이",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -2295,13 +2295,13 @@
    "important": true
   },
   {
-   "id": "1a3944553b",
-   "brand": "매진",
+   "id": "38f9c97386",
+   "brand": "가오슝",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
+   "title": "[가오슝] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
    "date": "2027-01-13",
    "end": null,
    "first_seen": "2026-12-17",
@@ -2330,29 +2330,23 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 105,
+   "score": 85,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건",
-    "후속 차수"
+    "기사 3건"
    ],
-   "trend": {
-    "latest": 0.02,
-    "baseline": 0.02,
-    "ratio": 0.04
-   },
    "important": false
   },
   {
-   "id": "95e390cf76",
-   "brand": "매진",
+   "id": "216777c3f6",
+   "brand": "키라스",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[키라스] 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -2381,13 +2375,12 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 105,
+   "score": 85,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건",
-    "후속 차수"
+    "기사 3건"
    ],
    "important": false
   },
