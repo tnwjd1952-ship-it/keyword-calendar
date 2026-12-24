@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T12:47:03+09:00",
+ "updated_at": "2026-12-24T13:50:17+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -18,44 +18,44 @@
   {
    "rank": 2,
    "keyword": "맥도날드 행운버거",
-   "change": "up",
-   "diff": 1,
-   "articles": 15,
+   "change": "same",
+   "diff": 0,
+   "articles": 17,
    "link": "https://www.news1.kr/industry/distribution/6397430",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A5%EB%8F%84%EB%82%A0%EB%93%9C%20%ED%96%89%EC%9A%B4%EB%B2%84%EA%B1%B0"
   },
   {
    "rank": 3,
    "keyword": "세븐일레븐×헬로키티",
-   "change": "down",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 13,
    "link": "https://www.newsis.com/view/NISX20261223_0003920361",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90%20%ED%97%AC%EB%A1%9C%ED%82%A4%ED%8B%B0"
   },
   {
    "rank": 4,
-   "keyword": "페스티벌 RF 온라인 넥스트",
-   "change": "same",
+   "keyword": "올리브영 해리포터 콜라보 에디션",
+   "change": "new",
    "diff": 0,
+   "articles": 11,
+   "link": "https://www.medipana.com/news/articleView.html?idxno=425005",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0%20%EC%BD%9C%EB%9D%BC%EB%B3%B4%20%EC%97%90%EB%94%94%EC%85%98"
+  },
+  {
+   "rank": 5,
+   "keyword": "페스티벌 RF 온라인 넥스트",
+   "change": "down",
+   "diff": 1,
    "articles": 10,
    "link": "https://gamefocus.co.kr/detail.php?number=181428",
    "search": "https://search.naver.com/search.naver?where=news&query=%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20RF%20%EC%98%A8%EB%9D%BC%EC%9D%B8%20%EB%84%A5%EC%8A%A4%ED%8A%B8"
   },
   {
-   "rank": 5,
-   "keyword": "올리브영 해리포터 에디션",
-   "change": "same",
-   "diff": 0,
-   "articles": 9,
-   "link": "https://www.medipana.com/news/articleView.html?idxno=425005",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0%20%EC%97%90%EB%94%94%EC%85%98"
-  },
-  {
    "rank": 6,
    "keyword": "무신사 IP 거래액",
-   "change": "up",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 8,
    "link": "https://kpenews.com/View.aspx?No=4370950",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%AC%B4%EC%8B%A0%EC%82%AC%20IP%20%EA%B1%B0%EB%9E%98%EC%95%A1"
@@ -63,8 +63,8 @@
   {
    "rank": 7,
    "keyword": "현대자동차 2026 자동차인",
-   "change": "up",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 8,
    "link": "https://zdnet.co.kr/view/?no=20261222182548",
    "search": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EC%9E%90%EB%8F%99%EC%B0%A8%202026%20%EC%9E%90%EB%8F%99%EC%B0%A8%EC%9D%B8"
@@ -72,8 +72,8 @@
   {
    "rank": 8,
    "keyword": "롯데백화점 듀오링고",
-   "change": "up",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 7,
    "link": "https://www.yna.co.kr/view/PYH20261221125200013?input=1196m",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%A1%AF%EB%8D%B0%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%93%80%EC%98%A4%EB%A7%81%EA%B3%A0"
@@ -81,20 +81,20 @@
   {
    "rank": 9,
    "keyword": "잔망루피 텐퍼센트커피 딸기",
-   "change": "down",
-   "diff": 3,
+   "change": "same",
+   "diff": 0,
    "articles": 7,
    "link": "http://www.beyondpost.co.kr/view.php?ud=20261221103538390218ef25b590_30",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%9E%94%EB%A7%9D%EB%A3%A8%ED%94%BC%20%ED%85%90%ED%8D%BC%EC%84%BC%ED%8A%B8%EC%BB%A4%ED%94%BC%20%EB%94%B8%EA%B8%B0"
   },
   {
    "rank": 10,
-   "keyword": "변우석 강제 취소",
-   "change": "same",
+   "keyword": "적발 강제 취소",
+   "change": "new",
    "diff": 0,
    "articles": 7,
    "link": "https://www.mk.co.kr/article/12239281",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%B3%80%EC%9A%B0%EC%84%9D%20%EA%B0%95%EC%A0%9C%20%EC%B7%A8%EC%86%8C"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%81%EB%B0%9C%20%EA%B0%95%EC%A0%9C%20%EC%B7%A8%EC%86%8C"
   }
  ],
  "events": [
@@ -1250,13 +1250,13 @@
    "ongoing": true
   },
   {
-   "id": "cfd6b1385e",
-   "brand": "아이유",
+   "id": "5aa5e26c00",
+   "brand": "크러쉬",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아이유] 크러쉬, 아이유 6집 작곡·연말 콘서트",
+   "title": "[크러쉬] 아이유 6집 작곡·연말 콘서트",
    "date": "2026-12-25",
    "end": "2026-12-27",
    "first_seen": "2026-12-22",
@@ -1376,7 +1376,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 5,
+   "recent_articles": 3,
    "signal": 50,
    "spread": true,
    "score": 82,
@@ -1401,9 +1401,17 @@
    "last_seen": "2026-12-24",
    "limited": "기간한정",
    "has_date": true,
-   "article_count": 15,
+   "article_count": 17,
    "link": "https://www.news1.kr/industry/distribution/6397430",
    "articles": [
+    {
+     "title": "맥도날드, 연말 한정 ‘행운버거’ 2종 출시…판매액 일부 기부",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612241339151846204ead0791_12"
+    },
+    {
+     "title": "맥도날드, 연말 한정 '행운버거' 출시…판매액 100원씩 기부",
+     "link": "https://www.etnews.com/20261224000114"
+    },
     {
      "title": "맥도날드, 연말 한정 '행운버거' 출시…판매액 연계 기부 캠페인",
      "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=217278"
@@ -1415,27 +1423,19 @@
     {
      "title": "맥도날드, 기부 연계 시즌 메뉴 '행운버거' 출시…에스파 카리나 모델 ...",
      "link": "https://www.onews.tv/news/articleView.html?idxno=294677"
-    },
-    {
-     "title": "맥도날드, 연말 한정 '행운버거' 출시..모델은 에스파 카리나",
-     "link": "http://www.breaknews.com/1263609"
-    },
-    {
-     "title": "맥도날드, 카리나 모델로 '행운버거' 출시…1개당 100원 기부",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/24/2026122490088.html"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 15,
+   "recent_articles": 17,
    "signal": 25,
    "spread": false,
    "score": 65,
    "reasons": [
     "한정",
     "일정 확정",
-    "기사 15건"
+    "기사 17건"
    ],
    "important": true
   },
@@ -1598,54 +1598,53 @@
    "important": false
   },
   {
-   "id": "be30a682e6",
-   "brand": "전석",
+   "id": "c9380763a7",
+   "brand": "적발",
    "ip": null,
-   "round": 2,
+   "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[전석] 변우석, 서울 앙코르 팬미팅도 전석 매진…강력한…",
+   "title": "[적발] 사전 안내 없이 강제 취소",
    "date": "2026-12-30",
    "end": null,
-   "first_seen": "2026-11-13",
-   "last_seen": "2026-12-08",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
    "limited": "상시",
    "has_date": true,
-   "article_count": 5,
-   "link": "https://enter.etoday.co.kr/news/view/305164",
+   "article_count": 7,
+   "link": "https://www.mk.co.kr/article/12239281",
    "articles": [
     {
-     "title": "변우석, 서울 앙코르 팬미팅도 전석 매진…강력한 티켓 파워",
-     "link": "https://www.news1.kr/entertain/celebrity-topic/6379529"
+     "title": "변우석 팬미팅 티켓 부정 거래 적발…소속사 \"강제 취소\" [공식]",
+     "link": "http://www.stoo.com/article.php?aid=110466954085"
     },
     {
-     "title": "변우석 ‘2026 MBC 연기대상’ 불참→시상식 당일 개최 팬미팅 전석 매진",
-     "link": "https://www.newsen.com/news_view.php?uid=202612081105250310"
+     "title": "변우석 팬미팅, 부정 예매 적발… 해당 티켓 취소 조치",
+     "link": "https://www.hankookilbo.com/news/article/A2026122117540005012?did=NA"
     },
     {
-     "title": "변우석, 서울 앙코르 팬미팅 전석 매진…시제석까지 '완판'",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=788087"
+     "title": "변우석 팬미팅서 불법 거래 한 팬들 적발… 소속사 측 “강제 취소” [...",
+     "link": "https://isplus.com/article/view/isp202612210146"
     },
     {
-     "title": "DAY6, 연말 360도 콘서트 ‘The Present' 전석 매진 [공식]",
-     "link": "http://www.osen.co.kr/article/G1112913320"
+     "title": "변우석 측, 팬미팅 부정 거래 적발.. \"티켓 취소하고 판매석 전환\"",
+     "link": "https://www.tvreport.co.kr/star/article/1100306/"
     },
     {
-     "title": "성시경, 연말 콘서트 ‘성시경’ 전석 매진 \"티켓 파워\"",
-     "link": "https://enter.etoday.co.kr/news/view/305164"
+     "title": "변우석 팬미팅 부정 예매 적발…소속사 \"사전 안내 없이 강제 취소\" [공...",
+     "link": "https://mhnse.com/news/articleView.html?idxno=1744474"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 0,
-   "signal": 50,
-   "spread": true,
-   "score": 76,
+   "recent_articles": 7,
+   "signal": 10,
+   "spread": false,
+   "score": 40,
    "reasons": [
-    "확산",
     "일정 확정",
-    "기사 5건"
+    "기사 7건"
    ],
    "important": false
   },
@@ -1663,9 +1662,17 @@
    "last_seen": "2026-12-24",
    "limited": "수량한정",
    "has_date": true,
-   "article_count": 14,
+   "article_count": 16,
    "link": "https://www.medipana.com/news/articleView.html?idxno=425005",
    "articles": [
+    {
+     "title": "토르홉, 올리브영 '해리포터 콜라보 에디션' 출시…한정판 배쓰밤·무드...",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=70227"
+    },
+    {
+     "title": "다슈, 올리브영 해리포터 콜라보 캠페인 참여...해리포터 콜라보 에디션...",
+     "link": "http://www.beyondpost.co.kr/view.php?ud=2026122413350541439aeda69934_30"
+    },
     {
      "title": "휴젤 웰라쥬, 올리브영과 '해리포터 에디션' 4종 출시",
      "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7200472"
@@ -1677,30 +1684,22 @@
     {
      "title": "웰라쥬, 해리포터 IP 입힌 한정판…올리브영 판매 채널 활용",
      "link": "https://thetracker.co.kr/View.aspx?No=4372832"
-    },
-    {
-     "title": "휴젤 웰라쥬, 올리브영과 '해리포터 에디션' 4종 출시",
-     "link": "https://new.dailypharm.com/user/news/346095?REFERER=NP"
-    },
-    {
-     "title": "휴젤 웰라쥬, 올리브영과 협업 강화…'해리포터 에디션' 선봬",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1438720"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 9,
+   "recent_articles": 11,
    "signal": 55,
    "spread": false,
-   "score": 104,
+   "score": 105,
    "reasons": [
     "콜라보",
     "한정",
     "대형 IP·유통",
     "뷰티",
     "일정 확정",
-    "기사 14건"
+    "기사 16건"
    ],
    "trend": {
     "latest": 7.73,
@@ -1819,13 +1818,13 @@
    "important": false
   },
   {
-   "id": "392c230eaa",
-   "brand": "스트레이",
+   "id": "ac238f39db",
+   "brand": "키즈",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -2347,13 +2346,13 @@
    "important": false
   },
   {
-   "id": "95e390cf76",
-   "brand": "매진",
+   "id": "216777c3f6",
+   "brand": "키라스",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[키라스] 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -2382,13 +2381,12 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 105,
+   "score": 85,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건",
-    "후속 차수"
+    "기사 3건"
    ],
    "important": false
   },
