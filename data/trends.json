@@ -1,34 +1,109 @@
 {
- "checked_on": "2026-12-23",
+ "checked_on": "2026-12-24",
  "period": [
-  "2026-11-23",
-  "2026-12-22"
+  "2026-11-24",
+  "2026-12-23"
  ],
  "results": {
+  "세븐일레븐×헬로키티": {
+   "latest": 0.13,
+   "baseline": 0.25,
+   "ratio": 0.25
+  },
+  "매진": {
+   "latest": 0.02,
+   "baseline": 0.02,
+   "ratio": 0.04
+  },
+  "맥도날드×치이카와": {
+   "latest": 1.93,
+   "baseline": 10.43,
+   "ratio": 0.19
+  },
+  "치이카와": {
+   "latest": 12.19,
+   "baseline": 15.45,
+   "ratio": 0.79
+  },
+  "스타벅스": {
+   "latest": 15.05,
+   "baseline": 19.15,
+   "ratio": 0.79
+  },
+  "롯데리아": {
+   "latest": 3.06,
+   "baseline": 1.72,
+   "ratio": 1.78
+  },
+  "올리브영": {
+   "latest": 7.73,
+   "baseline": 9.48,
+   "ratio": 0.82
+  },
+  "아모레퍼시픽": {
+   "latest": 0.61,
+   "baseline": 0.76,
+   "ratio": 0.8
+  },
+  "삼성전자": {
+   "latest": 54.24,
+   "baseline": 52.7,
+   "ratio": 1.03
+  },
+  "세븐일레븐": {
+   "latest": 0.69,
+   "baseline": 0.73,
+   "ratio": 0.95
+  },
+  "CU": {
+   "latest": 30.37,
+   "baseline": 32.52,
+   "ratio": 0.93
+  },
+  "디즈니": {
+   "latest": 14.48,
+   "baseline": 16.25,
+   "ratio": 0.89
+  },
+  "신세계": {
+   "latest": 39.89,
+   "baseline": 37.16,
+   "ratio": 1.07
+  },
+  "컴포즈커피": {
+   "latest": 53.98,
+   "baseline": 59.23,
+   "ratio": 0.91
+  },
   "롯데백화점": {
-   "latest": 13.14,
-   "baseline": 10.24,
-   "ratio": 1.28
+   "latest": 71.58,
+   "baseline": 73.65,
+   "ratio": 0.97
   },
   "잔망루피": {
-   "latest": 1.02,
-   "baseline": 0.67,
-   "ratio": 1.53
+   "latest": 1.72,
+   "baseline": 1.13,
+   "ratio": 1.52
   },
   "메가커피": {
-   "latest": 29.15,
-   "baseline": 27.43,
+   "latest": 48.91,
+   "baseline": 46.29,
    "ratio": 1.06
   },
-  "이디야": {
-   "latest": 3.49,
-   "baseline": 3.79,
-   "ratio": 0.92
+  "롯데웰푸드": {
+   "latest": 1.31,
+   "baseline": 1.47,
+   "ratio": 0.89
   },
-  "현대자동차": {
-   "latest": 100.0,
-   "baseline": 44.56,
-   "ratio": 2.24
+  "LG전자": {
+   "latest": 56.06,
+   "baseline": 47.87,
+   "ratio": 1.17
+  },
+  "컬리": {
+   "latest": 22.31,
+   "baseline": 14.54,
+   "ratio": 1.53
   }
  }
 }
