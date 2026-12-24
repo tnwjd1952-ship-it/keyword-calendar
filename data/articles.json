@@ -1,7 +1,164 @@
 {
- "updated_at": "2026-12-24T23:44:31+09:00",
- "count": 19118,
+ "updated_at": "2026-12-25T00:42:51+09:00",
+ "count": 19132,
  "articles": [
+  {
+   "title": "브랜드는 한국차, 뼈대·배터리는 중국산… 부품도 ‘메이드 인 차이나...",
+   "link": "https://www.chosun.com/economy/industry-company/2026/12/25/NMNFLZWFXVEPTOXEDC4T54RBIM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "published_at": "2026-12-25T00:37:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-25T00:42:51+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "해치 라면·부기 티셔츠… 캐릭터, 지역을 살리다",
+   "link": "https://www.chosun.com/national/national_general/2026/12/25/67XSVEQ3ABGRVNIMJZL4CR43Q4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "published_at": "2026-12-25T00:35:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "화장품 신제품 출시",
+    "협업 굿즈 출시",
+    "팝업스토어 오픈 예정"
+   ],
+   "collected_at": "2026-12-25T00:42:51+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "울 코트와 플리츠 팬츠에 가장 잘 어울리는 ‘이 레트로 러닝화’",
+   "link": "https://www.gqkorea.co.kr/2026/12/25/%ec%9a%b8-%ec%bd%94%ed%8a%b8%ec%99%80-%ed%94%8c%eb%a6%ac%ec%b8%a0-%ed%8c%ac%ec%b8%a0%ec%97%90-%ea%b0%80%ec%9e%a5-%ec%9e%98-%ec%96%b4%ec%9a%b8%eb%a6%ac%eb%8a%94-%eb%a0%88%ed%8a%b8%eb%a1%9c-%eb%9f%ac/?utm_source=naver&utm_medium=partnership",
+   "published_at": "2026-12-25T00:16:00+09:00",
+   "queries": [
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-25T00:42:51+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[천마 복수자들] 정식 출시와 함께 총상금 2027만 원 걸었다",
+   "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=114303",
+   "published_at": "2026-12-25T00:12:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-25T00:42:51+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "12/26~ 12/27 이마트·홈플러스·롯데마트·코스트코, 휴무일·영업시간...",
+   "link": "http://www.newskr.kr/news/articleView.html?idxno=109268",
+   "published_at": "2026-12-25T00:10:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-25T00:42:51+09:00",
+   "event_start": null,
+   "event_end": "2026-12-31"
+  },
+  {
+   "title": "전국투어 박서진, 콘서트 개최",
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612250002",
+   "published_at": "2026-12-25T00:08:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-25T00:42:51+09:00",
+   "event_start": "2026-11-03",
+   "event_end": null
+  },
+  {
+   "title": "게임 속에도 찾아온 산타···크리스마스 연휴 즐길거리 '풍성'",
+   "link": "https://www.smartbizn.com/news/articleView.html?idxno=163447",
+   "published_at": "2026-12-25T00:06:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-25T00:42:51+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[2026 현대차그룹 결산]① 정의선 회장, 미래 먹거리 찾아 뛰었다…AI·로...",
+   "link": "https://www.asiatime.co.kr/article/20261224500352",
+   "published_at": "2026-12-25T00:02:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-25T00:42:51+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "‘발로란트’ VCT 퍼시픽 스테이지 1, 코리아 오픈 예선 참가 접수 돌입",
+   "link": "http://www.osen.co.kr/article/G1112927553",
+   "published_at": "2026-12-25T00:02:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-25T00:42:51+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[오늘의 운세] 띠별 운세, 닭띠 12월 25일 운세 대공개",
+   "link": "https://www.joongangenews.com/news/articleView.html?idxno=573325",
+   "published_at": "2026-12-25T00:00:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-25T00:42:51+09:00",
+   "event_start": "2026-12-25",
+   "event_end": null
+  },
+  {
+   "title": "세 갈래의 미래, 그리고 단 하나의 결말! '사니양 연구실' DLC '로스트 넘...",
+   "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229574",
+   "published_at": "2026-12-24T23:58:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-25T00:42:51+09:00",
+   "event_start": null,
+   "event_end": "2027-01-07"
+  },
+  {
+   "title": "‘인조이’, 신규 DLC ‘스타를 향해’출시...12월 업데이트 적용",
+   "link": "http://www.osen.co.kr/article/G1112927552",
+   "published_at": "2026-12-24T23:51:00+09:00",
+   "queries": [
+    "연말 세일"
+   ],
+   "collected_at": "2026-12-25T00:42:51+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "“사흘 만에 580억 팔았다”…日 KFC, 저녁 8시에 치킨 찾으면 햄버거까...",
+   "link": "https://biz.heraldcorp.com/article/10979815?ref=naver",
+   "published_at": "2026-12-24T23:46:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-25T00:42:51+09:00",
+   "event_start": "2027-01-11",
+   "event_end": "2027-01-13"
+  },
+  {
+   "title": "[소울 스트라이크] 3주년 앞두고 신규 보스와 성장 콘텐츠 쏟아진다",
+   "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=114301",
+   "published_at": "2026-12-24T23:46:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-25T00:42:51+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "스타벅스, 해양경찰에 '감사의 커피'...유자녀 장학금·치료비 5000만원...",
    "link": "http://www.bizwnews.com/news/articleView.html?idxno=156410",

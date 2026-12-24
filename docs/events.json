@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T23:46:21+09:00",
+ "updated_at": "2026-12-25T00:44:34+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -89,189 +89,15 @@
   },
   {
    "rank": 10,
-   "keyword": "삼성전자 삼성디스플레이 QD",
+   "keyword": "삼성전자 삼성디스플레이 OLED",
    "change": "new",
    "diff": 0,
    "articles": 6,
    "link": "https://www.yna.co.kr/view/AKR20261223026900003?input=1195m",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EC%82%BC%EC%84%B1%EB%94%94%EC%8A%A4%ED%94%8C%EB%A0%88%EC%9D%B4%20QD"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EC%82%BC%EC%84%B1%EB%94%94%EC%8A%A4%ED%94%8C%EB%A0%88%EC%9D%B4%20OLED"
   }
  ],
  "events": [
-  {
-   "id": "499a7ecbef",
-   "brand": "스타벅스",
-   "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "유통·식음료",
-   "title": "[스타벅스] 리치 밀크 카페 라떼",
-   "date": "2026-12-17",
-   "end": null,
-   "first_seen": "2026-12-20",
-   "last_seen": "2026-12-21",
-   "limited": "상시",
-   "has_date": true,
-   "article_count": 18,
-   "link": "https://www.asiatime.co.kr/article/20261220500002",
-   "articles": [
-    {
-     "title": "스타벅스, ‘리치 밀크 카페 라떼’ 출시",
-     "link": "https://cooknchefnews.com/news/view/1065573044152866"
-    },
-    {
-     "title": "출시 첫날 판매량 3위…스타벅스, ‘리치 밀크 카페 라떼’ 돌풍",
-     "link": "https://www.ddaily.co.kr/page/view/2026122020004497362"
-    },
-    {
-     "title": "스타벅스, ‘리치 밀크 카페 라떼’ 출시",
-     "link": "https://sports.donga.com/economy/article/all/20261220/135231005/1"
-    },
-    {
-     "title": "스타벅스 신상 라떼, 출시 3일 만에 15만잔 팔렸다…일부 매장 품절",
-     "link": "https://zdnet.co.kr/view/?no=20261220125644"
-    },
-    {
-     "title": "스타벅스, ‘리치 밀크 카페 라떼’ 출시 사흘 만에 15만잔 판매",
-     "link": "https://www.dt.co.kr/article/12101517?ref=naver"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 65,
-   "spread": true,
-   "score": 105,
-   "reasons": [
-    "확산",
-    "대형 IP·유통",
-    "일정 확정",
-    "기사 18건"
-   ],
-   "trend": {
-    "latest": 15.05,
-    "baseline": 19.15,
-    "ratio": 0.79
-   },
-   "important": true
-  },
-  {
-   "id": "0e66c818af",
-   "brand": "롯데리아",
-   "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "유통·식음료",
-   "title": "[롯데리아] 리아 불고기 레드·두툼새우",
-   "date": "2026-12-17",
-   "end": null,
-   "first_seen": "2026-12-17",
-   "last_seen": "2026-12-18",
-   "limited": "수량한정",
-   "has_date": true,
-   "article_count": 15,
-   "link": "https://www.econovill.com/news/articleView.html?idxno=761406",
-   "articles": [
-    {
-     "title": "'품절대란' 롯데리아 인기 그 버거 재출시…'맛 품질 업그레이드'",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=761406"
-    },
-    {
-     "title": "롯데리아, '리아 불고기 레드'·'리아 두툼새우' 한정판 재출시…고객 ...",
-     "link": "http://www.bizwnews.com/news/articleView.html?idxno=155564"
-    },
-    {
-     "title": "롯데리아, '리아 불고기 레드·두툼새우' 재출시... 신메뉴도?",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1200356"
-    },
-    {
-     "title": "롯데리아, ‘리아 불고기 레드·두툼새우’ 재출시…누적 판매 300만개",
-     "link": "https://www.metroseoul.co.kr/article/20261217500257"
-    },
-    {
-     "title": "롯데리아, ‘불고기 레드·두툼새우’ 재출시…시즌 메뉴 4종 운영",
-     "link": "https://www.fntimes.com/html/view.php?ud=202612171059116575923defd0cc_18"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 65,
-   "spread": true,
-   "score": 105,
-   "reasons": [
-    "확산",
-    "한정",
-    "일정 확정",
-    "기사 15건"
-   ],
-   "trend": {
-    "latest": 3.06,
-    "baseline": 1.72,
-    "ratio": 1.78
-   },
-   "important": true
-  },
-  {
-   "id": "0a1b0b1747",
-   "brand": "아모레퍼시픽",
-   "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "뷰티",
-   "title": "[아모레퍼시픽] 오리지널 컬렉션 금목서 바디로션",
-   "date": "2026-12-17",
-   "end": null,
-   "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 9,
-   "link": "https://www.thepowernews.co.kr/view.php?ud=202612171107295322de3f0aa1be_7",
-   "articles": [
-    {
-     "title": "'금목서 향' 인기에… 아모레퍼시픽 해피바스, 바디로션 추가 출시",
-     "link": "https://www.tournews21.com/news/articleView.html?idxno=150679"
-    },
-    {
-     "title": "아모레퍼시픽 해피바스, '오리지널 컬렉션 금목서 바디로션' 출시",
-     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7199368"
-    },
-    {
-     "title": "바디워시 완판 이끈 금목서 향…아모레퍼시픽 해피바스, 로션으로 재현",
-     "link": "https://www.cnbizm.com/news/articleView.html?idxno=325205"
-    },
-    {
-     "title": "아모레퍼시픽 해피바스, 금목서 향 보디로션 출시",
-     "link": "https://www.swtvnews.com/news/newsview.php?ncode=1065587990895564"
-    },
-    {
-     "title": "아모레퍼시픽 해피바스, ‘오리지널 컬렉션 금목서 바디로션’ 출시",
-     "link": "https://www.metroseoul.co.kr/article/20261217500091"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 55,
-   "spread": true,
-   "score": 98,
-   "reasons": [
-    "확산",
-    "대형 IP·유통",
-    "뷰티",
-    "기사 9건"
-   ],
-   "trend": {
-    "latest": 0.61,
-    "baseline": 0.76,
-    "ratio": 0.8
-   },
-   "important": false
-  },
   {
    "id": "f6241d39db",
    "brand": "세븐일레븐",
@@ -1089,6 +915,162 @@
    "important": false
   },
   {
+   "id": "1cc9c97ce2",
+   "brand": "세븐일레븐",
+   "ip": null,
+   "round": 3,
+   "group": "출시",
+   "category": "유통·식음료",
+   "title": "[세븐일레븐] 마키키",
+   "date": "2026-12-24",
+   "end": null,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 6,
+   "link": "https://www.news1.kr/industry/distribution/6393991",
+   "articles": [
+    {
+     "title": "[유통24시] 세븐일레븐, 하정우 협업 와인 2종 출시 外",
+     "link": "https://news.dealsitetv.com/articles/180502"
+    },
+    {
+     "title": "세븐일레븐·하정우 협업 와인 누적 150만병...신상품 2종 선보여",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=202612240938141288204ead0791_7"
+    },
+    {
+     "title": "세븐일레븐, 하정우 협업 '마키키' 와인 3차 시리즈 출시",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126929"
+    },
+    {
+     "title": "세븐일레븐, 하정우 협업 '마키키' 와인 2종 출시 … 연말 홈파티 수요...",
+     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=94383"
+    },
+    {
+     "title": "“하정우 결혼식 와인 나도 사볼까”…세븐일레븐서 선보인 ‘가성비’...",
+     "link": "https://biz.heraldcorp.com/article/10977631?ref=naver"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 5,
+   "signal": 25,
+   "spread": false,
+   "score": 53,
+   "reasons": [
+    "콜라보",
+    "일정 확정",
+    "기사 6건"
+   ],
+   "trend": {
+    "latest": 0.69,
+    "baseline": 0.73,
+    "ratio": 0.95
+   },
+   "important": false
+  },
+  {
+   "id": "ea26eaa77b",
+   "brand": "아시아",
+   "ip": null,
+   "round": 1,
+   "group": "공연",
+   "category": "공연·티켓",
+   "title": "[아시아] 유아, 첫 아시아 팬미팅 투어 개최",
+   "date": "2026-12-24",
+   "end": null,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 4,
+   "link": "https://mhnse.com/news/articleView.html?idxno=1747432",
+   "articles": [
+    {
+     "title": "유아 첫 아시아 팬미팅 투어 개최…주최사 유니온픽처스, K팝 공연부터...",
+     "link": "https://www.heraldmuse.com/article/10979799?ref=naver"
+    },
+    {
+     "title": "유아, 새해 글로벌 팬들과 특별한 만남! 첫 아시아 단독 팬미팅 투어 ‘...",
+     "link": "https://sports.khan.co.kr/article/202612240555003?pt=nv"
+    },
+    {
+     "title": "유아, 첫 아시아 팬미팅 투어 개최",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612230254"
+    },
+    {
+     "title": "유아, 첫 아시아 팬미팅 투어 개최… \"아이돌 유아에서 배우 유아로\"",
+     "link": "https://mhnse.com/news/articleView.html?idxno=1747432"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 4,
+   "signal": 25,
+   "spread": false,
+   "score": 48,
+   "reasons": [
+    "한정",
+    "일정 확정",
+    "기사 4건"
+   ],
+   "important": false
+  },
+  {
+   "id": "b0aba3616f",
+   "brand": "하이트진로",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "유통·식음료",
+   "title": "[하이트진로] 진로토닉워터",
+   "date": "2026-12-24",
+   "end": null,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 8,
+   "link": "https://www.news1.kr/industry/distribution/6397456",
+   "articles": [
+    {
+     "title": "하이트진로음료, 진로토닉워터 50주년 에디션 출시…키트 100개 한정",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3792524"
+    },
+    {
+     "title": "하이트진로음료, 진로토닉워터 50주년 기념 스페셜 에디션·키트 선봬",
+     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=143414"
+    },
+    {
+     "title": "하이트진로음료, 진로토닉워터 50주년 기념판 출시",
+     "link": "https://www.ddaily.co.kr/page/view/2026122409253158268"
+    },
+    {
+     "title": "하이트진로음료, 진로토닉워터 출시 50주년 기념판 선보여",
+     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1030216"
+    },
+    {
+     "title": "“진로토닉워터 출시 50주년”... 하이트진로음료, 브랜드 헤리티지 담...",
+     "link": "http://www.beyondpost.co.kr/view.php?ud=20261224095744966618ef25b590_30"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 8,
+   "signal": 15,
+   "spread": false,
+   "score": 47,
+   "reasons": [
+    "한정",
+    "기사 8건"
+   ],
+   "important": false
+  },
+  {
    "id": "8cd53db338",
    "brand": "스타벅스",
    "ip": "헬로키티",
@@ -1248,92 +1230,6 @@
    ],
    "important": false,
    "ongoing": true
-  },
-  {
-   "id": "cfd6b1385e",
-   "brand": "아이유",
-   "ip": null,
-   "round": 1,
-   "group": "공연",
-   "category": "공연·티켓",
-   "title": "[아이유] 크러쉬, 아이유 6집 작곡·연말 콘서트",
-   "date": "2026-12-25",
-   "end": "2026-12-27",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
-   "limited": "기간한정",
-   "has_date": true,
-   "article_count": 3,
-   "link": "https://www.slist.kr/news/articleView.html?idxno=791588",
-   "articles": [
-    {
-     "title": "크러쉬, 아이유와 입맞춘 후 인기몰이..연말 콘서트 하루 남았다",
-     "link": "https://www.ize.co.kr/news/articleView.html?idxno=83859"
-    },
-    {
-     "title": "크러쉬, 아이유 '스테레오 클럽' 작곡 참여→연말 콘서트",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=791588"
-    },
-    {
-     "title": "크러쉬, 아이유 6집 작곡·연말 콘서트",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16306684"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 3,
-   "signal": 10,
-   "spread": false,
-   "score": 30,
-   "reasons": [
-    "일정 확정",
-    "기사 3건"
-   ],
-   "important": false
-  },
-  {
-   "id": "60d25c53fc",
-   "brand": "양준일",
-   "ip": null,
-   "round": 2,
-   "group": "공연",
-   "category": "공연·티켓",
-   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
-   "date": "2026-12-25",
-   "end": null,
-   "first_seen": "2026-11-17",
-   "last_seen": "2026-11-18",
-   "limited": "상시",
-   "has_date": true,
-   "article_count": 3,
-   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16278886",
-   "articles": [
-    {
-     "title": "크리스마스 콘서트 예고한 양준일, 팬들과 특별한 연말 약속에 스타트렌...",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=564809"
-    },
-    {
-     "title": "양준일, 스타트렌드 투표 1위에 '약속된 크리스마스' 콘서트 소식까지…...",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=564455"
-    },
-    {
-     "title": "양준일 4주 연속 1위, 팬들이 기다린 크리스마스 콘서트도 확정…성리·...",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16278886"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 10,
-   "spread": false,
-   "score": 30,
-   "reasons": [
-    "일정 확정",
-    "기사 3건"
-   ],
-   "important": false
   },
   {
    "id": "cd3aaf3cb5",
@@ -1818,13 +1714,13 @@
    "important": false
   },
   {
-   "id": "392c230eaa",
-   "brand": "스트레이",
+   "id": "ac238f39db",
+   "brand": "키즈",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -2024,11 +1920,6 @@
     "일정 확정",
     "기사 7건"
    ],
-   "trend": {
-    "latest": 54.24,
-    "baseline": 52.7,
-    "ratio": 1.03
-   },
    "important": false
   },
   {
@@ -2287,11 +2178,6 @@
     "기사 13건",
     "후속 차수"
    ],
-   "trend": {
-    "latest": 0.02,
-    "baseline": 0.02,
-    "ratio": 0.04
-   },
    "important": true
   },
   {
@@ -2338,21 +2224,16 @@
     "기사 3건",
     "후속 차수"
    ],
-   "trend": {
-    "latest": 0.02,
-    "baseline": 0.02,
-    "ratio": 0.04
-   },
    "important": false
   },
   {
-   "id": "216777c3f6",
-   "brand": "키라스",
+   "id": "95e390cf76",
+   "brand": "매진",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키라스] 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[매진] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -2381,12 +2262,13 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 85,
+   "score": 105,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건"
+    "기사 3건",
+    "후속 차수"
    ],
    "important": false
   },
