@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T00:44:34+09:00",
+ "updated_at": "2026-12-25T01:43:26+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -90,7 +90,7 @@
   {
    "rank": 10,
    "keyword": "삼성전자 삼성디스플레이 OLED",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 6,
    "link": "https://www.yna.co.kr/view/AKR20261223026900003?input=1195m",
@@ -972,13 +972,13 @@
    "important": false
   },
   {
-   "id": "ea26eaa77b",
-   "brand": "아시아",
+   "id": "45c9b21cb2",
+   "brand": "유아",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아시아] 유아, 첫 아시아 팬미팅 투어 개최",
+   "title": "[유아] 첫 아시아 팬미팅 투어 개최",
    "date": "2026-12-24",
    "end": null,
    "first_seen": "2026-12-23",
@@ -2181,13 +2181,13 @@
    "important": true
   },
   {
-   "id": "1a3944553b",
-   "brand": "매진",
+   "id": "38f9c97386",
+   "brand": "가오슝",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
+   "title": "[가오슝] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
    "date": "2027-01-13",
    "end": null,
    "first_seen": "2026-12-17",
@@ -2216,13 +2216,12 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 105,
+   "score": 85,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건",
-    "후속 차수"
+    "기사 3건"
    ],
    "important": false
   },
