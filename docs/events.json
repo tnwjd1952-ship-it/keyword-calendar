@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T17:57:55+09:00",
+ "updated_at": "2026-12-24T18:50:46+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -8,21 +8,21 @@
  "trending": [
   {
    "rank": 1,
-   "keyword": "삼성전자 CES 사운드바",
-   "change": "same",
-   "diff": 0,
-   "articles": 21,
-   "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82884",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20CES%20%EC%82%AC%EC%9A%B4%EB%93%9C%EB%B0%94"
+   "keyword": "맥도날드 행운버거",
+   "change": "up",
+   "diff": 1,
+   "articles": 22,
+   "link": "https://www.news1.kr/industry/distribution/6397430",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A5%EB%8F%84%EB%82%A0%EB%93%9C%20%ED%96%89%EC%9A%B4%EB%B2%84%EA%B1%B0"
   },
   {
    "rank": 2,
-   "keyword": "맥도날드 행운버거",
-   "change": "same",
-   "diff": 0,
+   "keyword": "삼성전자 CES 사운드바",
+   "change": "down",
+   "diff": 1,
    "articles": 21,
-   "link": "https://www.news1.kr/industry/distribution/6397430",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A5%EB%8F%84%EB%82%A0%EB%93%9C%20%ED%96%89%EC%9A%B4%EB%B2%84%EA%B1%B0"
+   "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82884",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20CES%20%EC%82%AC%EC%9A%B4%EB%93%9C%EB%B0%94"
   },
   {
    "rank": 3,
@@ -47,7 +47,7 @@
    "keyword": "페스티벌 RF 온라인 넥스트",
    "change": "same",
    "diff": 0,
-   "articles": 9,
+   "articles": 8,
    "link": "https://gamefocus.co.kr/detail.php?number=181428",
    "search": "https://search.naver.com/search.naver?where=news&query=%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20RF%20%EC%98%A8%EB%9D%BC%EC%9D%B8%20%EB%84%A5%EC%8A%A4%ED%8A%B8"
   },
@@ -89,12 +89,12 @@
   },
   {
    "rank": 10,
-   "keyword": "삼성전자 QD OLED",
+   "keyword": "삼성전자 삼성디스플레이 QD",
    "change": "new",
    "diff": 0,
    "articles": 6,
    "link": "https://www.yna.co.kr/view/AKR20261223026900003?input=1195m",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20QD%20OLED"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EC%82%BC%EC%84%B1%EB%94%94%EC%8A%A4%ED%94%8C%EB%A0%88%EC%9D%B4%20QD"
   }
  ],
  "events": [
@@ -635,7 +635,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 1,
+   "recent_articles": 0,
    "signal": 35,
    "spread": false,
    "score": 72,
@@ -1250,13 +1250,13 @@
    "ongoing": true
   },
   {
-   "id": "5aa5e26c00",
-   "brand": "크러쉬",
+   "id": "cfd6b1385e",
+   "brand": "아이유",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[크러쉬] 아이유 6집 작곡·연말 콘서트",
+   "title": "[아이유] 크러쉬, 아이유 6집 작곡·연말 콘서트",
    "date": "2026-12-25",
    "end": "2026-12-27",
    "first_seen": "2026-12-22",
@@ -1401,9 +1401,13 @@
    "last_seen": "2026-12-24",
    "limited": "기간한정",
    "has_date": true,
-   "article_count": 21,
+   "article_count": 22,
    "link": "https://www.news1.kr/industry/distribution/6397430",
    "articles": [
+    {
+     "title": "[기업] 맥도날드, 행운버거 2종 출시...개당 100원 기부",
+     "link": "https://www.ytn.co.kr/_ln/0102_202612241821551563"
+    },
     {
      "title": "맥도날드, 연말 한정 메뉴 '행운버거' 2종 출시",
      "link": "https://www.kpinews.kr/newsView/1065587823433015"
@@ -1419,23 +1423,19 @@
     {
      "title": "맥도날드, 연말 한정 메뉴 행운버거 2종 론칭… 캠페인 모델로 '에스파...",
      "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46737"
-    },
-    {
-     "title": "맥도날드, 연말 한정 ‘행운버거’ 2종 출시…판매액 일부 기부",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612241339151846204ead0791_12"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 21,
+   "recent_articles": 22,
    "signal": 25,
    "spread": false,
    "score": 65,
    "reasons": [
     "한정",
     "일정 확정",
-    "기사 21건"
+    "기사 22건"
    ],
    "important": true
   },
@@ -1598,13 +1598,13 @@
    "important": false
   },
   {
-   "id": "4fdfba333a",
-   "brand": "변우석",
+   "id": "c9380763a7",
+   "brand": "적발",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[변우석] 사전 안내 없이 강제 취소",
+   "title": "[적발] 사전 안내 없이 강제 취소",
    "date": "2026-12-30",
    "end": null,
    "first_seen": "2026-12-21",
@@ -1638,7 +1638,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 3,
+   "recent_articles": 1,
    "signal": 10,
    "spread": false,
    "score": 40,
@@ -1818,13 +1818,13 @@
    "important": false
   },
   {
-   "id": "392c230eaa",
-   "brand": "스트레이",
+   "id": "ac238f39db",
+   "brand": "키즈",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -2295,13 +2295,13 @@
    "important": true
   },
   {
-   "id": "38f9c97386",
-   "brand": "가오슝",
+   "id": "1a3944553b",
+   "brand": "매진",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[가오슝] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
+   "title": "[매진] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
    "date": "2027-01-13",
    "end": null,
    "first_seen": "2026-12-17",
@@ -2330,23 +2330,29 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 85,
+   "score": 105,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건"
+    "기사 3건",
+    "후속 차수"
    ],
+   "trend": {
+    "latest": 0.02,
+    "baseline": 0.02,
+    "ratio": 0.04
+   },
    "important": false
   },
   {
-   "id": "216777c3f6",
-   "brand": "키라스",
+   "id": "95e390cf76",
+   "brand": "매진",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키라스] 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[매진] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -2375,12 +2381,13 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 85,
+   "score": 105,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건"
+    "기사 3건",
+    "후속 차수"
    ],
    "important": false
   },
