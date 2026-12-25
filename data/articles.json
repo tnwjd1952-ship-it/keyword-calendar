@@ -1,7 +1,131 @@
 {
- "updated_at": "2026-12-25T13:50:09+09:00",
- "count": 19299,
+ "updated_at": "2026-12-25T14:48:24+09:00",
+ "count": 19310,
  "articles": [
+  {
+   "title": "[병원 GEO INDEX] “라식·라섹 안과 어디가 좋아?” 물어보니…AI 추천 ...",
+   "link": "https://www.ibabynews.com/news/articleView.html?idxno=159022",
+   "published_at": "2026-12-25T14:48:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-25T14:48:24+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "오픈AI, 첫 AI 기기 출시 준비 본격화… 한국서도 관련 인력 채용",
+   "link": "https://www.hankookilbo.com/news/article/A2026122514380001604?did=NA",
+   "published_at": "2026-12-25T14:46:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-25T14:48:24+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "오픈AI, 첫 AI 기기 출시 앞두고 유통망 구축…한국서도 마케팅 인력 채...",
+   "link": "https://www.sedaily.com/article/20131073?ref=naver",
+   "published_at": "2026-12-25T14:43:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-25T14:48:24+09:00",
+   "event_start": "2027-01-17",
+   "event_end": "2027-01-20"
+  },
+  {
+   "title": "햄버거 하나 먹으면 100원 기부…맥도날드 ‘행운버거’ 28일 출시",
+   "link": "https://www.mk.co.kr/article/12242800",
+   "published_at": "2026-12-25T14:30:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-25T14:48:24+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "CES 2027 개막 초읽기...삼성·LG, 휴머노이드·AI 기술 각축전",
+   "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322632",
+   "published_at": "2026-12-25T14:08:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-25T14:48:24+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "미리 보는 2027 문화 캘린더",
+   "link": "https://www.wkorea.com/2026/12/25/%eb%af%b8%eb%a6%ac-%eb%b3%b4%eb%8a%94-2027-%eb%ac%b8%ed%99%94-%ec%ba%98%eb%a6%b0%eb%8d%94/?utm_source=naver&utm_medium=partnership",
+   "published_at": "2026-12-25T14:02:00+09:00",
+   "queries": [
+    "내한 공연 확정",
+    "페스티벌 라인업"
+   ],
+   "collected_at": "2026-12-25T14:48:24+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "3800원 생딸기주스부터 16만원대 호텔 뷔페까지…연말연시 '딸기 전쟁'",
+   "link": "https://www.newsis.com/view/NISX20261224_0003923556",
+   "published_at": "2026-12-25T14:00:00+09:00",
+   "queries": [
+    "신메뉴 출시",
+    "커피 신메뉴"
+   ],
+   "collected_at": "2026-12-25T14:48:24+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "맥도날드 \"세상 가장 맛있는 기부\"",
+   "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508727",
+   "published_at": "2026-12-25T14:00:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-25T14:48:24+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "방탄소년단 진, 조용한 크리스마스…생각에 잠긴 근황",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309276",
+   "published_at": "2026-12-25T13:58:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-25T14:48:24+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "25일 키토선생 리얼마이즈 알룰로스 캐시워크 돈버는퀴즈 정답 공개",
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=898410",
+   "published_at": "2026-12-25T13:58:00+09:00",
+   "queries": [
+    "연말 세일"
+   ],
+   "collected_at": "2026-12-25T14:48:24+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"꼭 다시 올래요\"…관광객 3천만 시대 앞당긴다",
+   "link": "http://www.yonhapnewstv.co.kr/news/MYH20261225135328xlr",
+   "published_at": "2026-12-25T13:54:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-25T14:48:24+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "한때 수입차 1위 혼다車, 22년 만 한국 철수...“함께 달린 길 감사”",
    "link": "https://www.chosun.com/economy/auto/2026/12/25/BXUAZIZZPNHWHFWIF2GGGNHVOE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",

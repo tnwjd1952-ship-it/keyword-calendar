@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T13:51:52+09:00",
+ "updated_at": "2026-12-25T14:50:18+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -11,7 +11,7 @@
    "keyword": "맥도날드 행운버거",
    "change": "same",
    "diff": 0,
-   "articles": 22,
+   "articles": 23,
    "link": "https://www.news1.kr/industry/distribution/6397430",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A5%EB%8F%84%EB%82%A0%EB%93%9C%20%ED%96%89%EC%9A%B4%EB%B2%84%EA%B1%B0"
   },
@@ -81,7 +81,7 @@
   {
    "rank": 9,
    "keyword": "삼성전자 삼성디스플레이 QD",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 6,
    "link": "https://www.yna.co.kr/view/AKR20261223026900003?input=1195m",
@@ -625,7 +625,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 1,
+   "recent_articles": 0,
    "signal": 25,
    "spread": false,
    "score": 68,
@@ -970,13 +970,13 @@
    "important": false
   },
   {
-   "id": "45c9b21cb2",
-   "brand": "유아",
+   "id": "ea26eaa77b",
+   "brand": "아시아",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[유아] 첫 아시아 팬미팅 투어 개최",
+   "title": "[아시아] 유아, 첫 아시아 팬미팅 투어 개최",
    "date": "2026-12-24",
    "end": null,
    "first_seen": "2026-12-23",
@@ -1297,12 +1297,16 @@
    "date": "2026-12-28",
    "end": null,
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "limited": "기간한정",
    "has_date": true,
-   "article_count": 22,
+   "article_count": 23,
    "link": "https://www.news1.kr/industry/distribution/6397430",
    "articles": [
+    {
+     "title": "햄버거 하나 먹으면 100원 기부…맥도날드 ‘행운버거’ 28일 출시",
+     "link": "https://www.mk.co.kr/article/12242800"
+    },
     {
      "title": "[기업] 맥도날드, 행운버거 2종 출시...개당 100원 기부",
      "link": "https://www.ytn.co.kr/_ln/0102_202612241821551563"
@@ -1318,23 +1322,19 @@
     {
      "title": "맥도날드, 카리나와 '행운버거' 출시…버거 1개당 100원 기부",
      "link": "https://www.ppss.kr/news/articleView.html?idxno=328514"
-    },
-    {
-     "title": "맥도날드, 연말 한정 메뉴 행운버거 2종 론칭… 캠페인 모델로 '에스파...",
-     "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46737"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 22,
+   "recent_articles": 23,
    "signal": 25,
    "spread": false,
    "score": 65,
    "reasons": [
     "한정",
     "일정 확정",
-    "기사 22건"
+    "기사 23건"
    ],
    "trend": {
     "latest": 13.21,
@@ -1449,58 +1449,13 @@
    "important": true
   },
   {
-   "id": "537a815af7",
-   "brand": "유아",
-   "ip": null,
-   "round": null,
-   "group": "공연",
-   "category": "공연·티켓",
-   "title": "[유아] 첫 아시아 팬미팅 매진",
-   "date": "2026-12-30",
-   "end": null,
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
-   "limited": "상시",
-   "has_date": true,
-   "article_count": 3,
-   "link": "https://www.bntnews.co.kr/article/view/bnt202612250090",
-   "articles": [
-    {
-     "title": "유아, 첫 아시아 단독 팬미팅 서울 공연 매진..예매 10분만에 완판",
-     "link": "http://www.breaknews.com/1264116"
-    },
-    {
-     "title": "유아, 첫 아시아 팬미팅 서울 2회 전석 매진",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309107"
-    },
-    {
-     "title": "유아, 첫 아시아 팬미팅 매진",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612250090"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 3,
-   "signal": 65,
-   "spread": true,
-   "score": 85,
-   "reasons": [
-    "확산",
-    "한정",
-    "일정 확정",
-    "기사 3건"
-   ],
-   "important": false
-  },
-  {
-   "id": "3c75fee565",
-   "brand": "전석",
+   "id": "016944c911",
+   "brand": "매진",
    "ip": null,
    "round": 2,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[전석] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
+   "title": "[매진] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
    "date": "2026-12-30",
    "end": null,
    "first_seen": "2026-12-08",
@@ -1537,11 +1492,57 @@
    "recent_articles": 0,
    "signal": 50,
    "spread": true,
-   "score": 82,
+   "score": 102,
    "reasons": [
     "확산",
     "일정 확정",
-    "기사 8건"
+    "기사 8건",
+    "후속 차수"
+   ],
+   "important": false
+  },
+  {
+   "id": "f7972d9f9a",
+   "brand": "아시아",
+   "ip": null,
+   "round": null,
+   "group": "공연",
+   "category": "공연·티켓",
+   "title": "[아시아] 유아, 첫 아시아 팬미팅 매진",
+   "date": "2026-12-30",
+   "end": null,
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 3,
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612250090",
+   "articles": [
+    {
+     "title": "유아, 첫 아시아 단독 팬미팅 서울 공연 매진..예매 10분만에 완판",
+     "link": "http://www.breaknews.com/1264116"
+    },
+    {
+     "title": "유아, 첫 아시아 팬미팅 서울 2회 전석 매진",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309107"
+    },
+    {
+     "title": "유아, 첫 아시아 팬미팅 매진",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612250090"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 3,
+   "signal": 65,
+   "spread": true,
+   "score": 85,
+   "reasons": [
+    "확산",
+    "한정",
+    "일정 확정",
+    "기사 3건"
    ],
    "important": false
   },
@@ -1715,13 +1716,13 @@
    "important": false
   },
   {
-   "id": "ac238f39db",
-   "brand": "키즈",
+   "id": "392c230eaa",
+   "brand": "스트레이",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -1851,7 +1852,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 3,
+   "recent_articles": 2,
    "signal": 40,
    "spread": false,
    "score": 90,
