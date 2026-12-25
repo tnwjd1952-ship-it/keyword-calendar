@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T08:35:06+09:00",
+ "updated_at": "2026-12-25T09:49:33+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -17,30 +17,30 @@
   },
   {
    "rank": 2,
-   "keyword": "삼성전자 CES 사운드바",
-   "change": "same",
-   "diff": 0,
-   "articles": 19,
-   "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82884",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20CES%20%EC%82%AC%EC%9A%B4%EB%93%9C%EB%B0%94"
-  },
-  {
-   "rank": 3,
    "keyword": "올리브영 해리포터 콜라보 에디션",
-   "change": "same",
-   "diff": 0,
+   "change": "up",
+   "diff": 1,
    "articles": 17,
    "link": "https://www.medipana.com/news/articleView.html?idxno=425005",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0%20%EC%BD%9C%EB%9D%BC%EB%B3%B4%20%EC%97%90%EB%94%94%EC%85%98"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "keyword": "세븐일레븐×헬로키티",
-   "change": "same",
-   "diff": 0,
+   "change": "up",
+   "diff": 1,
    "articles": 13,
    "link": "https://www.newsis.com/view/NISX20261223_0003920361",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90%20%ED%97%AC%EB%A1%9C%ED%82%A4%ED%8B%B0"
+  },
+  {
+   "rank": 4,
+   "keyword": "삼성전자 CES 사운드바",
+   "change": "down",
+   "diff": 2,
+   "articles": 9,
+   "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82884",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20CES%20%EC%82%AC%EC%9A%B4%EB%93%9C%EB%B0%94"
   },
   {
    "rank": 5,
@@ -89,12 +89,12 @@
   },
   {
    "rank": 10,
-   "keyword": "삼성전자 삼성디스플레이 OLED",
+   "keyword": "삼성전자 QD OLED",
    "change": "new",
    "diff": 0,
    "articles": 6,
    "link": "https://www.yna.co.kr/view/AKR20261223026900003?input=1195m",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EC%82%BC%EC%84%B1%EB%94%94%EC%8A%A4%ED%94%8C%EB%A0%88%EC%9D%B4%20OLED"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20QD%20OLED"
   }
  ],
  "events": [
@@ -150,9 +150,9 @@
     "기사 23건"
    ],
    "trend": {
-    "latest": 0.69,
-    "baseline": 0.73,
-    "ratio": 0.95
+    "latest": 0.81,
+    "baseline": 0.79,
+    "ratio": 1.02
    },
    "important": true
   },
@@ -207,9 +207,9 @@
     "기사 17건"
    ],
    "trend": {
-    "latest": 39.89,
-    "baseline": 37.16,
-    "ratio": 1.07
+    "latest": 10.97,
+    "baseline": 9.53,
+    "ratio": 1.15
    },
    "important": true
   },
@@ -305,9 +305,9 @@
     "후속 차수"
    ],
    "trend": {
-    "latest": 1.93,
-    "baseline": 10.43,
-    "ratio": 0.19
+    "latest": 1.69,
+    "baseline": 10.5,
+    "ratio": 0.16
    },
    "important": false
   },
@@ -358,9 +358,9 @@
     "기사 4건"
    ],
    "trend": {
-    "latest": 30.37,
-    "baseline": 32.52,
-    "ratio": 0.93
+    "latest": 7.82,
+    "baseline": 8.34,
+    "ratio": 0.94
    },
    "important": false
   },
@@ -414,9 +414,9 @@
     "기사 5건"
    ],
    "trend": {
-    "latest": 56.06,
-    "baseline": 47.87,
-    "ratio": 1.17
+    "latest": 29.55,
+    "baseline": 23.57,
+    "ratio": 1.25
    },
    "important": false
   },
@@ -471,9 +471,9 @@
     "기사 12건"
    ],
    "trend": {
-    "latest": 71.58,
-    "baseline": 73.65,
-    "ratio": 0.97
+    "latest": 10.26,
+    "baseline": 8.56,
+    "ratio": 1.2
    },
    "important": true
   },
@@ -528,62 +528,60 @@
     "기사 12건"
    ],
    "trend": {
-    "latest": 39.89,
-    "baseline": 37.16,
-    "ratio": 1.07
+    "latest": 10.97,
+    "baseline": 9.53,
+    "ratio": 1.15
    },
    "important": true
   },
   {
-   "id": "86a635708b",
-   "brand": "무신사",
+   "id": "ab5781a5c2",
+   "brand": "LG전자",
    "ip": null,
    "round": null,
-   "group": "세일",
-   "category": "쇼핑·세일",
-   "title": "[무신사] 유즈드 개러지 세일",
+   "group": "팝업",
+   "category": "테크",
+   "title": "[LG전자] 베스트샵 신세계 대전점, 2027년 맞…",
    "date": "2026-12-21",
-   "end": "2026-12-30",
-   "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
+   "end": "2026-12-31",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-25",
    "limited": "기간한정",
    "has_date": true,
-   "article_count": 9,
-   "link": "https://www.slist.kr/news/articleView.html?idxno=790405",
+   "article_count": 3,
+   "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=409030",
    "articles": [
     {
-     "title": "무신사, 브랜드 이월 재고 할인...'유즈드 개러지 세일' 첫 개최",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=327048"
+     "title": "LG전자 베스트샵 신세계 대전점, 새해맞이 팝업스토어 행사... 31일까지...",
+     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=252235"
     },
     {
-     "title": "무신사, 브랜드 이월 재고 중고로…개러지 세일 첫 개최",
-     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029186"
+     "title": "LG전자 베스트샵 신세계 대전점, 2027년 맞이 팝업스토어 오픈",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889923"
     },
     {
-     "title": "무신사, ‘유즈드’로 브랜드 재고 소진 돕는다…첫 개러지 세일",
-     "link": "https://www.dailian.co.kr/news/view/1728384/?sc=Naver"
-    },
-    {
-     "title": "무신사 유즈드, 브랜드 이월 재고 중고 판매 '개러지 세일' 진행",
-     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6945462"
-    },
-    {
-     "title": "무신사 유즈드, 브랜드 재고 판매 '개러지 세일' 첫선",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1436373"
+     "title": "LG전자 베스트샵 롯데 인천점, '팝업스토어 GRAND OPEN' 특별행사 진행",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=409030"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 0,
-   "signal": 25,
+   "recent_articles": 1,
+   "signal": 35,
    "spread": false,
-   "score": 58,
+   "score": 65,
    "reasons": [
-    "한정",
+    "이벤트·발표",
+    "테크",
     "일정 확정",
-    "기사 9건"
+    "기사 3건"
    ],
+   "trend": {
+    "latest": 29.55,
+    "baseline": 23.57,
+    "ratio": 1.25
+   },
    "important": false
   },
   {
@@ -638,9 +636,9 @@
     "기사 9건"
    ],
    "trend": {
-    "latest": 1.72,
-    "baseline": 1.13,
-    "ratio": 1.52
+    "latest": 0.77,
+    "baseline": 0.58,
+    "ratio": 1.34
    },
    "important": false
   },
@@ -851,9 +849,9 @@
     "기사 6건"
    ],
    "trend": {
-    "latest": 54.24,
-    "baseline": 52.7,
-    "ratio": 1.03
+    "latest": 60.46,
+    "baseline": 55.54,
+    "ratio": 1.09
    },
    "important": false
   },
@@ -908,9 +906,9 @@
     "기사 5건"
    ],
    "trend": {
-    "latest": 30.37,
-    "baseline": 32.52,
-    "ratio": 0.93
+    "latest": 7.82,
+    "baseline": 8.34,
+    "ratio": 0.94
    },
    "important": false
   },
@@ -965,9 +963,9 @@
     "기사 6건"
    ],
    "trend": {
-    "latest": 0.69,
-    "baseline": 0.73,
-    "ratio": 0.95
+    "latest": 0.81,
+    "baseline": 0.79,
+    "ratio": 1.02
    },
    "important": false
   },
@@ -1281,6 +1279,11 @@
     "일정 확정",
     "기사 8건"
    ],
+   "trend": {
+    "latest": 0.3,
+    "baseline": 0.28,
+    "ratio": 0.59
+   },
    "important": false
   },
   {
@@ -1333,6 +1336,11 @@
     "일정 확정",
     "기사 22건"
    ],
+   "trend": {
+    "latest": 13.21,
+    "baseline": 23.67,
+    "ratio": 0.56
+   },
    "important": true
   },
   {
@@ -1598,8 +1606,8 @@
     "기사 22건"
    ],
    "trend": {
-    "latest": 7.73,
-    "baseline": 9.48,
+    "latest": 8.4,
+    "baseline": 10.29,
     "ratio": 0.82
    },
    "important": true
@@ -1658,8 +1666,8 @@
     "기사 9건"
    ],
    "trend": {
-    "latest": 7.73,
-    "baseline": 9.48,
+    "latest": 8.4,
+    "baseline": 10.29,
     "ratio": 0.82
    },
    "important": false
@@ -1850,7 +1858,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 19,
+   "recent_articles": 9,
    "signal": 40,
    "spread": false,
    "score": 90,
@@ -1862,9 +1870,9 @@
     "기사 28건"
    ],
    "trend": {
-    "latest": 54.24,
-    "baseline": 52.7,
-    "ratio": 1.03
+    "latest": 60.46,
+    "baseline": 55.54,
+    "ratio": 1.09
    },
    "important": true
   },
@@ -2181,13 +2189,13 @@
    "important": true
   },
   {
-   "id": "1a3944553b",
-   "brand": "매진",
+   "id": "38f9c97386",
+   "brand": "가오슝",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
+   "title": "[가오슝] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
    "date": "2027-01-13",
    "end": null,
    "first_seen": "2026-12-17",
@@ -2216,24 +2224,23 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 105,
+   "score": 85,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건",
-    "후속 차수"
+    "기사 3건"
    ],
    "important": false
   },
   {
-   "id": "216777c3f6",
-   "brand": "키라스",
+   "id": "a75da9c08e",
+   "brand": "말레이시아",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키라스] 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[말레이시아] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
