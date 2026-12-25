@@ -1,7 +1,95 @@
 {
- "updated_at": "2026-12-25T15:56:07+09:00",
- "count": 19318,
+ "updated_at": "2026-12-25T17:02:42+09:00",
+ "count": 19326,
  "articles": [
+  {
+   "title": "[X파일] '거상' 서버 1위가 운영자?…권한 남용 논란",
+   "link": "https://www.tgdaily.co.kr/news/articleView.html?idxno=408743",
+   "published_at": "2026-12-25T16:58:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-25T17:02:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"이렇게 안 팔릴 줄이야\"…이례적 상황에 '대치맘 패딩'도 울상",
+   "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612250062&t=NN",
+   "published_at": "2026-12-25T16:58:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-25T17:02:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "완성차 판매 넘어 ‘기술 수출’에 눈 돌린 중국…중국 의존 심화 우려",
+   "link": "https://www.khan.co.kr/article/202612251645001",
+   "published_at": "2026-12-25T16:45:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-25T17:02:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[단독]하루, 크리스마스에도 손편지에 미공개 사진까지 특별한 선물",
+   "link": "https://www.thepublic.kr/news/articleView.html?idxno=333242",
+   "published_at": "2026-12-25T16:32:00+09:00",
+   "queries": [
+    "팬미팅 예매"
+   ],
+   "collected_at": "2026-12-25T17:02:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "방탄소년단 진, 루돌프 머리띠부터 붉은 리본까지…전세계 아미 홀린 비...",
+   "link": "https://mhnse.com/news/articleView.html?idxno=1751278",
+   "published_at": "2026-12-25T16:21:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-25T17:02:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "오픈AI, 첫 AI 기기 출시 앞두고 한국 시장 공략 인력 채용",
+   "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000098183",
+   "published_at": "2026-12-25T16:11:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-25T17:02:42+09:00",
+   "event_start": "2027-01-17",
+   "event_end": "2027-01-20"
+  },
+  {
+   "title": "30분 만에 강진으로…광주 관광객 865명 강진 명소 방문",
+   "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000097722",
+   "published_at": "2026-12-25T16:05:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-25T17:02:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'잘나가면 뭐하나, 다 거기서 거긴데'… 중국車에 무슨 일이 [최수진의...",
+   "link": "https://www.hankyung.com/article/202612240498g",
+   "published_at": "2026-12-25T16:01:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-25T17:02:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "세가 '페르소나4 리바이벌' 위시리스트 200만 돌파, 소에지마 시게노리...",
    "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229596",
