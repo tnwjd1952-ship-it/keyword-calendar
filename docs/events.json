@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T06:08:00+09:00",
+ "updated_at": "2026-12-26T07:06:27+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -62,12 +62,12 @@
   },
   {
    "rank": 7,
-   "keyword": "삼성전자 QD OLED",
+   "keyword": "삼성전자 삼성디스플레이 QD",
    "change": "new",
    "diff": 0,
    "articles": 6,
    "link": "https://www.yna.co.kr/view/AKR20261223026900003?input=1195m",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20QD%20OLED"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EC%82%BC%EC%84%B1%EB%94%94%EC%8A%A4%ED%94%8C%EB%A0%88%EC%9D%B4%20QD"
   },
   {
    "rank": 8,
@@ -796,13 +796,13 @@
    "important": false
   },
   {
-   "id": "45c9b21cb2",
-   "brand": "유아",
+   "id": "ea26eaa77b",
+   "brand": "아시아",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[유아] 첫 아시아 팬미팅 투어 개최",
+   "title": "[아시아] 유아, 첫 아시아 팬미팅 투어 개최",
    "date": "2026-12-24",
    "end": null,
    "first_seen": "2026-12-23",
@@ -1364,53 +1364,47 @@
    "important": false
   },
   {
-   "id": "4fdfba333a",
-   "brand": "변우석",
+   "id": "f7972d9f9a",
+   "brand": "아시아",
    "ip": null,
-   "round": 1,
+   "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[변우석] 사전 안내 없이 강제 취소",
+   "title": "[아시아] 유아, 첫 아시아 팬미팅 매진",
    "date": "2026-12-30",
    "end": null,
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
    "limited": "상시",
    "has_date": true,
-   "article_count": 7,
-   "link": "https://www.mk.co.kr/article/12239281",
+   "article_count": 3,
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612250090",
    "articles": [
     {
-     "title": "변우석 팬미팅 티켓 부정 거래 적발…소속사 \"강제 취소\" [공식]",
-     "link": "http://www.stoo.com/article.php?aid=110466954085"
+     "title": "유아, 첫 아시아 단독 팬미팅 서울 공연 매진..예매 10분만에 완판",
+     "link": "http://www.breaknews.com/1264116"
     },
     {
-     "title": "변우석 팬미팅, 부정 예매 적발… 해당 티켓 취소 조치",
-     "link": "https://www.hankookilbo.com/news/article/A2026122117540005012?did=NA"
+     "title": "유아, 첫 아시아 팬미팅 서울 2회 전석 매진",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309107"
     },
     {
-     "title": "변우석 팬미팅서 불법 거래 한 팬들 적발… 소속사 측 “강제 취소” [...",
-     "link": "https://isplus.com/article/view/isp202612210146"
-    },
-    {
-     "title": "변우석 측, 팬미팅 부정 거래 적발.. \"티켓 취소하고 판매석 전환\"",
-     "link": "https://www.tvreport.co.kr/star/article/1100306/"
-    },
-    {
-     "title": "변우석 팬미팅 부정 예매 적발…소속사 \"사전 안내 없이 강제 취소\" [공...",
-     "link": "https://mhnse.com/news/articleView.html?idxno=1744474"
+     "title": "유아, 첫 아시아 팬미팅 매진",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612250090"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 0,
-   "signal": 10,
-   "spread": false,
-   "score": 40,
+   "recent_articles": 3,
+   "signal": 65,
+   "spread": true,
+   "score": 85,
    "reasons": [
+    "확산",
+    "한정",
     "일정 확정",
-    "기사 7건"
+    "기사 3건"
    ],
    "important": false
   },
@@ -1584,13 +1578,13 @@
    "important": false
   },
   {
-   "id": "392c230eaa",
-   "brand": "스트레이",
+   "id": "ac238f39db",
+   "brand": "키즈",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -2051,13 +2045,13 @@
    "important": true
   },
   {
-   "id": "38f9c97386",
-   "brand": "가오슝",
+   "id": "1a3944553b",
+   "brand": "매진",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[가오슝] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
+   "title": "[매진] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
    "date": "2027-01-13",
    "end": null,
    "first_seen": "2026-12-17",
@@ -2086,12 +2080,13 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 85,
+   "score": 105,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건"
+    "기사 3건",
+    "후속 차수"
    ],
    "important": false
   },

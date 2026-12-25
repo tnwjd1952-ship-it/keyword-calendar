@@ -1,7 +1,121 @@
 {
- "updated_at": "2026-12-26T06:06:07+09:00",
- "count": 19375,
+ "updated_at": "2026-12-26T07:04:33+09:00",
+ "count": 19385,
  "articles": [
+  {
+   "title": "단종됐던 버거, 다시 팔았더니 300만개…와퍼 제치고 재구매 1위",
+   "link": "https://www.segye.com/newsView/20261226500833?OutUrl=naver",
+   "published_at": "2026-12-26T07:02:00+09:00",
+   "queries": [
+    "신메뉴 출시",
+    "한정 메뉴 출시",
+    "버거 신메뉴"
+   ],
+   "collected_at": "2026-12-26T07:04:33+09:00",
+   "event_start": "2026-10-21",
+   "event_end": null
+  },
+  {
+   "title": "바르는 화장품 넘어 '쏘는' 뷰티로…판 커지는 K메디뷰티",
+   "link": "https://magazine.hankyung.com/business/article/202612164639b",
+   "published_at": "2026-12-26T07:01:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-26T07:04:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "연말 홈파티 먹거리부터 선물까지…유통가, 할인·팝업 풍성[주말쇼핑포...",
+   "link": "https://www.news1.kr/industry/distribution/6397928",
+   "published_at": "2026-12-26T07:00:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-26T07:04:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "새해 영어 공부 결심했다면…백화점 3사 이색 팝업 가볼까[위클리 쇼핑...",
+   "link": "https://www.newsis.com/view/NISX20261224_0003923241",
+   "published_at": "2026-12-26T07:00:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-26T07:04:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"이거 '하정우 와인'이네\" 성수동에 긴 줄...작품·굿즈도 한눈에[리얼로...",
+   "link": "https://www.mt.co.kr/living/2026/12/26/2026122413485349041",
+   "published_at": "2026-12-26T07:00:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-26T07:04:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[주차장] 2026년 마지막주, 전기차·하브 장점 합친 '렉스턴 PHEV'…KGM 외...",
+   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099125",
+   "published_at": "2026-12-26T07:00:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-26T07:04:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"나만 못 먹어봤나\" 포모가 불붙인 유행?...쉽게 식은 열풍, 이유는",
+   "link": "https://www.mt.co.kr/living/2026/12/26/2026122515070633089",
+   "published_at": "2026-12-26T07:00:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-26T07:04:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "해리포터까지 불러온 올리브영…IP 협업 흥행 이어갈까",
+   "link": "https://www.newsis.com/view/NISX20261224_0003923494",
+   "published_at": "2026-12-26T07:00:00+09:00",
+   "queries": [
+    "출시 기념 이벤트",
+    "올영세일"
+   ],
+   "collected_at": "2026-12-26T07:04:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "경량패딩만 팔리더니…기온 8도 뚝 떨어지자 롱패딩의 반격",
+   "link": "https://www.segye.com/newsView/20261226500831?OutUrl=naver",
+   "published_at": "2026-12-26T06:32:00+09:00",
+   "queries": [
+    "연말 세일",
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-26T07:04:33+09:00",
+   "event_start": null,
+   "event_end": "2027-01-03"
+  },
+  {
+   "title": "오픈AI, AI기기 출시 채비…서울·도쿄서도 마케팅 인력 채용",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210113",
+   "published_at": "2026-12-26T06:18:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-26T07:04:33+09:00",
+   "event_start": "2027-01-17",
+   "event_end": "2027-01-20"
+  },
   {
    "title": "위스키부터 오레오까지…붉은 양 입은 신년 한정판",
    "link": "https://www.sidae.com/article/2026122416360963620",
