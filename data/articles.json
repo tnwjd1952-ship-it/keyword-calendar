@@ -1,7 +1,41 @@
 {
- "updated_at": "2026-12-25T19:15:20+09:00",
- "count": 19337,
+ "updated_at": "2026-12-25T20:11:20+09:00",
+ "count": 19340,
  "articles": [
+  {
+   "title": "[문화家] 연극은 73% 뛰고, 뮤지컬은 ‘별들의 전쟁’…2026 연말 공연·...",
+   "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065610750419799",
+   "published_at": "2026-12-25T20:06:00+09:00",
+   "queries": [
+    "월드투어 서울 공연",
+    "페스티벌 라인업"
+   ],
+   "collected_at": "2026-12-25T20:11:20+09:00",
+   "event_start": "2027-01-21",
+   "event_end": null
+  },
+  {
+   "title": "\"신나는 크리스마스\"…놀이공원 오픈런·쇼핑몰에도 나들이 인파",
+   "link": "https://www.gokorea.kr/news/articleView.html?idxno=890575",
+   "published_at": "2026-12-25T19:46:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-25T20:11:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "사발렌카, 오사카 2-0 완파하고 '더 식스' 4강행… '세계 1위' 리바키나...",
+   "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437136",
+   "published_at": "2026-12-25T19:44:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-25T20:11:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "中 휴대용 게임기에 중고 삼성 메모리 썼나…신제품서 마모 흔적",
    "link": "https://www.kpinews.kr/newsView/1065606303887542",
