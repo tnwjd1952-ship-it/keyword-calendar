@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T11:47:51+09:00",
+ "updated_at": "2026-12-25T12:47:21+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -80,17 +80,17 @@
   },
   {
    "rank": 9,
-   "keyword": "삼성전자 삼성디스플레이 QD",
-   "change": "up",
-   "diff": 1,
+   "keyword": "삼성전자 QD OLED",
+   "change": "new",
+   "diff": 0,
    "articles": 6,
    "link": "https://www.yna.co.kr/view/AKR20261223026900003?input=1195m",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EC%82%BC%EC%84%B1%EB%94%94%EC%8A%A4%ED%94%8C%EB%A0%88%EC%9D%B4%20QD"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20QD%20OLED"
   },
   {
    "rank": 10,
    "keyword": "설화수 진설명작",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 6,
    "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=733961",
@@ -970,13 +970,13 @@
    "important": false
   },
   {
-   "id": "ea26eaa77b",
-   "brand": "아시아",
+   "id": "45c9b21cb2",
+   "brand": "유아",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아시아] 유아, 첫 아시아 팬미팅 투어 개최",
+   "title": "[유아] 첫 아시아 팬미팅 투어 개최",
    "date": "2026-12-24",
    "end": null,
    "first_seen": "2026-12-23",
@@ -1449,6 +1449,51 @@
    "important": true
   },
   {
+   "id": "537a815af7",
+   "brand": "유아",
+   "ip": null,
+   "round": null,
+   "group": "공연",
+   "category": "공연·티켓",
+   "title": "[유아] 첫 아시아 팬미팅 매진",
+   "date": "2026-12-30",
+   "end": null,
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 3,
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612250090",
+   "articles": [
+    {
+     "title": "유아, 첫 아시아 단독 팬미팅 서울 공연 매진..예매 10분만에 완판",
+     "link": "http://www.breaknews.com/1264116"
+    },
+    {
+     "title": "유아, 첫 아시아 팬미팅 서울 2회 전석 매진",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309107"
+    },
+    {
+     "title": "유아, 첫 아시아 팬미팅 매진",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612250090"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 3,
+   "signal": 65,
+   "spread": true,
+   "score": 85,
+   "reasons": [
+    "확산",
+    "한정",
+    "일정 확정",
+    "기사 3건"
+   ],
+   "important": false
+  },
+  {
    "id": "3c75fee565",
    "brand": "전석",
    "ip": null,
@@ -1497,58 +1542,6 @@
     "확산",
     "일정 확정",
     "기사 8건"
-   ],
-   "important": false
-  },
-  {
-   "id": "be30a682e6",
-   "brand": "전석",
-   "ip": null,
-   "round": 2,
-   "group": "공연",
-   "category": "공연·티켓",
-   "title": "[전석] 변우석, 서울 앙코르 팬미팅도 전석 매진…강력한…",
-   "date": "2026-12-30",
-   "end": null,
-   "first_seen": "2026-11-13",
-   "last_seen": "2026-12-08",
-   "limited": "상시",
-   "has_date": true,
-   "article_count": 5,
-   "link": "https://enter.etoday.co.kr/news/view/305164",
-   "articles": [
-    {
-     "title": "변우석, 서울 앙코르 팬미팅도 전석 매진…강력한 티켓 파워",
-     "link": "https://www.news1.kr/entertain/celebrity-topic/6379529"
-    },
-    {
-     "title": "변우석 ‘2026 MBC 연기대상’ 불참→시상식 당일 개최 팬미팅 전석 매진",
-     "link": "https://www.newsen.com/news_view.php?uid=202612081105250310"
-    },
-    {
-     "title": "변우석, 서울 앙코르 팬미팅 전석 매진…시제석까지 '완판'",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=788087"
-    },
-    {
-     "title": "DAY6, 연말 360도 콘서트 ‘The Present' 전석 매진 [공식]",
-     "link": "http://www.osen.co.kr/article/G1112913320"
-    },
-    {
-     "title": "성시경, 연말 콘서트 ‘성시경’ 전석 매진 \"티켓 파워\"",
-     "link": "https://enter.etoday.co.kr/news/view/305164"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 50,
-   "spread": true,
-   "score": 76,
-   "reasons": [
-    "확산",
-    "일정 확정",
-    "기사 5건"
    ],
    "important": false
   },
@@ -1722,13 +1715,13 @@
    "important": false
   },
   {
-   "id": "ac238f39db",
-   "brand": "키즈",
+   "id": "392c230eaa",
+   "brand": "스트레이",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -2189,13 +2182,13 @@
    "important": true
   },
   {
-   "id": "38f9c97386",
-   "brand": "가오슝",
+   "id": "1a3944553b",
+   "brand": "매진",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[가오슝] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
+   "title": "[매진] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
    "date": "2027-01-13",
    "end": null,
    "first_seen": "2026-12-17",
@@ -2224,12 +2217,13 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 85,
+   "score": 105,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건"
+    "기사 3건",
+    "후속 차수"
    ],
    "important": false
   },
