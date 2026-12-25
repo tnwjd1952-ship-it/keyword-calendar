@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T14:50:18+09:00",
+ "updated_at": "2026-12-25T15:57:52+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -35,66 +35,66 @@
   },
   {
    "rank": 4,
-   "keyword": "페스티벌 RF 온라인 넥스트",
-   "change": "same",
-   "diff": 0,
-   "articles": 8,
-   "link": "https://gamefocus.co.kr/detail.php?number=181428",
-   "search": "https://search.naver.com/search.naver?where=news&query=%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20RF%20%EC%98%A8%EB%9D%BC%EC%9D%B8%20%EB%84%A5%EC%8A%A4%ED%8A%B8"
-  },
-  {
-   "rank": 5,
    "keyword": "하이트진로 하이트진로음료 진로토닉…",
-   "change": "same",
-   "diff": 0,
+   "change": "up",
+   "diff": 1,
    "articles": 8,
    "link": "https://www.news1.kr/industry/distribution/6397456",
    "search": "https://search.naver.com/search.naver?where=news&query=%ED%95%98%EC%9D%B4%ED%8A%B8%EC%A7%84%EB%A1%9C%20%ED%95%98%EC%9D%B4%ED%8A%B8%EC%A7%84%EB%A1%9C%EC%9D%8C%EB%A3%8C%20%EC%A7%84%EB%A1%9C%ED%86%A0%EB%8B%89%E2%80%A6"
   },
   {
-   "rank": 6,
+   "rank": 5,
    "keyword": "무신사 IP 거래액",
-   "change": "same",
-   "diff": 0,
+   "change": "up",
+   "diff": 1,
    "articles": 8,
    "link": "https://kpenews.com/View.aspx?No=4370950",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%AC%B4%EC%8B%A0%EC%82%AC%20IP%20%EA%B1%B0%EB%9E%98%EC%95%A1"
   },
   {
-   "rank": 7,
+   "rank": 6,
    "keyword": "현대자동차 2026 자동차인",
-   "change": "same",
-   "diff": 0,
+   "change": "up",
+   "diff": 1,
    "articles": 8,
    "link": "https://zdnet.co.kr/view/?no=20261222182548",
    "search": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EC%9E%90%EB%8F%99%EC%B0%A8%202026%20%EC%9E%90%EB%8F%99%EC%B0%A8%EC%9D%B8"
   },
   {
-   "rank": 8,
+   "rank": 7,
    "keyword": "제로베이스원 INTO THE V",
-   "change": "same",
-   "diff": 0,
+   "change": "up",
+   "diff": 1,
    "articles": 7,
    "link": "https://www.bntnews.co.kr/article/view/bnt202612230204",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%9C%EB%A1%9C%EB%B2%A0%EC%9D%B4%EC%8A%A4%EC%9B%90%20INTO%20THE%20V"
   },
   {
-   "rank": 9,
-   "keyword": "삼성전자 삼성디스플레이 QD",
-   "change": "same",
+   "rank": 8,
+   "keyword": "삼성전자 삼성디스플레이 OLED",
+   "change": "new",
    "diff": 0,
    "articles": 6,
    "link": "https://www.yna.co.kr/view/AKR20261223026900003?input=1195m",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EC%82%BC%EC%84%B1%EB%94%94%EC%8A%A4%ED%94%8C%EB%A0%88%EC%9D%B4%20QD"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EC%82%BC%EC%84%B1%EB%94%94%EC%8A%A4%ED%94%8C%EB%A0%88%EC%9D%B4%20OLED"
   },
   {
-   "rank": 10,
+   "rank": 9,
    "keyword": "설화수 진설명작",
-   "change": "same",
-   "diff": 0,
+   "change": "up",
+   "diff": 1,
    "articles": 6,
    "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=733961",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%A4%ED%99%94%EC%88%98%20%EC%A7%84%EC%84%A4%EB%AA%85%EC%9E%91"
+  },
+  {
+   "rank": 10,
+   "keyword": "세븐일레븐 마키키",
+   "change": "new",
+   "diff": 0,
+   "articles": 5,
+   "link": "https://www.news1.kr/industry/distribution/6393991",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90%20%EB%A7%88%ED%82%A4%ED%82%A4"
   }
  ],
  "events": [
@@ -726,7 +726,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 1,
+   "recent_articles": 0,
    "signal": 10,
    "spread": false,
    "score": 40,
@@ -1716,13 +1716,13 @@
    "important": false
   },
   {
-   "id": "392c230eaa",
-   "brand": "스트레이",
+   "id": "ac238f39db",
+   "brand": "키즈",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -1852,7 +1852,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 2,
+   "recent_articles": 1,
    "signal": 40,
    "spread": false,
    "score": 90,
@@ -2183,13 +2183,13 @@
    "important": true
   },
   {
-   "id": "38f9c97386",
-   "brand": "가오슝",
+   "id": "1a3944553b",
+   "brand": "매진",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[가오슝] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
+   "title": "[매진] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
    "date": "2027-01-13",
    "end": null,
    "first_seen": "2026-12-17",
@@ -2218,23 +2218,24 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 85,
+   "score": 105,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건"
+    "기사 3건",
+    "후속 차수"
    ],
    "important": false
   },
   {
-   "id": "a75da9c08e",
-   "brand": "말레이시아",
+   "id": "95e390cf76",
+   "brand": "매진",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[말레이시아] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[매진] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -2263,12 +2264,13 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 85,
+   "score": 105,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건"
+    "기사 3건",
+    "후속 차수"
    ],
    "important": false
   },

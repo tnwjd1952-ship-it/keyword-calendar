@@ -1,7 +1,96 @@
 {
- "updated_at": "2026-12-25T14:48:24+09:00",
- "count": 19310,
+ "updated_at": "2026-12-25T15:56:07+09:00",
+ "count": 19318,
  "articles": [
+  {
+   "title": "세가 '페르소나4 리바이벌' 위시리스트 200만 돌파, 소에지마 시게노리...",
+   "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229596",
+   "published_at": "2026-12-25T15:46:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-25T15:56:07+09:00",
+   "event_start": "2027-05-20",
+   "event_end": null
+  },
+  {
+   "title": "관세청 여행자 세관신고 웹 해킹…86만 명 개인정보 유출 추정",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909795&plink=ORI&cooper=NAVER",
+   "published_at": "2026-12-25T15:17:00+09:00",
+   "queries": [
+    "블랙프라이데이"
+   ],
+   "collected_at": "2026-12-25T15:56:07+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "오픈AI, 첫 AI 기기 출시 준비 속도… 한국서도 마케팅 인력 채용",
+   "link": "https://www.newscj.com/news/articleView.html?idxno=3460656",
+   "published_at": "2026-12-25T15:06:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-25T15:56:07+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[우마이 일본] 하얀 거짓말 하나로 50년, 일본 KFC의 성탄 공식",
+   "link": "https://cooknchefnews.com/news/view/1065600930203887",
+   "published_at": "2026-12-25T15:06:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-25T15:56:07+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "관세청 \"여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정\"",
+   "link": "https://www.wikitree.co.kr/articles/1186395",
+   "published_at": "2026-12-25T15:04:00+09:00",
+   "queries": [
+    "블랙프라이데이"
+   ],
+   "collected_at": "2026-12-25T15:56:07+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "오픈AI 첫 굿즈 출시 앞두고 “연봉 5.6억” 채용 공고",
+   "link": "https://www.kmib.co.kr/article/20261225500202",
+   "published_at": "2026-12-25T14:53:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "팝업스토어 오픈 예정"
+   ],
+   "collected_at": "2026-12-25T15:56:07+09:00",
+   "event_start": "2027-01-17",
+   "event_end": "2027-01-20"
+  },
+  {
+   "title": "'나 홀로 집에' 케빈이 실제 썼던 털모자...2년 만에 다시 경매에 나왔더...",
+   "link": "https://www.insight.co.kr/news/587517",
+   "published_at": "2026-12-25T14:52:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-25T15:56:07+09:00",
+   "event_start": "2027-01-01",
+   "event_end": null
+  },
+  {
+   "title": "산타가 된 괴도와 얼떨결에 루돌프가 된 노노, 엔씨 ‘아스오라’ 크리...",
+   "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229592",
+   "published_at": "2026-12-25T14:50:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-25T15:56:07+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "[병원 GEO INDEX] “라식·라섹 안과 어디가 좋아?” 물어보니…AI 추천 ...",
    "link": "https://www.ibabynews.com/news/articleView.html?idxno=159022",
