@@ -1,7 +1,280 @@
 {
- "updated_at": "2026-12-25T10:55:36+09:00",
- "count": 19254,
+ "updated_at": "2026-12-25T11:45:57+09:00",
+ "count": 19278,
  "articles": [
+  {
+   "title": "이삭토스트 알바생 영상이 던진 질문… 소비자는 왜 '평범한 직원'에게...",
+   "link": "https://www.thescoop.co.kr/news/articleView.html?idxno=312753",
+   "published_at": "2026-12-25T11:38:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-25T11:45:57+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[이번주 뭐보지] 연애남매·무한상사·언더독 등 예능&스포츠 공개",
+   "link": "https://www.newscj.com/news/articleView.html?idxno=3460611",
+   "published_at": "2026-12-25T11:32:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-25T11:45:57+09:00",
+   "event_start": "2027-01-01",
+   "event_end": "2027-01-02"
+  },
+  {
+   "title": "아이브, 복근 드러낸 6인 6색 크롭톱+청바지 패션…‘가요대전’ 찢었다",
+   "link": "https://www.newsen.com/news_view.php?uid=202612251124430410",
+   "published_at": "2026-12-25T11:32:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-25T11:45:57+09:00",
+   "event_start": "2027-01-29",
+   "event_end": null
+  },
+  {
+   "title": "올해 최다 설치 앱은 네이버 쇼핑…사용자 증가 1위 챗GPT",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01515366645682128&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "published_at": "2026-12-25T11:32:00+09:00",
+   "queries": [
+    "블랙프라이데이"
+   ],
+   "collected_at": "2026-12-25T11:45:57+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "추위도 막지 못한 성탄 나들이…도심 곳곳 북적",
+   "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000098065",
+   "published_at": "2026-12-25T11:31:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "팝업스토어 오픈 예정"
+   ],
+   "collected_at": "2026-12-25T11:45:57+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"신나는 크리스마스\" 놀이공원 오픈런, 쇼핑몰도 나들이 인파",
+   "link": "https://www.yna.co.kr/view/AKR20261225025700004?input=1195m",
+   "published_at": "2026-12-25T11:22:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "팝업스토어 오픈 예정"
+   ],
+   "collected_at": "2026-12-25T11:45:57+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "대용량 알룰로스…캐시워크 돈버는퀴즈 정답 공개",
+   "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=114311",
+   "published_at": "2026-12-25T11:22:00+09:00",
+   "queries": [
+    "연말 세일"
+   ],
+   "collected_at": "2026-12-25T11:45:57+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "오픈AI, 첫 AI 기기 출시 임박...한국 마케팅·오프라인 유통 인력 채용",
+   "link": "https://www.m-economynews.com/news/article.html?no=74799",
+   "published_at": "2026-12-25T11:18:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-25T11:45:57+09:00",
+   "event_start": "2027-01-17",
+   "event_end": "2027-01-20"
+  },
+  {
+   "title": "오픈AI, 첫 AI 기기 출시 준비 속도…한국 시장 마케팅 인력 채용",
+   "link": "https://www.ajunews.com/view/20261225111021395",
+   "published_at": "2026-12-25T11:16:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-25T11:45:57+09:00",
+   "event_start": "2027-01-17",
+   "event_end": "2027-01-20"
+  },
+  {
+   "title": "캐시워크 돈버는퀴즈 정답 12월 25일, 키토선생 리얼마이즈 알룰로스 빈...",
+   "link": "https://www.wikitree.co.kr/articles/1186359",
+   "published_at": "2026-12-25T11:14:00+09:00",
+   "queries": [
+    "연말 세일"
+   ],
+   "collected_at": "2026-12-25T11:45:57+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "성탄절 케이크 사전예약 놓쳤다면…파리바게뜨 최대할인 남았다",
+   "link": "https://www.koreadaily.com/article/20261224180843054",
+   "published_at": "2026-12-25T11:10:00+09:00",
+   "queries": [
+    "사전 예약 시작",
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-25T11:45:57+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "부안 콩부터 논산 딸기까지…식품업계, 국산 농산물로 차별화",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=792510",
+   "published_at": "2026-12-25T11:10:00+09:00",
+   "queries": [
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-25T11:45:57+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "아이브, ‘가요대전’ 꽉 채웠다",
+   "link": "https://sports.khan.co.kr/article/202612251108003?pt=nv",
+   "published_at": "2026-12-25T11:09:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-25T11:45:57+09:00",
+   "event_start": "2026-12-29",
+   "event_end": "2026-12-31"
+  },
+  {
+   "title": "오픈AI, 첫 AI 기기 출시 속도…한국 시장 공략 채비",
+   "link": "https://www.sentv.co.kr/article/view/sentv202612250017",
+   "published_at": "2026-12-25T11:08:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-25T11:45:57+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "아이브, '가요대전' 무대·MC·컬래버로 꽉 채웠다",
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612250134",
+   "published_at": "2026-12-25T11:08:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-25T11:45:57+09:00",
+   "event_start": "2026-12-29",
+   "event_end": "2026-12-31"
+  },
+  {
+   "title": "아이브 안유진, 5년 차 MC 베테랑 진행… \"벌써 만난 지도 5년이 됐어\" (...",
+   "link": "https://mhnse.com/news/articleView.html?idxno=1750852",
+   "published_at": "2026-12-25T11:07:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-25T11:45:57+09:00",
+   "event_start": "2026-12-29",
+   "event_end": "2026-12-31"
+  },
+  {
+   "title": "오픈AI, 첫 AI 기기 앞세워 매장으로..韓 하드웨어 마케팅 인력 채용",
+   "link": "https://kpenews.com/View.aspx?No=4374389",
+   "published_at": "2026-12-25T11:06:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-25T11:45:57+09:00",
+   "event_start": "2027-01-17",
+   "event_end": "2027-01-20"
+  },
+  {
+   "title": "아이브, '가요대전' 장악…단체 퍼포먼스·MC·컬래버까지",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309168",
+   "published_at": "2026-12-25T11:06:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-25T11:45:57+09:00",
+   "event_start": "2026-12-29",
+   "event_end": "2026-12-31"
+  },
+  {
+   "title": "오픈AI, AI기기 출시 채비…韓·日 마케팅 인력 채용",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01495686645682128&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "published_at": "2026-12-25T11:02:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-25T11:45:57+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "하정우 결혼식 답례품 뭐길래…엿새 만에 4500명 몰렸다",
+   "link": "https://www.hankyung.com/article/202612241216i",
+   "published_at": "2026-12-25T11:01:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "협업 굿즈 출시",
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-25T11:45:57+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[유통체크업] 아이돌부터 유튜버까지… 편의점 'IP 먹거리' 열전",
+   "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=733996",
+   "published_at": "2026-12-25T11:00:00+09:00",
+   "queries": [
+    "헬로키티 한정",
+    "협업 굿즈 출시",
+    "사전 예약 시작",
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-25T11:45:57+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "말차 열풍에 '야차' 문화까지...투썸플레이스, 티 음료 매출 12% 증가",
+   "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322701",
+   "published_at": "2026-12-25T11:00:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-25T11:45:57+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[오늘의 겜업] 넥슨·넷마블·위메이드·컴투스홀딩스, 신규 캐릭터·크...",
+   "link": "http://www.kdfnews.com/news/articleView.html?idxno=192756",
+   "published_at": "2026-12-25T11:00:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-25T11:45:57+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[A 게임가 소식] 넥슨 '마비노기 영웅전', 신규 영웅 '카라' 공개 外",
+   "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=277660",
+   "published_at": "2026-12-25T11:00:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-25T11:45:57+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "대학의 배움이 마을 희망으로…충청대, 지역의 내일을 잇다",
    "link": "https://www.ccreview.co.kr/news/articleView.html?idxno=366052",
