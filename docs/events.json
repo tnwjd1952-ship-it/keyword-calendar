@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T17:04:27+09:00",
+ "updated_at": "2026-12-25T18:16:13+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -71,12 +71,12 @@
   },
   {
    "rank": 8,
-   "keyword": "삼성전자 삼성디스플레이 OLED",
-   "change": "same",
+   "keyword": "삼성전자 QD OLED",
+   "change": "new",
    "diff": 0,
    "articles": 6,
    "link": "https://www.yna.co.kr/view/AKR20261223026900003?input=1195m",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EC%82%BC%EC%84%B1%EB%94%94%EC%8A%A4%ED%94%8C%EB%A0%88%EC%9D%B4%20OLED"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20QD%20OLED"
   },
   {
    "rank": 9,
@@ -89,12 +89,12 @@
   },
   {
    "rank": 10,
-   "keyword": "세븐일레븐 마키키",
-   "change": "same",
+   "keyword": "클리오 해리포터 에디션",
+   "change": "new",
    "diff": 0,
-   "articles": 5,
-   "link": "https://www.news1.kr/industry/distribution/6393991",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90%20%EB%A7%88%ED%82%A4%ED%82%A4"
+   "articles": 4,
+   "link": "http://www.beyondpost.co.kr/view.php?ud=20261224102248850546a9e4dd7f_30",
+   "search": "https://search.naver.com/search.naver?where=news&query=%ED%81%B4%EB%A6%AC%EC%98%A4%20%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0%20%EC%97%90%EB%94%94%EC%85%98"
   }
  ],
  "events": [
@@ -798,6 +798,56 @@
    "important": true
   },
   {
+   "id": "01d41961a0",
+   "brand": "스타벅스",
+   "ip": null,
+   "round": null,
+   "group": "증정",
+   "category": "유통·식음료",
+   "title": "[스타벅스] 마이 스타 커피",
+   "date": "2026-12-23",
+   "end": null,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 3,
+   "link": "https://www.fnnews.com/news/202612240957486783",
+   "articles": [
+    {
+     "title": "스타벅스, 해양경찰관에 전국 매장서 '마이 스타 커피' 무료 증정",
+     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3175487"
+    },
+    {
+     "title": "스타벅스 코리아, 해경에 '마이 스타 커피' 증정 및 5000만원 기부",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=733306"
+    },
+    {
+     "title": "바다 지키는 해양경찰 응원...스타벅스, 전국 매장서 커피 무료 증정",
+     "link": "https://www.fnnews.com/news/202612240957486783"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 3,
+   "signal": 50,
+   "spread": false,
+   "score": 70,
+   "reasons": [
+    "이벤트·발표",
+    "대형 IP·유통",
+    "일정 확정",
+    "기사 3건"
+   ],
+   "trend": {
+    "latest": 17.34,
+    "baseline": 19.15,
+    "ratio": 0.91
+   },
+   "important": false
+  },
+  {
    "id": "71a4aecc46",
    "brand": "삼성전자",
    "ip": null,
@@ -856,63 +906,6 @@
    "important": false
   },
   {
-   "id": "fb09c8ce3c",
-   "brand": "CU",
-   "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "유통·식음료",
-   "title": "[CU] 리센느 데뷔 1000일 기념 협업 먹거리…",
-   "date": "2026-12-23",
-   "end": null,
-   "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
-   "limited": "상시",
-   "has_date": true,
-   "article_count": 5,
-   "link": "https://www.dailian.co.kr/news/view/1729479/?sc=Naver",
-   "articles": [
-    {
-     "title": "CU, 리센느 협업 상품 800만개 돌파…호빵 등 먹거리 14종 출시",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095453"
-    },
-    {
-     "title": "CU, 리센느 협업 먹거리 800만개 판매…팬덤 마케팅 확대",
-     "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=134353"
-    },
-    {
-     "title": "CU, 리센느 '데뷔 1000일' 기념 간편식 14종 출시",
-     "link": "https://www.mt.co.kr/living/2026/12/20/2026122009580729595"
-    },
-    {
-     "title": "CU, 리센느 데뷔 1000일 기념 협업 먹거리 14종 순차 출시",
-     "link": "https://www.etnews.com/20261220000027"
-    },
-    {
-     "title": "3개월 만에 800만개 팔렸다…CU, 리센느 협업 먹거리 확대",
-     "link": "https://www.dailian.co.kr/news/view/1729479/?sc=Naver"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 25,
-   "spread": false,
-   "score": 51,
-   "reasons": [
-    "콜라보",
-    "일정 확정",
-    "기사 5건"
-   ],
-   "trend": {
-    "latest": 7.82,
-    "baseline": 8.34,
-    "ratio": 0.94
-   },
-   "important": false
-  },
-  {
    "id": "1cc9c97ce2",
    "brand": "세븐일레븐",
    "ip": null,
@@ -953,7 +946,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 5,
+   "recent_articles": 4,
    "signal": 25,
    "spread": false,
    "score": 53,
@@ -1449,6 +1442,59 @@
    "important": true
   },
   {
+   "id": "016944c911",
+   "brand": "매진",
+   "ip": null,
+   "round": 2,
+   "group": "티켓팅",
+   "category": "공연·티켓",
+   "title": "[매진] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
+   "date": "2026-12-30",
+   "end": null,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 8,
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296372",
+   "articles": [
+    {
+     "title": "변우석, 선예매부터 전석 매진…스타트렌드서 인기 폭발",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=571234"
+    },
+    {
+     "title": "몬스타엑스 기현, 너무 겸손했네…팬미팅 선예매로 ‘전석 매진’ [종합...",
+     "link": "https://sports.donga.com/ent/article/all/20261212/135188007/1"
+    },
+    {
+     "title": "김재원, 연말 팬미팅 예매 오픈 직후 전석 매진",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612110192"
+    },
+    {
+     "title": "박시우 홍콩 팬미팅, 예매 시작과 동시에 전석 매진",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296985"
+    },
+    {
+     "title": "변우석, 서울서 앵콜 팬미팅…선예매 전석 매진",
+     "link": "https://www.xportsnews.com/article/2227097"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 0,
+   "signal": 50,
+   "spread": true,
+   "score": 102,
+   "reasons": [
+    "확산",
+    "일정 확정",
+    "기사 8건",
+    "후속 차수"
+   ],
+   "important": false
+  },
+  {
    "id": "f7972d9f9a",
    "brand": "아시아",
    "ip": null,
@@ -1490,58 +1536,6 @@
     "한정",
     "일정 확정",
     "기사 3건"
-   ],
-   "important": false
-  },
-  {
-   "id": "3c75fee565",
-   "brand": "전석",
-   "ip": null,
-   "round": 2,
-   "group": "티켓팅",
-   "category": "공연·티켓",
-   "title": "[전석] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
-   "date": "2026-12-30",
-   "end": null,
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-15",
-   "limited": "상시",
-   "has_date": true,
-   "article_count": 8,
-   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296372",
-   "articles": [
-    {
-     "title": "변우석, 선예매부터 전석 매진…스타트렌드서 인기 폭발",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=571234"
-    },
-    {
-     "title": "몬스타엑스 기현, 너무 겸손했네…팬미팅 선예매로 ‘전석 매진’ [종합...",
-     "link": "https://sports.donga.com/ent/article/all/20261212/135188007/1"
-    },
-    {
-     "title": "김재원, 연말 팬미팅 예매 오픈 직후 전석 매진",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612110192"
-    },
-    {
-     "title": "박시우 홍콩 팬미팅, 예매 시작과 동시에 전석 매진",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296985"
-    },
-    {
-     "title": "변우석, 서울서 앵콜 팬미팅…선예매 전석 매진",
-     "link": "https://www.xportsnews.com/article/2227097"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 50,
-   "spread": true,
-   "score": 82,
-   "reasons": [
-    "확산",
-    "일정 확정",
-    "기사 8건"
    ],
    "important": false
   },
@@ -1715,13 +1709,13 @@
    "important": false
   },
   {
-   "id": "392c230eaa",
-   "brand": "스트레이",
+   "id": "ac238f39db",
+   "brand": "키즈",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -2228,13 +2222,13 @@
    "important": false
   },
   {
-   "id": "216777c3f6",
-   "brand": "키라스",
+   "id": "95e390cf76",
+   "brand": "매진",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키라스] 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[매진] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -2263,12 +2257,13 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 85,
+   "score": 105,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건"
+    "기사 3건",
+    "후속 차수"
    ],
    "important": false
   },
