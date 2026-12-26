@@ -1,7 +1,118 @@
 {
- "updated_at": "2026-12-27T06:04:10+09:00",
- "count": 19526,
+ "updated_at": "2026-12-27T07:00:11+09:00",
+ "count": 19536,
  "articles": [
+  {
+   "title": "[CES 2027] 삼성전자, AI 메모리 전면에…디스플레이·전기는 고객사 확...",
+   "link": "http://www.popcornnews.net/news/articleView.html?idxno=144950",
+   "published_at": "2026-12-27T07:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-27T07:00:11+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'나의 해' 맞은 양띠 기업인 누구?…재계 원로부터 오너 4세까지",
+   "link": "https://www.news1.kr/industry/general-industry/6398203",
+   "published_at": "2026-12-27T07:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-27T07:00:11+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
+  {
+   "title": "[뷔페의 귀환③] 샤브올데이·쿠우쿠우의 질주… 외식시장 판도 흔든다",
+   "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=733995",
+   "published_at": "2026-12-27T07:00:00+09:00",
+   "queries": [
+    "신메뉴 출시"
+   ],
+   "collected_at": "2026-12-27T07:00:11+09:00",
+   "event_start": null,
+   "event_end": "2027-01-14"
+  },
+  {
+   "title": "[글로벌 경제지표] \"굿바이 2026·반갑다 2027\"…마무리와 시작의 한 주",
+   "link": "https://biz.sbs.co.kr/article_hub/20000354813?division=NAVER",
+   "published_at": "2026-12-27T07:00:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-27T07:00:11+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "백화점 3사, 내일부터 설 선물 사전예약 돌입…“최대 60% 할인”",
+   "link": "https://www.mydaily.co.kr/page/view/2026122706542339665",
+   "published_at": "2026-12-27T06:55:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-27T07:00:11+09:00",
+   "event_start": "2027-02-07",
+   "event_end": null
+  },
+  {
+   "title": "휴젤 웰라쥬, 올리브영 손잡고 '해리포터 협업 에디션' 선봬",
+   "link": "http://www.bizwnews.com/news/articleView.html?idxno=156495",
+   "published_at": "2026-12-27T06:38:00+09:00",
+   "queries": [
+    "올리브영 콜라보"
+   ],
+   "collected_at": "2026-12-27T07:00:11+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "“이때 사야 가장 싼 줄 알았는데”…유럽 스마트폰 시장에 무슨 일이",
+   "link": "https://www.sedaily.com/article/20131204?ref=naver",
+   "published_at": "2026-12-27T06:36:00+09:00",
+   "queries": [
+    "블랙프라이데이"
+   ],
+   "collected_at": "2026-12-27T07:00:11+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "패딩 살까 말까 고민했다면…연말 최대 80% 할인, 언제 어디서?",
+   "link": "https://www.segye.com/newsView/20261227500803?OutUrl=naver",
+   "published_at": "2026-12-27T06:32:00+09:00",
+   "queries": [
+    "연말 세일"
+   ],
+   "collected_at": "2026-12-27T07:00:11+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "하이브리드차 8% 오르고 전기차 1% 내리고…엇갈린 자동차 물가",
+   "link": "https://www.yna.co.kr/view/AKR20261224155700003?input=1195m",
+   "published_at": "2026-12-27T06:31:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-27T07:00:11+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[격변 2026] 소설 전성시대 속 새로운 독서 문화…AI 시대 마주한 출판계",
+   "link": "https://www.dailian.co.kr/news/view/1730655/?sc=Naver",
+   "published_at": "2026-12-27T06:14:00+09:00",
+   "queries": [
+    "굿즈 오픈런",
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-27T07:00:11+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "신세계百, 설 선물세트 사전예약 판매 시작",
    "link": "https://www.news1.kr/photos/8281549",
