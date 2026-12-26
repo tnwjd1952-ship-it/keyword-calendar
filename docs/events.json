@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T23:30:35+09:00",
+ "updated_at": "2026-12-27T00:05:40+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -53,97 +53,51 @@
   },
   {
    "rank": 6,
-   "keyword": "유아 유아 아시아",
-   "change": "up",
-   "diff": 1,
+   "keyword": "매진 아시아 매진",
+   "change": "new",
+   "diff": 0,
    "articles": 3,
    "link": "https://www.bntnews.co.kr/article/view/bnt202612250090",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%EC%95%84%20%EC%9C%A0%EC%95%84%20%EC%95%84%EC%8B%9C%EC%95%84"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20%EC%95%84%EC%8B%9C%EC%95%84%20%EB%A7%A4%EC%A7%84"
   },
   {
    "rank": 7,
    "keyword": "스타벅스 마이 스타 커피",
-   "change": "up",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 3,
    "link": "https://www.fnnews.com/news/202612240957486783",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%8A%A4%ED%83%80%EB%B2%85%EC%8A%A4%20%EB%A7%88%EC%9D%B4%20%EC%8A%A4%ED%83%80%20%EC%BB%A4%ED%94%BC"
   },
   {
    "rank": 8,
-   "keyword": "아이브 아이브 국립경기장",
-   "change": "up",
-   "diff": 1,
+   "keyword": "아이브 아이브 해외",
+   "change": "new",
+   "diff": 0,
    "articles": 3,
    "link": "https://www.mk.co.kr/article/12242337",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%95%84%EC%9D%B4%EB%B8%8C%20%EC%95%84%EC%9D%B4%EB%B8%8C%20%EA%B5%AD%EB%A6%BD%EA%B2%BD%EA%B8%B0%EC%9E%A5"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%95%84%EC%9D%B4%EB%B8%8C%20%EC%95%84%EC%9D%B4%EB%B8%8C%20%ED%95%B4%EC%99%B8"
   },
   {
    "rank": 9,
+   "keyword": "아시아 유아 아시아",
+   "change": "new",
+   "diff": 0,
+   "articles": 2,
+   "link": "https://mhnse.com/news/articleView.html?idxno=1747432",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%95%84%EC%8B%9C%EC%95%84%20%EC%9C%A0%EC%95%84%20%EC%95%84%EC%8B%9C%EC%95%84"
+  },
+  {
+   "rank": 10,
    "keyword": "이마트 노브랜드 식품",
-   "change": "up",
+   "change": "down",
    "diff": 1,
    "articles": 2,
    "link": "http://www.dailypop.kr/news/articleView.html?idxno=106233",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%A7%88%ED%8A%B8%20%EB%85%B8%EB%B8%8C%EB%9E%9C%EB%93%9C%20%EC%8B%9D%ED%92%88"
-  },
-  {
-   "rank": 10,
-   "keyword": "이마트 노브랜드 샤퀴테리",
-   "change": "new",
-   "diff": 0,
-   "articles": 2,
-   "link": "http://www.econonews.co.kr/news/articleView.html?idxno=449120",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%A7%88%ED%8A%B8%20%EB%85%B8%EB%B8%8C%EB%9E%9C%EB%93%9C%20%EC%83%A4%ED%80%B4%ED%85%8C%EB%A6%AC"
   }
  ],
  "events": [
-  {
-   "id": "c0e28e9cf3",
-   "brand": "맥도날드",
-   "ip": "치이카와",
-   "round": 3,
-   "group": "출시",
-   "category": "캐릭터",
-   "title": "[맥도날드×치이카와] 3차 신상 출시",
-   "date": "2026-12-19",
-   "end": null,
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-22",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 2,
-   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515942",
-   "articles": [
-    {
-     "title": "한국맥도날드, 日 경고 무시한 '무제한 판매'…치이카와 대란 터지자 7일...",
-     "link": "https://www.upkoreanews.kr/news/articleView.html?idxno=101862"
-    },
-    {
-     "title": "맥도날드, 치이카와 해피밀 구매 제한에도 품절…\"3차 출시 계획 없다\"",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515942"
-    }
-   ],
-   "verified": true,
-   "collab": true,
-   "label_ok": false,
-   "recent_articles": 0,
-   "signal": 40,
-   "spread": true,
-   "score": 86,
-   "reasons": [
-    "확산",
-    "캐릭터",
-    "기사 2건",
-    "후속 차수"
-   ],
-   "trend": {
-    "latest": 0.48,
-    "baseline": 3.37,
-    "ratio": 0.14
-   },
-   "important": false
-  },
   {
    "id": "060512b2ad",
    "brand": "CU",
@@ -796,13 +750,13 @@
    "important": false
   },
   {
-   "id": "45c9b21cb2",
-   "brand": "유아",
+   "id": "ea26eaa77b",
+   "brand": "아시아",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[유아] 첫 아시아 팬미팅 투어 개최",
+   "title": "[아시아] 유아, 첫 아시아 팬미팅 투어 개최",
    "date": "2026-12-24",
    "end": null,
    "first_seen": "2026-12-23",
@@ -841,11 +795,6 @@
     "일정 확정",
     "기사 4건"
    ],
-   "trend": {
-    "latest": 0.07,
-    "baseline": 0.06,
-    "ratio": 0.14
-   },
    "important": false
   },
   {
@@ -900,13 +849,13 @@
    "important": false
   },
   {
-   "id": "cfd6b1385e",
-   "brand": "아이유",
+   "id": "5aa5e26c00",
+   "brand": "크러쉬",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아이유] 크러쉬, 아이유 6집 작곡·연말 콘서트",
+   "title": "[크러쉬] 아이유 6집 작곡·연말 콘서트",
    "date": "2026-12-25",
    "end": "2026-12-27",
    "first_seen": "2026-12-22",
@@ -983,6 +932,63 @@
     "일정 확정",
     "기사 3건"
    ],
+   "important": false
+  },
+  {
+   "id": "cd3aaf3cb5",
+   "brand": "페스티벌",
+   "ip": null,
+   "round": 1,
+   "group": "공연",
+   "category": "공연·티켓",
+   "title": "[페스티벌] 2026 던파 페스티벌",
+   "date": "2026-12-26",
+   "end": "2027-01-28",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
+   "limited": "기간한정",
+   "has_date": true,
+   "article_count": 8,
+   "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307519",
+   "articles": [
+    {
+     "title": "넥슨, '2026 던파 페스티벌'서 신규 시즌 '제국 전쟁' 공개...11월 '던파'...",
+     "link": "https://www.thebigdata.co.kr/view.php?ud=202612211525328092d0a8833aad_23"
+    },
+    {
+     "title": "'2026 던파 페스티벌' 폐막…내년 1월 28일 '제국 전쟁' 개막",
+     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=94212"
+    },
+    {
+     "title": "넥슨, '던파 페스티벌'서 새 시즌 '제국 전쟁' 공개",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891447"
+    },
+    {
+     "title": "넥슨, '2026 던파 페스티벌'에 1만2000명 찾아",
+     "link": "http://www.inews24.com/view/9990347"
+    },
+    {
+     "title": "넥슨, 2026던파 페스티벌 마무리…입장권 1만2000여 석 1분 만에 매진",
+     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307519"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 0,
+   "signal": 50,
+   "spread": true,
+   "score": 82,
+   "reasons": [
+    "확산",
+    "일정 확정",
+    "기사 8건"
+   ],
+   "trend": {
+    "latest": 0.02,
+    "baseline": 0.03,
+    "ratio": 0.05
+   },
    "important": false
   },
   {
@@ -1097,61 +1103,58 @@
    "ongoing": true
   },
   {
-   "id": "cd3aaf3cb5",
-   "brand": "페스티벌",
+   "id": "0cf90e1ad1",
+   "brand": "맘스터치",
    "ip": null,
-   "round": 1,
-   "group": "공연",
-   "category": "공연·티켓",
-   "title": "[페스티벌] 2026 던파 페스티벌",
-   "date": "2026-12-26",
-   "end": "2027-01-28",
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-21",
-   "limited": "기간한정",
+   "round": null,
+   "group": "출시",
+   "category": "유통·식음료",
+   "title": "[맘스터치] 블루 아카이브",
+   "date": "2026-12-01",
+   "end": "2026-12-27",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "limited": "수량한정",
    "has_date": true,
-   "article_count": 8,
-   "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307519",
+   "article_count": 7,
+   "link": "https://theviewers.co.kr/View.aspx?No=4337086",
    "articles": [
     {
-     "title": "넥슨, '2026 던파 페스티벌'서 신규 시즌 '제국 전쟁' 공개...11월 '던파'...",
-     "link": "https://www.thebigdata.co.kr/view.php?ud=202612211525328092d0a8833aad_23"
+     "title": "맘스터치, 블루 아카이브와 네 번째 협업…크리스마스 한정 굿즈 선보여",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065615871653912"
     },
     {
-     "title": "'2026 던파 페스티벌' 폐막…내년 1월 28일 '제국 전쟁' 개막",
-     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=94212"
+     "title": "게임 팬심 잡는 맘스터치…블루 아카이브와 네 번째 협업",
+     "link": "https://www.sportsseoul.com/news/read/1653472?ref=naver"
     },
     {
-     "title": "넥슨, '던파 페스티벌'서 새 시즌 '제국 전쟁' 공개",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891447"
+     "title": "아크릴 스탠드·LED 무드등·코롯토까지…맘스터치 블루 아카이브 협업...",
+     "link": "https://www.wikitree.co.kr/articles/1179302"
     },
     {
-     "title": "넥슨, '2026 던파 페스티벌'에 1만2000명 찾아",
-     "link": "http://www.inews24.com/view/9990347"
+     "title": "맘스터치, '블루 아카이브'와 네 번째 협업…크리스마스 한정판 굿즈 출...",
+     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90548"
     },
     {
-     "title": "넥슨, 2026던파 페스티벌 마무리…입장권 1만2000여 석 1분 만에 매진",
-     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307519"
+     "title": "맘스터치, 블루 아카이브 네 번째 협업…캐릭터 굿즈 4종 선보여",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141127"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
    "recent_articles": 0,
-   "signal": 50,
-   "spread": true,
-   "score": 82,
+   "signal": 40,
+   "spread": false,
+   "score": 70,
    "reasons": [
-    "확산",
+    "콜라보",
+    "한정",
     "일정 확정",
-    "기사 8건"
+    "기사 7건"
    ],
-   "trend": {
-    "latest": 0.02,
-    "baseline": 0.03,
-    "ratio": 0.05
-   },
-   "important": false
+   "important": false,
+   "ongoing": true
   },
   {
    "id": "89e43a2e8d",
@@ -1316,63 +1319,13 @@
    "important": true
   },
   {
-   "id": "537a815af7",
-   "brand": "유아",
-   "ip": null,
-   "round": null,
-   "group": "공연",
-   "category": "공연·티켓",
-   "title": "[유아] 첫 아시아 팬미팅 매진",
-   "date": "2026-12-30",
-   "end": null,
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
-   "limited": "상시",
-   "has_date": true,
-   "article_count": 3,
-   "link": "https://www.bntnews.co.kr/article/view/bnt202612250090",
-   "articles": [
-    {
-     "title": "유아, 첫 아시아 단독 팬미팅 서울 공연 매진..예매 10분만에 완판",
-     "link": "http://www.breaknews.com/1264116"
-    },
-    {
-     "title": "유아, 첫 아시아 팬미팅 서울 2회 전석 매진",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309107"
-    },
-    {
-     "title": "유아, 첫 아시아 팬미팅 매진",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612250090"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 3,
-   "signal": 65,
-   "spread": true,
-   "score": 85,
-   "reasons": [
-    "확산",
-    "한정",
-    "일정 확정",
-    "기사 3건"
-   ],
-   "trend": {
-    "latest": 0.07,
-    "baseline": 0.06,
-    "ratio": 0.14
-   },
-   "important": false
-  },
-  {
-   "id": "3c75fee565",
-   "brand": "전석",
+   "id": "016944c911",
+   "brand": "매진",
    "ip": null,
    "round": 2,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[전석] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
+   "title": "[매진] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
    "date": "2026-12-30",
    "end": null,
    "first_seen": "2026-12-08",
@@ -1409,11 +1362,63 @@
    "recent_articles": 0,
    "signal": 50,
    "spread": true,
-   "score": 82,
+   "score": 102,
    "reasons": [
     "확산",
     "일정 확정",
-    "기사 8건"
+    "기사 8건",
+    "후속 차수"
+   ],
+   "important": false
+  },
+  {
+   "id": "4fdfba333a",
+   "brand": "변우석",
+   "ip": null,
+   "round": 1,
+   "group": "공연",
+   "category": "공연·티켓",
+   "title": "[변우석] 사전 안내 없이 강제 취소",
+   "date": "2026-12-30",
+   "end": null,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 7,
+   "link": "https://www.mk.co.kr/article/12239281",
+   "articles": [
+    {
+     "title": "변우석 팬미팅 티켓 부정 거래 적발…소속사 \"강제 취소\" [공식]",
+     "link": "http://www.stoo.com/article.php?aid=110466954085"
+    },
+    {
+     "title": "변우석 팬미팅, 부정 예매 적발… 해당 티켓 취소 조치",
+     "link": "https://www.hankookilbo.com/news/article/A2026122117540005012?did=NA"
+    },
+    {
+     "title": "변우석 팬미팅서 불법 거래 한 팬들 적발… 소속사 측 “강제 취소” [...",
+     "link": "https://isplus.com/article/view/isp202612210146"
+    },
+    {
+     "title": "변우석 측, 팬미팅 부정 거래 적발.. \"티켓 취소하고 판매석 전환\"",
+     "link": "https://www.tvreport.co.kr/star/article/1100306/"
+    },
+    {
+     "title": "변우석 팬미팅 부정 예매 적발…소속사 \"사전 안내 없이 강제 취소\" [공...",
+     "link": "https://mhnse.com/news/articleView.html?idxno=1744474"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 0,
+   "signal": 10,
+   "spread": false,
+   "score": 40,
+   "reasons": [
+    "일정 확정",
+    "기사 7건"
    ],
    "important": false
   },
