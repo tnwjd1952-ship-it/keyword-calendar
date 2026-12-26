@@ -1,7 +1,118 @@
 {
- "updated_at": "2026-12-27T07:35:43+09:00",
- "count": 19545,
+ "updated_at": "2026-12-27T08:26:47+09:00",
+ "count": 19555,
  "articles": [
+  {
+   "title": "\"실속부터 초프리미엄까지\"…백화점 4사, 설 선물세트 사전예약 돌입",
+   "link": "https://www.socialvalue.kr/news/view/1065568383329148",
+   "published_at": "2026-12-27T08:16:00+09:00",
+   "queries": [
+    "사전 예약 시작",
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-27T08:26:47+09:00",
+   "event_start": "2027-01-19",
+   "event_end": "2027-02-06"
+  },
+  {
+   "title": "2027년 안드로이드 폰 6가지 변화…배터리는 8,000mAh로 커지는데 가격은...",
+   "link": "https://www.wikitree.co.kr/articles/1186662",
+   "published_at": "2026-12-27T08:12:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-27T08:26:47+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "컴투스홀딩스 정철호, '장르·플랫폼' 다각화…글로벌 사업확대",
+   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098314",
+   "published_at": "2026-12-27T08:10:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-27T08:26:47+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "스키즈·한로로부터 마룬5까지…새해 벽두부터 풍성한 콘서트",
+   "link": "https://www.yna.co.kr/view/AKR20261226050800005?input=1195m",
+   "published_at": "2026-12-27T08:00:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-27T08:26:47+09:00",
+   "event_start": "2027-01-01",
+   "event_end": "2027-01-02"
+  },
+  {
+   "title": "BTS·블핑부터 엔믹스까지 … ‘K팝 팬심’ 잡는 LCC [김재홍의 Talk 에스...",
+   "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450163.html",
+   "published_at": "2026-12-27T08:00:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-27T08:26:47+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "롯데하이마트, 난방가전 매출 34% 증가…12월 말까지 할인 행사 진행",
+   "link": "https://www.newsis.com/view/NISI20261224_0021579868",
+   "published_at": "2026-12-27T08:00:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-27T08:26:47+09:00",
+   "event_start": "2027-01-18",
+   "event_end": "2027-01-23"
+  },
+  {
+   "title": "쌀쌀해진 날씨에 난방가전 수요↑…롯데하이마트, 할인 행사",
+   "link": "https://www.newsis.com/view/NISX20261224_0003923545",
+   "published_at": "2026-12-27T08:00:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-27T08:26:47+09:00",
+   "event_start": "2026-12-11",
+   "event_end": "2027-01-23"
+  },
+  {
+   "title": "롯데백화점 부산본점 앞에 코리아 그랜드세일 이동형 팝업",
+   "link": "https://www.yna.co.kr/view/AKR20261224090600051?input=1195m",
+   "published_at": "2026-12-27T08:00:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-27T08:26:47+09:00",
+   "event_start": "2027-01-23",
+   "event_end": "2027-02-13"
+  },
+  {
+   "title": "[패션&뷰티] 연말 모임룩에 퍼·밍크·캐시미어…고급 소재 '주목'",
+   "link": "https://www.news1.kr/industry/distribution/6398228",
+   "published_at": "2026-12-27T07:50:00+09:00",
+   "queries": [
+    "뷰티 한정판 출시"
+   ],
+   "collected_at": "2026-12-27T08:26:47+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[분석] 스마트폰 매출 최고치의 이면…메모리발 가격 인상이 키웠다",
+   "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308919",
+   "published_at": "2026-12-27T07:42:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-27T08:26:47+09:00",
+   "event_start": "2027-01-23",
+   "event_end": null
+  },
   {
    "title": "세계 1위 꺾은 사발렌카 vs '전 세계 1위 격파' 안드레예바... 우승 상금...",
    "link": "https://www.starnewskorea.com/sports/2026/12/27/2026122707123743928",
