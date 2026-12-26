@@ -1,7 +1,85 @@
 {
- "updated_at": "2026-12-26T10:53:33+09:00",
- "count": 19444,
+ "updated_at": "2026-12-26T11:41:08+09:00",
+ "count": 19451,
  "articles": [
+  {
+   "title": "\"아이폰18·아이폰18e 꼭 닮았네\"…나란히 놓인 모형 사진 유출",
+   "link": "https://zdnet.co.kr/view/?no=20261226071244",
+   "published_at": "2026-12-26T11:29:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-26T11:41:08+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "씽스에 챗GPT 연결…기존 목록 읽기는 맥만 된다",
+   "link": "http://coinreaders.com/281301",
+   "published_at": "2026-12-26T11:28:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-26T11:41:08+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "호떡부터 핫도그·고구마까지…겨울철 간식 물가 줄줄이 상승",
+   "link": "https://www.g-enews.com/view.php?ud=20261226105507766112616b072_1",
+   "published_at": "2026-12-26T11:16:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-26T11:41:08+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼겹살 100g 1480원, 한우 40% 할인…올해 마지막 주말 어디 갈까",
+   "link": "https://www.segye.com/newsView/20261226501454?OutUrl=naver",
+   "published_at": "2026-12-26T11:02:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-26T11:41:08+09:00",
+   "event_start": null,
+   "event_end": "2026-12-27"
+  },
+  {
+   "title": "“외식비도 부담인데 집에서 먹을까?”…식품업계, 연말 홈파티 공략",
+   "link": "https://www.donga.com/news/Economy/article/all/20261224/135262739/2",
+   "published_at": "2026-12-26T11:01:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-26T11:41:08+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "AI 냉장고 띄우는 삼성전자…시험용 SW에 멈춰선 냉각 기능",
+   "link": "https://www.gpkorea.com/news/articleView.html?idxno=149845",
+   "published_at": "2026-12-26T11:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-26T11:41:08+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "가방에 립밤·선크림 주렁주렁…화장품도 ‘꾸미는 시대’ [트렌드]",
+   "link": "https://www.segye.com/newsView/20261226502239?OutUrl=naver",
+   "published_at": "2026-12-26T10:59:00+09:00",
+   "queries": [
+    "화장품 신제품 출시",
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-26T11:41:08+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "KB 페이(KB Pay) '리브메이트', 12월 26일 토요일 자 '오늘의 퀴즈' 정답...",
    "link": "http://www.bizwnews.com/news/articleView.html?idxno=156536",
