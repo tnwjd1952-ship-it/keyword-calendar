@@ -1,7 +1,196 @@
 {
- "updated_at": "2026-12-26T09:56:21+09:00",
- "count": 19429,
+ "updated_at": "2026-12-26T10:53:33+09:00",
+ "count": 19444,
  "articles": [
+  {
+   "title": "KB 페이(KB Pay) '리브메이트', 12월 26일 토요일 자 '오늘의 퀴즈' 정답...",
+   "link": "http://www.bizwnews.com/news/articleView.html?idxno=156536",
+   "published_at": "2026-12-26T10:56:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-26T10:53:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "‘2027 쇼! 음악중심 in JAPAN’ 오늘(26일) 1차 선예매 오픈…라인업은...",
+   "link": "http://enews.imbc.com/News/RetrieveNewsInfo/529410",
+   "published_at": "2026-12-26T10:53:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-26T10:53:33+09:00",
+   "event_start": "2027-01-03",
+   "event_end": null
+  },
+  {
+   "title": "\"호떡도 핫도그도 비싸졌다\"…겨울 간식 가격 최대 18% 껑충",
+   "link": "https://www.ikbc.co.kr/article/view/kbc202612260015",
+   "published_at": "2026-12-26T10:53:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-26T10:53:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "버거는 7000원, 순살치킨은 9900원…연말 외식 할인전",
+   "link": "https://www.segye.com/newsView/20261226501452?OutUrl=naver",
+   "published_at": "2026-12-26T10:32:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-26T10:53:33+09:00",
+   "event_start": "2027-01-14",
+   "event_end": null
+  },
+  {
+   "title": "겨울 인기 간식 가격 껑충…호떡·핫도그·고구마 일제히 올라",
+   "link": "https://www.kmib.co.kr/article/20261226500027",
+   "published_at": "2026-12-26T10:31:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-26T10:53:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "블핑 리사, 통 큰 플렉스…팬들에 택시비, 스태프엔 명품백",
+   "link": "https://www.mk.co.kr/article/12243137",
+   "published_at": "2026-12-26T10:28:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-26T10:53:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "베이비몬스터, 'SBS 가요대전' 장악한 라이브 퍼포먼스",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309704",
+   "published_at": "2026-12-26T10:16:00+09:00",
+   "queries": [
+    "페스티벌 라인업"
+   ],
+   "collected_at": "2026-12-26T10:53:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "1만원 넘은 냉동 핫도그…호떡·고구마값도 올랐다",
+   "link": "https://www.fnnews.com/news/202612260918480159",
+   "published_at": "2026-12-26T10:09:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-26T10:53:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "유노윤호·나연, '2027 쇼! 음악중심 재팬' MC 발탁",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309701",
+   "published_at": "2026-12-26T10:08:00+09:00",
+   "queries": [
+    "페스티벌 라인업"
+   ],
+   "collected_at": "2026-12-26T10:53:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "아이브, '뱅뱅' 파트 체인지·'룩스 캔 킬' 크리스마스 안무",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309698",
+   "published_at": "2026-12-26T10:06:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-26T10:53:33+09:00",
+   "event_start": "2027-01-29",
+   "event_end": null
+  },
+  {
+   "title": "닌텐도 e숍 연말 할인 시작... 스위치 2 에디션 첫 세일·행사 기간은?",
+   "link": "https://www.ggilbo.com/news/articleView.html?idxno=1200952",
+   "published_at": "2026-12-26T10:06:00+09:00",
+   "queries": [
+    "연말 세일",
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-26T10:53:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "내 피부를 위한 럭셔리 보양",
+   "link": "https://www.allurekorea.com/2026/12/26/%eb%82%b4-%ed%94%bc%eb%b6%80%eb%a5%bc-%ec%9c%84%ed%95%9c-%eb%9f%ad%ec%85%94%eb%a6%ac-%eb%b3%b4%ec%96%91/?utm_source=naver&utm_medium=partnership",
+   "published_at": "2026-12-26T10:02:00+09:00",
+   "queries": [
+    "설화수 한정판"
+   ],
+   "collected_at": "2026-12-26T10:53:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "호떡·핫도그·고구마까지…겨울철 간식 물가 줄줄이 상승",
+   "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005992191",
+   "published_at": "2026-12-26T10:02:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-26T10:53:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "로서울, 日 이세탄 백화점 홀리데이 팝업 성료… 현지 고객층 확대",
+   "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=252242",
+   "published_at": "2026-12-26T10:00:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "팝업스토어 오픈 예정"
+   ],
+   "collected_at": "2026-12-26T10:53:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "신세계를 열어준 갤럭시 S26+",
+   "link": "https://www.econovill.com/news/articleView.html?idxno=760528",
+   "published_at": "2026-12-26T10:00:00+09:00",
+   "queries": [
+    "갤럭시 언팩"
+   ],
+   "collected_at": "2026-12-26T10:53:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "(주)블리비코스메틱, 신제품 '블리비 엑소 마일드 pH 5.0 젤 클렌저' 출...",
+   "link": "https://www.biotimes.co.kr/news/articleView.html?idxno=37251",
+   "published_at": "2026-12-26T10:00:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-26T10:53:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"미국 왕복 항공권 최대 60만원 싸진다\"…대한항공 무슨 일",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01220166645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "published_at": "2026-12-26T09:58:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-26T10:53:33+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "KB 페이(KB Pay) '리브메이트', 12월 26일 토요일 자 '오늘의 퀴즈' 정답...",
    "link": "http://www.bizwnews.com/news/articleView.html?idxno=156456",
@@ -214824,31 +215013,6 @@
    "published_at": "2026-09-27T19:56:00+09:00",
    "queries": [
     "굿즈 품절 대란"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00",
-   "event_start": null,
-   "event_end": null
-  },
-  {
-   "title": "더캐리 베베드피노, 가을 시즌 의류 라인업 전개...10월 신규 콜라보 라...",
-   "link": "https://www.thebigdata.co.kr/view.php?ud=2026092316385932223233fa3143_23",
-   "published_at": "2026-09-27T10:08:00+09:00",
-   "queries": [
-    "헬로키티 콜라보"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00",
-   "event_start": null,
-   "event_end": null
-  },
-  {
-   "title": "'10월 첫째 주' 덕후를 위한 전국 서브컬처 행사…드디어 열리는 호요랜...",
-   "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=225723",
-   "published_at": "2026-09-27T10:02:00+09:00",
-   "queries": [
-    "헬로키티 콜라보",
-    "산리오 콜라보",
-    "마이멜로디 콜라보",
-    "포켓몬 콜라보"
    ],
    "collected_at": "2026-12-03T21:51:14+09:00",
    "event_start": null,
