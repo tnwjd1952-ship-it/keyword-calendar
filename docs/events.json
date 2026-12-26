@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T17:39:44+09:00",
+ "updated_at": "2026-12-26T18:32:59+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -54,7 +54,7 @@
   {
    "rank": 6,
    "keyword": "쌈디 여에스더 쌈디",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 4,
    "link": "https://www.starnewskorea.com/broadcast-show/2026/12/23/2026122322400736962",
@@ -80,12 +80,12 @@
   },
   {
    "rank": 9,
-   "keyword": "아이브 아이브 해외",
-   "change": "same",
+   "keyword": "아이브 아이브 아티스트",
+   "change": "new",
    "diff": 0,
    "articles": 3,
    "link": "https://www.mk.co.kr/article/12242337",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%95%84%EC%9D%B4%EB%B8%8C%20%EC%95%84%EC%9D%B4%EB%B8%8C%20%ED%95%B4%EC%99%B8"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%95%84%EC%9D%B4%EB%B8%8C%20%EC%95%84%EC%9D%B4%EB%B8%8C%20%EC%95%84%ED%8B%B0%EC%8A%A4%ED%8A%B8"
   },
   {
    "rank": 10,
@@ -900,13 +900,13 @@
    "important": false
   },
   {
-   "id": "5aa5e26c00",
-   "brand": "크러쉬",
+   "id": "cfd6b1385e",
+   "brand": "아이유",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[크러쉬] 아이유 6집 작곡·연말 콘서트",
+   "title": "[아이유] 크러쉬, 아이유 6집 작곡·연말 콘서트",
    "date": "2026-12-25",
    "end": "2026-12-27",
    "first_seen": "2026-12-22",
@@ -1251,7 +1251,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 1,
+   "recent_articles": 0,
    "signal": 10,
    "spread": false,
    "score": 40,
@@ -1587,13 +1587,13 @@
    "important": false
   },
   {
-   "id": "ac238f39db",
-   "brand": "키즈",
+   "id": "392c230eaa",
+   "brand": "스트레이",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -2100,13 +2100,13 @@
    "important": false
   },
   {
-   "id": "216777c3f6",
-   "brand": "키라스",
+   "id": "95e390cf76",
+   "brand": "매진",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키라스] 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[매진] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -2135,12 +2135,13 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 85,
+   "score": 105,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건"
+    "기사 3건",
+    "후속 차수"
    ],
    "important": false
   },
