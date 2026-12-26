@@ -1,7 +1,29 @@
 {
- "updated_at": "2026-12-26T19:29:01+09:00",
- "count": 19494,
+ "updated_at": "2026-12-26T20:04:37+09:00",
+ "count": 19495,
  "articles": [
+  {
+   "title": "“요즘 다이어리 누가 쓰냐고요?”…잘 팔리는 다이어리 따로 있다는데",
+   "link": "https://www.mk.co.kr/article/12243273",
+   "published_at": "2026-12-26T20:00:00+09:00",
+   "queries": [
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-26T20:04:37+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'통합 시너지' 속도 내는 대한항공…임직원 화합은 과제로",
+   "link": "https://news.jtbc.co.kr/article/NB12334926?influxDiv=NAVER",
+   "published_at": "2026-12-26T19:48:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-26T20:04:37+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "\"에어팟에 카메라 달린다?\"…AI 투자 아낀 애플, 내년 신제품 승부수",
    "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000098648",
@@ -215570,17 +215592,6 @@
    "collected_at": "2026-12-03T21:51:14+09:00",
    "event_start": null,
    "event_end": "2026-09-19"
-  },
-  {
-   "title": "AG 코리아하우스 ‘뮷즈’ 인기 [백효은기자의 백점만점 나고야]",
-   "link": "https://www.kyeongin.com/article/1771551",
-   "published_at": "2026-09-27T19:56:00+09:00",
-   "queries": [
-    "굿즈 품절 대란"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00",
-   "event_start": null,
-   "event_end": null
   }
  ]
 }
