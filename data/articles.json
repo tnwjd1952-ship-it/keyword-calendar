@@ -1,7 +1,29 @@
 {
- "updated_at": "2026-12-27T00:59:31+09:00",
- "count": 19514,
+ "updated_at": "2026-12-27T01:37:19+09:00",
+ "count": 19516,
  "articles": [
+  {
+   "title": "[뉴스이슈&비즈] 신약개발 AI 시장 5년 새 4배 성장 전망…K바이오에 새...",
+   "link": "http://www.issuenbiz.com/news/articleView.html?idxno=83036",
+   "published_at": "2026-12-27T01:30:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-27T01:37:19+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "아이브(IVE) 앵콜 콘서트 장르 통합 1위…성시경·데이식스 2·3위 [12월 ...",
+   "link": "https://www.econovill.com/news/articleView.html?idxno=761435",
+   "published_at": "2026-12-27T01:18:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-27T01:37:19+09:00",
+   "event_start": "2026-12-18",
+   "event_end": "2026-12-31"
+  },
   {
    "title": "아이브 산타 변신 파트체인지…1월 앙코르 매진",
    "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000098631",

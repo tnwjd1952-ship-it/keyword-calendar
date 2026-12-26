@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T01:01:25+09:00",
+ "updated_at": "2026-12-27T01:39:02+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -53,12 +53,12 @@
   },
   {
    "rank": 6,
-   "keyword": "아시아 아시아 매진",
+   "keyword": "매진 유아 매진",
    "change": "new",
    "diff": 0,
    "articles": 3,
    "link": "https://www.bntnews.co.kr/article/view/bnt202612250090",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%95%84%EC%8B%9C%EC%95%84%20%EC%95%84%EC%8B%9C%EC%95%84%20%EB%A7%A4%EC%A7%84"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20%EC%9C%A0%EC%95%84%20%EB%A7%A4%EC%A7%84"
   },
   {
    "rank": 7,
@@ -71,21 +71,21 @@
   },
   {
    "rank": 8,
-   "keyword": "아이브 아이브 국립경기장",
+   "keyword": "아이브 아이브 아티스트",
    "change": "new",
    "diff": 0,
    "articles": 3,
    "link": "https://www.mk.co.kr/article/12242337",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%95%84%EC%9D%B4%EB%B8%8C%20%EC%95%84%EC%9D%B4%EB%B8%8C%20%EA%B5%AD%EB%A6%BD%EA%B2%BD%EA%B8%B0%EC%9E%A5"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%95%84%EC%9D%B4%EB%B8%8C%20%EC%95%84%EC%9D%B4%EB%B8%8C%20%EC%95%84%ED%8B%B0%EC%8A%A4%ED%8A%B8"
   },
   {
    "rank": 9,
-   "keyword": "아시아 유아 아시아",
-   "change": "same",
+   "keyword": "유아 유아 아시아",
+   "change": "new",
    "diff": 0,
    "articles": 2,
    "link": "https://mhnse.com/news/articleView.html?idxno=1747432",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%95%84%EC%8B%9C%EC%95%84%20%EC%9C%A0%EC%95%84%20%EC%95%84%EC%8B%9C%EC%95%84"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%EC%95%84%20%EC%9C%A0%EC%95%84%20%EC%95%84%EC%8B%9C%EC%95%84"
   },
   {
    "rank": 10,
@@ -750,13 +750,13 @@
    "important": false
   },
   {
-   "id": "ea26eaa77b",
-   "brand": "아시아",
+   "id": "45c9b21cb2",
+   "brand": "유아",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아시아] 유아, 첫 아시아 팬미팅 투어 개최",
+   "title": "[유아] 첫 아시아 팬미팅 투어 개최",
    "date": "2026-12-24",
    "end": null,
    "first_seen": "2026-12-23",
@@ -795,6 +795,11 @@
     "일정 확정",
     "기사 4건"
    ],
+   "trend": {
+    "latest": 0.07,
+    "baseline": 0.06,
+    "ratio": 0.14
+   },
    "important": false
   },
   {
@@ -1319,13 +1324,63 @@
    "important": true
   },
   {
-   "id": "016944c911",
+   "id": "1ebd254e7f",
    "brand": "매진",
+   "ip": null,
+   "round": null,
+   "group": "공연",
+   "category": "공연·티켓",
+   "title": "[매진] 유아, 첫 아시아 팬미팅 매진",
+   "date": "2026-12-30",
+   "end": null,
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 3,
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612250090",
+   "articles": [
+    {
+     "title": "유아, 첫 아시아 단독 팬미팅 서울 공연 매진..예매 10분만에 완판",
+     "link": "http://www.breaknews.com/1264116"
+    },
+    {
+     "title": "유아, 첫 아시아 팬미팅 서울 2회 전석 매진",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309107"
+    },
+    {
+     "title": "유아, 첫 아시아 팬미팅 매진",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612250090"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 3,
+   "signal": 65,
+   "spread": true,
+   "score": 85,
+   "reasons": [
+    "확산",
+    "한정",
+    "일정 확정",
+    "기사 3건"
+   ],
+   "trend": {
+    "latest": 0.05,
+    "baseline": 0.03,
+    "ratio": 0.09
+   },
+   "important": false
+  },
+  {
+   "id": "3c75fee565",
+   "brand": "전석",
    "ip": null,
    "round": 2,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[매진] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
+   "title": "[전석] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
    "date": "2026-12-30",
    "end": null,
    "first_seen": "2026-12-08",
@@ -1362,57 +1417,11 @@
    "recent_articles": 0,
    "signal": 50,
    "spread": true,
-   "score": 102,
+   "score": 82,
    "reasons": [
     "확산",
     "일정 확정",
-    "기사 8건",
-    "후속 차수"
-   ],
-   "important": false
-  },
-  {
-   "id": "f7972d9f9a",
-   "brand": "아시아",
-   "ip": null,
-   "round": null,
-   "group": "공연",
-   "category": "공연·티켓",
-   "title": "[아시아] 유아, 첫 아시아 팬미팅 매진",
-   "date": "2026-12-30",
-   "end": null,
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
-   "limited": "상시",
-   "has_date": true,
-   "article_count": 3,
-   "link": "https://www.bntnews.co.kr/article/view/bnt202612250090",
-   "articles": [
-    {
-     "title": "유아, 첫 아시아 단독 팬미팅 서울 공연 매진..예매 10분만에 완판",
-     "link": "http://www.breaknews.com/1264116"
-    },
-    {
-     "title": "유아, 첫 아시아 팬미팅 서울 2회 전석 매진",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309107"
-    },
-    {
-     "title": "유아, 첫 아시아 팬미팅 매진",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612250090"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 3,
-   "signal": 65,
-   "spread": true,
-   "score": 85,
-   "reasons": [
-    "확산",
-    "한정",
-    "일정 확정",
-    "기사 3건"
+    "기사 8건"
    ],
    "important": false
   },
@@ -1586,13 +1595,13 @@
    "important": false
   },
   {
-   "id": "392c230eaa",
-   "brand": "스트레이",
+   "id": "ac238f39db",
+   "brand": "키즈",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -2053,13 +2062,13 @@
    "important": true
   },
   {
-   "id": "1a3944553b",
-   "brand": "매진",
+   "id": "38f9c97386",
+   "brand": "가오슝",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
+   "title": "[가오슝] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
    "date": "2027-01-13",
    "end": null,
    "first_seen": "2026-12-17",
@@ -2088,13 +2097,12 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 105,
+   "score": 85,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건",
-    "후속 차수"
+    "기사 3건"
    ],
    "important": false
   },
