@@ -1,7 +1,63 @@
 {
- "updated_at": "2026-12-26T18:31:15+09:00",
- "count": 19489,
+ "updated_at": "2026-12-26T19:29:01+09:00",
+ "count": 19494,
  "articles": [
+  {
+   "title": "\"에어팟에 카메라 달린다?\"…AI 투자 아낀 애플, 내년 신제품 승부수",
+   "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000098648",
+   "published_at": "2026-12-26T19:05:00+09:00",
+   "queries": [
+    "애플 신제품 발표",
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-26T19:29:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "블랙핑크 리사, 트리 모자로 장난기 가득 'Perfect timing'",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16310029",
+   "published_at": "2026-12-26T19:04:00+09:00",
+   "queries": [
+    "뷰티 콜라보"
+   ],
+   "collected_at": "2026-12-26T19:29:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "스누피와 함께 한 KT, KCC 꺾고 연패 끊어내… 수원 홈팬들 역시 '노란 ...",
+   "link": "http://www.rookie.co.kr/news/articleView.html?idxno=133284",
+   "published_at": "2026-12-26T18:48:00+09:00",
+   "queries": [
+    "콜라보 출시"
+   ],
+   "collected_at": "2026-12-26T19:29:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "세계 1위 빼앗겼던 사발렌카, 인천서 리바키나 잡고 포효",
+   "link": "https://www.dailian.co.kr/news/view/1732188/?sc=Naver",
+   "published_at": "2026-12-26T18:43:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-26T19:29:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "‘압긍’ 기록한 댄스 액션 아덴, 후속작 공식 발표",
+   "link": "https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1786395",
+   "published_at": "2026-12-26T18:35:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-26T19:29:01+09:00",
+   "event_start": "2026-12-25",
+   "event_end": null
+  },
   {
    "title": "애플, 아이폰20 프로 디자인 차별화하나…차세대 OLED 경쟁 주목",
    "link": "https://www.itdaily.kr/news/articleView.html?idxno=243963",
