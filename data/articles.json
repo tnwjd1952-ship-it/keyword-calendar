@@ -1,7 +1,107 @@
 {
- "updated_at": "2026-12-27T07:00:11+09:00",
- "count": 19536,
+ "updated_at": "2026-12-27T07:35:43+09:00",
+ "count": 19545,
  "articles": [
+  {
+   "title": "세계 1위 꺾은 사발렌카 vs '전 세계 1위 격파' 안드레예바... 우승 상금...",
+   "link": "https://www.starnewskorea.com/sports/2026/12/27/2026122707123743928",
+   "published_at": "2026-12-27T07:32:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-27T07:35:43+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "‘TV는 거거익선’…삼성D 83형 vs LGD 97형, OLED ‘초대형 대전’ 본격...",
+   "link": "https://biz.heraldcorp.com/article/10980175?ref=naver",
+   "published_at": "2026-12-27T07:31:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-27T07:35:43+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"양념 좀 더 주세요\" 했더니 열량 달라져…치킨 영양표시 딜레마",
+   "link": "https://www.news1.kr/industry/distribution/6396842",
+   "published_at": "2026-12-27T07:30:00+09:00",
+   "queries": [
+    "신메뉴 출시"
+   ],
+   "collected_at": "2026-12-27T07:35:43+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "롯데·신세계·현대百, 설 선물 사전예약…최대 60% 할인",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=792822",
+   "published_at": "2026-12-27T07:28:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-27T07:35:43+09:00",
+   "event_start": "2026-12-28",
+   "event_end": null
+  },
+  {
+   "title": "양천구, 무료 세무상담 주1회→주2회 확대 운영",
+   "link": "https://www.m-i.kr/news/articleView.html?idxno=2035420",
+   "published_at": "2026-12-27T07:18:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-27T07:35:43+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "아메리카노 다음은 누룽지·흑임자…카페도 K푸드 '열풍'",
+   "link": "https://www.yna.co.kr/view/AKR20261225064200030?input=1195m",
+   "published_at": "2026-12-27T07:05:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-27T07:35:43+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "이랜드월드 패션, ‘호카’로 뉴발란스 공백 메운다…자체 브랜드도 확...",
+   "link": "https://www.ceoscoredaily.com/page/view/2026122316165935192",
+   "published_at": "2026-12-27T07:02:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "팝업스토어 오픈 예정"
+   ],
+   "collected_at": "2026-12-27T07:35:43+09:00",
+   "event_start": "2027-01-14",
+   "event_end": null
+  },
+  {
+   "title": "현대차, 빈패스트·토요타 이어 베트남 '3위' 굳히기…기아 '톱5' 추격",
+   "link": "https://www.theguru.co.kr/news/article.html?no=111549",
+   "published_at": "2026-12-27T07:02:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-27T07:35:43+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "코나·스포티지·렉스턴 PHEV…중국차 공세 맞설 내년 신차는",
+   "link": "https://www.yna.co.kr/view/AKR20261224116400003?input=1195m",
+   "published_at": "2026-12-27T07:01:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-27T07:35:43+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "[CES 2027] 삼성전자, AI 메모리 전면에…디스플레이·전기는 고객사 확...",
    "link": "http://www.popcornnews.net/news/articleView.html?idxno=144950",
