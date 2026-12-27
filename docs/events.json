@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T01:02:04+09:00",
+ "updated_at": "2026-12-28T02:04:52+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -35,12 +35,12 @@
   },
   {
    "rank": 4,
-   "keyword": "유아 유아 매진",
+   "keyword": "아시아 아시아 매진",
    "change": "new",
    "diff": 0,
    "articles": 3,
    "link": "https://www.bntnews.co.kr/article/view/bnt202612250090",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%EC%95%84%20%EC%9C%A0%EC%95%84%20%EB%A7%A4%EC%A7%84"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%95%84%EC%8B%9C%EC%95%84%20%EC%95%84%EC%8B%9C%EC%95%84%20%EB%A7%A4%EC%A7%84"
   },
   {
    "rank": 5,
@@ -80,12 +80,12 @@
   },
   {
    "rank": 9,
-   "keyword": "롯데백화점 부산본점 이동형",
+   "keyword": "롯데백화점 이동형 팝업",
    "change": "new",
    "diff": 0,
    "articles": 2,
    "link": "https://www.yna.co.kr/view/AKR20261224090600051?input=1195m",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A1%AF%EB%8D%B0%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%B6%80%EC%82%B0%EB%B3%B8%EC%A0%90%20%EC%9D%B4%EB%8F%99%ED%98%95"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A1%AF%EB%8D%B0%EB%B0%B1%ED%99%94%EC%A0%90%20%EC%9D%B4%EB%8F%99%ED%98%95%20%ED%8C%9D%EC%97%85"
   },
   {
    "rank": 10,
@@ -641,13 +641,13 @@
    "important": false
   },
   {
-   "id": "45c9b21cb2",
-   "brand": "유아",
+   "id": "ea26eaa77b",
+   "brand": "아시아",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[유아] 첫 아시아 팬미팅 투어 개최",
+   "title": "[아시아] 유아, 첫 아시아 팬미팅 투어 개최",
    "date": "2026-12-24",
    "end": null,
    "first_seen": "2026-12-23",
@@ -686,6 +686,11 @@
     "일정 확정",
     "기사 4건"
    ],
+   "trend": {
+    "latest": 0.18,
+    "baseline": 0.26,
+    "ratio": 0.37
+   },
    "important": false
   },
   {
@@ -745,13 +750,13 @@
    "important": false
   },
   {
-   "id": "cfd6b1385e",
-   "brand": "아이유",
+   "id": "5aa5e26c00",
+   "brand": "크러쉬",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아이유] 크러쉬, 아이유 6집 작곡·연말 콘서트",
+   "title": "[크러쉬] 아이유 6집 작곡·연말 콘서트",
    "date": "2026-12-25",
    "end": "2026-12-27",
    "first_seen": "2026-12-22",
@@ -1358,13 +1363,13 @@
    "important": false
   },
   {
-   "id": "537a815af7",
-   "brand": "유아",
+   "id": "f7972d9f9a",
+   "brand": "아시아",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[유아] 첫 아시아 팬미팅 매진",
+   "title": "[아시아] 유아, 첫 아시아 팬미팅 매진",
    "date": "2026-12-30",
    "end": null,
    "first_seen": "2026-12-25",
@@ -1400,6 +1405,11 @@
     "일정 확정",
     "기사 3건"
    ],
+   "trend": {
+    "latest": 0.18,
+    "baseline": 0.26,
+    "ratio": 0.37
+   },
    "important": false
   },
   {
@@ -2031,13 +2041,13 @@
    "important": true
   },
   {
-   "id": "38f9c97386",
-   "brand": "가오슝",
+   "id": "1a3944553b",
+   "brand": "매진",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[가오슝] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
+   "title": "[매진] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
    "date": "2027-01-13",
    "end": null,
    "first_seen": "2026-12-17",
@@ -2066,12 +2076,13 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 85,
+   "score": 105,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건"
+    "기사 3건",
+    "후속 차수"
    ],
    "important": false
   },
