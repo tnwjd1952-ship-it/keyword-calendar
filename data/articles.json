@@ -1,7 +1,178 @@
 {
- "updated_at": "2026-12-27T16:48:41+09:00",
- "count": 19775,
+ "updated_at": "2026-12-27T17:38:41+09:00",
+ "count": 19788,
  "articles": [
+  {
+   "title": "창원 합성동 지하상가·통영 중앙시장… 문화 어우러진 특화시장 탈바꿈...",
+   "link": "https://www.busan.com/view/busan/view.php?code=2026122717341209842",
+   "published_at": "2026-12-27T17:36:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-27T17:38:41+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "아이 키우는 부담 함께 나눈다…영주, 부모 휴식형 돌봄 도입",
+   "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095668",
+   "published_at": "2026-12-27T17:34:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-27T17:38:41+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "SK하이닉스, 'HBM4E 8단' 세계 첫 양산…HBM 경쟁 공식 바뀐다",
+   "link": "https://www.etoday.co.kr/news/view/2665501",
+   "published_at": "2026-12-27T17:16:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-27T17:38:41+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "잇섭, 충격적인 피해 사례 고발…\"내 목소리 카피해 AI 광고 제작\"",
+   "link": "https://www.mydaily.co.kr/page/view/2026122717041103795",
+   "published_at": "2026-12-27T17:16:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-27T17:38:41+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "더보이즈 현재 \"무대 중 바지 터져\"…강렬 오프닝 속 깜짝 사고",
+   "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1027118",
+   "published_at": "2026-12-27T17:15:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-27T17:38:41+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "백화점, 28일부터 설 선물 사전예약",
+   "link": "https://www.mk.co.kr/article/12243717",
+   "published_at": "2026-12-27T17:13:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-27T17:38:41+09:00",
+   "event_start": "2026-12-28",
+   "event_end": "2027-01-17"
+  },
+  {
+   "title": "깜짝 한파에 난방가전 수요↑ … 하이마트, 이달 말까지 할인",
+   "link": "https://www.mk.co.kr/article/12243716",
+   "published_at": "2026-12-27T17:13:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-27T17:38:41+09:00",
+   "event_start": "2027-01-11",
+   "event_end": "2027-01-16"
+  },
+  {
+   "title": "기숙사별 핸드크림·색 바뀌는 치약…비욘드·유시몰의 마법",
+   "link": "https://www.sportsseoul.com/news/read/1659000?ref=naver",
+   "published_at": "2026-12-27T17:05:00+09:00",
+   "queries": [
+    "올리브영 한정판",
+    "올리브영 콜라보",
+    "뷰티 한정판 출시",
+    "한정판 콜라보",
+    "LG생활건강 출시",
+    "뷰티 콜라보",
+    "콜라보 출시",
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-27T17:38:41+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "다들 장사 안 된다는데 매출 71% ‘껑충’…알바생 한 명 덕에 ‘돈쭐’...",
+   "link": "https://www.sedaily.com/article/20131315?ref=naver",
+   "published_at": "2026-12-27T17:02:00+09:00",
+   "queries": [
+    "신메뉴 출시"
+   ],
+   "collected_at": "2026-12-27T17:38:41+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[DD 주간브리핑] 제주항공 참사 2주기 맞아 유가족 기억식… AIDC 특별법...",
+   "link": "https://www.ddaily.co.kr/page/view/2026122711292049344",
+   "published_at": "2026-12-27T17:01:00+09:00",
+   "queries": [
+    "스타벅스 굿즈",
+    "협업 굿즈 출시",
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-27T17:38:41+09:00",
+   "event_start": "2026-12-28",
+   "event_end": "2027-01-06"
+  },
+  {
+   "title": "1초에 1100번 화면전환 디스플레이",
+   "link": "https://www.mk.co.kr/article/12243665",
+   "published_at": "2026-12-27T16:56:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-27T17:38:41+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "LG생활건강 비욘드·유시몰, 올리브영서 '해리포터' 에디션 선봬...11월 ...",
+   "link": "https://www.thebigdata.co.kr/view.php?ud=202612271641355279d0a8833aad_23",
+   "published_at": "2026-12-27T16:54:00+09:00",
+   "queries": [
+    "올리브영 한정판",
+    "올리브영 콜라보",
+    "뷰티 한정판 출시",
+    "한정판 콜라보",
+    "LG생활건강 출시",
+    "뷰티 콜라보",
+    "콜라보 출시",
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-27T17:38:41+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성디스플레이, CES서 최대 1100Hz QD-OLED 공개...11월 'OLED' 관심도 1...",
+   "link": "https://www.thebigdata.co.kr/view.php?ud=202612271643527270d0a8833aad_23",
+   "published_at": "2026-12-27T16:50:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-27T17:38:41+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "2026년 충남·대전·세종 10대 뉴스",
+   "link": "https://www.jbnews.com/news/articleView.html?idxno=1518966",
+   "published_at": "2026-12-27T16:50:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-27T17:38:41+09:00",
+   "event_start": "2026-12-23",
+   "event_end": null
+  },
   {
    "title": "[현장&] 떴다가 사라지고 옮겨가고…지형 바뀌는 '팝업공화국'",
    "link": "https://www.ajunews.com/view/20261221162105886",
@@ -218850,17 +219021,6 @@
    "collected_at": "2026-12-03T21:51:14+09:00",
    "event_start": "2026-10-01",
    "event_end": "2026-10-02"
-  },
-  {
-   "title": "\"타지 않고, 냉장 없이, 냄새 없이\"… 소중한습관, 화장품 넘어 첫 식품...",
-   "link": "https://kr.aving.net/news/articleView.html?idxno=1814817",
-   "published_at": "2026-09-28T16:52:00+09:00",
-   "queries": [
-    "화장품 콜라보 출시"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00",
-   "event_start": null,
-   "event_end": null
   }
  ]
 }
