@@ -1,7 +1,122 @@
 {
- "updated_at": "2026-12-27T08:26:47+09:00",
- "count": 19555,
+ "updated_at": "2026-12-27T08:58:18+09:00",
+ "count": 19565,
  "articles": [
+  {
+   "title": "롯데하이마트, 영하권 추위에 난방가전 수요↑···매출 34% 늘어",
+   "link": "https://www.ziksir.com/news/articleView.html?idxno=158520",
+   "published_at": "2026-12-27T08:56:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-27T08:58:18+09:00",
+   "event_start": "2026-12-18",
+   "event_end": "2027-01-23"
+  },
+  {
+   "title": "초당 1100번 화면 바뀐다…삼성디스플레이, CES서 QD-OLED 첫선",
+   "link": "https://www.sentv.co.kr/article/view/sentv202612270005",
+   "published_at": "2026-12-27T08:52:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-27T08:58:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "추위가 깨운 난방가전 시장…롯데하이마트 매출 34% 증가",
+   "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318598",
+   "published_at": "2026-12-27T08:46:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-27T08:58:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "풀리, 모공 케어 글로벌 성장…네오팜, 판테놀 매출 151% 증가",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=792848",
+   "published_at": "2026-12-27T08:40:00+09:00",
+   "queries": [
+    "블랙프라이데이"
+   ],
+   "collected_at": "2026-12-27T08:58:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성디스플레이, 1100Hz QD-OLED 공개…게이밍 넘어 사무용 공략",
+   "link": "https://www.dailian.co.kr/news/view/1732256/?sc=Naver",
+   "published_at": "2026-12-27T08:33:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-27T08:58:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "성심당 ‘딸기시루’ vs 뚜레쥬르 ‘곰인형’…연말 케이크 대세는[이 ...",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01167686645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "published_at": "2026-12-27T08:32:00+09:00",
+   "queries": [
+    "사전 예약 시작",
+    "신메뉴 출시"
+   ],
+   "collected_at": "2026-12-27T08:58:18+09:00",
+   "event_start": "2027-01-23",
+   "event_end": null
+  },
+  {
+   "title": "삼성D, CES 2027서 최대 1천100Hz 고주사율 QD-OLED 공개",
+   "link": "https://www.yna.co.kr/view/AKR20261227009300003?input=1195m",
+   "published_at": "2026-12-27T08:30:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-27T08:58:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "롯데백화점 부산본점 앞에 '코리아그랜드세일' 이동형 팝업",
+   "link": "https://www.fnnews.com/news/202612270824438054",
+   "published_at": "2026-12-27T08:30:00+09:00",
+   "queries": [
+    "연말 세일",
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-27T08:58:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "코나·스포티지 세대교체에 GV70까지…내년 하이브리드 시장 달아오르나",
+   "link": "https://www.gpkorea.com/news/articleView.html?idxno=150001",
+   "published_at": "2026-12-27T08:28:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-27T08:58:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "킴 카다시안 ‘스킴스’ 내년 국내 상륙…한섬 단독 매장",
+   "link": "https://www.sentv.co.kr/article/view/sentv202612270002",
+   "published_at": "2026-12-27T08:26:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "팝업스토어 오픈 예정"
+   ],
+   "collected_at": "2026-12-27T08:58:18+09:00",
+   "event_start": "2027-01-23",
+   "event_end": "2027-03-25"
+  },
   {
    "title": "\"실속부터 초프리미엄까지\"…백화점 4사, 설 선물세트 사전예약 돌입",
    "link": "https://www.socialvalue.kr/news/view/1065568383329148",
