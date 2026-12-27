@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T09:57:36+09:00",
+ "updated_at": "2026-12-27T10:53:26+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -8,90 +8,90 @@
  "trending": [
   {
    "rank": 1,
-   "keyword": "맥도날드 행운버거",
-   "change": "same",
+   "keyword": "올리브영 해리포터 에디션",
+   "change": "new",
    "diff": 0,
-   "articles": 19,
+   "articles": 11,
+   "link": "https://www.medipana.com/news/articleView.html?idxno=425005",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0%20%EC%97%90%EB%94%94%EC%85%98"
+  },
+  {
+   "rank": 2,
+   "keyword": "맥도날드 행운버거",
+   "change": "down",
+   "diff": 1,
+   "articles": 11,
    "link": "https://www.news1.kr/industry/distribution/6397430",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A5%EB%8F%84%EB%82%A0%EB%93%9C%20%ED%96%89%EC%9A%B4%EB%B2%84%EA%B1%B0"
   },
   {
-   "rank": 2,
-   "keyword": "올리브영 휴젤 해리포터",
-   "change": "new",
-   "diff": 0,
-   "articles": 12,
-   "link": "https://www.medipana.com/news/articleView.html?idxno=425005",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%ED%9C%B4%EC%A0%A4%20%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0"
-  },
-  {
    "rank": 3,
    "keyword": "LG생활건강 해리포터",
-   "change": "new",
+   "change": "same",
    "diff": 0,
-   "articles": 5,
+   "articles": 9,
    "link": "http://www.popcornnews.net/news/articleView.html?idxno=145537",
    "search": "https://search.naver.com/search.naver?where=news&query=LG%EC%83%9D%ED%99%9C%EA%B1%B4%EA%B0%95%20%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0"
   },
   {
    "rank": 4,
+   "keyword": "삼성전자 EHS 올인원",
+   "change": "new",
+   "diff": 0,
+   "articles": 7,
+   "link": "http://www.kdfnews.com/news/articleView.html?idxno=192781",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20EHS%20%EC%98%AC%EC%9D%B8%EC%9B%90"
+  },
+  {
+   "rank": 5,
+   "keyword": "삼성전자 QD OLED",
+   "change": "new",
+   "diff": 0,
+   "articles": 4,
+   "link": "https://www.yna.co.kr/view/AKR20261223026900003?input=1195m",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20QD%20OLED"
+  },
+  {
+   "rank": 6,
    "keyword": "하이트진로 하이트진로음료 진로토닉…",
    "change": "down",
-   "diff": 1,
-   "articles": 5,
+   "diff": 2,
+   "articles": 4,
    "link": "https://www.news1.kr/industry/distribution/6397456",
    "search": "https://search.naver.com/search.naver?where=news&query=%ED%95%98%EC%9D%B4%ED%8A%B8%EC%A7%84%EB%A1%9C%20%ED%95%98%EC%9D%B4%ED%8A%B8%EC%A7%84%EB%A1%9C%EC%9D%8C%EB%A3%8C%20%EC%A7%84%EB%A1%9C%ED%86%A0%EB%8B%89%E2%80%A6"
   },
   {
-   "rank": 5,
-   "keyword": "클리오 해리포터 에디션",
-   "change": "down",
-   "diff": 1,
-   "articles": 4,
-   "link": "http://www.beyondpost.co.kr/view.php?ud=20261224102248850546a9e4dd7f_30",
-   "search": "https://search.naver.com/search.naver?where=news&query=%ED%81%B4%EB%A6%AC%EC%98%A4%20%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0%20%EC%97%90%EB%94%94%EC%85%98"
-  },
-  {
-   "rank": 6,
-   "keyword": "아시아 아시아 매진",
+   "rank": 7,
+   "keyword": "유아 유아 아시아",
    "change": "new",
    "diff": 0,
    "articles": 3,
    "link": "https://www.bntnews.co.kr/article/view/bnt202612250090",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%95%84%EC%8B%9C%EC%95%84%20%EC%95%84%EC%8B%9C%EC%95%84%20%EB%A7%A4%EC%A7%84"
-  },
-  {
-   "rank": 7,
-   "keyword": "삼성전자 삼성디스플레이 OLED",
-   "change": "new",
-   "diff": 0,
-   "articles": 3,
-   "link": "https://www.yna.co.kr/view/AKR20261223026900003?input=1195m",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EC%82%BC%EC%84%B1%EB%94%94%EC%8A%A4%ED%94%8C%EB%A0%88%EC%9D%B4%20OLED"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%EC%95%84%20%EC%9C%A0%EC%95%84%20%EC%95%84%EC%8B%9C%EC%95%84"
   },
   {
    "rank": 8,
-   "keyword": "스타벅스 마이 스타 커피",
+   "keyword": "클리오 해리포터 에디션",
    "change": "down",
-   "diff": 1,
+   "diff": 3,
    "articles": 3,
-   "link": "https://www.fnnews.com/news/202612240957486783",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%8A%A4%ED%83%80%EB%B2%85%EC%8A%A4%20%EB%A7%88%EC%9D%B4%20%EC%8A%A4%ED%83%80%20%EC%BB%A4%ED%94%BC"
+   "link": "http://www.beyondpost.co.kr/view.php?ud=20261224102248850546a9e4dd7f_30",
+   "search": "https://search.naver.com/search.naver?where=news&query=%ED%81%B4%EB%A6%AC%EC%98%A4%20%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0%20%EC%97%90%EB%94%94%EC%85%98"
   },
   {
    "rank": 9,
-   "keyword": "아이브 아이브 국립경기장",
-   "change": "down",
-   "diff": 1,
+   "keyword": "아이브 아이브 해외",
+   "change": "new",
+   "diff": 0,
    "articles": 3,
    "link": "https://www.mk.co.kr/article/12242337",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%95%84%EC%9D%B4%EB%B8%8C%20%EC%95%84%EC%9D%B4%EB%B8%8C%20%EA%B5%AD%EB%A6%BD%EA%B2%BD%EA%B8%B0%EC%9E%A5"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%95%84%EC%9D%B4%EB%B8%8C%20%EC%95%84%EC%9D%B4%EB%B8%8C%20%ED%95%B4%EC%99%B8"
   },
   {
    "rank": 10,
    "keyword": "신세계 선물세트 사전예약",
-   "change": "down",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 3,
    "link": "https://www.news1.kr/photos/8281549",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%8B%A0%EC%84%B8%EA%B3%84%20%EC%84%A0%EB%AC%BC%EC%84%B8%ED%8A%B8%20%EC%82%AC%EC%A0%84%EC%98%88%EC%95%BD"
@@ -598,9 +598,17 @@
    "last_seen": "2026-12-27",
    "limited": "상시",
    "has_date": false,
-   "article_count": 8,
+   "article_count": 10,
    "link": "https://www.yna.co.kr/view/AKR20261223026900003?input=1195m",
    "articles": [
+    {
+     "title": "삼성디스플레이, ’1100Hz 초고주사율’ QD-OLED 신제품 공개",
+     "link": "https://biz.chosun.com/it-science/ict/2026/12/27/ECRX7QPAKJHUJBMBSMDBV33WBM/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+    },
+    {
+     "title": "[CES2027] 삼성D, 1100Hz QD-OLED 첫 공개",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=762317"
+    },
     {
      "title": "삼성디스플레이, OLED 모니터 1100Hz 시대 연다…CES 2027서 첫 공개",
      "link": "https://www.joongangenews.com/news/articleView.html?idxno=573616"
@@ -612,35 +620,27 @@
     {
      "title": "삼성디스플레이, QD-OLED 최대 밝기 5200니트 구현…83형도 첫 공개",
      "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196861"
-    },
-    {
-     "title": "삼성디스플레이, ‘CES 2027’서 최대 밝기 5200니트 TV용 QD-OLED 첫 공개",
-     "link": "https://www.mk.co.kr/article/12241127"
-    },
-    {
-     "title": "삼성디스플레이 5200니트급 'TV용 QD-OLED' 첫 공개",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724838"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 3,
+   "recent_articles": 4,
    "signal": 30,
    "spread": false,
-   "score": 72,
+   "score": 75,
    "reasons": [
     "대형 IP·유통",
     "대형 발표회",
     "테크",
-    "기사 8건"
+    "기사 10건"
    ],
    "trend": {
     "latest": 11.46,
     "baseline": 62.26,
     "ratio": 0.18
    },
-   "important": false
+   "important": true
   },
   {
    "id": "01d41961a0",
@@ -675,7 +675,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 3,
+   "recent_articles": 2,
    "signal": 50,
    "spread": false,
    "score": 70,
@@ -733,7 +733,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 2,
+   "recent_articles": 1,
    "signal": 25,
    "spread": false,
    "score": 53,
@@ -750,13 +750,13 @@
    "important": false
   },
   {
-   "id": "ea26eaa77b",
-   "brand": "아시아",
+   "id": "45c9b21cb2",
+   "brand": "유아",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아시아] 유아, 첫 아시아 팬미팅 투어 개최",
+   "title": "[유아] 첫 아시아 팬미팅 투어 개최",
    "date": "2026-12-24",
    "end": null,
    "first_seen": "2026-12-23",
@@ -795,11 +795,6 @@
     "일정 확정",
     "기사 4건"
    ],
-   "trend": {
-    "latest": 0.18,
-    "baseline": 0.26,
-    "ratio": 0.37
-   },
    "important": false
   },
   {
@@ -843,7 +838,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 5,
+   "recent_articles": 4,
    "signal": 15,
    "spread": false,
    "score": 47,
@@ -859,13 +854,13 @@
    "important": false
   },
   {
-   "id": "5aa5e26c00",
-   "brand": "크러쉬",
+   "id": "cfd6b1385e",
+   "brand": "아이유",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[크러쉬] 아이유 6집 작곡·연말 콘서트",
+   "title": "[아이유] 크러쉬, 아이유 6집 작곡·연말 콘서트",
    "date": "2026-12-25",
    "end": "2026-12-27",
    "first_seen": "2026-12-22",
@@ -1207,7 +1202,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 19,
+   "recent_articles": 11,
    "signal": 25,
    "spread": false,
    "score": 65,
@@ -1377,13 +1372,13 @@
    "important": true
   },
   {
-   "id": "f7972d9f9a",
-   "brand": "아시아",
+   "id": "537a815af7",
+   "brand": "유아",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아시아] 유아, 첫 아시아 팬미팅 매진",
+   "title": "[유아] 첫 아시아 팬미팅 매진",
    "date": "2026-12-30",
    "end": null,
    "first_seen": "2026-12-25",
@@ -1419,11 +1414,6 @@
     "일정 확정",
     "기사 3건"
    ],
-   "trend": {
-    "latest": 0.18,
-    "baseline": 0.26,
-    "ratio": 0.37
-   },
    "important": false
   },
   {
@@ -1519,7 +1509,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 12,
+   "recent_articles": 11,
    "signal": 55,
    "spread": false,
    "score": 105,
@@ -1539,64 +1529,59 @@
    "important": true
   },
   {
-   "id": "0c3f0749ac",
-   "brand": "올리브영",
+   "id": "987a581c8e",
+   "brand": "LG생활건강",
    "ip": null,
    "round": null,
    "group": "출시",
    "category": "뷰티",
-   "title": "[올리브영] 해리포터",
+   "title": "[LG생활건강] 해리포터",
    "date": "2026-12-31",
-   "end": "2027-01-31",
-   "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
-   "limited": "기간한정",
+   "end": "2026-12-31",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "limited": "수량한정",
    "has_date": true,
-   "article_count": 9,
-   "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450941",
+   "article_count": 18,
+   "link": "http://www.popcornnews.net/news/articleView.html?idxno=145537",
    "articles": [
     {
-     "title": "CJ올리브영, '해리포터' 협업 상품 230종 선보여…성수에 호그와트 신년...",
-     "link": "https://www.consumernews.co.kr/news/articleView.html?idxno=771246"
+     "title": "LG생활건강, 비욘드·유시몰 '해리포터' 한정판 출시…31일 올리브영서...",
+     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372927"
     },
     {
-     "title": "[SV 유통 단신] 올리브영, 해리포터와 새해 협업…230종 상품 출시 外",
-     "link": "https://www.socialvalue.kr/news/view/1065599941672289"
+     "title": "LG생활건강 해리포터 에디션… 비욘드·유시몰 31일 올리브영 출시",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088616"
     },
     {
-     "title": "\"올리브영에서 만나는 해리포터\"… 글로벌 IP와 새해 첫 컬래버",
-     "link": "http://www.bokuennews.com/news/article.html?no=289168"
+     "title": "\"양치하면 색이 변한다\"…LG생활건강, 해리포터 협업 에디션 출시",
+     "link": "https://www.newsis.com/view/NISX20261227_0003924613"
     },
     {
-     "title": "“마법 같은 초대” CJ올리브영, ‘해리포터’와 새해 첫 컬래버",
-     "link": "https://www.metroseoul.co.kr/article/20261223500513"
+     "title": "LG생활건강, 비욘드·유시몰 '해리포터' 협업 한정판 출시",
+     "link": "https://www.yna.co.kr/view/AKR20261227018800030?input=1195m"
     },
     {
-     "title": "CJ올리브영, 해리포터와 새해 첫 컬래버…50여 브랜드 230종 출시",
-     "link": "http://www.newsdream.kr/news/articleView.html?idxno=125077"
+     "title": "LG생활건강, 해리포터 IP 활용한 비욘드·유시몰 한정판 출시",
+     "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=134620"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 0,
+   "recent_articles": 9,
    "signal": 55,
    "spread": false,
-   "score": 98,
+   "score": 105,
    "reasons": [
     "콜라보",
     "한정",
     "대형 IP·유통",
     "뷰티",
     "일정 확정",
-    "기사 9건"
+    "기사 18건"
    ],
-   "trend": {
-    "latest": 42.06,
-    "baseline": 56.95,
-    "ratio": 0.74
-   },
-   "important": false
+   "important": true
   },
   {
    "id": "81c976b9c4",
@@ -1648,13 +1633,13 @@
    "important": false
   },
   {
-   "id": "ac238f39db",
-   "brand": "키즈",
+   "id": "392c230eaa",
+   "brand": "스트레이",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -2115,13 +2100,13 @@
    "important": true
   },
   {
-   "id": "1a3944553b",
-   "brand": "매진",
+   "id": "38f9c97386",
+   "brand": "가오슝",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
+   "title": "[가오슝] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
    "date": "2027-01-13",
    "end": null,
    "first_seen": "2026-12-17",
@@ -2150,24 +2135,23 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 105,
+   "score": 85,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건",
-    "후속 차수"
+    "기사 3건"
    ],
    "important": false
   },
   {
-   "id": "a75da9c08e",
-   "brand": "말레이시아",
+   "id": "216777c3f6",
+   "brand": "키라스",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[말레이시아] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[키라스] 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",

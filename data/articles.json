@@ -1,7 +1,618 @@
 {
- "updated_at": "2026-12-27T09:55:42+09:00",
- "count": 19602,
+ "updated_at": "2026-12-27T10:51:42+09:00",
+ "count": 19648,
  "articles": [
+  {
+   "title": "삼성디스플레이, 초당 1100번 화면 바꾸는 OLED 모니터 CES 2027서 공개",
+   "link": "https://www.sedaily.com/article/20131243?ref=naver",
+   "published_at": "2026-12-27T10:52:00+09:00",
+   "queries": [
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성디스플레이, ’1100Hz 초고주사율’ QD-OLED 신제품 공개",
+   "link": "https://biz.chosun.com/it-science/ict/2026/12/27/ECRX7QPAKJHUJBMBSMDBV33WBM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "published_at": "2026-12-27T10:51:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"호그와트 마법을 일상에\"…LG생건, 해리포터 한정판 내놓는다",
+   "link": "https://www.apnews.kr/news/articleView.html?idxno=3054618",
+   "published_at": "2026-12-27T10:48:00+09:00",
+   "queries": [
+    "올리브영 한정판",
+    "올리브영 콜라보",
+    "뷰티 한정판 출시",
+    "한정판 콜라보",
+    "LG생활건강 출시",
+    "뷰티 콜라보",
+    "콜라보 출시",
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "하이브리드차 가격 8% 인상…전기차는 1% 인하",
+   "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005992608",
+   "published_at": "2026-12-27T10:48:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "백화점업계, 28일부터 설 선물세트 사전예약 판매",
+   "link": "https://www.khan.co.kr/article/202612271047011",
+   "published_at": "2026-12-27T10:47:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": "2027-01-19",
+   "event_end": null
+  },
+  {
+   "title": "LG생활건강, 비욘드·유시몰 '해리포터' 한정판 출시…31일 올리브영서...",
+   "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372927",
+   "published_at": "2026-12-27T10:46:00+09:00",
+   "queries": [
+    "올리브영 한정판",
+    "올리브영 콜라보",
+    "한정판 콜라보",
+    "LG생활건강 출시",
+    "콜라보 출시"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[CES2027] 삼성D, 1100Hz QD-OLED 첫 공개",
+   "link": "https://www.econovill.com/news/articleView.html?idxno=762317",
+   "published_at": "2026-12-27T10:44:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "서울 양천구, 내년 1월부터 무료 세무상담 주 1회서 2회로 확대 운영",
+   "link": "https://www.dailian.co.kr/news/view/1732283/?sc=Naver",
+   "published_at": "2026-12-27T10:42:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[유통딜리버리] 롯데백화점ㆍ신세계백화점ㆍ현대백화점ㆍ갤러리아백화...",
+   "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612271031473800854",
+   "published_at": "2026-12-27T10:40:00+09:00",
+   "queries": [
+    "사전 예약 시작",
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": "2027-01-19",
+   "event_end": "2027-02-05"
+  },
+  {
+   "title": "LG생활건강 해리포터 에디션… 비욘드·유시몰 31일 올리브영 출시",
+   "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088616",
+   "published_at": "2026-12-27T10:38:00+09:00",
+   "queries": [
+    "올리브영 한정판",
+    "올리브영 콜라보",
+    "뷰티 한정판 출시",
+    "한정판 콜라보",
+    "LG생활건강 출시",
+    "뷰티 콜라보",
+    "콜라보 출시",
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": "2026-12-31",
+   "event_end": "2026-12-31"
+  },
+  {
+   "title": "삼성전자, 'EHS 올인원' 출시…실외기 한 대로 냉난방·온수 해결",
+   "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97504",
+   "published_at": "2026-12-27T10:38:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "영하 6도에 지갑 열렸다…히터 매출 일주일 새 42% 껑충",
+   "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010482",
+   "published_at": "2026-12-27T10:38:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "LG생활건강, 해리포터 세계관 접목 뷰티 협업 제품 선봬",
+   "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065576348664840",
+   "published_at": "2026-12-27T10:34:00+09:00",
+   "queries": [
+    "올리브영 한정판",
+    "뷰티 한정판 출시",
+    "LG생활건강 출시",
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "SK하이닉스, HBM4E 조기 양산…1위 수성전",
+   "link": "http://www.4th.kr/news/articleView.html?idxno=2124971",
+   "published_at": "2026-12-27T10:34:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "수출 버티던 제조업마저 꺾이나…산업연, 내수·수출 동반 부진 전망",
+   "link": "https://www.ajunews.com/view/20261227102814310",
+   "published_at": "2026-12-27T10:34:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "350만대 히트펌프 시장 잡아라⋯삼성·LG, 냉난방 전기화 제품 경쟁적 출...",
+   "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603251",
+   "published_at": "2026-12-27T10:30:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "케이스포돔 다섯 번 채우고 고척돔으로…스트레이 키즈, 국내서도 판 키...",
+   "link": "https://www.sportsseoul.com/news/read/1658900?ref=naver",
+   "published_at": "2026-12-27T10:30:00+09:00",
+   "queries": [
+    "팬미팅 예매",
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "LG생활건강 비욘드·유시몰, '해리포터' 입었다…올리브영서 한정 판매",
+   "link": "https://www.ziksir.com/news/articleView.html?idxno=158528",
+   "published_at": "2026-12-27T10:24:00+09:00",
+   "queries": [
+    "올리브영 한정판",
+    "올리브영 콜라보",
+    "뷰티 한정판 출시",
+    "한정판 콜라보",
+    "LG생활건강 출시",
+    "뷰티 콜라보",
+    "콜라보 출시",
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[2026 결산] 위기와 기회 교차한 유통가…소비 지형이 달라졌다",
+   "link": "https://www.metroseoul.co.kr/article/20261223500955",
+   "published_at": "2026-12-27T10:22:00+09:00",
+   "queries": [
+    "스타벅스 굿즈",
+    "굿즈 오픈런",
+    "협업 굿즈 출시",
+    "해피밀 출시"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 가정용 히트펌프 사업 확대…‘EHS 올인원’ 국내 출시",
+   "link": "https://www.socialvalue.kr/news/view/1065575856068892",
+   "published_at": "2026-12-27T10:20:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성디스플레이, CES서 최대 1100㎐ 고주사율 QD-OLED 공개…‘모니터 한...",
+   "link": "https://www.inthenews.co.kr/news/article.html?no=96411",
+   "published_at": "2026-12-27T10:20:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 에어컨·보일러 하나로…가정용 히트펌프 시장 공략",
+   "link": "https://www.g-enews.com/view.php?ud=202612270943085769112616b072_1",
+   "published_at": "2026-12-27T10:18:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'누룽지·흑임자' 메뉴가 대세…카페부터 식품업계까지 K-푸드 '열풍'",
+   "link": "http://www.yonhapnewstv.co.kr/news/AKR20261227101758laN",
+   "published_at": "2026-12-27T10:18:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "영하권 추위에 히터 매출 42% 뛰었다…난방가전 ‘불티’",
+   "link": "https://www.hankyung.com/article/202612273701i",
+   "published_at": "2026-12-27T10:18:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"양치하면 색이 변한다\"…LG생활건강, 해리포터 협업 에디션 출시",
+   "link": "https://www.newsis.com/view/NISX20261227_0003924613",
+   "published_at": "2026-12-27T10:17:00+09:00",
+   "queries": [
+    "올리브영 한정판",
+    "LG생활건강 출시",
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 에어컨부터 보일러까지 하나로…히트펌프 시장 공략",
+   "link": "https://www.kizmom.com/news/articleView.html?idxno=114911",
+   "published_at": "2026-12-27T10:17:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성디스플레이, '1100Hz 초고주사율' QD-OLED 출격…CES 2027서 신제품 ...",
+   "link": "https://www.newsis.com/view/NISX20261227_0003924645",
+   "published_at": "2026-12-27T10:16:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "LG생활건강, 비욘드·유시몰 '해리포터' 협업 한정판 출시",
+   "link": "https://www.yna.co.kr/view/AKR20261227018800030?input=1195m",
+   "published_at": "2026-12-27T10:13:00+09:00",
+   "queries": [
+    "올리브영 한정판",
+    "LG생활건강 출시",
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "‘2027 쇼! 음악중심 in JAPAN’, 3년 전 인기 넘어서나…1차 선예매 티켓...",
+   "link": "https://isplus.com/article/view/isp202612270024",
+   "published_at": "2026-12-27T10:10:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "아이브 안유진, 백스테이지가 런웨이 되는 마법…과감한 옆트임에 ‘심...",
+   "link": "https://www.sportsworldi.com/newsView/20261227502935",
+   "published_at": "2026-12-27T10:08:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": "2027-01-29",
+   "event_end": null
+  },
+  {
+   "title": "1초에 1100번 화면 바꾼다…삼성디스플레이, CES 2027서 차세대 모니터 ...",
+   "link": "https://www.ajunews.com/view/20261227100028263",
+   "published_at": "2026-12-27T10:06:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 고효율 가정용 히트펌프 시스템 'EHS 올인원' 출시",
+   "link": "https://www.consumernews.co.kr/news/articleView.html?idxno=771395",
+   "published_at": "2026-12-27T10:04:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "버블티 단골과 토스트 알바생이 쏘아 올린 공…외식업계 ‘뜻밖의 특수...",
+   "link": "https://www.ddaily.co.kr/page/view/2026122621025735985",
+   "published_at": "2026-12-27T10:04:00+09:00",
+   "queries": [
+    "신메뉴 출시",
+    "한정 메뉴 출시",
+    "커피 신메뉴"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "로서울, 日이세탄백화점 홀리데이 팝업스토어 성료...현지 오프라인 접...",
+   "link": "https://www.lawissue.co.kr/view.php?ud=2026122410174497579aeda69934_12",
+   "published_at": "2026-12-27T10:02:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "팝업스토어 오픈 예정"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": "2026-12-16",
+   "event_end": "2027-01-22"
+  },
+  {
+   "title": "삼성전자, 실외기 한 대로 냉방·난방·온수까지…‘EHS 올인원’ 출시",
+   "link": "https://www.etoday.co.kr/news/view/2665453",
+   "published_at": "2026-12-27T10:02:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 히트펌프 신제품 ‘EHS 올인원’ 국내 출시",
+   "link": "https://www.viva100.com/article/20261227500129",
+   "published_at": "2026-12-27T10:02:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[똑똑한소비] 롯데백화점, 신세계백화점, 현대백화점, 갤러리아백화점...",
+   "link": "https://www.ekn.kr/web/view.php?key=20261227029368399",
+   "published_at": "2026-12-27T10:00:00+09:00",
+   "queries": [
+    "올리브영 한정판",
+    "뷰티 한정판 출시",
+    "LG생활건강 출시",
+    "명품 뷰티 한정판",
+    "올리브영 단독 출시",
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "로서울, 일본 현지 고객층 확대…주요 백화점 팝업 통해 브랜드 입지 강...",
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3792010",
+   "published_at": "2026-12-27T10:00:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "팝업스토어 오픈 예정"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": "2026-12-16",
+   "event_end": "2027-01-22"
+  },
+  {
+   "title": "에어컨·보일러 하나로 묶었다···삼성전자, 가정용 보일러 시장 공략...",
+   "link": "https://www.seoulfn.com/news/articleView.html?idxno=646890",
+   "published_at": "2026-12-27T10:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"실외기 한 대로 사계절 냉난방\"…삼성전자, EHS 올인원 국내 출시",
+   "link": "http://www.kdfnews.com/news/articleView.html?idxno=192781",
+   "published_at": "2026-12-27T10:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 냉방·난방·급탕 통합 히트펌프 국내 출시",
+   "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318608",
+   "published_at": "2026-12-27T10:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 에어컨·보일러 기능 하나로…가정용 히트펌프 'EHS 올인원' 국...",
+   "link": "http://www.econonews.co.kr/news/articleView.html?idxno=449262",
+   "published_at": "2026-12-27T10:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 냉방·바닥 난방·온수 통합한 'EHS 올인원' 국내 출시",
+   "link": "https://www.press9.kr/news/articleView.html?idxno=91030",
+   "published_at": "2026-12-27T10:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"실외기 하나로 냉방·난방·급탕 통합\"…삼성전자, 고효율 히트펌프 냉...",
+   "link": "http://www.popcornnews.net/news/articleView.html?idxno=145527",
+   "published_at": "2026-12-27T10:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, ‘EHS 올인원’ 국내 출시…실외기 한 대로 냉난방·급탕 해결",
+   "link": "https://view.asiae.co.kr/article/2026122710004371048",
+   "published_at": "2026-12-27T10:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "실외기 한대로 사계절 냉난방·급탕 '끝'…삼성전자 'EHS 올인원' 국내 ...",
+   "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98940",
+   "published_at": "2026-12-27T10:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "에어컨·보일러 하나로…냉방 폐열로 온수 만든다",
+   "link": "http://www.4th.kr/news/articleView.html?idxno=2124966",
+   "published_at": "2026-12-27T10:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 냉방·난방·온수 하나로…'EHS 올인원' 국내 출시",
+   "link": "https://www.gpkorea.com/news/articleView.html?idxno=150000",
+   "published_at": "2026-12-27T10:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 실외기 한 대로 사계절 냉난방·급탕 히트펌프 출시",
+   "link": "https://www.busan.com/view/busan/view.php?code=2026122709183758870",
+   "published_at": "2026-12-27T10:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "새해 제조업 경기 전망 '흐림'⋯내수·수출 동반 위축",
+   "link": "https://www.etoday.co.kr/news/view/2665458",
+   "published_at": "2026-12-27T10:00:00+09:00",
+   "queries": [
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "새해마다 흥행 저력 과시한 '니케'…신년 방송에 쏠리는 눈",
+   "link": "https://sports.hankooki.com/news/articleView.html?idxno=6945784",
+   "published_at": "2026-12-27T10:00:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "KB 페이(KB Pay) '리브메이트', 12월 27일 일요일 자 '오늘의 퀴즈' 정답...",
    "link": "http://www.bizwnews.com/news/articleView.html?idxno=156457",
@@ -216769,61 +217380,6 @@
    "collected_at": "2026-12-03T21:51:14+09:00",
    "event_start": null,
    "event_end": null
-  },
-  {
-   "title": "넷마블 '쿵야 레스토랑즈'-성균관대 축제 첫 콜라보 진행한다",
-   "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=3569",
-   "published_at": "2026-09-28T10:48:00+09:00",
-   "queries": [
-    "미피 콜라보"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00",
-   "event_start": "2026-10-01",
-   "event_end": null
-  },
-  {
-   "title": "\"대학생 접점 확대\"…넷마블 '쿵야 레스토랑즈', 성균관대 축제와 첫 캐...",
-   "link": "https://www.youthdaily.co.kr/news/article.html?no=227649",
-   "published_at": "2026-09-28T10:42:00+09:00",
-   "queries": [
-    "미피 콜라보"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00",
-   "event_start": null,
-   "event_end": null
-  },
-  {
-   "title": "넷마블 '쿵야 레스토랑즈', 성균관대 축제 첫 캐릭터 협업…한정 굿즈·...",
-   "link": "https://www.cbci.co.kr/news/articleView.html?idxno=610323",
-   "published_at": "2026-09-28T10:38:00+09:00",
-   "queries": [
-    "미피 콜라보"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00",
-   "event_start": null,
-   "event_end": null
-  },
-  {
-   "title": "넷마블 '쿵야 레스토랑즈', 성균관대 축제와 첫 캐릭터 IP 콜라보",
-   "link": "https://www.gokorea.kr/news/articleView.html?idxno=879799",
-   "published_at": "2026-09-28T10:30:00+09:00",
-   "queries": [
-    "미피 콜라보"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00",
-   "event_start": "2026-10-01",
-   "event_end": "2026-10-02"
-  },
-  {
-   "title": "\"추석 특수 이어 10월 황금연휴 잡는다\"...백화점 3사, 가을 정기 세일 ...",
-   "link": "https://www.techm.kr/news/articleView.html?idxno=155602",
-   "published_at": "2026-09-28T10:28:00+09:00",
-   "queries": [
-    "굿즈 품절 대란"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00",
-   "event_start": null,
-   "event_end": "2026-09-19"
   }
  ]
 }
