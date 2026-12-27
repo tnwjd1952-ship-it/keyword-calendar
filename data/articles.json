@@ -1,15 +1,283 @@
 {
- "updated_at": "2026-12-27T10:51:42+09:00",
- "count": 19648,
+ "updated_at": "2026-12-27T11:42:54+09:00",
+ "count": 19667,
  "articles": [
+  {
+   "title": "[뷰티톡톡] LG생활건강",
+   "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612271129223680866",
+   "published_at": "2026-12-27T11:40:00+09:00",
+   "queries": [
+    "올리브영 한정판",
+    "올리브영 콜라보",
+    "뷰티 한정판 출시",
+    "한정판 콜라보",
+    "LG생활건강 출시",
+    "뷰티 콜라보",
+    "콜라보 출시"
+   ],
+   "collected_at": "2026-12-27T11:42:54+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "양천구, 내년 1월부터 구청 무료법률상담실의 세무상담을 기존 주 1회에...",
+   "link": "https://www.cnbizm.com/news/articleView.html?idxno=326085",
+   "published_at": "2026-12-27T11:40:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-27T11:42:54+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "양천구 무료 세무상담 주 2회로…내년부터 수요일 오전 추가",
+   "link": "https://view.asiae.co.kr/article/2026122711395374976",
+   "published_at": "2026-12-27T11:39:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-27T11:42:54+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "인터넷 방송에 휴머노이드가 왜?…SOOP의 피지컬 AI 도전",
+   "link": "https://byline.network/?p=9004111222633436",
+   "published_at": "2026-12-27T11:38:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-27T11:42:54+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "부산 서면, 외국인 관광객 잡는다…롯데 부산본점 '코리아그랜드세일' ...",
+   "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=92298",
+   "published_at": "2026-12-27T11:38:00+09:00",
+   "queries": [
+    "연말 세일",
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-27T11:42:54+09:00",
+   "event_start": "2026-12-28",
+   "event_end": "2026-12-31"
+  },
+  {
+   "title": "호떡·핫도그·고구마값 줄줄이 올랐다…겨울 간식도 ‘물가 한파’ [정...",
+   "link": "https://www.hankyung.com/article/202612273798i",
+   "published_at": "2026-12-27T11:38:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-27T11:42:54+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "캐시워크 돈버는퀴즈 정답 12월 27일, 소이비랩 저당두유 437원 빈칸은?",
+   "link": "https://www.wikitree.co.kr/articles/1186686",
+   "published_at": "2026-12-27T11:36:00+09:00",
+   "queries": [
+    "연말 세일"
+   ],
+   "collected_at": "2026-12-27T11:42:54+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "中 자동차 공세… 국내·수입차, 내년 EV·HEV 신차로 ‘맞불’",
+   "link": "https://m.skyedaily.com/news_view.html?ID=316790",
+   "published_at": "2026-12-27T11:32:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-27T11:42:54+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "대웅제약, 1980년대 우루사 패키지 재현한 한정판 출시 … 당일 주문 마...",
+   "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=94460",
+   "published_at": "2026-12-27T11:30:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-27T11:42:54+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[Tech Insight] IDE에 게임엔진까지..\"우리가 알던 소프트웨어의 종말\"",
+   "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725511",
+   "published_at": "2026-12-27T11:26:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-27T11:42:54+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "백화점 4사, 28일부터 설 선물 예약 판매…소포장 한우부터 F1 투어까지",
+   "link": "https://www.ajunews.com/view/20261227102833314",
+   "published_at": "2026-12-27T11:20:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-27T11:42:54+09:00",
+   "event_start": "2026-12-28",
+   "event_end": null
+  },
+  {
+   "title": "삼성D, CES서 1초에 화면 1100번 갱신하는 QD-OLED 공개",
+   "link": "http://www.inews24.com/view/9992224",
+   "published_at": "2026-12-27T11:16:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-27T11:42:54+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "에어컨·보일러를 하나로…삼성전자, 'EHS 올인원' 국내 출시",
+   "link": "https://www.apnews.kr/news/articleView.html?idxno=3054621",
+   "published_at": "2026-12-27T11:14:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-27T11:42:54+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "백화점 4사, 2027 설 선물 세트 판매 시작",
+   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099468",
+   "published_at": "2026-12-27T11:14:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-27T11:42:54+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "설 선물 사전예약, 할인보다 '차별화'…롯데 최대 할인율 70→50%",
+   "link": "https://www.news1.kr/industry/distribution/6399311",
+   "published_at": "2026-12-27T11:13:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-27T11:42:54+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성디스플레이, CES 2027서 1100Hz QD-OLED 공개",
+   "link": "https://www.ddaily.co.kr/page/view/2026122710340921678",
+   "published_at": "2026-12-27T11:03:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-27T11:42:54+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[유통 브리프] LG생활건강, 롯데하이마트, NS홈쇼핑, 구다이글로벌",
+   "link": "https://www.econovill.com/news/articleView.html?idxno=762323",
+   "published_at": "2026-12-27T11:02:00+09:00",
+   "queries": [
+    "올리브영 한정판",
+    "뷰티 한정판 출시",
+    "LG생활건강 출시",
+    "올리브영 단독 출시",
+    "컬래버 한정판"
+   ],
+   "collected_at": "2026-12-27T11:42:54+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "비싸진 하이브리드차, 몸값 낮춘 전기차... 전기차 판매 75.6% 급증",
+   "link": "https://www.sportsworldi.com/newsView/20261227503717",
+   "published_at": "2026-12-27T11:02:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-27T11:42:54+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "이재용, 새해 첫 주말부터 사장단 소집…AIㆍ휴머노이드 신사업 논의",
+   "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612271032068350855",
+   "published_at": "2026-12-27T11:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-27T11:42:54+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "가격 올린 하이브리드차 판매 줄어 가격 경쟁하는 전기차는 판매 급증",
+   "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=368074",
+   "published_at": "2026-12-27T11:00:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-27T11:42:54+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "에스파부터 이영지까지…아이쇼스피드 내한에 K팝 스타 총출동",
+   "link": "https://www.tenasia.co.kr/article/2026122736544",
+   "published_at": "2026-12-27T11:00:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-27T11:42:54+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "백화점업계, 설 선물세트 사전예약 돌입…실속형부터 프리미엄까지",
+   "link": "https://www.metroseoul.co.kr/article/20261227500072",
+   "published_at": "2026-12-27T10:58:00+09:00",
+   "queries": [
+    "사전 예약 시작",
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-27T11:42:54+09:00",
+   "event_start": "2027-01-19",
+   "event_end": null
+  },
   {
    "title": "삼성디스플레이, 초당 1100번 화면 바꾸는 OLED 모니터 CES 2027서 공개",
    "link": "https://www.sedaily.com/article/20131243?ref=naver",
    "published_at": "2026-12-27T10:52:00+09:00",
    "queries": [
-    "신제품 출시 예정"
+    "신제품 출시 예정",
+    "삼성 신제품 공개"
    ],
    "collected_at": "2026-12-27T10:51:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 실외기 한 대로 냉방·난방·온수 해결 … 가정용 히트펌프 ...",
+   "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=94456",
+   "published_at": "2026-12-27T10:52:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-27T11:42:54+09:00",
    "event_start": null,
    "event_end": null
   },
@@ -1576,6 +1844,20 @@
     "쇼핑 축제"
    ],
    "collected_at": "2026-12-27T06:04:10+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[산업소식] HD현대중공업, 문화나눔 지원 확대…보훈가족·소방공무원까...",
+   "link": "http://www.4th.kr/news/articleView.html?idxno=2124914",
+   "published_at": "2026-12-27T06:00:00+09:00",
+   "queries": [
+    "올리브영 한정판",
+    "LG생활건강 출시",
+    "올리브영 단독 출시",
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-27T11:42:54+09:00",
    "event_start": null,
    "event_end": null
   },
@@ -217319,61 +217601,6 @@
    "title": "넷마블 자회사 엠엔비 ‘쿵야 레스토랑즈’, 성균관대 축제 ‘에스카라...",
    "link": "https://www.mk.co.kr/article/12162560",
    "published_at": "2026-09-28T12:03:00+09:00",
-   "queries": [
-    "미피 콜라보"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00",
-   "event_start": null,
-   "event_end": null
-  },
-  {
-   "title": "넷마블 ‘쿵야 레스토랑즈’, 성균관대 축제 에스카라와 첫 협업",
-   "link": "https://www.seoultimes.news/news/article.html?no=2000100292",
-   "published_at": "2026-09-28T11:41:00+09:00",
-   "queries": [
-    "미피 콜라보"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00",
-   "event_start": null,
-   "event_end": null
-  },
-  {
-   "title": "넷마블 쿵야, 성균관대 축제 '에스카라'와 첫 캐릭터 협업",
-   "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=711201",
-   "published_at": "2026-09-28T11:12:00+09:00",
-   "queries": [
-    "미피 콜라보"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00",
-   "event_start": "2026-10-01",
-   "event_end": null
-  },
-  {
-   "title": "[게임스테이션] '아레' 업뎃·'도깨비~' 캐랙터명 선점 마감·MALIGNANT 'SW...",
-   "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=854909",
-   "published_at": "2026-09-28T11:08:00+09:00",
-   "queries": [
-    "미피 콜라보"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00",
-   "event_start": null,
-   "event_end": null
-  },
-  {
-   "title": "넷마블 '쿵야 레스토랑즈' 성균관대 축제 첫 협업",
-   "link": "https://www.econovill.com/news/articleView.html?idxno=752013",
-   "published_at": "2026-09-28T11:00:00+09:00",
-   "queries": [
-    "미피 콜라보"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00",
-   "event_start": "2026-10-01",
-   "event_end": "2026-10-02"
-  },
-  {
-   "title": "넷마블 '쿵야 레스토랑즈', 성균관대 축제 첫 공식 캐릭터 콜라보 나선...",
-   "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=64949",
-   "published_at": "2026-09-28T11:00:00+09:00",
    "queries": [
     "미피 콜라보"
    ],
