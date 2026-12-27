@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T21:03:37+09:00",
+ "updated_at": "2026-12-27T22:25:35+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -35,12 +35,12 @@
   },
   {
    "rank": 4,
-   "keyword": "매진 아시아 매진",
+   "keyword": "아시아 유아 아시아",
    "change": "new",
    "diff": 0,
    "articles": 3,
    "link": "https://www.bntnews.co.kr/article/view/bnt202612250090",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20%EC%95%84%EC%8B%9C%EC%95%84%20%EB%A7%A4%EC%A7%84"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%95%84%EC%8B%9C%EC%95%84%20%EC%9C%A0%EC%95%84%20%EC%95%84%EC%8B%9C%EC%95%84"
   },
   {
    "rank": 5,
@@ -62,21 +62,21 @@
   },
   {
    "rank": 7,
-   "keyword": "롯데백화점 부산본점 이동형",
-   "change": "same",
+   "keyword": "올리브영 해리포터 콜라보 에디션",
+   "change": "new",
    "diff": 0,
    "articles": 2,
-   "link": "https://www.yna.co.kr/view/AKR20261224090600051?input=1195m",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A1%AF%EB%8D%B0%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%B6%80%EC%82%B0%EB%B3%B8%EC%A0%90%20%EC%9D%B4%EB%8F%99%ED%98%95"
+   "link": "https://www.medipana.com/news/articleView.html?idxno=425005",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0%20%EC%BD%9C%EB%9D%BC%EB%B3%B4%20%EC%97%90%EB%94%94%EC%85%98"
   },
   {
    "rank": 8,
-   "keyword": "올리브영 휴젤 해리포터",
+   "keyword": "롯데백화점 앞에 이동형",
    "change": "new",
    "diff": 0,
-   "articles": 1,
-   "link": "https://www.medipana.com/news/articleView.html?idxno=425005",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%ED%9C%B4%EC%A0%A4%20%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0"
+   "articles": 2,
+   "link": "https://www.yna.co.kr/view/AKR20261224090600051?input=1195m",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A1%AF%EB%8D%B0%EB%B0%B1%ED%99%94%EC%A0%90%20%EC%95%9E%EC%97%90%20%EC%9D%B4%EB%8F%99%ED%98%95"
   },
   {
    "rank": 9,
@@ -859,13 +859,13 @@
    "important": false
   },
   {
-   "id": "cfd6b1385e",
-   "brand": "아이유",
+   "id": "5aa5e26c00",
+   "brand": "크러쉬",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아이유] 크러쉬, 아이유 6집 작곡·연말 콘서트",
+   "title": "[크러쉬] 아이유 6집 작곡·연말 콘서트",
    "date": "2026-12-25",
    "end": "2026-12-27",
    "first_seen": "2026-12-22",
@@ -1425,13 +1425,63 @@
    "important": true
   },
   {
-   "id": "016944c911",
-   "brand": "매진",
+   "id": "f7972d9f9a",
+   "brand": "아시아",
+   "ip": null,
+   "round": null,
+   "group": "공연",
+   "category": "공연·티켓",
+   "title": "[아시아] 유아, 첫 아시아 팬미팅 매진",
+   "date": "2026-12-30",
+   "end": null,
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 3,
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612250090",
+   "articles": [
+    {
+     "title": "유아, 첫 아시아 단독 팬미팅 서울 공연 매진..예매 10분만에 완판",
+     "link": "http://www.breaknews.com/1264116"
+    },
+    {
+     "title": "유아, 첫 아시아 팬미팅 서울 2회 전석 매진",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309107"
+    },
+    {
+     "title": "유아, 첫 아시아 팬미팅 매진",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612250090"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 3,
+   "signal": 65,
+   "spread": true,
+   "score": 85,
+   "reasons": [
+    "확산",
+    "한정",
+    "일정 확정",
+    "기사 3건"
+   ],
+   "trend": {
+    "latest": 0.18,
+    "baseline": 0.26,
+    "ratio": 0.37
+   },
+   "important": false
+  },
+  {
+   "id": "3c75fee565",
+   "brand": "전석",
    "ip": null,
    "round": 2,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[매진] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
+   "title": "[전석] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
    "date": "2026-12-30",
    "end": null,
    "first_seen": "2026-12-08",
@@ -1468,63 +1518,11 @@
    "recent_articles": 0,
    "signal": 50,
    "spread": true,
-   "score": 102,
+   "score": 82,
    "reasons": [
     "확산",
     "일정 확정",
-    "기사 8건",
-    "후속 차수"
-   ],
-   "important": false
-  },
-  {
-   "id": "c9380763a7",
-   "brand": "적발",
-   "ip": null,
-   "round": 1,
-   "group": "공연",
-   "category": "공연·티켓",
-   "title": "[적발] 사전 안내 없이 강제 취소",
-   "date": "2026-12-30",
-   "end": null,
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "limited": "상시",
-   "has_date": true,
-   "article_count": 7,
-   "link": "https://www.mk.co.kr/article/12239281",
-   "articles": [
-    {
-     "title": "변우석 팬미팅 티켓 부정 거래 적발…소속사 \"강제 취소\" [공식]",
-     "link": "http://www.stoo.com/article.php?aid=110466954085"
-    },
-    {
-     "title": "변우석 팬미팅, 부정 예매 적발… 해당 티켓 취소 조치",
-     "link": "https://www.hankookilbo.com/news/article/A2026122117540005012?did=NA"
-    },
-    {
-     "title": "변우석 팬미팅서 불법 거래 한 팬들 적발… 소속사 측 “강제 취소” [...",
-     "link": "https://isplus.com/article/view/isp202612210146"
-    },
-    {
-     "title": "변우석 측, 팬미팅 부정 거래 적발.. \"티켓 취소하고 판매석 전환\"",
-     "link": "https://www.tvreport.co.kr/star/article/1100306/"
-    },
-    {
-     "title": "변우석 팬미팅 부정 예매 적발…소속사 \"사전 안내 없이 강제 취소\" [공...",
-     "link": "https://mhnse.com/news/articleView.html?idxno=1744474"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 10,
-   "spread": false,
-   "score": 40,
-   "reasons": [
-    "일정 확정",
-    "기사 7건"
+    "기사 8건"
    ],
    "important": false
   },
@@ -1584,22 +1582,26 @@
    "important": true
   },
   {
-   "id": "e5ecb84644",
+   "id": "311a41fff8",
    "brand": "올리브영",
    "ip": null,
    "round": null,
    "group": "출시",
    "category": "뷰티",
-   "title": "[올리브영] 해리포터 에디션",
+   "title": "[올리브영] 해리포터 콜라보 에디션",
    "date": "2026-12-31",
    "end": null,
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-27",
    "limited": "수량한정",
    "has_date": true,
-   "article_count": 23,
+   "article_count": 24,
    "link": "https://www.medipana.com/news/articleView.html?idxno=425005",
    "articles": [
+    {
+     "title": "휴젤 웰라쥬, 올리브영과 '해리포터 콜라보 에디션' 스킨케어 4종 선봬",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=217370"
+    },
     {
      "title": "휴젤 웰라쥬, 올리브영 손잡고 '해리포터 협업 에디션' 선봬",
      "link": "http://www.bizwnews.com/news/articleView.html?idxno=156495"
@@ -1615,16 +1617,12 @@
     {
      "title": "휴젤 웰라쥬, '해리포터' 패트로누스 에디션 공개…올리브영 단독 출시",
      "link": "https://www.cnbnews.com/news/articleView.html?idxno=1030257"
-    },
-    {
-     "title": "토르홉, 해리포터 한정판 에디션 2종 출시...31일 올리브영 론칭",
-     "link": "https://economist.co.kr/article/view/ecn202612240031"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 1,
+   "recent_articles": 2,
    "signal": 55,
    "spread": false,
    "score": 105,
@@ -1634,7 +1632,7 @@
     "대형 IP·유통",
     "뷰티",
     "일정 확정",
-    "기사 23건"
+    "기사 24건"
    ],
    "trend": {
     "latest": 42.06,
@@ -2203,13 +2201,13 @@
    "important": false
   },
   {
-   "id": "95e390cf76",
-   "brand": "매진",
+   "id": "a75da9c08e",
+   "brand": "말레이시아",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[말레이시아] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -2238,13 +2236,12 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 105,
+   "score": 85,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건",
-    "후속 차수"
+    "기사 3건"
    ],
    "important": false
   },
