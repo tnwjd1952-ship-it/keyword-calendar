@@ -1,7 +1,118 @@
 {
- "updated_at": "2026-12-28T00:00:30+09:00",
- "count": 19846,
+ "updated_at": "2026-12-28T01:00:12+09:00",
+ "count": 19856,
  "articles": [
+  {
+   "title": "[한 컷 만화로 보는 오늘의 띠별 운세] 2026년 12월 28일 월요일... 한 해...",
+   "link": "https://www.joongdo.co.kr/web/view.php?key=20261228010005282",
+   "published_at": "2026-12-28T01:00:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-28T01:00:12+09:00",
+   "event_start": "2026-12-28",
+   "event_end": null
+  },
+  {
+   "title": "이삭토스트, 이순채 효과 신드롬",
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612280008",
+   "published_at": "2026-12-28T00:48:00+09:00",
+   "queries": [
+    "신메뉴 출시"
+   ],
+   "collected_at": "2026-12-28T01:00:12+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "백화점 설 선물세트 사전예약 “최대 60% 할인”",
+   "link": "https://www.donga.com/news/Economy/article/all/20261227/135272754/2",
+   "published_at": "2026-12-28T00:32:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-28T01:00:12+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "국순당, 방한 외국인에 K-전통주 알려",
+   "link": "https://www.kwnews.co.kr/article/20261224500737",
+   "published_at": "2026-12-28T00:08:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-28T01:00:12+09:00",
+   "event_start": "2027-01-23",
+   "event_end": "2027-02-13"
+  },
+  {
+   "title": "삼성전자, ‘EHS 올인원’ 출시..고효율 히트펌프 냉난방시스템 차별화",
+   "link": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63560",
+   "published_at": "2026-12-28T00:06:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-28T01:00:12+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "스마트폰 다음은 AI 안경…2027년 마이크로LED 시장 열린다",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518004",
+   "published_at": "2026-12-28T00:06:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-28T01:00:12+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "바이오하자드 거장 미카미 신지의 귀환…시프트업 기업가치 바꿀까",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518023",
+   "published_at": "2026-12-28T00:06:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-28T01:00:12+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "K뷰티 수출 호황에 원료기업도 날았다…제이투케이바이오 실적 급증",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517961",
+   "published_at": "2026-12-28T00:06:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-28T01:00:12+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[기자수첩] 현대차, ‘달콤한 옵션의 추억’ 잊으라",
+   "link": "https://www.fntimes.com/html/view.php?ud=20261224220501536dd55077bc2_18",
+   "published_at": "2026-12-28T00:02:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-28T01:00:12+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[2026 관광 결산] 단종 만나러 영월로, 부캉이 보러 부산으로…외국인 ...",
+   "link": "https://www.ajunews.com/view/20261224081126312",
+   "published_at": "2026-12-28T00:02:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-28T01:00:12+09:00",
+   "event_start": "2027-01-21",
+   "event_end": null
+  },
   {
    "title": "대학생 21명과 함께 채운 수원FC 2026시즌…호베네스 18기, 경기장 안팎...",
    "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=701575",
