@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T03:41:27+09:00",
- "count": 19860,
+ "updated_at": "2026-12-28T04:32:45+09:00",
+ "count": 19862,
  "articles": [
   {
    "title": "[한국차 유럽 경쟁력의 이면②] 기아, 유럽 판매 증가분 92%가 EU에 쏠렸...",
@@ -3343,6 +3343,18 @@
     "신제품 출시 예정"
    ],
    "collected_at": "2026-12-27T09:55:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "1초에 화면 1100번 갱신…삼성D, 초고주사율 QD-OLED 공개",
+   "link": "https://www.mt.co.kr/industry/2026/12/28/2026122709111939943",
+   "published_at": "2026-12-27T09:41:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-28T04:32:45+09:00",
    "event_start": null,
    "event_end": null
   },
@@ -8433,6 +8445,17 @@
     "티켓 오픈"
    ],
    "collected_at": "2026-12-25T06:30:26+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[단독]\"없어서 못 먹어\" 사람들 줄 세우더니...트렌드 전쟁 승자는 두쫀...",
+   "link": "https://www.mt.co.kr/living/2026/12/28/2026122114124726668",
+   "published_at": "2026-12-25T06:00:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-28T04:32:45+09:00",
    "event_start": null,
    "event_end": null
   },
