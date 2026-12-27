@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T05:30:28+09:00",
+ "updated_at": "2026-12-28T06:07:40+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -36,7 +36,7 @@
   {
    "rank": 4,
    "keyword": "아시아 유아 아시아",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 3,
    "link": "https://www.bntnews.co.kr/article/view/bnt202612250090",
@@ -53,12 +53,12 @@
   },
   {
    "rank": 6,
-   "keyword": "in 2027 쇼! 음악중심…",
+   "keyword": "JAPAN 2027 쇼! 음악중심…",
    "change": "new",
    "diff": 0,
    "articles": 3,
    "link": "http://enews.imbc.com/News/RetrieveNewsInfo/529410",
-   "search": "https://search.naver.com/search.naver?where=news&query=in%202027%20%EC%87%BC%21%20%EC%9D%8C%EC%95%85%EC%A4%91%EC%8B%AC%E2%80%A6"
+   "search": "https://search.naver.com/search.naver?where=news&query=JAPAN%202027%20%EC%87%BC%21%20%EC%9D%8C%EC%95%85%EC%A4%91%EC%8B%AC%E2%80%A6"
   },
   {
    "rank": 7,
@@ -80,12 +80,12 @@
   },
   {
    "rank": 9,
-   "keyword": "롯데백화점 앞에 팝업",
+   "keyword": "롯데백화점 부산본점 이동형",
    "change": "new",
    "diff": 0,
    "articles": 2,
    "link": "https://www.yna.co.kr/view/AKR20261224090600051?input=1195m",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A1%AF%EB%8D%B0%EB%B0%B1%ED%99%94%EC%A0%90%20%EC%95%9E%EC%97%90%20%ED%8C%9D%EC%97%85"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A1%AF%EB%8D%B0%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%B6%80%EC%82%B0%EB%B3%B8%EC%A0%90%20%EC%9D%B4%EB%8F%99%ED%98%95"
   },
   {
    "rank": 10,
@@ -793,13 +793,13 @@
    "important": false
   },
   {
-   "id": "b02dd04a84",
-   "brand": "크리스마스",
+   "id": "60d25c53fc",
+   "brand": "양준일",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
+   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
    "date": "2026-12-25",
    "end": null,
    "first_seen": "2026-11-17",
@@ -893,13 +893,13 @@
    "important": false
   },
   {
-   "id": "f47d787d0c",
-   "brand": "in",
+   "id": "465b2b9728",
+   "brand": "JAPAN",
    "ip": null,
    "round": 1,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[in] 2027 쇼! 음악중심 in JAPAN",
+   "title": "[JAPAN] 2027 쇼! 음악중심 in JAPAN",
    "date": "2026-12-26",
    "end": null,
    "first_seen": "2026-12-26",
@@ -2086,13 +2086,13 @@
    "important": false
   },
   {
-   "id": "95e390cf76",
-   "brand": "매진",
+   "id": "a75da9c08e",
+   "brand": "말레이시아",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[말레이시아] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -2121,13 +2121,12 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 105,
+   "score": 85,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건",
-    "후속 차수"
+    "기사 3건"
    ],
    "important": false
   },
