@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T11:44:38+09:00",
+ "updated_at": "2026-12-27T12:45:56+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -8,39 +8,39 @@
  "trending": [
   {
    "rank": 1,
-   "keyword": "맥도날드 행운버거",
-   "change": "up",
-   "diff": 1,
-   "articles": 11,
-   "link": "https://www.news1.kr/industry/distribution/6397430",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A5%EB%8F%84%EB%82%A0%EB%93%9C%20%ED%96%89%EC%9A%B4%EB%B2%84%EA%B1%B0"
-  },
-  {
-   "rank": 2,
    "keyword": "LG생활건강 해리포터",
    "change": "up",
    "diff": 1,
-   "articles": 9,
+   "articles": 10,
    "link": "http://www.popcornnews.net/news/articleView.html?idxno=145537",
    "search": "https://search.naver.com/search.naver?where=news&query=LG%EC%83%9D%ED%99%9C%EA%B1%B4%EA%B0%95%20%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0"
   },
   {
+   "rank": 2,
+   "keyword": "삼성전자 EHS 올인원",
+   "change": "up",
+   "diff": 2,
+   "articles": 10,
+   "link": "http://www.kdfnews.com/news/articleView.html?idxno=192781",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20EHS%20%EC%98%AC%EC%9D%B8%EC%9B%90"
+  },
+  {
    "rank": 3,
    "keyword": "올리브영 해리포터 에디션",
-   "change": "down",
-   "diff": 2,
+   "change": "same",
+   "diff": 0,
    "articles": 9,
    "link": "https://www.medipana.com/news/articleView.html?idxno=425005",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0%20%EC%97%90%EB%94%94%EC%85%98"
   },
   {
    "rank": 4,
-   "keyword": "삼성전자 EHS 올인원",
-   "change": "same",
-   "diff": 0,
+   "keyword": "맥도날드 행운버거",
+   "change": "down",
+   "diff": 3,
    "articles": 8,
-   "link": "http://www.kdfnews.com/news/articleView.html?idxno=192781",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20EHS%20%EC%98%AC%EC%9D%B8%EC%9B%90"
+   "link": "https://www.news1.kr/industry/distribution/6397430",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A5%EB%8F%84%EB%82%A0%EB%93%9C%20%ED%96%89%EC%9A%B4%EB%B2%84%EA%B1%B0"
   },
   {
    "rank": 5,
@@ -53,36 +53,36 @@
   },
   {
    "rank": 6,
-   "keyword": "유아 유아 매진",
+   "keyword": "매진 아시아 매진",
    "change": "new",
    "diff": 0,
    "articles": 3,
    "link": "https://www.bntnews.co.kr/article/view/bnt202612250090",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%EC%95%84%20%EC%9C%A0%EC%95%84%20%EB%A7%A4%EC%A7%84"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20%EC%95%84%EC%8B%9C%EC%95%84%20%EB%A7%A4%EC%A7%84"
   },
   {
    "rank": 7,
    "keyword": "클리오 해리포터 에디션",
-   "change": "up",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 3,
    "link": "http://www.beyondpost.co.kr/view.php?ud=20261224102248850546a9e4dd7f_30",
    "search": "https://search.naver.com/search.naver?where=news&query=%ED%81%B4%EB%A6%AC%EC%98%A4%20%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0%20%EC%97%90%EB%94%94%EC%85%98"
   },
   {
    "rank": 8,
-   "keyword": "아이브 아이브 국립경기장",
+   "keyword": "아이브 아이브 해외",
    "change": "new",
    "diff": 0,
    "articles": 3,
    "link": "https://www.mk.co.kr/article/12242337",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%95%84%EC%9D%B4%EB%B8%8C%20%EC%95%84%EC%9D%B4%EB%B8%8C%20%EA%B5%AD%EB%A6%BD%EA%B2%BD%EA%B8%B0%EC%9E%A5"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%95%84%EC%9D%B4%EB%B8%8C%20%EC%95%84%EC%9D%B4%EB%B8%8C%20%ED%95%B4%EC%99%B8"
   },
   {
    "rank": 9,
    "keyword": "신세계 선물세트 사전예약",
-   "change": "up",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 3,
    "link": "https://www.news1.kr/photos/8281549",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%8B%A0%EC%84%B8%EA%B3%84%20%EC%84%A0%EB%AC%BC%EC%84%B8%ED%8A%B8%20%EC%82%AC%EC%A0%84%EC%98%88%EC%95%BD"
@@ -90,7 +90,7 @@
   {
    "rank": 10,
    "keyword": "스타벅스 마이 스타 커피",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 2,
    "link": "https://www.fnnews.com/news/202612240957486783",
@@ -750,13 +750,13 @@
    "important": false
   },
   {
-   "id": "45c9b21cb2",
-   "brand": "유아",
+   "id": "ea26eaa77b",
+   "brand": "아시아",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[유아] 첫 아시아 팬미팅 투어 개최",
+   "title": "[아시아] 유아, 첫 아시아 팬미팅 투어 개최",
    "date": "2026-12-24",
    "end": null,
    "first_seen": "2026-12-23",
@@ -795,6 +795,11 @@
     "일정 확정",
     "기사 4건"
    ],
+   "trend": {
+    "latest": 0.18,
+    "baseline": 0.26,
+    "ratio": 0.37
+   },
    "important": false
   },
   {
@@ -1202,7 +1207,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 11,
+   "recent_articles": 8,
    "signal": 25,
    "spread": false,
    "score": 65,
@@ -1425,47 +1430,54 @@
    "important": false
   },
   {
-   "id": "537a815af7",
-   "brand": "유아",
+   "id": "3c75fee565",
+   "brand": "전석",
    "ip": null,
-   "round": null,
-   "group": "공연",
+   "round": 2,
+   "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[유아] 첫 아시아 팬미팅 매진",
+   "title": "[전석] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
    "date": "2026-12-30",
    "end": null,
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "limited": "상시",
    "has_date": true,
-   "article_count": 3,
-   "link": "https://www.bntnews.co.kr/article/view/bnt202612250090",
+   "article_count": 8,
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296372",
    "articles": [
     {
-     "title": "유아, 첫 아시아 단독 팬미팅 서울 공연 매진..예매 10분만에 완판",
-     "link": "http://www.breaknews.com/1264116"
+     "title": "변우석, 선예매부터 전석 매진…스타트렌드서 인기 폭발",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=571234"
     },
     {
-     "title": "유아, 첫 아시아 팬미팅 서울 2회 전석 매진",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309107"
+     "title": "몬스타엑스 기현, 너무 겸손했네…팬미팅 선예매로 ‘전석 매진’ [종합...",
+     "link": "https://sports.donga.com/ent/article/all/20261212/135188007/1"
     },
     {
-     "title": "유아, 첫 아시아 팬미팅 매진",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612250090"
+     "title": "김재원, 연말 팬미팅 예매 오픈 직후 전석 매진",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612110192"
+    },
+    {
+     "title": "박시우 홍콩 팬미팅, 예매 시작과 동시에 전석 매진",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296985"
+    },
+    {
+     "title": "변우석, 서울서 앵콜 팬미팅…선예매 전석 매진",
+     "link": "https://www.xportsnews.com/article/2227097"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 3,
-   "signal": 65,
+   "recent_articles": 0,
+   "signal": 50,
    "spread": true,
-   "score": 85,
+   "score": 82,
    "reasons": [
     "확산",
-    "한정",
     "일정 확정",
-    "기사 3건"
+    "기사 8건"
    ],
    "important": false
   },
@@ -1543,9 +1555,13 @@
    "last_seen": "2026-12-27",
    "limited": "수량한정",
    "has_date": true,
-   "article_count": 18,
+   "article_count": 19,
    "link": "http://www.popcornnews.net/news/articleView.html?idxno=145537",
    "articles": [
+    {
+     "title": "LG생활건강, 비욘드·유시몰 '해리포터' 한정판 31일 출시",
+     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=127420"
+    },
     {
      "title": "LG생활건강, 비욘드·유시몰 '해리포터' 한정판 출시…31일 올리브영서...",
      "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372927"
@@ -1561,16 +1577,12 @@
     {
      "title": "LG생활건강, 비욘드·유시몰 '해리포터' 협업 한정판 출시",
      "link": "https://www.yna.co.kr/view/AKR20261227018800030?input=1195m"
-    },
-    {
-     "title": "LG생활건강, 해리포터 IP 활용한 비욘드·유시몰 한정판 출시",
-     "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=134620"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 9,
+   "recent_articles": 10,
    "signal": 55,
    "spread": false,
    "score": 105,
@@ -1580,7 +1592,7 @@
     "대형 IP·유통",
     "뷰티",
     "일정 확정",
-    "기사 18건"
+    "기사 19건"
    ],
    "important": true
   },
@@ -1634,13 +1646,13 @@
    "important": false
   },
   {
-   "id": "392c230eaa",
-   "brand": "스트레이",
+   "id": "ac238f39db",
+   "brand": "키즈",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -2101,13 +2113,13 @@
    "important": true
   },
   {
-   "id": "1a3944553b",
-   "brand": "매진",
+   "id": "38f9c97386",
+   "brand": "가오슝",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
+   "title": "[가오슝] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
    "date": "2027-01-13",
    "end": null,
    "first_seen": "2026-12-17",
@@ -2136,24 +2148,23 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 105,
+   "score": 85,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건",
-    "후속 차수"
+    "기사 3건"
    ],
    "important": false
   },
   {
-   "id": "95e390cf76",
-   "brand": "매진",
+   "id": "a75da9c08e",
+   "brand": "말레이시아",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[말레이시아] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -2182,13 +2193,12 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 105,
+   "score": 85,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건",
-    "후속 차수"
+    "기사 3건"
    ],
    "important": false
   },
