@@ -1,7 +1,117 @@
 {
- "updated_at": "2026-12-28T06:05:51+09:00",
- "count": 19879,
+ "updated_at": "2026-12-28T07:00:37+09:00",
+ "count": 19889,
  "articles": [
+  {
+   "title": "허태정 시장 \"대전 도시철도 2호선 트램 2031년 완전 개통\"[신년인터뷰]",
+   "link": "https://www.newsis.com/view/NISX20261224_0003922681",
+   "published_at": "2026-12-28T07:01:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-28T07:00:37+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[Who Is ?] 김덕주 신세계인터내셔날 패션부문 대표이사",
+   "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454878",
+   "published_at": "2026-12-28T07:00:00+09:00",
+   "queries": [
+    "올리브영 단독 출시"
+   ],
+   "collected_at": "2026-12-28T07:00:37+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[인터뷰] 20주년 맞은 MCCS…\"고객 신뢰가 맺은 결실\"",
+   "link": "https://www.itdaily.kr/news/articleView.html?idxno=243935",
+   "published_at": "2026-12-28T07:00:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-28T07:00:37+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "올리브영 저격한 무신사…파격적 마케팅, 득일까 독일까",
+   "link": "https://www.dailian.co.kr/news/view/1731812/?sc=Naver",
+   "published_at": "2026-12-28T07:00:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-28T07:00:37+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "세븐일레븐, 3천원대 '딸기듬뿍스무디' 출시…3040·외국인 수요 겨냥",
+   "link": "http://www.popcornnews.net/news/articleView.html?idxno=145545",
+   "published_at": "2026-12-28T06:54:00+09:00",
+   "queries": [
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-28T07:00:37+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[2027 IT 산업 대전망] 반도체, AI 반도체 호황…메모리·패키징 공급 제...",
+   "link": "https://www.itdaily.kr/news/articleView.html?idxno=243959",
+   "published_at": "2026-12-28T06:50:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-28T07:00:37+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[패스키①] 비밀번호 없애는 공개키 인증, 일상에 뿌리내리다",
+   "link": "https://www.itdaily.kr/news/articleView.html?idxno=243967",
+   "published_at": "2026-12-28T06:50:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-28T07:00:37+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[SW뮤직] 아이유·이무진·스키즈 리노…새해 가요계 여는 솔로 주자들",
+   "link": "https://www.sportsworldi.com/newsView/20261227503294",
+   "published_at": "2026-12-28T06:32:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-28T07:00:37+09:00",
+   "event_start": "2027-01-16",
+   "event_end": "2027-01-17"
+  },
+  {
+   "title": "[AI] 오늘의 띠별 운세...2026.12.28(월요일)",
+   "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=70307",
+   "published_at": "2026-12-28T06:30:00+09:00",
+   "queries": [
+    "연말 세일"
+   ],
+   "collected_at": "2026-12-28T07:00:37+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "〔자동차 인사이드〕기아 EV2, 네덜란드 올해의 차 선정·프랑스 르노4 ...",
+   "link": "https://www.g-enews.com/view.php?ud=2026122806041858842bd56fbc3c_1",
+   "published_at": "2026-12-28T06:26:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-28T07:00:37+09:00",
+   "event_start": "2026-12-27",
+   "event_end": null
+  },
   {
    "title": "[BS현장] ‘최애’ 포카 없어도 지갑 열린다… BTS가 그린 BT21, 어느새 ‘...",
    "link": "https://www.sportsworldi.com/newsView/20261228500268",
