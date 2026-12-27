@@ -1,7 +1,224 @@
 {
- "updated_at": "2026-12-27T15:45:34+09:00",
- "count": 19758,
+ "updated_at": "2026-12-27T16:48:41+09:00",
+ "count": 19775,
  "articles": [
+  {
+   "title": "[현장&] 떴다가 사라지고 옮겨가고…지형 바뀌는 '팝업공화국'",
+   "link": "https://www.ajunews.com/view/20261221162105886",
+   "published_at": "2026-12-27T16:44:00+09:00",
+   "queries": [
+    "헬로키티 한정",
+    "올리브영 한정판"
+   ],
+   "collected_at": "2026-12-27T16:48:41+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "호그와트 마법이 생활용품 속으로…LG생활건강, 해리포터 한정판 출시",
+   "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000099058",
+   "published_at": "2026-12-27T16:44:00+09:00",
+   "queries": [
+    "올리브영 한정판",
+    "LG생활건강 출시",
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-27T16:48:41+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "“한국에도 출시해줘!” 현대차 1,700만원대 최신 전기 SUV 내외관 포착",
+   "link": "https://thedrive.co.kr/news/newsview.php?ncode=1065597919675633",
+   "published_at": "2026-12-27T16:38:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-27T16:48:41+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "아이브 새해 서울 콘서트…7월 도쿄 국립경기장 해외 가수 최단 입성",
+   "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000099076",
+   "published_at": "2026-12-27T16:32:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-27T16:48:41+09:00",
+   "event_start": "2026-12-29",
+   "event_end": "2026-12-31"
+  },
+  {
+   "title": "황병직 영주시장 \"공약사업 예산 줄줄이 삭감…시정 발목잡기\"",
+   "link": "https://news.tf.co.kr/read/national/2405825.htm",
+   "published_at": "2026-12-27T16:31:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-27T16:48:41+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[주간 재계동향] 철강·소재 정보량 42% 증가...고려아연 2.6배·한화에어...",
+   "link": "https://www.thebigdata.co.kr/view.php?ud=202612271611261267d0a8833aad_23",
+   "published_at": "2026-12-27T16:28:00+09:00",
+   "queries": [
+    "삼성전자 발표회"
+   ],
+   "collected_at": "2026-12-27T16:48:41+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "LG생건, 올리브영 '해리포터 에디션' 출시",
+   "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308945",
+   "published_at": "2026-12-27T16:26:00+09:00",
+   "queries": [
+    "올리브영 한정판",
+    "올리브영 콜라보",
+    "뷰티 한정판 출시",
+    "한정판 콜라보",
+    "LG생활건강 출시",
+    "뷰티 콜라보",
+    "콜라보 출시"
+   ],
+   "collected_at": "2026-12-27T16:48:41+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "블랙핑크 제니, 동빙고동 옛 이라크 대사관 부지 200억 원 매입",
+   "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633821",
+   "published_at": "2026-12-27T16:26:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-27T16:48:41+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "포항시, 호미곶 축전 셔틀버스 30대 운행…구룡포 임시주차장 조성",
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793699",
+   "published_at": "2026-12-27T16:24:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-27T16:48:41+09:00",
+   "event_start": "2026-12-29",
+   "event_end": null
+  },
+  {
+   "title": "무신사 ‘오프라인 스토어 2.0’ 가동…핵심상권 편집숍 재편",
+   "link": "https://www.ekn.kr/web/view.php?key=20261227025197815",
+   "published_at": "2026-12-27T16:12:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-27T16:48:41+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "“운전하지 마세요”…1억원대 르노 전기차에 '화재 위험' 경고",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01718726645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "published_at": "2026-12-27T16:09:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-27T16:48:41+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "하이브리드차값 오르고 전기차값 내렸다",
+   "link": "https://www.newscj.com/news/articleView.html?idxno=3460955",
+   "published_at": "2026-12-27T16:02:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-27T16:48:41+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'해맞이는 호미곳에서'…방문전 교통 정보 확인해야",
+   "link": "https://www.newsis.com/view/NISX20261227_0003924866",
+   "published_at": "2026-12-27T16:02:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-27T16:48:41+09:00",
+   "event_start": "2026-12-29",
+   "event_end": null
+  },
+  {
+   "title": "\"기미·색소 케어\"…일동제약, 기능성화장품 출시",
+   "link": "https://www.newsis.com/view/NISX20261224_0003923275",
+   "published_at": "2026-12-27T16:01:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-27T16:48:41+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성디스플레이, CES서 1100㎐ QD-OLED 공개… 사무용 시장도 공략",
+   "link": "https://www.newscj.com/news/articleView.html?idxno=3460950",
+   "published_at": "2026-12-27T16:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-27T16:48:41+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "닥터 둠부터 토르까지… '마블 퓨처파이트'에 영화 속 영웅들 등장",
+   "link": "https://www.ggilbo.com/news/articleView.html?idxno=1201250",
+   "published_at": "2026-12-27T16:00:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-27T16:48:41+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "LG생활건강 비욘드·유시몰, 해리포터 콜라보 에디션 출시",
+   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099611",
+   "published_at": "2026-12-27T15:58:00+09:00",
+   "queries": [
+    "올리브영 한정판",
+    "올리브영 콜라보",
+    "뷰티 한정판 출시",
+    "화장품 콜라보 출시",
+    "한정판 콜라보",
+    "LG생활건강 출시",
+    "뷰티 콜라보",
+    "출시 예정 콜라보",
+    "콜라보 출시",
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-27T16:48:41+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 실외기 한 대로 냉방·바닥 난방·급탕 제공 'EHS 올인원' 국내...",
+   "link": "http://www.ttlnews.com/news/articleView.html?idxno=3175873",
+   "published_at": "2026-12-27T15:56:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-27T16:48:41+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "'오상진♥' 워킹맘 김소영, 100억 CEO답네…연말 회식비만 1000만원 '큰손...",
    "link": "https://www.sportschosun.com/entertainment/2026-12-27/202612270100156140011739",
@@ -1708,6 +1925,17 @@
    ],
    "collected_at": "2026-12-27T10:51:42+09:00",
    "event_start": "2027-01-29",
+   "event_end": null
+  },
+  {
+   "title": "SK하이닉스 ‘HBM4E 8단’ 업계 첫 양산 시작…차세대 메모리 경쟁 고조",
+   "link": "https://www.khan.co.kr/article/202612271008001",
+   "published_at": "2026-12-27T10:08:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-27T16:48:41+09:00",
+   "event_start": null,
    "event_end": null
   },
   {
@@ -218631,28 +218859,6 @@
     "화장품 콜라보 출시"
    ],
    "collected_at": "2026-12-03T21:51:14+09:00",
-   "event_start": null,
-   "event_end": null
-  },
-  {
-   "title": "넷마블 '쿵야 레스토랑즈', 성균관대 축제 첫 캐릭터 IP 협업…대학가 ...",
-   "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=209563",
-   "published_at": "2026-09-28T16:02:00+09:00",
-   "queries": [
-    "미피 콜라보"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00",
-   "event_start": null,
-   "event_end": null
-  },
-  {
-   "title": "[이슈] 무신사, 안방 지킨 25년… \"이제 세계무대로\"",
-   "link": "https://www.startuptoday.co.kr/news/articleView.html?idxno=814314",
-   "published_at": "2026-09-28T15:56:00+09:00",
-   "queries": [
-    "명품 뷰티 한정판"
-   ],
-   "collected_at": "2026-12-03T22:22:48+09:00",
    "event_start": null,
    "event_end": null
   }
