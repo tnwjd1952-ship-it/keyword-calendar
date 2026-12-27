@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T04:34:36+09:00",
+ "updated_at": "2026-12-28T05:30:28+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -35,12 +35,12 @@
   },
   {
    "rank": 4,
-   "keyword": "유아 유아 매진",
+   "keyword": "아시아 유아 아시아",
    "change": "new",
    "diff": 0,
    "articles": 3,
    "link": "https://www.bntnews.co.kr/article/view/bnt202612250090",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%EC%95%84%20%EC%9C%A0%EC%95%84%20%EB%A7%A4%EC%A7%84"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%95%84%EC%8B%9C%EC%95%84%20%EC%9C%A0%EC%95%84%20%EC%95%84%EC%8B%9C%EC%95%84"
   },
   {
    "rank": 5,
@@ -53,12 +53,12 @@
   },
   {
    "rank": 6,
-   "keyword": "JAPAN 2027 쇼! 음악중심…",
-   "change": "same",
+   "keyword": "in 2027 쇼! 음악중심…",
+   "change": "new",
    "diff": 0,
    "articles": 3,
    "link": "http://enews.imbc.com/News/RetrieveNewsInfo/529410",
-   "search": "https://search.naver.com/search.naver?where=news&query=JAPAN%202027%20%EC%87%BC%21%20%EC%9D%8C%EC%95%85%EC%A4%91%EC%8B%AC%E2%80%A6"
+   "search": "https://search.naver.com/search.naver?where=news&query=in%202027%20%EC%87%BC%21%20%EC%9D%8C%EC%95%85%EC%A4%91%EC%8B%AC%E2%80%A6"
   },
   {
    "rank": 7,
@@ -80,12 +80,12 @@
   },
   {
    "rank": 9,
-   "keyword": "롯데백화점 부산본점 이동형",
+   "keyword": "롯데백화점 앞에 팝업",
    "change": "new",
    "diff": 0,
    "articles": 2,
    "link": "https://www.yna.co.kr/view/AKR20261224090600051?input=1195m",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A1%AF%EB%8D%B0%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%B6%80%EC%82%B0%EB%B3%B8%EC%A0%90%20%EC%9D%B4%EB%8F%99%ED%98%95"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A1%AF%EB%8D%B0%EB%B0%B1%ED%99%94%EC%A0%90%20%EC%95%9E%EC%97%90%20%ED%8C%9D%EC%97%85"
   },
   {
    "rank": 10,
@@ -641,13 +641,13 @@
    "important": false
   },
   {
-   "id": "45c9b21cb2",
-   "brand": "유아",
+   "id": "ea26eaa77b",
+   "brand": "아시아",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[유아] 첫 아시아 팬미팅 투어 개최",
+   "title": "[아시아] 유아, 첫 아시아 팬미팅 투어 개최",
    "date": "2026-12-24",
    "end": null,
    "first_seen": "2026-12-23",
@@ -686,6 +686,11 @@
     "일정 확정",
     "기사 4건"
    ],
+   "trend": {
+    "latest": 0.18,
+    "baseline": 0.26,
+    "ratio": 0.37
+   },
    "important": false
   },
   {
@@ -745,13 +750,13 @@
    "important": false
   },
   {
-   "id": "cfd6b1385e",
-   "brand": "아이유",
+   "id": "5aa5e26c00",
+   "brand": "크러쉬",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아이유] 크러쉬, 아이유 6집 작곡·연말 콘서트",
+   "title": "[크러쉬] 아이유 6집 작곡·연말 콘서트",
    "date": "2026-12-25",
    "end": "2026-12-27",
    "first_seen": "2026-12-22",
@@ -788,13 +793,13 @@
    "important": false
   },
   {
-   "id": "60d25c53fc",
-   "brand": "양준일",
+   "id": "b02dd04a84",
+   "brand": "크리스마스",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
+   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
    "date": "2026-12-25",
    "end": null,
    "first_seen": "2026-11-17",
@@ -888,13 +893,13 @@
    "important": false
   },
   {
-   "id": "465b2b9728",
-   "brand": "JAPAN",
+   "id": "f47d787d0c",
+   "brand": "in",
    "ip": null,
    "round": 1,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[JAPAN] 2027 쇼! 음악중심 in JAPAN",
+   "title": "[in] 2027 쇼! 음악중심 in JAPAN",
    "date": "2026-12-26",
    "end": null,
    "first_seen": "2026-12-26",
@@ -1305,13 +1310,63 @@
    "important": true
   },
   {
-   "id": "016944c911",
-   "brand": "매진",
+   "id": "f7972d9f9a",
+   "brand": "아시아",
+   "ip": null,
+   "round": null,
+   "group": "공연",
+   "category": "공연·티켓",
+   "title": "[아시아] 유아, 첫 아시아 팬미팅 매진",
+   "date": "2026-12-30",
+   "end": null,
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 3,
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612250090",
+   "articles": [
+    {
+     "title": "유아, 첫 아시아 단독 팬미팅 서울 공연 매진..예매 10분만에 완판",
+     "link": "http://www.breaknews.com/1264116"
+    },
+    {
+     "title": "유아, 첫 아시아 팬미팅 서울 2회 전석 매진",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309107"
+    },
+    {
+     "title": "유아, 첫 아시아 팬미팅 매진",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612250090"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 3,
+   "signal": 65,
+   "spread": true,
+   "score": 85,
+   "reasons": [
+    "확산",
+    "한정",
+    "일정 확정",
+    "기사 3건"
+   ],
+   "trend": {
+    "latest": 0.18,
+    "baseline": 0.26,
+    "ratio": 0.37
+   },
+   "important": false
+  },
+  {
+   "id": "3c75fee565",
+   "brand": "전석",
    "ip": null,
    "round": 2,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[매진] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
+   "title": "[전석] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
    "date": "2026-12-30",
    "end": null,
    "first_seen": "2026-12-08",
@@ -1348,57 +1403,11 @@
    "recent_articles": 0,
    "signal": 50,
    "spread": true,
-   "score": 102,
+   "score": 82,
    "reasons": [
     "확산",
     "일정 확정",
-    "기사 8건",
-    "후속 차수"
-   ],
-   "important": false
-  },
-  {
-   "id": "537a815af7",
-   "brand": "유아",
-   "ip": null,
-   "round": null,
-   "group": "공연",
-   "category": "공연·티켓",
-   "title": "[유아] 첫 아시아 팬미팅 매진",
-   "date": "2026-12-30",
-   "end": null,
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
-   "limited": "상시",
-   "has_date": true,
-   "article_count": 3,
-   "link": "https://www.bntnews.co.kr/article/view/bnt202612250090",
-   "articles": [
-    {
-     "title": "유아, 첫 아시아 단독 팬미팅 서울 공연 매진..예매 10분만에 완판",
-     "link": "http://www.breaknews.com/1264116"
-    },
-    {
-     "title": "유아, 첫 아시아 팬미팅 서울 2회 전석 매진",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309107"
-    },
-    {
-     "title": "유아, 첫 아시아 팬미팅 매진",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612250090"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 3,
-   "signal": 65,
-   "spread": true,
-   "score": 85,
-   "reasons": [
-    "확산",
-    "한정",
-    "일정 확정",
-    "기사 3건"
+    "기사 8건"
    ],
    "important": false
   },
