@@ -1,7 +1,18 @@
 {
- "updated_at": "2026-12-29T02:41:43+09:00",
+ "updated_at": "2026-12-29T03:42:32+09:00",
  "count": 20765,
  "articles": [
+  {
+   "title": "[한국차 유럽 경쟁력의 이면③] EU 하이브리드차 수입 11% 늘 때 한국산...",
+   "link": "https://www.g-enews.com/view.php?ud=2026122818230334419a1f309431_1",
+   "published_at": "2026-12-29T03:00:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-29T03:42:32+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "〈승리의여신: 니케〉, 새해 특별 방송에서 '도로시: 갓데스' 공개",
    "link": "https://www.globale.co.kr/news/articleView.html?idxno=42513",
@@ -230217,18 +230228,6 @@
    "collected_at": "2026-12-03T21:51:14+09:00",
    "event_start": "2026-10-01",
    "event_end": "2026-10-02"
-  },
-  {
-   "title": "거품은 센카, 굿즈는 쿵야... 넷마블, '퍼펙트 휩' 한정판 나온다",
-   "link": "https://www.stnsports.co.kr/news/articleView.html?idxno=323410",
-   "published_at": "2026-09-30T03:26:00+09:00",
-   "queries": [
-    "미피 콜라보",
-    "화장품 콜라보 출시"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00",
-   "event_start": null,
-   "event_end": null
   }
  ]
 }
