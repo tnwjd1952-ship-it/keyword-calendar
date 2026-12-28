@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T09:00:41+09:00",
+ "updated_at": "2026-12-28T10:03:29+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -20,7 +20,7 @@
    "keyword": "삼성전자 EHS 올인원",
    "change": "same",
    "diff": 0,
-   "articles": 14,
+   "articles": 15,
    "link": "http://www.kdfnews.com/news/articleView.html?idxno=192781",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20EHS%20%EC%98%AC%EC%9D%B8%EC%9B%90"
   },
@@ -35,66 +35,66 @@
   },
   {
    "rank": 4,
+   "keyword": "삼성전자 2027 세일 페스타",
+   "change": "new",
+   "diff": 0,
+   "articles": 5,
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518175",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%202027%20%EC%84%B8%EC%9D%BC%20%ED%8E%98%EC%8A%A4%ED%83%80"
+  },
+  {
+   "rank": 5,
+   "keyword": "매진 2초 매진",
+   "change": "new",
+   "diff": 0,
+   "articles": 4,
+   "link": "https://www.slist.kr/news/articleView.html?idxno=792961",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%202%EC%B4%88%20%EB%A7%A4%EC%A7%84"
+  },
+  {
+   "rank": 6,
    "keyword": "올리브영 해리포터 콜라보 에디션",
-   "change": "up",
-   "diff": 4,
+   "change": "down",
+   "diff": 2,
    "articles": 3,
    "link": "https://www.medipana.com/news/articleView.html?idxno=425005",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0%20%EC%BD%9C%EB%9D%BC%EB%B3%B4%20%EC%97%90%EB%94%94%EC%85%98"
   },
   {
-   "rank": 5,
+   "rank": 7,
    "keyword": "LG생활건강 해리포터 호그와트",
-   "change": "same",
-   "diff": 0,
+   "change": "down",
+   "diff": 2,
    "articles": 3,
    "link": "https://www.apnews.kr/news/articleView.html?idxno=3054618",
    "search": "https://search.naver.com/search.naver?where=news&query=LG%EC%83%9D%ED%99%9C%EA%B1%B4%EA%B0%95%20%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0%20%ED%98%B8%EA%B7%B8%EC%99%80%ED%8A%B8"
   },
   {
-   "rank": 6,
-   "keyword": "JAPAN 2027 쇼! 음악중심…",
-   "change": "same",
+   "rank": 8,
+   "keyword": "음악중심 2027 쇼! 음악중심…",
+   "change": "new",
    "diff": 0,
    "articles": 3,
    "link": "http://enews.imbc.com/News/RetrieveNewsInfo/529410",
-   "search": "https://search.naver.com/search.naver?where=news&query=JAPAN%202027%20%EC%87%BC%21%20%EC%9D%8C%EC%95%85%EC%A4%91%EC%8B%AC%E2%80%A6"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%8C%EC%95%85%EC%A4%91%EC%8B%AC%202027%20%EC%87%BC%21%20%EC%9D%8C%EC%95%85%EC%A4%91%EC%8B%AC%E2%80%A6"
   },
   {
-   "rank": 7,
+   "rank": 9,
    "keyword": "신세계 선물세트 사전예약",
-   "change": "same",
-   "diff": 0,
+   "change": "down",
+   "diff": 2,
    "articles": 3,
    "link": "https://www.news1.kr/photos/8281549",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%8B%A0%EC%84%B8%EA%B3%84%20%EC%84%A0%EB%AC%BC%EC%84%B8%ED%8A%B8%20%EC%82%AC%EC%A0%84%EC%98%88%EC%95%BD"
   },
   {
-   "rank": 8,
+   "rank": 10,
    "keyword": "매진 매진 아시아",
-   "change": "new",
-   "diff": 0,
+   "change": "down",
+   "diff": 2,
    "articles": 2,
    "link": "https://www.bntnews.co.kr/article/view/bnt202612250090",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20%EB%A7%A4%EC%A7%84%20%EC%95%84%EC%8B%9C%EC%95%84"
-  },
-  {
-   "rank": 9,
-   "keyword": "롯데백화점 이동형 팝업",
-   "change": "same",
-   "diff": 0,
-   "articles": 2,
-   "link": "https://www.yna.co.kr/view/AKR20261224090600051?input=1195m",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A1%AF%EB%8D%B0%EB%B0%B1%ED%99%94%EC%A0%90%20%EC%9D%B4%EB%8F%99%ED%98%95%20%ED%8C%9D%EC%97%85"
-  },
-  {
-   "rank": 10,
-   "keyword": "삼성전자 새해 페스타",
-   "change": "new",
-   "diff": 0,
-   "articles": 2,
-   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518175",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EC%83%88%ED%95%B4%20%ED%8E%98%EC%8A%A4%ED%83%80"
   }
  ],
  "events": [
@@ -213,22 +213,26 @@
    "important": true
   },
   {
-   "id": "ab5781a5c2",
+   "id": "a1f5d3b77c",
    "brand": "LG전자",
    "ip": null,
    "round": null,
    "group": "팝업",
    "category": "테크",
-   "title": "[LG전자] 베스트샵 신세계 대전점, 2027년 맞…",
+   "title": "[LG전자] 베스트샵 롯데 인천점, '팝업스토어 G…",
    "date": "2026-12-21",
    "end": "2026-12-31",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-28",
    "limited": "기간한정",
    "has_date": true,
-   "article_count": 3,
+   "article_count": 4,
    "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=409030",
    "articles": [
+    {
+     "title": "LG전자 베스트샵 롯데 동탄점, 시그니처 키친 스위트 팝업스토어 GRAND O...",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=70327"
+    },
     {
      "title": "LG전자 베스트샵 신세계 대전점, 새해맞이 팝업스토어 행사... 31일까지...",
      "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=252235"
@@ -245,15 +249,15 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 0,
+   "recent_articles": 1,
    "signal": 35,
    "spread": false,
-   "score": 65,
+   "score": 68,
    "reasons": [
     "이벤트·발표",
     "테크",
     "일정 확정",
-    "기사 3건"
+    "기사 4건"
    ],
    "trend": {
     "latest": 8.99,
@@ -888,13 +892,13 @@
    "important": false
   },
   {
-   "id": "465b2b9728",
-   "brand": "JAPAN",
+   "id": "317ba64d3c",
+   "brand": "음악중심",
    "ip": null,
    "round": 1,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[JAPAN] 2027 쇼! 음악중심 in JAPAN",
+   "title": "[음악중심] 2027 쇼! 음악중심 in JAPAN",
    "date": "2026-12-26",
    "end": null,
    "first_seen": "2026-12-26",
@@ -944,9 +948,13 @@
    "last_seen": "2026-12-28",
    "limited": "상시",
    "has_date": false,
-   "article_count": 14,
+   "article_count": 15,
    "link": "http://www.kdfnews.com/news/articleView.html?idxno=192781",
    "articles": [
+    {
+     "title": "삼성전자, 냉난방시스템 'EHS 올인원' 국내 출시",
+     "link": "https://www.bizwork.co.kr/news/articleView.html?idxno=422137"
+    },
     {
      "title": "삼성전자, ‘EHS 올인원’ 출시..고효율 히트펌프 냉난방시스템 차별화",
      "link": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63560"
@@ -962,23 +970,19 @@
     {
      "title": "삼성전자, 냉방 폐열로 온수 만든다… 가정용 히트펌프 'EHS 올인원' 출시",
      "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160544"
-    },
-    {
-     "title": "삼성전자, 보조금 업고 난방 시장 흔든다..EHS 올인원 국내 출시",
-     "link": "https://kpenews.com/View.aspx?No=4375373"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 14,
+   "recent_articles": 15,
    "signal": 15,
    "spread": false,
-   "score": 64,
+   "score": 65,
    "reasons": [
     "대형 IP·유통",
     "테크",
-    "기사 14건"
+    "기사 15건"
    ],
    "trend": {
     "latest": 8.25,
@@ -1310,67 +1314,13 @@
    "important": true
   },
   {
-   "id": "be770ab9e2",
+   "id": "016944c911",
    "brand": "매진",
-   "ip": null,
-   "round": null,
-   "group": "공연",
-   "category": "공연·티켓",
-   "title": "[매진] 유아, 첫 아시아 팬미팅 서울 2회 전석 매진",
-   "date": "2026-12-30",
-   "end": null,
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-28",
-   "limited": "상시",
-   "has_date": true,
-   "article_count": 4,
-   "link": "https://www.bntnews.co.kr/article/view/bnt202612250090",
-   "articles": [
-    {
-     "title": "크러쉬, 3일간 단독 콘서트 전석 매진",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16311572"
-    },
-    {
-     "title": "유아, 첫 아시아 단독 팬미팅 서울 공연 매진..예매 10분만에 완판",
-     "link": "http://www.breaknews.com/1264116"
-    },
-    {
-     "title": "유아, 첫 아시아 팬미팅 서울 2회 전석 매진",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309107"
-    },
-    {
-     "title": "유아, 첫 아시아 팬미팅 매진",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612250090"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 2,
-   "signal": 65,
-   "spread": true,
-   "score": 88,
-   "reasons": [
-    "확산",
-    "한정",
-    "일정 확정",
-    "기사 4건"
-   ],
-   "trend": {
-    "latest": 0.02,
-    "baseline": 0.03,
-    "ratio": 0.04
-   },
-   "important": false
-  },
-  {
-   "id": "3c75fee565",
-   "brand": "전석",
    "ip": null,
    "round": 2,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[전석] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
+   "title": "[매진] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
    "date": "2026-12-30",
    "end": null,
    "first_seen": "2026-12-08",
@@ -1407,11 +1357,63 @@
    "recent_articles": 0,
    "signal": 50,
    "spread": true,
-   "score": 82,
+   "score": 102,
    "reasons": [
     "확산",
     "일정 확정",
-    "기사 8건"
+    "기사 8건",
+    "후속 차수"
+   ],
+   "important": false
+  },
+  {
+   "id": "4fdfba333a",
+   "brand": "변우석",
+   "ip": null,
+   "round": 1,
+   "group": "공연",
+   "category": "공연·티켓",
+   "title": "[변우석] 사전 안내 없이 강제 취소",
+   "date": "2026-12-30",
+   "end": null,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 7,
+   "link": "https://www.mk.co.kr/article/12239281",
+   "articles": [
+    {
+     "title": "변우석 팬미팅 티켓 부정 거래 적발…소속사 \"강제 취소\" [공식]",
+     "link": "http://www.stoo.com/article.php?aid=110466954085"
+    },
+    {
+     "title": "변우석 팬미팅, 부정 예매 적발… 해당 티켓 취소 조치",
+     "link": "https://www.hankookilbo.com/news/article/A2026122117540005012?did=NA"
+    },
+    {
+     "title": "변우석 팬미팅서 불법 거래 한 팬들 적발… 소속사 측 “강제 취소” [...",
+     "link": "https://isplus.com/article/view/isp202612210146"
+    },
+    {
+     "title": "변우석 측, 팬미팅 부정 거래 적발.. \"티켓 취소하고 판매석 전환\"",
+     "link": "https://www.tvreport.co.kr/star/article/1100306/"
+    },
+    {
+     "title": "변우석 팬미팅 부정 예매 적발…소속사 \"사전 안내 없이 강제 취소\" [공...",
+     "link": "https://mhnse.com/news/articleView.html?idxno=1744474"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 0,
+   "signal": 10,
+   "spread": false,
+   "score": 40,
+   "reasons": [
+    "일정 확정",
+    "기사 7건"
    ],
    "important": false
   },
@@ -1587,13 +1589,13 @@
    "important": false
   },
   {
-   "id": "392c230eaa",
-   "brand": "스트레이",
+   "id": "ac238f39db",
+   "brand": "키즈",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
