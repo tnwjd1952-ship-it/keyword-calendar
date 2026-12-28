@@ -1,7 +1,52 @@
 {
- "updated_at": "2026-12-29T00:44:27+09:00",
- "count": 20756,
+ "updated_at": "2026-12-29T01:45:34+09:00",
+ "count": 20760,
  "articles": [
+  {
+   "title": "미아타 차주, 클로드 코드로 3D 정비 매뉴얼 제작…라이다는 외형 보정...",
+   "link": "https://www.wikitree.co.kr/articles/1187132",
+   "published_at": "2026-12-29T01:44:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-29T01:45:34+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[뉴스이슈&비즈] 반도체만 웃는 한국 산업…철강·석화는 4년째 '흐림'",
+   "link": "http://www.issuenbiz.com/news/articleView.html?idxno=83085",
+   "published_at": "2026-12-29T01:30:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-29T01:45:34+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "스노우게임즈, 상처와 구원의 이야기를 담은 비주얼 노벨 '눈이 내리던...",
+   "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229730",
+   "published_at": "2026-12-29T01:00:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-29T01:45:34+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[한 컷 만화로 보는 오늘의 띠별 운세] 2026년 12월 29일 화요일... 연말...",
+   "link": "https://www.joongdo.co.kr/web/view.php?key=20261229010005292",
+   "published_at": "2026-12-29T01:00:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-29T01:45:34+09:00",
+   "event_start": "2026-12-29",
+   "event_end": null
+  },
   {
    "title": "\"이제 정신 차렸네\" 하하, '신비주의 포기' 쌈디에 일침",
    "link": "http://www.osen.co.kr/article/G1112929219",
