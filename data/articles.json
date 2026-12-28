@@ -1,7 +1,152 @@
 {
- "updated_at": "2026-12-29T06:33:40+09:00",
- "count": 20797,
+ "updated_at": "2026-12-29T07:34:58+09:00",
+ "count": 20810,
  "articles": [
+  {
+   "title": "\"지금 예약해도 5달 기다려야\" AI안경 대란에 젠몬 매출 터졌다 [장서우...",
+   "link": "https://www.hankyung.com/article/202612286994i",
+   "published_at": "2026-12-29T07:31:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-29T07:34:58+09:00",
+   "event_start": "2026-11-12",
+   "event_end": null
+  },
+  {
+   "title": "OLED의 새 기준, 삼성D·LGD가 CES서 세운다",
+   "link": "https://www.sisaon.co.kr/news/articleView.html?idxno=207329",
+   "published_at": "2026-12-29T07:30:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-29T07:34:58+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자 에이전틱 AI TV 승부수...3D·8K의 교훈",
+   "link": "https://www.newsverse.kr/news/articleView.html?idxno=12410",
+   "published_at": "2026-12-29T07:26:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-29T07:34:58+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[글로벌이코노믹 선정 2026년 10대 국제뉴스] 세계 경제 뒤흔든 이란戰...",
+   "link": "https://www.g-enews.com/view.php?ud=2026122822303137529a1f309431_1",
+   "published_at": "2026-12-29T07:12:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-29T07:34:58+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[2027 산업전망③] IT 세트·부품, 칩플레이션으로 수요 둔화…폴더블은...",
+   "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451584",
+   "published_at": "2026-12-29T07:10:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-29T07:34:58+09:00",
+   "event_start": null,
+   "event_end": "2027-01-21"
+  },
+  {
+   "title": "QWER 협업 효과...이마트24 샌드위치, 폭풍 성장세",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=793213",
+   "published_at": "2026-12-29T07:08:00+09:00",
+   "queries": [
+    "콜라보 출시",
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-29T07:34:58+09:00",
+   "event_start": "2027-01-06",
+   "event_end": null
+  },
+  {
+   "title": "'갤럭시 링' 판매 종료 수순…후속작은 언제쯤[모닝폰]",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=02230406645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "published_at": "2026-12-29T07:02:00+09:00",
+   "queries": [
+    "갤럭시 언팩"
+   ],
+   "collected_at": "2026-12-29T07:34:58+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[2026 송년기획] 청주 성안길, 한 블록 사이 엇갈린 상권… 빈 점포 채우...",
+   "link": "https://www.newscj.com/news/articleView.html?idxno=3459523",
+   "published_at": "2026-12-29T07:02:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-29T07:34:58+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'제오페페케와 함께 새해 달려볼까'…T1, '2027 공식 멤버십' 오픈",
+   "link": "https://www.xportsnews.com/article/2233026",
+   "published_at": "2026-12-29T07:00:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-29T07:34:58+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "美, 中 최대 D램 업체 CXMT 군사기업 명단서 제외…메모리 3사 위협",
+   "link": "https://www.news1.kr/world/international-economy/6400992",
+   "published_at": "2026-12-29T07:00:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-29T07:34:58+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "AI가 쏟아내는 앱, 애플은 감당할 수 있을까",
+   "link": "https://www.fortunekorea.co.kr/news/articleView.html?idxno=55285",
+   "published_at": "2026-12-29T07:00:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-29T07:34:58+09:00",
+   "event_start": "2026-12-17",
+   "event_end": null
+  },
+  {
+   "title": "[CES 2027] 현대차그룹, 미래차 청사진 넘어 사업화 승부…기아·모비스...",
+   "link": "http://www.popcornnews.net/news/articleView.html?idxno=145086",
+   "published_at": "2026-12-29T07:00:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-29T07:34:58+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "［자동차 인사이드］현대차 체코 공장, 순이익 60% 급감…전기차 3종 생...",
+   "link": "https://www.g-enews.com/view.php?ud=202612290649544592bd56fbc3c_1",
+   "published_at": "2026-12-29T07:00:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-29T07:34:58+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "지붕 고치고 더위 식히고…중기부, 머물고 싶은 전통시장 만든다",
    "link": "https://www.yna.co.kr/view/AKR20261228143200030?input=1195m",
