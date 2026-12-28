@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T13:37:27+09:00",
+ "updated_at": "2026-12-28T14:59:12+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -11,7 +11,7 @@
    "keyword": "LG생활건강 해리포터",
    "change": "same",
    "diff": 0,
-   "articles": 21,
+   "articles": 22,
    "link": "http://www.popcornnews.net/news/articleView.html?idxno=145537",
    "search": "https://search.naver.com/search.naver?where=news&query=LG%EC%83%9D%ED%99%9C%EA%B1%B4%EA%B0%95%20%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0"
   },
@@ -20,7 +20,7 @@
    "keyword": "삼성전자 EHS 올인원",
    "change": "same",
    "diff": 0,
-   "articles": 15,
+   "articles": 16,
    "link": "http://www.kdfnews.com/news/articleView.html?idxno=192781",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20EHS%20%EC%98%AC%EC%9D%B8%EC%9B%90"
   },
@@ -44,57 +44,57 @@
   },
   {
    "rank": 5,
+   "keyword": "가오슝 베이비몬스터 가오슝",
+   "change": "up",
+   "diff": 3,
+   "articles": 5,
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16311723",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EA%B0%80%EC%98%A4%EC%8A%9D%20%EB%B2%A0%EC%9D%B4%EB%B9%84%EB%AA%AC%EC%8A%A4%ED%84%B0%20%EA%B0%80%EC%98%A4%EC%8A%9D"
+  },
+  {
+   "rank": 6,
    "keyword": "올리브영 해리포터 에디션",
-   "change": "same",
-   "diff": 0,
+   "change": "down",
+   "diff": 1,
    "articles": 4,
    "link": "https://www.medipana.com/news/articleView.html?idxno=425005",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0%20%EC%97%90%EB%94%94%EC%85%98"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "LG생활건강 더 크래프트 오브 블레…",
-   "change": "up",
-   "diff": 3,
+   "change": "down",
+   "diff": 1,
    "articles": 4,
    "link": "http://www.newsbrite.net/news/articleView.html?idxno=202337",
    "search": "https://search.naver.com/search.naver?where=news&query=LG%EC%83%9D%ED%99%9C%EA%B1%B4%EA%B0%95%20%EB%8D%94%20%ED%81%AC%EB%9E%98%ED%94%84%ED%8A%B8%20%EC%98%A4%EB%B8%8C%20%EB%B8%94%EB%A0%88%E2%80%A6"
   },
   {
-   "rank": 7,
-   "keyword": "매진 2초 매진",
-   "change": "down",
-   "diff": 1,
-   "articles": 4,
-   "link": "https://www.slist.kr/news/articleView.html?idxno=792961",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%202%EC%B4%88%20%EB%A7%A4%EC%A7%84"
-  },
-  {
    "rank": 8,
-   "keyword": "가오슝 베이비몬스터 가오슝",
-   "change": "down",
-   "diff": 1,
+   "keyword": "클리오 해리포터 에디션",
+   "change": "new",
+   "diff": 0,
    "articles": 4,
-   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16311723",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EA%B0%80%EC%98%A4%EC%8A%9D%20%EB%B2%A0%EC%9D%B4%EB%B9%84%EB%AA%AC%EC%8A%A4%ED%84%B0%20%EA%B0%80%EC%98%A4%EC%8A%9D"
+   "link": "http://www.beyondpost.co.kr/view.php?ud=20261224102248850546a9e4dd7f_30",
+   "search": "https://search.naver.com/search.naver?where=news&query=%ED%81%B4%EB%A6%AC%EC%98%A4%20%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0%20%EC%97%90%EB%94%94%EC%85%98"
   },
   {
    "rank": 9,
-   "keyword": "LG생활건강 해리포터 호그와트",
-   "change": "down",
-   "diff": 1,
-   "articles": 3,
-   "link": "https://www.apnews.kr/news/articleView.html?idxno=3054618",
-   "search": "https://search.naver.com/search.naver?where=news&query=LG%EC%83%9D%ED%99%9C%EA%B1%B4%EA%B0%95%20%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0%20%ED%98%B8%EA%B7%B8%EC%99%80%ED%8A%B8"
+   "keyword": "김용빈 2초 매진",
+   "change": "new",
+   "diff": 0,
+   "articles": 4,
+   "link": "https://www.slist.kr/news/articleView.html?idxno=792961",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EA%B9%80%EC%9A%A9%EB%B9%88%202%EC%B4%88%20%EB%A7%A4%EC%A7%84"
   },
   {
    "rank": 10,
-   "keyword": "맥도날드 행운버거",
+   "keyword": "투썸플레이스 딸기 음료",
    "change": "new",
    "diff": 0,
-   "articles": 3,
-   "link": "https://www.news1.kr/industry/distribution/6397430",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A5%EB%8F%84%EB%82%A0%EB%93%9C%20%ED%96%89%EC%9A%B4%EB%B2%84%EA%B1%B0"
+   "articles": 4,
+   "link": "https://www.news1.kr/industry/distribution/6399795",
+   "search": "https://search.naver.com/search.naver?where=news&query=%ED%88%AC%EC%8D%B8%ED%94%8C%EB%A0%88%EC%9D%B4%EC%8A%A4%20%EB%94%B8%EA%B8%B0%20%EC%9D%8C%EB%A3%8C"
   }
  ],
  "events": [
@@ -744,13 +744,13 @@
    "important": false
   },
   {
-   "id": "5aa5e26c00",
-   "brand": "크러쉬",
+   "id": "cfd6b1385e",
+   "brand": "아이유",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[크러쉬] 아이유 6집 작곡·연말 콘서트",
+   "title": "[아이유] 크러쉬, 아이유 6집 작곡·연말 콘서트",
    "date": "2026-12-25",
    "end": "2026-12-27",
    "first_seen": "2026-12-22",
@@ -787,13 +787,13 @@
    "important": false
   },
   {
-   "id": "60d25c53fc",
-   "brand": "양준일",
+   "id": "b02dd04a84",
+   "brand": "크리스마스",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
+   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
    "date": "2026-12-25",
    "end": null,
    "first_seen": "2026-11-17",
@@ -897,12 +897,16 @@
    "date": "2026-12-26",
    "end": null,
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "limited": "상시",
    "has_date": true,
-   "article_count": 3,
+   "article_count": 4,
    "link": "http://enews.imbc.com/News/RetrieveNewsInfo/529410",
    "articles": [
+    {
+     "title": "아일릿부터 코르티스까지 '2027 쇼! 음악중심 in JAPAN', 1차 선예매 응모...",
+     "link": "http://www.osen.co.kr/article/G1112928968"
+    },
     {
      "title": "‘2027 쇼! 음악중심 in JAPAN’, 3년 전 인기 넘어서나…1차 선예매 티켓...",
      "link": "https://www.edaily.co.kr/News/Read?newsId=01935206645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
@@ -919,13 +923,13 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 3,
+   "recent_articles": 4,
    "signal": 10,
    "spread": false,
-   "score": 30,
+   "score": 33,
    "reasons": [
     "일정 확정",
-    "기사 3건"
+    "기사 4건"
    ],
    "important": false
   },
@@ -943,9 +947,13 @@
    "last_seen": "2026-12-28",
    "limited": "상시",
    "has_date": false,
-   "article_count": 15,
+   "article_count": 16,
    "link": "http://www.kdfnews.com/news/articleView.html?idxno=192781",
    "articles": [
+    {
+     "title": "삼성전자, 난방 전기화 시장 선점 나선다… 'EHS 올인원' 출시",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=365156"
+    },
     {
      "title": "삼성전자, 냉난방시스템 'EHS 올인원' 국내 출시",
      "link": "https://www.bizwork.co.kr/news/articleView.html?idxno=422137"
@@ -961,23 +969,19 @@
     {
      "title": "삼성전자, 실외기 한 대로 냉난방·온수까지…'EHS 올인원' 국내 출시",
      "link": "https://www.businessplus.kr/news/articleView.html?idxno=122105"
-    },
-    {
-     "title": "삼성전자, 냉방 폐열로 온수 만든다… 가정용 히트펌프 'EHS 올인원' 출시",
-     "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160544"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 15,
+   "recent_articles": 16,
    "signal": 15,
    "spread": false,
    "score": 65,
    "reasons": [
     "대형 IP·유통",
     "테크",
-    "기사 15건"
+    "기사 16건"
    ],
    "trend": {
     "latest": 8.25,
@@ -1138,7 +1142,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 3,
+   "recent_articles": 2,
    "signal": 25,
    "spread": false,
    "score": 65,
@@ -1430,9 +1434,13 @@
    "last_seen": "2026-12-28",
    "limited": "수량한정",
    "has_date": true,
-   "article_count": 30,
+   "article_count": 31,
    "link": "http://www.popcornnews.net/news/articleView.html?idxno=145537",
    "articles": [
+    {
+     "title": "LG생활건강, 비욘드·유시몰 '해리포터' 한정판",
+     "link": "http://www.ktnews.com/news/articleView.html?idxno=151192"
+    },
     {
      "title": "'LG생건·신세계인터'도 있다…올리브영 '해리포터 컬래버 에디션'",
      "link": "https://www.asiatime.co.kr/article/20261228500085"
@@ -1448,16 +1456,12 @@
     {
      "title": "LG생활건강, 비욘드 핸드크림부터 유시몰 치약까지…해리포터 한정판 선...",
      "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=217357"
-    },
-    {
-     "title": "LG생활건강, 비욘드·유시몰 '해리포터' 한정판 31일 출시",
-     "link": "https://www.thedailypost.kr/news/articleView.html?idxno=118262"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 21,
+   "recent_articles": 22,
    "signal": 55,
    "spread": false,
    "score": 105,
@@ -1467,7 +1471,7 @@
     "대형 IP·유통",
     "뷰티",
     "일정 확정",
-    "기사 30건"
+    "기사 31건"
    ],
    "trend": {
     "latest": 0.47,
@@ -1910,13 +1914,13 @@
    "important": true
   },
   {
-   "id": "6a714fe8c7",
-   "brand": "입성",
+   "id": "a915612f39",
+   "brand": "헤비",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[입성] 헤비, 女 버추얼 솔로 최초 올림픽홀 입성…내년…",
+   "title": "[헤비] 女 버추얼 솔로 최초 올림픽홀 입성…내년…",
    "date": "2027-01-05",
    "end": null,
    "first_seen": "2026-12-28",
@@ -2203,13 +2207,13 @@
    "important": false
   },
   {
-   "id": "95e390cf76",
-   "brand": "매진",
+   "id": "216777c3f6",
+   "brand": "키라스",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[키라스] 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -2238,13 +2242,12 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 105,
+   "score": 85,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건",
-    "후속 차수"
+    "기사 3건"
    ],
    "important": false
   },
