@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T05:36:59+09:00",
+ "updated_at": "2026-12-29T06:35:22+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -36,7 +36,7 @@
   {
    "rank": 4,
    "keyword": "베이비몬스터 베이비몬스터 가오슝",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 7,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16311723",
@@ -477,13 +477,13 @@
    "important": false
   },
   {
-   "id": "ea26eaa77b",
-   "brand": "아시아",
+   "id": "45c9b21cb2",
+   "brand": "유아",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아시아] 유아, 첫 아시아 팬미팅 투어 개최",
+   "title": "[유아] 첫 아시아 팬미팅 투어 개최",
    "date": "2026-12-24",
    "end": null,
    "first_seen": "2026-12-23",
@@ -522,11 +522,6 @@
     "일정 확정",
     "기사 4건"
    ],
-   "trend": {
-    "latest": 0.21,
-    "baseline": 0.26,
-    "ratio": 0.42
-   },
    "important": false
   },
   {
@@ -719,13 +714,13 @@
    "important": false
   },
   {
-   "id": "317ba64d3c",
-   "brand": "음악중심",
+   "id": "f47d787d0c",
+   "brand": "in",
    "ip": null,
    "round": 1,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[음악중심] 2027 쇼! 음악중심 in JAPAN",
+   "title": "[in] 2027 쇼! 음악중심 in JAPAN",
    "date": "2026-12-26",
    "end": null,
    "first_seen": "2026-12-26",
@@ -1485,13 +1480,13 @@
    "important": false
   },
   {
-   "id": "ac238f39db",
-   "brand": "키즈",
+   "id": "392c230eaa",
+   "brand": "스트레이",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -1806,13 +1801,13 @@
    "important": true
   },
   {
-   "id": "a915612f39",
-   "brand": "헤비",
+   "id": "6a714fe8c7",
+   "brand": "입성",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[헤비] 女 버추얼 솔로 최초 올림픽홀 입성…내년…",
+   "title": "[입성] 헤비, 女 버추얼 솔로 최초 올림픽홀 입성…내년…",
    "date": "2027-01-05",
    "end": null,
    "first_seen": "2026-12-28",

@@ -1,7 +1,213 @@
 {
- "updated_at": "2026-12-29T05:35:01+09:00",
- "count": 20779,
+ "updated_at": "2026-12-29T06:33:40+09:00",
+ "count": 20797,
  "articles": [
+  {
+   "title": "지붕 고치고 더위 식히고…중기부, 머물고 싶은 전통시장 만든다",
+   "link": "https://www.yna.co.kr/view/AKR20261228143200030?input=1195m",
+   "published_at": "2026-12-29T06:31:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-29T06:33:40+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[2026 결산] 유니클로는 2조 돌파, 무신사는 상장 추진…달라진 패션 판...",
+   "link": "https://daily.hankooki.com/news/articleView.html?idxno=1437138",
+   "published_at": "2026-12-29T06:30:00+09:00",
+   "queries": [
+    "올리브영 한정판",
+    "명품 뷰티 한정판"
+   ],
+   "collected_at": "2026-12-29T06:33:40+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "SK '덜 쌓고 빨리' 삼성 '더 높고 정교'…HBM4E서 다른 승부수",
+   "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004297",
+   "published_at": "2026-12-29T06:30:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-29T06:33:40+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "美 반도체지수 0.84% 상승에도 메모리주 하락…中 CXMT 군사기업 명단 제...",
+   "link": "https://www.news1.kr/world/international-economy/6400985",
+   "published_at": "2026-12-29T06:30:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-29T06:33:40+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"새해도 안 왔는데 벌써 설 선물\"…식품업계 '5만원 미만' 실속형 공략",
+   "link": "https://www.news1.kr/industry/distribution/6400613",
+   "published_at": "2026-12-29T06:30:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-29T06:33:40+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "명절 선물에 '경험' 더한다…백화점 '설 선물 차별화' 승부수는?",
+   "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331537",
+   "published_at": "2026-12-29T06:30:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-29T06:33:40+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "있지, 역주행과 대상이 증명한 저력…日 베스트 앨범으로 2026 피날레 [I...",
+   "link": "https://isplus.com/article/view/isp202612210169",
+   "published_at": "2026-12-29T06:30:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-29T06:33:40+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성 갤럭시 스튜디오 헤드폰 유출…에어팟 맥스 대신 소니 WH-1000XM6 닮...",
+   "link": "https://www.wikitree.co.kr/articles/1187142",
+   "published_at": "2026-12-29T06:08:00+09:00",
+   "queries": [
+    "갤럭시 언팩",
+    "삼성 신제품 공개",
+    "애플 신제품 공개 행사"
+   ],
+   "collected_at": "2026-12-29T06:33:40+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[CES 2027 프리뷰 下] 삼성·LG TV 대전⋯ ‘개인화’ vs ‘화질’ 맞불",
+   "link": "https://www.viva100.com/article/20261228500884",
+   "published_at": "2026-12-29T06:08:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-29T06:33:40+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "쿠팡·네이버 입점에 만족?… 소비재 업계, 자사몰로 ‘단골’ 모신다",
+   "link": "http://www.segyebiz.com/newsView/20261228512746?OutUrl=naver",
+   "published_at": "2026-12-29T06:04:00+09:00",
+   "queries": [
+    "블랙프라이데이"
+   ],
+   "collected_at": "2026-12-29T06:33:40+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "단청 입은 과자, 흑임자 담은 라떼…식품업계의 이유 있는 전통 사랑",
+   "link": "https://www.kukinews.com/article/view/kuk202612280133?mtm_campaign=naver",
+   "published_at": "2026-12-29T06:02:00+09:00",
+   "queries": [
+    "스타벅스 굿즈",
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2026-12-29T06:33:40+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "60돌 맞은 CES 2027, 中 참전 확대에 판 커진다… AI 가전·로봇 기술 경...",
+   "link": "https://biz.chosun.com/it-science/ict/2026/12/29/HFL4YEAZTNE6RNLVRNIO5CMGGE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "published_at": "2026-12-29T06:02:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-29T06:33:40+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "소니 바짝 추격…삼성, 초고화소 이미지센서 최대 규격으로 양산 [biz-플...",
+   "link": "https://www.sedaily.com/article/20131864?ref=naver",
+   "published_at": "2026-12-29T06:01:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-29T06:33:40+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "LG전자, CES 야심작 990g '그램 프로' 中 위탁생산",
+   "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1735273",
+   "published_at": "2026-12-29T06:00:00+09:00",
+   "queries": [
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-29T06:33:40+09:00",
+   "event_start": "2027-01-05",
+   "event_end": null
+  },
+  {
+   "title": "'신년 니케' 도로시가 온다…'니케', 새해 모집 기회 최대 115회 선물로...",
+   "link": "https://www.xportsnews.com/article/2233020",
+   "published_at": "2026-12-29T06:00:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-29T06:33:40+09:00",
+   "event_start": "2026-12-28",
+   "event_end": "2027-01-10"
+  },
+  {
+   "title": "이마트, 10개월 키운 대방어 푼다…역대 최대 4000마리 확보",
+   "link": "https://www.newsis.com/view/NISX20261228_0003926425",
+   "published_at": "2026-12-29T06:00:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-29T06:33:40+09:00",
+   "event_start": "2027-01-07",
+   "event_end": null
+  },
+  {
+   "title": "10개월 키운 대방어 풀린다…이마트, 4000마리 물량 확보",
+   "link": "https://zdnet.co.kr/view/?no=20261228171357",
+   "published_at": "2026-12-29T06:00:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-29T06:33:40+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"항공예약부터 육아까지\"…'AI에이전트' 어디까지 왔나",
+   "link": "https://www.mt.co.kr/world/2026/12/29/2026121609465186300",
+   "published_at": "2026-12-29T05:40:00+09:00",
+   "queries": [
+    "티켓 오픈",
+    "블랙프라이데이"
+   ],
+   "collected_at": "2026-12-29T06:33:40+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "바다를 통해 세계를 만난 도시, 나가사키",
    "link": "https://www.travie.com/news/articleView.html?idxno=56377",
