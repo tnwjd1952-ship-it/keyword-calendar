@@ -1,7 +1,106 @@
 {
- "updated_at": "2026-12-29T04:43:35+09:00",
- "count": 20770,
+ "updated_at": "2026-12-29T05:35:01+09:00",
+ "count": 20779,
  "articles": [
+  {
+   "title": "바다를 통해 세계를 만난 도시, 나가사키",
+   "link": "https://www.travie.com/news/articleView.html?idxno=56377",
+   "published_at": "2026-12-29T05:26:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-29T05:35:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "갤럭시 버즈 액티브, IP68로 버즈4 프로 IP57 뛰어넘지만 착용 감지 센서...",
+   "link": "https://www.wikitree.co.kr/articles/1187139",
+   "published_at": "2026-12-29T05:10:00+09:00",
+   "queries": [
+    "갤럭시 언팩"
+   ],
+   "collected_at": "2026-12-29T05:35:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성 차세대 TV, 사용자 생활 패턴 파악해 스스로 실행",
+   "link": "https://www.seoul.co.kr/news/economy/industry/2026/12/29/20261229030005?wlog_tag3=naver",
+   "published_at": "2026-12-29T05:05:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-29T05:35:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "‘쏘이뿜’ 출시 일주일 만에 15만 마리 판매 돌파 [2026 하반기 히트상...",
+   "link": "https://www.seoul.co.kr/news/economy/industry/2026/12/29/20261229023005?wlog_tag3=naver",
+   "published_at": "2026-12-29T05:05:00+09:00",
+   "queries": [
+    "신메뉴 출시"
+   ],
+   "collected_at": "2026-12-29T05:35:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "하이브리드·AI… 신차급 변화 품은 ‘더 뉴 싼타페’ [2026 하반기 히트...",
+   "link": "https://www.seoul.co.kr/news/economy/industry/2026/12/29/20261229022001?wlog_tag3=naver",
+   "published_at": "2026-12-29T05:04:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-29T05:35:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "화이트 머스크·24시간 잔향 ‘금목서 바디로션’ [2026 하반기 히트상...",
+   "link": "https://www.seoul.co.kr/news/economy/industry/2026/12/29/20261229021003?wlog_tag3=naver",
+   "published_at": "2026-12-29T05:04:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-29T05:35:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"가성비 소비자 잡자\"…다이소 향하는 제약사들",
+   "link": "https://www.newsis.com/view/NISX20261228_0003926505",
+   "published_at": "2026-12-29T05:02:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-29T05:35:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[2026 완성차 5사 성적표/③]KGM, 수출 비중 64%에도…3분기 적자 충격·...",
+   "link": "https://www.businessplus.kr/news/articleView.html?idxno=122197",
+   "published_at": "2026-12-29T05:00:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-29T05:35:01+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'명조' 연극 선보인 쿠로게임즈 \"가족돌봄청년 응원, 방랑자 여러분과 ...",
+   "link": "https://www.xportsnews.com/article/2233016",
+   "published_at": "2026-12-29T05:00:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-29T05:35:01+09:00",
+   "event_start": "2027-01-23",
+   "event_end": null
+  },
   {
    "title": "광화문-명동 전광판 16곳 동시에 ‘새해 카운트다운’",
    "link": "https://www.donga.com/news/Society/article/all/20261229/135279516/2",
