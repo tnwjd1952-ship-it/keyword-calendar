@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T23:00:25+09:00",
+ "updated_at": "2026-12-28T23:55:25+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -35,12 +35,12 @@
   },
   {
    "rank": 4,
-   "keyword": "베이비몬스터 베이비몬스터 가오슝",
-   "change": "same",
+   "keyword": "가오슝 베이비몬스터 가오슝",
+   "change": "new",
    "diff": 0,
    "articles": 7,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16311723",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%B2%A0%EC%9D%B4%EB%B9%84%EB%AA%AC%EC%8A%A4%ED%84%B0%20%EB%B2%A0%EC%9D%B4%EB%B9%84%EB%AA%AC%EC%8A%A4%ED%84%B0%20%EA%B0%80%EC%98%A4%EC%8A%9D"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EA%B0%80%EC%98%A4%EC%8A%9D%20%EB%B2%A0%EC%9D%B4%EB%B9%84%EB%AA%AC%EC%8A%A4%ED%84%B0%20%EA%B0%80%EC%98%A4%EC%8A%9D"
   },
   {
    "rank": 5,
@@ -792,13 +792,13 @@
    "important": false
   },
   {
-   "id": "60d25c53fc",
-   "brand": "양준일",
+   "id": "b02dd04a84",
+   "brand": "크리스마스",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
+   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
    "date": "2026-12-25",
    "end": null,
    "first_seen": "2026-11-17",
@@ -1379,53 +1379,54 @@
    "important": false
   },
   {
-   "id": "4fdfba333a",
-   "brand": "변우석",
+   "id": "be30a682e6",
+   "brand": "전석",
    "ip": null,
-   "round": 1,
+   "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[변우석] 사전 안내 없이 강제 취소",
+   "title": "[전석] 변우석, 서울 앙코르 팬미팅도 전석 매진…강력한…",
    "date": "2026-12-30",
    "end": null,
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "first_seen": "2026-11-13",
+   "last_seen": "2026-12-08",
    "limited": "상시",
    "has_date": true,
-   "article_count": 7,
-   "link": "https://www.mk.co.kr/article/12239281",
+   "article_count": 5,
+   "link": "https://enter.etoday.co.kr/news/view/305164",
    "articles": [
     {
-     "title": "변우석 팬미팅 티켓 부정 거래 적발…소속사 \"강제 취소\" [공식]",
-     "link": "http://www.stoo.com/article.php?aid=110466954085"
+     "title": "변우석, 서울 앙코르 팬미팅도 전석 매진…강력한 티켓 파워",
+     "link": "https://www.news1.kr/entertain/celebrity-topic/6379529"
     },
     {
-     "title": "변우석 팬미팅, 부정 예매 적발… 해당 티켓 취소 조치",
-     "link": "https://www.hankookilbo.com/news/article/A2026122117540005012?did=NA"
+     "title": "변우석 ‘2026 MBC 연기대상’ 불참→시상식 당일 개최 팬미팅 전석 매진",
+     "link": "https://www.newsen.com/news_view.php?uid=202612081105250310"
     },
     {
-     "title": "변우석 팬미팅서 불법 거래 한 팬들 적발… 소속사 측 “강제 취소” [...",
-     "link": "https://isplus.com/article/view/isp202612210146"
+     "title": "변우석, 서울 앙코르 팬미팅 전석 매진…시제석까지 '완판'",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=788087"
     },
     {
-     "title": "변우석 측, 팬미팅 부정 거래 적발.. \"티켓 취소하고 판매석 전환\"",
-     "link": "https://www.tvreport.co.kr/star/article/1100306/"
+     "title": "DAY6, 연말 360도 콘서트 ‘The Present' 전석 매진 [공식]",
+     "link": "http://www.osen.co.kr/article/G1112913320"
     },
     {
-     "title": "변우석 팬미팅 부정 예매 적발…소속사 \"사전 안내 없이 강제 취소\" [공...",
-     "link": "https://mhnse.com/news/articleView.html?idxno=1744474"
+     "title": "성시경, 연말 콘서트 ‘성시경’ 전석 매진 \"티켓 파워\"",
+     "link": "https://enter.etoday.co.kr/news/view/305164"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
    "recent_articles": 0,
-   "signal": 10,
-   "spread": false,
-   "score": 40,
+   "signal": 50,
+   "spread": true,
+   "score": 76,
    "reasons": [
+    "확산",
     "일정 확정",
-    "기사 7건"
+    "기사 5건"
    ],
    "important": false
   },

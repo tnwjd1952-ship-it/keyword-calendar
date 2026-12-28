@@ -1,7 +1,40 @@
 {
- "updated_at": "2026-12-28T22:58:31+09:00",
- "count": 20747,
+ "updated_at": "2026-12-28T23:53:39+09:00",
+ "count": 20750,
  "articles": [
+  {
+   "title": "T1, ‘2027 공식 멤버십’ 비스테이지(t1.fan)서 오픈···이름·선수단...",
+   "link": "https://sports.khan.co.kr/article/202612282324003?pt=nv",
+   "published_at": "2026-12-28T23:25:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-28T23:53:39+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "이원진 \"집 안의 세상을 깊이 이해하는 TV\"…삼성, 초개인화 승부수",
+   "link": "https://www.smarttoday.co.kr/ko-kr/articles/114945",
+   "published_at": "2026-12-28T23:14:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-28T23:53:39+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
+  {
+   "title": "아일릿, 日 ‘PRESS START♥’ 앙코르 피날레! 4만여 관객 감동 물결",
+   "link": "https://sports.khan.co.kr/article/202612282307003?pt=nv",
+   "published_at": "2026-12-28T23:08:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-28T23:53:39+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "광화문·명동 전광판 16곳서 신년 카운트다운…송년·신년 공연도 열려",
    "link": "https://www.econovill.com/news/articleView.html?idxno=762511",
