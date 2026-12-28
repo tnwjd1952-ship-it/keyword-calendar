@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T16:16:56+09:00",
+ "updated_at": "2026-12-28T17:44:44+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -35,36 +35,36 @@
   },
   {
    "rank": 4,
-   "keyword": "가오슝 베이비몬스터 가오슝",
-   "change": "up",
-   "diff": 1,
-   "articles": 6,
+   "keyword": "베이비몬스터 베이비몬스터 가오슝",
+   "change": "new",
+   "diff": 0,
+   "articles": 7,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16311723",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EA%B0%80%EC%98%A4%EC%8A%9D%20%EB%B2%A0%EC%9D%B4%EB%B9%84%EB%AA%AC%EC%8A%A4%ED%84%B0%20%EA%B0%80%EC%98%A4%EC%8A%9D"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%B2%A0%EC%9D%B4%EB%B9%84%EB%AA%AC%EC%8A%A4%ED%84%B0%20%EB%B2%A0%EC%9D%B4%EB%B9%84%EB%AA%AC%EC%8A%A4%ED%84%B0%20%EA%B0%80%EC%98%A4%EC%8A%9D"
   },
   {
    "rank": 5,
+   "keyword": "LG생활건강 붉은 양의 해",
+   "change": "new",
+   "diff": 0,
+   "articles": 6,
+   "link": "https://view.asiae.co.kr/article/2026122808545637007",
+   "search": "https://search.naver.com/search.naver?where=news&query=LG%EC%83%9D%ED%99%9C%EA%B1%B4%EA%B0%95%20%EB%B6%89%EC%9D%80%20%EC%96%91%EC%9D%98%20%ED%95%B4"
+  },
+  {
+   "rank": 6,
    "keyword": "투썸플레이스 딸기 음료",
-   "change": "up",
-   "diff": 5,
+   "change": "down",
+   "diff": 1,
    "articles": 6,
    "link": "https://www.news1.kr/industry/distribution/6399795",
    "search": "https://search.naver.com/search.naver?where=news&query=%ED%88%AC%EC%8D%B8%ED%94%8C%EB%A0%88%EC%9D%B4%EC%8A%A4%20%EB%94%B8%EA%B8%B0%20%EC%9D%8C%EB%A3%8C"
   },
   {
-   "rank": 6,
-   "keyword": "LG생활건강 더 크래프트 오브 블레…",
-   "change": "up",
-   "diff": 1,
-   "articles": 5,
-   "link": "http://www.newsbrite.net/news/articleView.html?idxno=202337",
-   "search": "https://search.naver.com/search.naver?where=news&query=LG%EC%83%9D%ED%99%9C%EA%B1%B4%EA%B0%95%20%EB%8D%94%20%ED%81%AC%EB%9E%98%ED%94%84%ED%8A%B8%20%EC%98%A4%EB%B8%8C%20%EB%B8%94%EB%A0%88%E2%80%A6"
-  },
-  {
    "rank": 7,
    "keyword": "삼성전자 QD OLED",
-   "change": "down",
-   "diff": 3,
+   "change": "same",
+   "diff": 0,
    "articles": 5,
    "link": "https://www.yna.co.kr/view/AKR20261223026900003?input=1195m",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20QD%20OLED"
@@ -72,8 +72,8 @@
   {
    "rank": 8,
    "keyword": "올리브영 해리포터 에디션",
-   "change": "down",
-   "diff": 2,
+   "change": "same",
+   "diff": 0,
    "articles": 4,
    "link": "https://www.medipana.com/news/articleView.html?idxno=425005",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0%20%EC%97%90%EB%94%94%EC%85%98"
@@ -81,20 +81,20 @@
   {
    "rank": 9,
    "keyword": "클리오 해리포터 에디션",
-   "change": "down",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 4,
    "link": "http://www.beyondpost.co.kr/view.php?ud=20261224102248850546a9e4dd7f_30",
    "search": "https://search.naver.com/search.naver?where=news&query=%ED%81%B4%EB%A6%AC%EC%98%A4%20%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0%20%EC%97%90%EB%94%94%EC%85%98"
   },
   {
    "rank": 10,
-   "keyword": "매진 2초 매진",
+   "keyword": "김용빈 2초 매진",
    "change": "new",
    "diff": 0,
    "articles": 4,
    "link": "https://www.slist.kr/news/articleView.html?idxno=792961",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%202%EC%B4%88%20%EB%A7%A4%EC%A7%84"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EA%B9%80%EC%9A%A9%EB%B9%88%202%EC%B4%88%20%EB%A7%A4%EC%A7%84"
   }
  ],
  "events": [
@@ -570,7 +570,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 1,
+   "recent_articles": 0,
    "signal": 50,
    "spread": false,
    "score": 70,
@@ -645,13 +645,13 @@
    "important": false
   },
   {
-   "id": "ea26eaa77b",
-   "brand": "아시아",
+   "id": "45c9b21cb2",
+   "brand": "유아",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아시아] 유아, 첫 아시아 팬미팅 투어 개최",
+   "title": "[유아] 첫 아시아 팬미팅 투어 개최",
    "date": "2026-12-24",
    "end": null,
    "first_seen": "2026-12-23",
@@ -690,11 +690,6 @@
     "일정 확정",
     "기사 4건"
    ],
-   "trend": {
-    "latest": 0.21,
-    "baseline": 0.26,
-    "ratio": 0.42
-   },
    "important": false
   },
   {
@@ -749,13 +744,13 @@
    "important": false
   },
   {
-   "id": "cfd6b1385e",
-   "brand": "아이유",
+   "id": "5aa5e26c00",
+   "brand": "크러쉬",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아이유] 크러쉬, 아이유 6집 작곡·연말 콘서트",
+   "title": "[크러쉬] 아이유 6집 작곡·연말 콘서트",
    "date": "2026-12-25",
    "end": "2026-12-27",
    "first_seen": "2026-12-22",
@@ -792,13 +787,13 @@
    "important": false
   },
   {
-   "id": "b02dd04a84",
-   "brand": "크리스마스",
+   "id": "60d25c53fc",
+   "brand": "양준일",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
+   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
    "date": "2026-12-25",
    "end": null,
    "first_seen": "2026-11-17",
@@ -1053,55 +1048,55 @@
    "ongoing": true
   },
   {
-   "id": "852db136cd",
+   "id": "8c297baa0e",
    "brand": "LG생활건강",
    "ip": null,
    "round": null,
    "group": "출시",
    "category": "뷰티",
-   "title": "[LG생활건강] 더 크래프트 오브 블레싱",
+   "title": "[LG생활건강] 붉은 양의 해",
    "date": "2026-12-28",
    "end": null,
    "first_seen": "2026-12-28",
    "last_seen": "2026-12-28",
    "limited": "수량한정",
    "has_date": false,
-   "article_count": 13,
-   "link": "http://www.newsbrite.net/news/articleView.html?idxno=202337",
+   "article_count": 16,
+   "link": "https://view.asiae.co.kr/article/2026122808545637007",
    "articles": [
     {
-     "title": "LG생활건강 더후, 정미년 새해 맞아 한정판 화장품 3종 선보여",
-     "link": "https://www.seoultimes.news/news/article.html?no=2000104070"
+     "title": "LG생활건강 더후, '붉은 양의 해' 맞아 한정판 3종 출시",
+     "link": "https://www.ezyeconomy.com/news/articleView.html?idxno=243304"
     },
     {
-     "title": "LG생활건강 더후, 2027 정미년 캠페인 공개…뉴이어 에디션 3종 출시",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612280109"
+     "title": "[카드] LG생활건강 더후, '붉은 양의 해' 에디션 3종 출시",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=760973"
     },
     {
-     "title": "[뉴스워커_LG생활건강] 더후, 새해 캠페인 공개…뉴이어 에디션 3종 출시",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=521939"
+     "title": "LG생활건강 더후, ‘붉은 양의 해’ 맞아 새해 한정판 출시",
+     "link": "https://www.kukinews.com/article/view/kuk202612280123?mtm_campaign=naver"
     },
     {
-     "title": "LG생활건강, 더후 '더 크래프트 오브 블레싱' 에디션 출시",
-     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=143504"
+     "title": "LG생활건강 더후, ‘붉은 양의 해’ 맞아 새해 한정판 출시",
+     "link": "https://www.fntimes.com/html/view.php?ud=202612281516192070b5b890e35c_18"
     },
     {
-     "title": "LG생건, '더 크래프트 오브 블레싱'으로 새해 맞이...리미티드 에디션 3...",
-     "link": "http://www.newsbrite.net/news/articleView.html?idxno=202337"
+     "title": "LG생활건강 더후, 새해 맞아 한정판 3종 출시",
+     "link": "https://kpenews.com/View.aspx?No=4376110"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 5,
+   "recent_articles": 6,
    "signal": 30,
    "spread": false,
-   "score": 78,
+   "score": 80,
    "reasons": [
     "한정",
     "대형 IP·유통",
     "뷰티",
-    "기사 13건"
+    "기사 16건"
    ],
    "trend": {
     "latest": 0.47,
@@ -1379,54 +1374,53 @@
    "important": false
   },
   {
-   "id": "be30a682e6",
-   "brand": "전석",
+   "id": "c9380763a7",
+   "brand": "적발",
    "ip": null,
-   "round": 2,
+   "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[전석] 변우석, 서울 앙코르 팬미팅도 전석 매진…강력한…",
+   "title": "[적발] 사전 안내 없이 강제 취소",
    "date": "2026-12-30",
    "end": null,
-   "first_seen": "2026-11-13",
-   "last_seen": "2026-12-08",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
    "limited": "상시",
    "has_date": true,
-   "article_count": 5,
-   "link": "https://enter.etoday.co.kr/news/view/305164",
+   "article_count": 7,
+   "link": "https://www.mk.co.kr/article/12239281",
    "articles": [
     {
-     "title": "변우석, 서울 앙코르 팬미팅도 전석 매진…강력한 티켓 파워",
-     "link": "https://www.news1.kr/entertain/celebrity-topic/6379529"
+     "title": "변우석 팬미팅 티켓 부정 거래 적발…소속사 \"강제 취소\" [공식]",
+     "link": "http://www.stoo.com/article.php?aid=110466954085"
     },
     {
-     "title": "변우석 ‘2026 MBC 연기대상’ 불참→시상식 당일 개최 팬미팅 전석 매진",
-     "link": "https://www.newsen.com/news_view.php?uid=202612081105250310"
+     "title": "변우석 팬미팅, 부정 예매 적발… 해당 티켓 취소 조치",
+     "link": "https://www.hankookilbo.com/news/article/A2026122117540005012?did=NA"
     },
     {
-     "title": "변우석, 서울 앙코르 팬미팅 전석 매진…시제석까지 '완판'",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=788087"
+     "title": "변우석 팬미팅서 불법 거래 한 팬들 적발… 소속사 측 “강제 취소” [...",
+     "link": "https://isplus.com/article/view/isp202612210146"
     },
     {
-     "title": "DAY6, 연말 360도 콘서트 ‘The Present' 전석 매진 [공식]",
-     "link": "http://www.osen.co.kr/article/G1112913320"
+     "title": "변우석 측, 팬미팅 부정 거래 적발.. \"티켓 취소하고 판매석 전환\"",
+     "link": "https://www.tvreport.co.kr/star/article/1100306/"
     },
     {
-     "title": "성시경, 연말 콘서트 ‘성시경’ 전석 매진 \"티켓 파워\"",
-     "link": "https://enter.etoday.co.kr/news/view/305164"
+     "title": "변우석 팬미팅 부정 예매 적발…소속사 \"사전 안내 없이 강제 취소\" [공...",
+     "link": "https://mhnse.com/news/articleView.html?idxno=1744474"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
    "recent_articles": 0,
-   "signal": 50,
-   "spread": true,
-   "score": 76,
+   "signal": 10,
+   "spread": false,
+   "score": 40,
    "reasons": [
-    "확산",
     "일정 확정",
-    "기사 5건"
+    "기사 7건"
    ],
    "important": false
   },
@@ -1924,13 +1918,13 @@
    "important": true
   },
   {
-   "id": "a915612f39",
-   "brand": "헤비",
+   "id": "6a714fe8c7",
+   "brand": "입성",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[헤비] 女 버추얼 솔로 최초 올림픽홀 입성…내년…",
+   "title": "[입성] 헤비, 女 버추얼 솔로 최초 올림픽홀 입성…내년…",
    "date": "2027-01-05",
    "end": null,
    "first_seen": "2026-12-28",
@@ -2217,13 +2211,13 @@
    "important": false
   },
   {
-   "id": "216777c3f6",
-   "brand": "키라스",
+   "id": "a75da9c08e",
+   "brand": "말레이시아",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키라스] 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[말레이시아] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
