@@ -1,7 +1,95 @@
 {
- "updated_at": "2026-12-28T20:43:30+09:00",
- "count": 20727,
+ "updated_at": "2026-12-28T21:51:04+09:00",
+ "count": 20735,
  "articles": [
+  {
+   "title": "골드홈, 경상도 농촌주택 설명회 1월 9일 개최…신축자금 지원·시공 상...",
+   "link": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93458",
+   "published_at": "2026-12-28T21:48:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-28T21:51:04+09:00",
+   "event_start": "2027-01-09",
+   "event_end": null
+  },
+  {
+   "title": "고창마켓, 연 매출 첫 30억 돌파",
+   "link": "https://jtv.co.kr/news/article.php?id=72910",
+   "published_at": "2026-12-28T21:30:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-28T21:51:04+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "연말연시 여행 떠나볼까…쿠팡트래블, 3일까지 연말 결산 세일",
+   "link": "https://www.thepublic.kr/news/articleView.html?idxno=333502",
+   "published_at": "2026-12-28T21:20:00+09:00",
+   "queries": [
+    "연말 세일"
+   ],
+   "collected_at": "2026-12-28T21:51:04+09:00",
+   "event_start": null,
+   "event_end": "2027-01-03"
+  },
+  {
+   "title": "아이브 안유진, 어디까지 찢어진거야? 과감 옆트임 드레스 '깜짝'",
+   "link": "http://www.joynews24.com/view/9992739",
+   "published_at": "2026-12-28T21:16:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-28T21:51:04+09:00",
+   "event_start": "2027-01-29",
+   "event_end": null
+  },
+  {
+   "title": "T1, '2027 공식 멤버십' 판매 시작... 가격부터 달라진 혜택은?",
+   "link": "https://www.ggilbo.com/news/articleView.html?idxno=1202083",
+   "published_at": "2026-12-28T21:08:00+09:00",
+   "queries": [
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-28T21:51:04+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[현장인터뷰] 낙구리방범대 \"굉장히 값지고 힘든 우승…열심히 연습한 ...",
+   "link": "https://www.xportsnews.com/article/2232911",
+   "published_at": "2026-12-28T21:00:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-28T21:51:04+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "베이비몬스터, 가오슝 공연까지 추가…중남미·유럽 매진 행렬",
+   "link": "https://sports.donga.com/ent/article/all/20261228/135279987/1",
+   "published_at": "2026-12-28T21:00:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-28T21:51:04+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'성시경 with friends 자, 오늘은 2026', 화려한 듀엣 라인업",
+   "link": "https://enter.etoday.co.kr/news/view/307297",
+   "published_at": "2026-12-28T21:00:00+09:00",
+   "queries": [
+    "페스티벌 라인업"
+   ],
+   "collected_at": "2026-12-28T21:51:04+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "[대구, 전환의 길을 묻다] ①국비 10조·휴머노이드 특화…대구 경제 체...",
    "link": "https://www.kukinews.com/article/view/kuk202612280187?mtm_campaign=naver",
