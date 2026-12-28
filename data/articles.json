@@ -1,7 +1,102 @@
 {
- "updated_at": "2026-12-28T18:53:51+09:00",
- "count": 20714,
+ "updated_at": "2026-12-28T19:48:22+09:00",
+ "count": 20722,
  "articles": [
+  {
+   "title": "현대차 49만원·기아 18만원 목표 주가 유지…내년 주가 움직일 변수는",
+   "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000099836",
+   "published_at": "2026-12-28T19:45:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-28T19:48:22+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "도요타 가주레이싱, 도쿄오토살롱서 ‘GR 코롤라 모리조 RR·셀리카 랠리...",
+   "link": "https://www.donga.com/news/Economy/article/all/20261228/135279720/1",
+   "published_at": "2026-12-28T19:44:00+09:00",
+   "queries": [
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-28T19:48:22+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "LG생활건강 비욘드·유시몰, 해리포터 한정판 출시…31일 올리브영 판매",
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3794758",
+   "published_at": "2026-12-28T19:26:00+09:00",
+   "queries": [
+    "올리브영 한정판",
+    "올리브영 콜라보",
+    "뷰티 한정판 출시",
+    "한정판 콜라보",
+    "LG생활건강 출시",
+    "뷰티 콜라보",
+    "콜라보 출시",
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-28T19:48:22+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[CAR 브리프] 르노코리아ㆍ한국앤컴퍼니ㆍ금호타이어ㆍ마스오토ㆍ폭스...",
+   "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612281910403100076",
+   "published_at": "2026-12-28T19:20:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-28T19:48:22+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "로스앤젤레스관광청, 슈퍼볼·예술 주간 등 '2027년 로스앤젤레스 새 소...",
+   "link": "http://www.ttlnews.com/news/articleView.html?idxno=3176012",
+   "published_at": "2026-12-28T19:20:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-28T19:48:22+09:00",
+   "event_start": "2027-01-30",
+   "event_end": null
+  },
+  {
+   "title": "다이소몰 회원 1,000만 시대 열었다",
+   "link": "http://www.newsmaker.or.kr/news/articleView.html?idxno=188396",
+   "published_at": "2026-12-28T19:10:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-28T19:48:22+09:00",
+   "event_start": "2026-12-28",
+   "event_end": "2027-01-06"
+  },
+  {
+   "title": "더후, 2027년 글로벌 새해 캠페인…길상 담은 리미티드 에디션 3종",
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3794742",
+   "published_at": "2026-12-28T19:06:00+09:00",
+   "queries": [
+    "LG생활건강 출시"
+   ],
+   "collected_at": "2026-12-28T19:48:22+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "“한국 오면 대박 나겠는데?” 1500만원대 ‘일본+중국’ 전기 경차",
+   "link": "https://thedrive.co.kr/news/newsview.php?ncode=1065606676259576",
+   "published_at": "2026-12-28T18:56:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-28T19:48:22+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "[위클리오늘] 산업일반 소식_대원제약, LG생활건강(12.28)",
    "link": "http://www.weeklytoday.com/news/articleView.html?idxno=806958",
