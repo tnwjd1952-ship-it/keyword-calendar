@@ -1,7 +1,84 @@
 {
- "updated_at": "2026-12-28T23:53:39+09:00",
- "count": 20750,
+ "updated_at": "2026-12-29T00:44:27+09:00",
+ "count": 20756,
  "articles": [
+  {
+   "title": "\"이제 정신 차렸네\" 하하, '신비주의 포기' 쌈디에 일침",
+   "link": "http://www.osen.co.kr/article/G1112929219",
+   "published_at": "2026-12-29T00:38:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-29T00:44:27+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "스마트폰 쥔 업체가 AI 비서 시장도 쥔다?",
+   "link": "https://www.chosun.com/economy/tech_it/2026/12/29/M6HLY7J3ZNAZLNKSHQPWF32I4I/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "published_at": "2026-12-29T00:32:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-29T00:44:27+09:00",
+   "event_start": "2027-01-18",
+   "event_end": null
+  },
+  {
+   "title": "‘TV가 AI비서 역할까지’… 삼성, 패러다임 바꾼다",
+   "link": "https://www.donga.com/news/Economy/article/all/20261228/135279056/2",
+   "published_at": "2026-12-29T00:31:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-29T00:44:27+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
+  {
+   "title": "“내년 설 선물 미리 예약하세요”",
+   "link": "https://www.donga.com/news/Economy/article/all/20261228/135279062/2",
+   "published_at": "2026-12-29T00:31:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-29T00:44:27+09:00",
+   "event_start": "2027-02-06",
+   "event_end": null
+  },
+  {
+   "title": "쿠팡트래블, 연말결산 세일...숙박 3만4000원·티켓 7100원부터",
+   "link": "http://www.bizwnews.com/news/articleView.html?idxno=156704",
+   "published_at": "2026-12-29T00:30:00+09:00",
+   "queries": [
+    "연말 세일"
+   ],
+   "collected_at": "2026-12-29T00:44:27+09:00",
+   "event_start": null,
+   "event_end": "2027-01-03"
+  },
+  {
+   "title": "명동점 외국인 매출 80%↑…입국 전부터 헤지스에 '매료' 이유는",
+   "link": "https://www.apnews.kr/news/articleView.html?idxno=3054671",
+   "published_at": "2026-12-29T00:14:00+09:00",
+   "queries": [
+    "굿즈 오픈런"
+   ],
+   "collected_at": "2026-12-29T00:44:27+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "송가인 생일에 \"2027년 전국투어 해보자\"",
+   "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000099828",
+   "published_at": "2026-12-29T00:07:00+09:00",
+   "queries": [
+    "팬미팅 예매"
+   ],
+   "collected_at": "2026-12-29T00:44:27+09:00",
+   "event_start": "2026-12-30",
+   "event_end": null
+  },
   {
    "title": "T1, ‘2027 공식 멤버십’ 비스테이지(t1.fan)서 오픈···이름·선수단...",
    "link": "https://sports.khan.co.kr/article/202612282324003?pt=nv",
@@ -230048,17 +230125,6 @@
    "queries": [
     "미피 콜라보",
     "화장품 콜라보 출시"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00",
-   "event_start": null,
-   "event_end": null
-  },
-  {
-   "title": "모니터 밖 나온 K게임…편의점·백화점 삼킨 '팬덤 머니'",
-   "link": "https://www.ziksir.com/news/articleView.html?idxno=147708",
-   "published_at": "2026-09-30T00:00:00+09:00",
-   "queries": [
-    "편의점 콜라보 한정"
    ],
    "collected_at": "2026-12-03T21:51:14+09:00",
    "event_start": null,

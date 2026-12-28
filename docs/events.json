@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T23:55:25+09:00",
+ "updated_at": "2026-12-29T00:46:09+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -36,7 +36,7 @@
   {
    "rank": 4,
    "keyword": "가오슝 베이비몬스터 가오슝",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 7,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16311723",
@@ -98,174 +98,6 @@
   }
  ],
  "events": [
-  {
-   "id": "14d0018725",
-   "brand": "롯데백화점",
-   "ip": null,
-   "round": 2,
-   "group": "팝업",
-   "category": "유통·식음료",
-   "title": "[롯데백화점] 듀오링고",
-   "date": "2026-12-21",
-   "end": "2026-12-30",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "limited": "기간한정",
-   "has_date": true,
-   "article_count": 12,
-   "link": "https://www.yna.co.kr/view/PYH20261221125200013?input=1196m",
-   "articles": [
-    {
-     "title": "롯데백화점, 잠실 롯데월드몰서 '듀오링고' 팝업스토어 운영",
-     "link": "http://www.kdfnews.com/news/articleView.html?idxno=192603"
-    },
-    {
-     "title": "롯데백화점, 국내 최초 '듀오링고' 팝업스토어 오픈",
-     "link": "https://www.yna.co.kr/view/PYH20261221128100013?input=1196m"
-    },
-    {
-     "title": "롯데백화점, 국내 최초 '듀오링고' 팝업스토어 오픈",
-     "link": "https://www.yna.co.kr/view/PYH20261221126800013?input=1196m"
-    },
-    {
-     "title": "롯데백화점, 국내 최초 '듀오링고' 팝업스토어 오픈",
-     "link": "https://www.yna.co.kr/view/PYH20261221125300013?input=1196m"
-    },
-    {
-     "title": "롯데백화점, 국내 최초 '듀오링고' 팝업스토어 오픈",
-     "link": "https://www.yna.co.kr/view/PYH20261221125200013?input=1196m"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 35,
-   "spread": false,
-   "score": 72,
-   "reasons": [
-    "이벤트·발표",
-    "일정 확정",
-    "기사 12건"
-   ],
-   "trend": {
-    "latest": 22.57,
-    "baseline": 19.79,
-    "ratio": 1.14
-   },
-   "important": true
-  },
-  {
-   "id": "9fbcf19ca7",
-   "brand": "신세계",
-   "ip": null,
-   "round": null,
-   "group": "팝업",
-   "category": "유통·식음료",
-   "title": "[신세계] 빵고미",
-   "date": "2026-12-21",
-   "end": "2026-12-31",
-   "first_seen": "2026-12-20",
-   "last_seen": "2026-12-21",
-   "limited": "기간한정",
-   "has_date": true,
-   "article_count": 12,
-   "link": "https://www.slist.kr/news/articleView.html?idxno=791142",
-   "articles": [
-    {
-     "title": "신세계百 강남점 '빵고미 홀리데이 빵집'…31일까지 팝업",
-     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307473"
-    },
-    {
-     "title": "신세계백화점 강남점, 크리스마스 맞아 '빵고미 홀리데이 빵집' 팝업",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126032"
-    },
-    {
-     "title": "[포토] 신세계백화점,'빵없는 빵집' 팝업스토어 오픈",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097255"
-    },
-    {
-     "title": "빵 대신 곰인형 판다…신세계百 강남점, 팝업스토어 '빵고미 홀리데이 ...",
-     "link": "https://www.socialvalue.kr/news/view/1065578936615851"
-    },
-    {
-     "title": "신세계 강남점에 돌아온 '빵고미'…31일까지 팝업 스토어 운영",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=307784"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 35,
-   "spread": false,
-   "score": 72,
-   "reasons": [
-    "이벤트·발표",
-    "일정 확정",
-    "기사 12건"
-   ],
-   "trend": {
-    "latest": 8.47,
-    "baseline": 9.53,
-    "ratio": 0.89
-   },
-   "important": true
-  },
-  {
-   "id": "a1f5d3b77c",
-   "brand": "LG전자",
-   "ip": null,
-   "round": null,
-   "group": "팝업",
-   "category": "테크",
-   "title": "[LG전자] 베스트샵 롯데 인천점, '팝업스토어 G…",
-   "date": "2026-12-21",
-   "end": "2026-12-31",
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-28",
-   "limited": "기간한정",
-   "has_date": true,
-   "article_count": 4,
-   "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=409030",
-   "articles": [
-    {
-     "title": "LG전자 베스트샵 롯데 동탄점, 시그니처 키친 스위트 팝업스토어 GRAND O...",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=70327"
-    },
-    {
-     "title": "LG전자 베스트샵 신세계 대전점, 새해맞이 팝업스토어 행사... 31일까지...",
-     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=252235"
-    },
-    {
-     "title": "LG전자 베스트샵 신세계 대전점, 2027년 맞이 팝업스토어 오픈",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889923"
-    },
-    {
-     "title": "LG전자 베스트샵 롯데 인천점, '팝업스토어 GRAND OPEN' 특별행사 진행",
-     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=409030"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 1,
-   "signal": 35,
-   "spread": false,
-   "score": 68,
-   "reasons": [
-    "이벤트·발표",
-    "테크",
-    "일정 확정",
-    "기사 4건"
-   ],
-   "trend": {
-    "latest": 8.99,
-    "baseline": 23.0,
-    "ratio": 0.39
-   },
-   "important": false
-  },
   {
    "id": "4014ac8cf4",
    "brand": null,
@@ -749,13 +581,13 @@
    "important": false
   },
   {
-   "id": "5aa5e26c00",
-   "brand": "크러쉬",
+   "id": "cfd6b1385e",
+   "brand": "아이유",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[크러쉬] 아이유 6집 작곡·연말 콘서트",
+   "title": "[아이유] 크러쉬, 아이유 6집 작곡·연말 콘서트",
    "date": "2026-12-25",
    "end": "2026-12-27",
    "first_seen": "2026-12-22",
@@ -884,11 +716,6 @@
     "일정 확정",
     "기사 8건"
    ],
-   "trend": {
-    "latest": 0.02,
-    "baseline": 0.03,
-    "ratio": 0.05
-   },
    "important": false
   },
   {
@@ -994,63 +821,6 @@
     "ratio": 0.14
    },
    "important": true
-  },
-  {
-   "id": "8cd53db338",
-   "brand": "스타벅스",
-   "ip": "헬로키티",
-   "round": null,
-   "group": "출시",
-   "category": "캐릭터",
-   "title": "[스타벅스×헬로키티] MD 출시",
-   "date": "2026-11-19",
-   "end": "2026-12-31",
-   "first_seen": "2026-11-16",
-   "last_seen": "2026-11-25",
-   "limited": "기간한정",
-   "has_date": true,
-   "article_count": 23,
-   "link": "https://www.insight.co.kr/news/582211",
-   "articles": [
-    {
-     "title": "헬로키티와 손잡은 스타벅스 … \"연말 한정음료·굿즈 즐기세요\"",
-     "link": "https://www.mk.co.kr/article/12218224"
-    },
-    {
-     "title": "스타벅스, 헬로키티와 만났다... 크리스마스 한정 라인업은?",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1193418"
-    },
-    {
-     "title": "\"1분 만에 품절\"...스타벅스 헬로키티 굿즈, 오픈런에 리셀까지",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=321956"
-    },
-    {
-     "title": "스타벅스-헬로키티 협업, 품절대란과 '리셀' 열풍으로 뜨겁다",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=886452"
-    },
-    {
-     "title": "인기 되찾은 스타벅스 굿즈...'헬로키티 굿즈'에 오픈런",
-     "link": "https://www.livebiz.today/news/articleView.html?idxno=206688"
-    }
-   ],
-   "verified": true,
-   "collab": true,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 95,
-   "spread": true,
-   "score": 145,
-   "reasons": [
-    "확산",
-    "콜라보",
-    "한정",
-    "대형 IP·유통",
-    "캐릭터",
-    "일정 확정",
-    "기사 23건"
-   ],
-   "important": true,
-   "ongoing": true
   },
   {
    "id": "8c297baa0e",
@@ -1168,108 +938,214 @@
    "important": true
   },
   {
-   "id": "990015e7e9",
-   "brand": "아이브",
+   "id": "07c621fa5a",
+   "brand": "김용빈",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아이브] 내년 7월 도쿄 국립경기장 단독 공연.…",
-   "date": "2026-12-29",
-   "end": "2026-12-31",
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
-   "limited": "기간한정",
-   "has_date": true,
+   "title": "[김용빈] 2초 매진",
+   "date": "2026-12-28",
+   "end": null,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "limited": "상시",
+   "has_date": false,
    "article_count": 4,
-   "link": "https://www.mk.co.kr/article/12242337",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=792961",
    "articles": [
     {
-     "title": "아이브 새해 서울 콘서트…7월 도쿄 국립경기장 해외 가수 최단 입성",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000099076"
+     "title": "김용빈, 콘서트 2초 만에 매진... 연예대상 시상자로도 활약",
+     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5081387"
     },
     {
-     "title": "아이브, 日 국립경기장 단독 콘서트…해외 아티스트 데뷔 후 최단기간",
-     "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1026693"
+     "title": "김용빈, 노래도 예능도 전성시대…낮에는 ‘2초 매진’ 콘서트, 밤에는...",
+     "link": "https://www.sportsseoul.com/news/read/1659071?ref=naver"
     },
     {
-     "title": "아이브, 내년 7월 도쿄 국립경기장 단독 공연... 해외 아티스트 최단기...",
-     "link": "https://www.insight.co.kr/news/587454"
+     "title": "김용빈, '2초 매진 콘서트' 티켓 파워에 예능 존재감까지…뜨거운 연말...",
+     "link": "https://mhnse.com/news/articleView.html?idxno=1754876"
     },
     {
-     "title": "아이브, 내년 7월 도쿄 국립경기장서 단독 콘서트 개최",
-     "link": "https://www.mk.co.kr/article/12242337"
+     "title": "김용빈, 낮에는 '2초 매진' 콘서트→밤엔 시상식 품격",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=792961"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 1,
-   "signal": 25,
-   "spread": false,
-   "score": 48,
+   "recent_articles": 4,
+   "signal": 40,
+   "spread": true,
+   "score": 63,
    "reasons": [
-    "한정",
-    "일정 확정",
+    "확산",
     "기사 4건"
    ],
-   "trend": {
-    "latest": 5.42,
-    "baseline": 5.13,
-    "ratio": 1.06
-   },
    "important": false
   },
   {
-   "id": "af2d3c0b8a",
-   "brand": "제로베이스원",
-   "ip": null,
-   "round": 1,
-   "group": "공연",
-   "category": "공연·티켓",
-   "title": "[제로베이스원] INTO THE V",
-   "date": "2026-12-29",
-   "end": "2027-01-07",
-   "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
+   "id": "8cd53db338",
+   "brand": "스타벅스",
+   "ip": "헬로키티",
+   "round": null,
+   "group": "출시",
+   "category": "캐릭터",
+   "title": "[스타벅스×헬로키티] MD 출시",
+   "date": "2026-11-19",
+   "end": "2026-12-31",
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-25",
    "limited": "기간한정",
    "has_date": true,
-   "article_count": 7,
-   "link": "https://www.bntnews.co.kr/article/view/bnt202612230204",
+   "article_count": 23,
+   "link": "https://www.insight.co.kr/news/582211",
    "articles": [
     {
-     "title": "제로베이스원, 월드투어 ‘INTO THE V’ 포스터 공개..데뷔 첫 북미투어",
-     "link": "http://www.breaknews.com/1263403"
+     "title": "헬로키티와 손잡은 스타벅스 … \"연말 한정음료·굿즈 즐기세요\"",
+     "link": "https://www.mk.co.kr/article/12218224"
     },
     {
-     "title": "제로베이스원, 월드투어 ‘INTO THE V’ 본격 카운트다운..메인 포스터 ...",
-     "link": "http://www.osen.co.kr/article/G1112926618"
+     "title": "스타벅스, 헬로키티와 만났다... 크리스마스 한정 라인업은?",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1193418"
     },
     {
-     "title": "제로베이스원, 내년 2월 서울서 월드투어 시작…본격 카운트다운",
-     "link": "https://www.xportsnews.com/article/2231460"
+     "title": "\"1분 만에 품절\"...스타벅스 헬로키티 굿즈, 오픈런에 리셀까지",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=321956"
     },
     {
-     "title": "제로베이스원, 내년 2월 서울서 월드투어 포문…첫 북미투어",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=791982"
+     "title": "스타벅스-헬로키티 협업, 품절대란과 '리셀' 열풍으로 뜨겁다",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=886452"
     },
     {
-     "title": "제로베이스원, 월드투어 'INTO THE V' 포문..메인 포스터 공개",
-     "link": "https://www.starnewskorea.com/music/2026/12/23/2026122315232112729"
+     "title": "인기 되찾은 스타벅스 굿즈...'헬로키티 굿즈'에 오픈런",
+     "link": "https://www.livebiz.today/news/articleView.html?idxno=206688"
+    }
+   ],
+   "verified": true,
+   "collab": true,
+   "label_ok": true,
+   "recent_articles": 0,
+   "signal": 95,
+   "spread": true,
+   "score": 145,
+   "reasons": [
+    "확산",
+    "콜라보",
+    "한정",
+    "대형 IP·유통",
+    "캐릭터",
+    "일정 확정",
+    "기사 23건"
+   ],
+   "important": true,
+   "ongoing": true
+  },
+  {
+   "id": "14d0018725",
+   "brand": "롯데백화점",
+   "ip": null,
+   "round": 2,
+   "group": "팝업",
+   "category": "유통·식음료",
+   "title": "[롯데백화점] 듀오링고",
+   "date": "2026-12-21",
+   "end": "2026-12-30",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "limited": "기간한정",
+   "has_date": true,
+   "article_count": 12,
+   "link": "https://www.yna.co.kr/view/PYH20261221125200013?input=1196m",
+   "articles": [
+    {
+     "title": "롯데백화점, 잠실 롯데월드몰서 '듀오링고' 팝업스토어 운영",
+     "link": "http://www.kdfnews.com/news/articleView.html?idxno=192603"
+    },
+    {
+     "title": "롯데백화점, 국내 최초 '듀오링고' 팝업스토어 오픈",
+     "link": "https://www.yna.co.kr/view/PYH20261221128100013?input=1196m"
+    },
+    {
+     "title": "롯데백화점, 국내 최초 '듀오링고' 팝업스토어 오픈",
+     "link": "https://www.yna.co.kr/view/PYH20261221126800013?input=1196m"
+    },
+    {
+     "title": "롯데백화점, 국내 최초 '듀오링고' 팝업스토어 오픈",
+     "link": "https://www.yna.co.kr/view/PYH20261221125300013?input=1196m"
+    },
+    {
+     "title": "롯데백화점, 국내 최초 '듀오링고' 팝업스토어 오픈",
+     "link": "https://www.yna.co.kr/view/PYH20261221125200013?input=1196m"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
    "recent_articles": 0,
-   "signal": 10,
+   "signal": 35,
    "spread": false,
-   "score": 40,
+   "score": 72,
    "reasons": [
+    "이벤트·발표",
     "일정 확정",
-    "기사 7건"
+    "기사 12건"
    ],
-   "important": false
+   "important": true,
+   "ongoing": true
+  },
+  {
+   "id": "9fbcf19ca7",
+   "brand": "신세계",
+   "ip": null,
+   "round": null,
+   "group": "팝업",
+   "category": "유통·식음료",
+   "title": "[신세계] 빵고미",
+   "date": "2026-12-21",
+   "end": "2026-12-31",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
+   "limited": "기간한정",
+   "has_date": true,
+   "article_count": 12,
+   "link": "https://www.slist.kr/news/articleView.html?idxno=791142",
+   "articles": [
+    {
+     "title": "신세계百 강남점 '빵고미 홀리데이 빵집'…31일까지 팝업",
+     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307473"
+    },
+    {
+     "title": "신세계백화점 강남점, 크리스마스 맞아 '빵고미 홀리데이 빵집' 팝업",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126032"
+    },
+    {
+     "title": "[포토] 신세계백화점,'빵없는 빵집' 팝업스토어 오픈",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097255"
+    },
+    {
+     "title": "빵 대신 곰인형 판다…신세계百 강남점, 팝업스토어 '빵고미 홀리데이 ...",
+     "link": "https://www.socialvalue.kr/news/view/1065578936615851"
+    },
+    {
+     "title": "신세계 강남점에 돌아온 '빵고미'…31일까지 팝업 스토어 운영",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=307784"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 0,
+   "signal": 35,
+   "spread": false,
+   "score": 72,
+   "reasons": [
+    "이벤트·발표",
+    "일정 확정",
+    "기사 12건"
+   ],
+   "important": true,
+   "ongoing": true
   },
   {
    "id": "e58925453a",
@@ -1603,13 +1479,13 @@
    "important": false
   },
   {
-   "id": "392c230eaa",
-   "brand": "스트레이",
+   "id": "ac238f39db",
+   "brand": "키즈",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -1924,13 +1800,13 @@
    "important": true
   },
   {
-   "id": "a915612f39",
-   "brand": "헤비",
+   "id": "6a714fe8c7",
+   "brand": "입성",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[헤비] 女 버추얼 솔로 최초 올림픽홀 입성…내년…",
+   "title": "[입성] 헤비, 女 버추얼 솔로 최초 올림픽홀 입성…내년…",
    "date": "2027-01-05",
    "end": null,
    "first_seen": "2026-12-28",
@@ -2171,13 +2047,13 @@
    "important": true
   },
   {
-   "id": "1a3944553b",
-   "brand": "매진",
+   "id": "38f9c97386",
+   "brand": "가오슝",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
+   "title": "[가오슝] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
    "date": "2027-01-13",
    "end": null,
    "first_seen": "2026-12-17",
@@ -2206,24 +2082,23 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 105,
+   "score": 85,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건",
-    "후속 차수"
+    "기사 3건"
    ],
    "important": false
   },
   {
-   "id": "a75da9c08e",
-   "brand": "말레이시아",
+   "id": "216777c3f6",
+   "brand": "키라스",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[말레이시아] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[키라스] 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
