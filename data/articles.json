@@ -1,7 +1,52 @@
 {
- "updated_at": "2026-12-29T03:42:32+09:00",
- "count": 20765,
+ "updated_at": "2026-12-29T04:43:35+09:00",
+ "count": 20770,
  "articles": [
+  {
+   "title": "광화문-명동 전광판 16곳 동시에 ‘새해 카운트다운’",
+   "link": "https://www.donga.com/news/Society/article/all/20261229/135279516/2",
+   "published_at": "2026-12-29T04:33:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-29T04:43:35+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "세상 물들인 ‘인간적 서사’… 최정상에 오른 ‘AI 음악’…",
+   "link": "https://www.donga.com/news/Culture/article/all/20261229/135279926/2",
+   "published_at": "2026-12-29T04:33:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-29T04:43:35+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "성수동에 호그와트 연회장, 기숙사 배정 아이스크림… 해리 포터 팬덤 ...",
+   "link": "https://www.hankookilbo.com/news/article/A2026122816220002963?did=NA",
+   "published_at": "2026-12-29T04:30:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시",
+    "LG생활건강 출시"
+   ],
+   "collected_at": "2026-12-29T04:43:35+09:00",
+   "event_start": "2027-01-21",
+   "event_end": null
+  },
+  {
+   "title": "광주신세계, 신세계 APP서 ‘얼리버드 패키지’ 사전 신청…최대 30만 리...",
+   "link": "http://www.breaknews.com/1264782",
+   "published_at": "2026-12-29T03:54:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-29T04:43:35+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "[한국차 유럽 경쟁력의 이면③] EU 하이브리드차 수입 11% 늘 때 한국산...",
    "link": "https://www.g-enews.com/view.php?ud=2026122818230334419a1f309431_1",
@@ -5841,6 +5886,17 @@
     "신제품 출시 예정"
    ],
    "collected_at": "2026-12-28T12:18:54+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "CJ제일제당, '흑백요리사3'도 함께한다…식재료 140종 지원",
+   "link": "https://www.mt.co.kr/living/2026/12/29/2026122810254264100",
+   "published_at": "2026-12-28T11:33:00+09:00",
+   "queries": [
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-29T04:43:35+09:00",
    "event_start": null,
    "event_end": null
   },
