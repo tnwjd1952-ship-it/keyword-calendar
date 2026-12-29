@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T23:45:53+09:00",
+ "updated_at": "2026-12-30T00:45:31+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -63,7 +63,7 @@
   {
    "rank": 7,
    "keyword": "가오슝 베이비몬스터 가오슝",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 7,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16311723",
@@ -98,154 +98,6 @@
   }
  ],
  "events": [
-  {
-   "id": "4014ac8cf4",
-   "brand": null,
-   "ip": "잔망루피",
-   "round": null,
-   "group": "출시",
-   "category": "캐릭터",
-   "title": "[잔망루피] 텐퍼센트커피, 잔망루피 협업 겨울 딸기 음료 4…",
-   "date": "2026-12-22",
-   "end": null,
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22",
-   "limited": "시즌반복",
-   "has_date": true,
-   "article_count": 9,
-   "link": "http://www.beyondpost.co.kr/view.php?ud=20261221103538390218ef25b590_30",
-   "articles": [
-    {
-     "title": "잔망루피가 카페 알바생으로... 텐퍼센트커피, 겨울 딸기 시즌 메뉴 출...",
-     "link": "https://www.insight.co.kr/news/587107"
-    },
-    {
-     "title": "텐퍼센트커피, '잔망루피' 협업 겨울 딸기 시즌 메뉴 출시",
-     "link": "https://www.handmk.com/news/articleView.html?idxno=46239"
-    },
-    {
-     "title": "텐퍼센트커피, 잔망루피와 협업…겨울 딸기 시즌 음료 4종 출시",
-     "link": "https://www.mk.co.kr/article/12239451"
-    },
-    {
-     "title": "겨울 딸기 경쟁에 '잔망루피' 등판…텐퍼센트커피, 첫 캐릭터 협업",
-     "link": "https://www.greened.kr/news/articleView.html?idxno=358174"
-    },
-    {
-     "title": "텐퍼센트커피, '잔망루피'와 첫 캐릭터 협업…딸기 메뉴 5종 선봬",
-     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5076682"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 25,
-   "spread": false,
-   "score": 68,
-   "reasons": [
-    "콜라보",
-    "캐릭터",
-    "일정 확정",
-    "기사 9건"
-   ],
-   "important": false
-  },
-  {
-   "id": "d0206482c4",
-   "brand": "현대자동차",
-   "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "테크",
-   "title": "[현대자동차] 2026 자동차인",
-   "date": "2026-12-22",
-   "end": null,
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 8,
-   "link": "https://zdnet.co.kr/view/?no=20261222182548",
-   "articles": [
-    {
-     "title": "박민우 현대차·기아 AVP본부장 사장, '2026 자동차인' 산업부문 혁신상",
-     "link": "http://www.inews24.com/view/9991043"
-    },
-    {
-     "title": "박민우 현대차 AVP본부 사장, '2026 자동차인' 혁신상 수상",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/22/2026122250368.html"
-    },
-    {
-     "title": "자동차기자협회, 올해의 혁신상에 박민우 현대차그룹 AVP본부 사장 선정",
-     "link": "https://www.hankyung.com/article/202612225484g"
-    },
-    {
-     "title": "박민우 현대차그룹 AVP본부장 ‘올해의 자동차인’ 혁신상 수상",
-     "link": "https://www.kukinews.com/article/view/kuk202612220057?mtm_campaign=naver"
-    },
-    {
-     "title": "“산업 혁신상, 박민우 현대차그룹 사장”…‘2026 자동차인’ 4명은",
-     "link": "https://www.mk.co.kr/article/12239999"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 0,
-   "spread": false,
-   "score": 42,
-   "reasons": [
-    "테크",
-    "기사 8건"
-   ],
-   "important": false
-  },
-  {
-   "id": "c9721edafa",
-   "brand": "기아",
-   "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "테크",
-   "title": "[기아] PV5 카고 하이루프",
-   "date": "2026-12-22",
-   "end": null,
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "limited": "상시",
-   "has_date": true,
-   "article_count": 3,
-   "link": "https://www.dizzotv.com/site/data/html_dir/2026/12/22/2026122280039.html",
-   "articles": [
-    {
-     "title": "기아, 적재공간 키운 'PV5 카고 하이루프' 출시",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065593336419373"
-    },
-    {
-     "title": "기아, 성인 남성도 서서 작업하는 'PV5 카고 하이루프' 출시",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2033949"
-    },
-    {
-     "title": "기아, 적재 용량 5165L 'PV5 카고 하이루프' 출시…전기 상용차 시장 공...",
-     "link": "https://www.dizzotv.com/site/data/html_dir/2026/12/22/2026122280039.html"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 10,
-   "spread": false,
-   "score": 40,
-   "reasons": [
-    "테크",
-    "일정 확정",
-    "기사 3건"
-   ],
-   "important": false
-  },
   {
    "id": "c9f6854a17",
    "brand": "세븐일레븐",
@@ -472,13 +324,13 @@
    "important": false
   },
   {
-   "id": "45c9b21cb2",
-   "brand": "유아",
+   "id": "ea26eaa77b",
+   "brand": "아시아",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[유아] 첫 아시아 팬미팅 투어 개최",
+   "title": "[아시아] 유아, 첫 아시아 팬미팅 투어 개최",
    "date": "2026-12-24",
    "end": null,
    "first_seen": "2026-12-23",
@@ -975,63 +827,6 @@
    "important": false
   },
   {
-   "id": "8cd53db338",
-   "brand": "스타벅스",
-   "ip": "헬로키티",
-   "round": null,
-   "group": "출시",
-   "category": "캐릭터",
-   "title": "[스타벅스×헬로키티] MD 출시",
-   "date": "2026-11-19",
-   "end": "2026-12-31",
-   "first_seen": "2026-11-16",
-   "last_seen": "2026-11-25",
-   "limited": "기간한정",
-   "has_date": true,
-   "article_count": 23,
-   "link": "https://www.insight.co.kr/news/582211",
-   "articles": [
-    {
-     "title": "헬로키티와 손잡은 스타벅스 … \"연말 한정음료·굿즈 즐기세요\"",
-     "link": "https://www.mk.co.kr/article/12218224"
-    },
-    {
-     "title": "스타벅스, 헬로키티와 만났다... 크리스마스 한정 라인업은?",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1193418"
-    },
-    {
-     "title": "\"1분 만에 품절\"...스타벅스 헬로키티 굿즈, 오픈런에 리셀까지",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=321956"
-    },
-    {
-     "title": "스타벅스-헬로키티 협업, 품절대란과 '리셀' 열풍으로 뜨겁다",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=886452"
-    },
-    {
-     "title": "인기 되찾은 스타벅스 굿즈...'헬로키티 굿즈'에 오픈런",
-     "link": "https://www.livebiz.today/news/articleView.html?idxno=206688"
-    }
-   ],
-   "verified": true,
-   "collab": true,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 95,
-   "spread": true,
-   "score": 145,
-   "reasons": [
-    "확산",
-    "콜라보",
-    "한정",
-    "대형 IP·유통",
-    "캐릭터",
-    "일정 확정",
-    "기사 23건"
-   ],
-   "important": true,
-   "ongoing": true
-  },
-  {
    "id": "518fb1e13a",
    "brand": "파리바게뜨",
    "ip": "카카오프렌즈",
@@ -1086,54 +881,157 @@
    "important": true
   },
   {
-   "id": "14d0018725",
-   "brand": "롯데백화점",
+   "id": "990015e7e9",
+   "brand": "아이브",
    "ip": null,
-   "round": 2,
-   "group": "팝업",
-   "category": "유통·식음료",
-   "title": "[롯데백화점] 듀오링고",
-   "date": "2026-12-21",
-   "end": "2026-12-30",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "round": null,
+   "group": "공연",
+   "category": "공연·티켓",
+   "title": "[아이브] 내년 7월 도쿄 국립경기장 단독 공연.…",
+   "date": "2026-12-29",
+   "end": "2026-12-31",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "limited": "기간한정",
    "has_date": true,
-   "article_count": 12,
-   "link": "https://www.yna.co.kr/view/PYH20261221125200013?input=1196m",
+   "article_count": 4,
+   "link": "https://www.mk.co.kr/article/12242337",
    "articles": [
     {
-     "title": "롯데백화점, 잠실 롯데월드몰서 '듀오링고' 팝업스토어 운영",
-     "link": "http://www.kdfnews.com/news/articleView.html?idxno=192603"
+     "title": "아이브 새해 서울 콘서트…7월 도쿄 국립경기장 해외 가수 최단 입성",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000099076"
     },
     {
-     "title": "롯데백화점, 국내 최초 '듀오링고' 팝업스토어 오픈",
-     "link": "https://www.yna.co.kr/view/PYH20261221128100013?input=1196m"
+     "title": "아이브, 日 국립경기장 단독 콘서트…해외 아티스트 데뷔 후 최단기간",
+     "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1026693"
     },
     {
-     "title": "롯데백화점, 국내 최초 '듀오링고' 팝업스토어 오픈",
-     "link": "https://www.yna.co.kr/view/PYH20261221126800013?input=1196m"
+     "title": "아이브, 내년 7월 도쿄 국립경기장 단독 공연... 해외 아티스트 최단기...",
+     "link": "https://www.insight.co.kr/news/587454"
     },
     {
-     "title": "롯데백화점, 국내 최초 '듀오링고' 팝업스토어 오픈",
-     "link": "https://www.yna.co.kr/view/PYH20261221125300013?input=1196m"
+     "title": "아이브, 내년 7월 도쿄 국립경기장서 단독 콘서트 개최",
+     "link": "https://www.mk.co.kr/article/12242337"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 1,
+   "signal": 25,
+   "spread": false,
+   "score": 48,
+   "reasons": [
+    "한정",
+    "일정 확정",
+    "기사 4건"
+   ],
+   "important": false
+  },
+  {
+   "id": "af2d3c0b8a",
+   "brand": "제로베이스원",
+   "ip": null,
+   "round": 1,
+   "group": "공연",
+   "category": "공연·티켓",
+   "title": "[제로베이스원] INTO THE V",
+   "date": "2026-12-29",
+   "end": "2027-01-07",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "limited": "기간한정",
+   "has_date": true,
+   "article_count": 7,
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612230204",
+   "articles": [
+    {
+     "title": "제로베이스원, 월드투어 ‘INTO THE V’ 포스터 공개..데뷔 첫 북미투어",
+     "link": "http://www.breaknews.com/1263403"
     },
     {
-     "title": "롯데백화점, 국내 최초 '듀오링고' 팝업스토어 오픈",
-     "link": "https://www.yna.co.kr/view/PYH20261221125200013?input=1196m"
+     "title": "제로베이스원, 월드투어 ‘INTO THE V’ 본격 카운트다운..메인 포스터 ...",
+     "link": "http://www.osen.co.kr/article/G1112926618"
+    },
+    {
+     "title": "제로베이스원, 내년 2월 서울서 월드투어 시작…본격 카운트다운",
+     "link": "https://www.xportsnews.com/article/2231460"
+    },
+    {
+     "title": "제로베이스원, 내년 2월 서울서 월드투어 포문…첫 북미투어",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=791982"
+    },
+    {
+     "title": "제로베이스원, 월드투어 'INTO THE V' 포문..메인 포스터 공개",
+     "link": "https://www.starnewskorea.com/music/2026/12/23/2026122315232112729"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
    "recent_articles": 0,
-   "signal": 35,
+   "signal": 10,
    "spread": false,
-   "score": 72,
+   "score": 40,
    "reasons": [
-    "이벤트·발표",
     "일정 확정",
-    "기사 12건"
+    "기사 7건"
+   ],
+   "important": false
+  },
+  {
+   "id": "8cd53db338",
+   "brand": "스타벅스",
+   "ip": "헬로키티",
+   "round": null,
+   "group": "출시",
+   "category": "캐릭터",
+   "title": "[스타벅스×헬로키티] MD 출시",
+   "date": "2026-11-19",
+   "end": "2026-12-31",
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-25",
+   "limited": "기간한정",
+   "has_date": true,
+   "article_count": 23,
+   "link": "https://www.insight.co.kr/news/582211",
+   "articles": [
+    {
+     "title": "헬로키티와 손잡은 스타벅스 … \"연말 한정음료·굿즈 즐기세요\"",
+     "link": "https://www.mk.co.kr/article/12218224"
+    },
+    {
+     "title": "스타벅스, 헬로키티와 만났다... 크리스마스 한정 라인업은?",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1193418"
+    },
+    {
+     "title": "\"1분 만에 품절\"...스타벅스 헬로키티 굿즈, 오픈런에 리셀까지",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=321956"
+    },
+    {
+     "title": "스타벅스-헬로키티 협업, 품절대란과 '리셀' 열풍으로 뜨겁다",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=886452"
+    },
+    {
+     "title": "인기 되찾은 스타벅스 굿즈...'헬로키티 굿즈'에 오픈런",
+     "link": "https://www.livebiz.today/news/articleView.html?idxno=206688"
+    }
+   ],
+   "verified": true,
+   "collab": true,
+   "label_ok": true,
+   "recent_articles": 0,
+   "signal": 95,
+   "spread": true,
+   "score": 145,
+   "reasons": [
+    "확산",
+    "콜라보",
+    "한정",
+    "대형 IP·유통",
+    "캐릭터",
+    "일정 확정",
+    "기사 23건"
    ],
    "important": true,
    "ongoing": true
@@ -1244,58 +1142,6 @@
     "baseline": 0.03,
     "ratio": 0.06
    },
-   "important": false
-  },
-  {
-   "id": "3c75fee565",
-   "brand": "전석",
-   "ip": null,
-   "round": 2,
-   "group": "티켓팅",
-   "category": "공연·티켓",
-   "title": "[전석] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
-   "date": "2026-12-30",
-   "end": null,
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-15",
-   "limited": "상시",
-   "has_date": true,
-   "article_count": 8,
-   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296372",
-   "articles": [
-    {
-     "title": "변우석, 선예매부터 전석 매진…스타트렌드서 인기 폭발",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=571234"
-    },
-    {
-     "title": "몬스타엑스 기현, 너무 겸손했네…팬미팅 선예매로 ‘전석 매진’ [종합...",
-     "link": "https://sports.donga.com/ent/article/all/20261212/135188007/1"
-    },
-    {
-     "title": "김재원, 연말 팬미팅 예매 오픈 직후 전석 매진",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612110192"
-    },
-    {
-     "title": "박시우 홍콩 팬미팅, 예매 시작과 동시에 전석 매진",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296985"
-    },
-    {
-     "title": "변우석, 서울서 앵콜 팬미팅…선예매 전석 매진",
-     "link": "https://www.xportsnews.com/article/2227097"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 50,
-   "spread": true,
-   "score": 82,
-   "reasons": [
-    "확산",
-    "일정 확정",
-    "기사 8건"
-   ],
    "important": false
   },
   {
@@ -1674,11 +1520,6 @@
     "일정 확정",
     "기사 28건"
    ],
-   "trend": {
-    "latest": 68.16,
-    "baseline": 58.78,
-    "ratio": 1.16
-   },
    "important": true
   },
   {
@@ -2135,13 +1976,13 @@
    "important": false
   },
   {
-   "id": "216777c3f6",
-   "brand": "키라스",
+   "id": "a75da9c08e",
+   "brand": "말레이시아",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키라스] 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[말레이시아] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -2220,6 +2061,116 @@
     "한정",
     "일정 확정",
     "기사 3건"
+   ],
+   "important": false
+  },
+  {
+   "id": "16ba30e36a",
+   "brand": "매진",
+   "ip": null,
+   "round": 1,
+   "group": "공연",
+   "category": "공연·티켓",
+   "title": "[매진] KOLLECTIVE, Seoul",
+   "date": "2027-01-29",
+   "end": "2026-12-31",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-24",
+   "limited": "기간한정",
+   "has_date": true,
+   "article_count": 19,
+   "link": "http://www.breaknews.com/1261234",
+   "articles": [
+    {
+     "title": "성시경, 적재 협업한 신곡 발표…연말 콘서트 '4일 전' 전석 매진",
+     "link": "https://mhnse.com/news/articleView.html?idxno=1749064"
+    },
+    {
+     "title": "킥플립, JYP 보이그룹은 역시 다르네…1월 단독 공연 3회차 전석 매진",
+     "link": "https://www.sportschosun.com/entertainment/2026-12-23/202612230100135550010100"
+    },
+    {
+     "title": "KC, 단독 콘서트 ‘KOLLECTIVE, Seoul’ 예매 1분 만에 전석 매진",
+     "link": "https://www.sportsworldi.com/newsView/20261222513481"
+    },
+    {
+     "title": "KC 소속 아티스트 총출동…단독 콘서트 'KOLLECTIVE, Seoul' 전석 매진",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=638380"
+    },
+    {
+     "title": "‘전석 매진’ 뜨거운 열기…김준수, 4년 만에 돌아온 뮤지컬 콘서트",
+     "link": "https://www.mk.co.kr/article/12239068"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 0,
+   "signal": 80,
+   "spread": true,
+   "score": 120,
+   "reasons": [
+    "확산",
+    "콜라보",
+    "한정",
+    "일정 확정",
+    "기사 19건"
+   ],
+   "trend": {
+    "latest": 0.03,
+    "baseline": 0.03,
+    "ratio": 0.06
+   },
+   "important": true
+  },
+  {
+   "id": "7c2c3c199b",
+   "brand": "아이브",
+   "ip": null,
+   "round": 2,
+   "group": "공연",
+   "category": "공연·티켓",
+   "title": "[아이브] 쇼 왓 아이 엠",
+   "date": "2027-01-29",
+   "end": "2026-12-31",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "limited": "기간한정",
+   "has_date": true,
+   "article_count": 5,
+   "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=604401",
+   "articles": [
+    {
+     "title": "아이브, ‘쇼 왓 아이 엠’ 앙코르 콘서트 초상 포스터 공개..강렬+매혹...",
+     "link": "http://www.breaknews.com/1259190"
+    },
+    {
+     "title": "아이브, 월드투어 앙코르 공연 포스터 공개…붉은 카리스마",
+     "link": "https://news.tf.co.kr/read/entertain/2400036.htm"
+    },
+    {
+     "title": "아이브, 월드 투어 '쇼 왓 아이 엠' 앙코르 콘서트 포스터 공개",
+     "link": "https://news.jtbc.co.kr/article/NB12332545?influxDiv=NAVER"
+    },
+    {
+     "title": "아이브, 자신감 넘치는 포즈…월드 투어 앙코르 콘서트 포스터 공개",
+     "link": "https://www.news1.kr/entertain/music/6383958"
+    },
+    {
+     "title": "아이브, 2027년 1월 '쇼 왓 아이 엠' 앙코르 콘서트 초상 포스터 공개",
+     "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=604401"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 0,
+   "signal": 10,
+   "spread": false,
+   "score": 36,
+   "reasons": [
+    "일정 확정",
+    "기사 5건"
    ],
    "important": false
   }
