@@ -1,7 +1,75 @@
 {
- "updated_at": "2026-12-29T20:18:59+09:00",
- "count": 21580,
+ "updated_at": "2026-12-29T21:12:31+09:00",
+ "count": 21585,
  "articles": [
+  {
+   "title": "中반도체 더 막는다더니…美,中 D램1위 블랙리스트서 뺀 이유",
+   "link": "https://www.hankyung.com/article/202612299456i",
+   "published_at": "2026-12-29T20:59:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "애플 신제품 발표",
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-29T21:12:31+09:00",
+   "event_start": "2026-08-18",
+   "event_end": null
+  },
+  {
+   "title": "한국농수산식품유통공사(aT), '2027년 외식 트렌드' 10대 키워드 발표",
+   "link": "https://www.cstimes.com/news/articleView.html?idxno=733724",
+   "published_at": "2026-12-29T20:48:00+09:00",
+   "queries": [
+    "신메뉴 출시"
+   ],
+   "collected_at": "2026-12-29T21:12:31+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "이영지, 인스타 언팔에 사과",
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612290206",
+   "published_at": "2026-12-29T20:48:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-29T21:12:31+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "美, 中 최대 D램 업체 창신메모리 ‘군사기업’ 명단서 제외",
+   "link": "https://www.dailian.co.kr/news/view/1733453/?sc=Naver",
+   "published_at": "2026-12-29T20:35:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-29T21:12:31+09:00",
+   "event_start": "2026-08-09",
+   "event_end": null
+  },
+  {
+   "title": "'2026 뮤직뱅크 글로벌 페스티벌 인 재팬' 1일차 풍성한 라인업 예고",
+   "link": "https://enter.etoday.co.kr/news/view/307336",
+   "published_at": "2026-12-29T20:26:00+09:00",
+   "queries": [
+    "페스티벌 라인업"
+   ],
+   "collected_at": "2026-12-29T21:12:31+09:00",
+   "event_start": "2026-12-29",
+   "event_end": null
+  },
+  {
+   "title": "포켓몬 포코피아, 일본 스위치2 연간 다운로드 매출 1위…젤다·마리오...",
+   "link": "https://www.wikitree.co.kr/articles/1187464",
+   "published_at": "2026-12-29T20:22:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-29T21:12:31+09:00",
+   "event_start": "2027-01-01",
+   "event_end": null
+  },
   {
    "title": "딘토, 디즈니코리아와 협업한 '겨울왕국·곰돌이 푸' 팝업스토어 운영",
    "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=605662",
@@ -239515,17 +239583,6 @@
    ],
    "collected_at": "2026-12-11T21:21:25+09:00",
    "event_start": null,
-   "event_end": null
-  },
-  {
-   "title": "맥도날드, '스폰지밥X원피스' 해피밀 내일(1일) 공개... 라인업은?",
-   "link": "https://www.ggilbo.com/news/articleView.html?idxno=1184621",
-   "published_at": "2026-09-30T20:32:00+09:00",
-   "queries": [
-    "해피밀 출시"
-   ],
-   "collected_at": "2026-12-11T17:54:26+09:00",
-   "event_start": "2026-10-15",
    "event_end": null
   }
  ]
