@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T01:45:15+09:00",
+ "updated_at": "2026-12-30T02:41:55+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -63,7 +63,7 @@
   {
    "rank": 7,
    "keyword": "베이비몬스터 베이비몬스터 가오슝",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 7,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16311723",
@@ -423,13 +423,13 @@
    "important": false
   },
   {
-   "id": "cfd6b1385e",
-   "brand": "아이유",
+   "id": "5aa5e26c00",
+   "brand": "크러쉬",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아이유] 크러쉬, 아이유 6집 작곡·연말 콘서트",
+   "title": "[크러쉬] 아이유 6집 작곡·연말 콘서트",
    "date": "2026-12-25",
    "end": "2026-12-27",
    "first_seen": "2026-12-22",
@@ -466,13 +466,13 @@
    "important": false
   },
   {
-   "id": "60d25c53fc",
-   "brand": "양준일",
+   "id": "b02dd04a84",
+   "brand": "크리스마스",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
+   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
    "date": "2026-12-25",
    "end": null,
    "first_seen": "2026-11-17",
@@ -775,13 +775,13 @@
    "important": true
   },
   {
-   "id": "07c621fa5a",
-   "brand": "김용빈",
+   "id": "66a2a4b1b3",
+   "brand": "매진",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[김용빈] 2초 매진",
+   "title": "[매진] 2초 매진",
    "date": "2026-12-28",
    "end": null,
    "first_seen": "2026-12-28",
@@ -820,9 +820,9 @@
     "기사 4건"
    ],
    "trend": {
-    "latest": 16.97,
-    "baseline": 15.68,
-    "ratio": 1.08
+    "latest": 0.03,
+    "baseline": 0.03,
+    "ratio": 0.06
    },
    "important": false
   },
@@ -1091,56 +1091,57 @@
    "important": true
   },
   {
-   "id": "016944c911",
+   "id": "be770ab9e2",
    "brand": "매진",
    "ip": null,
-   "round": 2,
-   "group": "티켓팅",
+   "round": null,
+   "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
+   "title": "[매진] 유아, 첫 아시아 팬미팅 서울 2회 전석 매진",
    "date": "2026-12-30",
    "end": null,
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-28",
    "limited": "상시",
    "has_date": true,
-   "article_count": 8,
-   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296372",
+   "article_count": 4,
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612250090",
    "articles": [
     {
-     "title": "변우석, 선예매부터 전석 매진…스타트렌드서 인기 폭발",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=571234"
+     "title": "크러쉬, 3일간 단독 콘서트 전석 매진",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16311572"
     },
     {
-     "title": "몬스타엑스 기현, 너무 겸손했네…팬미팅 선예매로 ‘전석 매진’ [종합...",
-     "link": "https://sports.donga.com/ent/article/all/20261212/135188007/1"
+     "title": "유아, 첫 아시아 단독 팬미팅 서울 공연 매진..예매 10분만에 완판",
+     "link": "http://www.breaknews.com/1264116"
     },
     {
-     "title": "김재원, 연말 팬미팅 예매 오픈 직후 전석 매진",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612110192"
+     "title": "유아, 첫 아시아 팬미팅 서울 2회 전석 매진",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309107"
     },
     {
-     "title": "박시우 홍콩 팬미팅, 예매 시작과 동시에 전석 매진",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296985"
-    },
-    {
-     "title": "변우석, 서울서 앵콜 팬미팅…선예매 전석 매진",
-     "link": "https://www.xportsnews.com/article/2227097"
+     "title": "유아, 첫 아시아 팬미팅 매진",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612250090"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 0,
-   "signal": 50,
+   "recent_articles": 1,
+   "signal": 65,
    "spread": true,
-   "score": 102,
+   "score": 88,
    "reasons": [
     "확산",
+    "한정",
     "일정 확정",
-    "기사 8건",
-    "후속 차수"
+    "기사 4건"
    ],
+   "trend": {
+    "latest": 0.03,
+    "baseline": 0.03,
+    "ratio": 0.06
+   },
    "important": false
   },
   {
@@ -1315,13 +1316,13 @@
    "important": false
   },
   {
-   "id": "ac238f39db",
-   "brand": "키즈",
+   "id": "392c230eaa",
+   "brand": "스트레이",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -1930,13 +1931,13 @@
    "important": true
   },
   {
-   "id": "1a3944553b",
-   "brand": "매진",
+   "id": "38f9c97386",
+   "brand": "가오슝",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
+   "title": "[가오슝] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
    "date": "2027-01-13",
    "end": null,
    "first_seen": "2026-12-17",
@@ -1965,24 +1966,23 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 105,
+   "score": 85,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건",
-    "후속 차수"
+    "기사 3건"
    ],
    "important": false
   },
   {
-   "id": "95e390cf76",
-   "brand": "매진",
+   "id": "216777c3f6",
+   "brand": "키라스",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[키라스] 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -2011,13 +2011,12 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 105,
+   "score": 85,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건",
-    "후속 차수"
+    "기사 3건"
    ],
    "important": false
   },
@@ -2125,13 +2124,13 @@
    "important": true
   },
   {
-   "id": "7c2c3c199b",
-   "brand": "아이브",
+   "id": "c2da151c7e",
+   "brand": "포스터",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아이브] 쇼 왓 아이 엠",
+   "title": "[포스터] 쇼 왓 아이 엠",
    "date": "2027-01-29",
    "end": "2026-12-31",
    "first_seen": "2026-12-11",
