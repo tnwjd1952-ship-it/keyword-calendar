@@ -1,134 +1,84 @@
 {
- "checked_on": "2026-12-28",
+ "checked_on": "2026-12-29",
  "period": [
-  "2026-11-28",
-  "2026-12-27"
+  "2026-11-29",
+  "2026-12-28"
  ],
  "results": {
   "세븐일레븐×헬로키티": {
-   "latest": 0.1,
+   "latest": 0.11,
    "baseline": 0.38,
-   "ratio": 0.19
+   "ratio": 0.23
   },
   "매진": {
-   "latest": 0.02,
+   "latest": 0.03,
    "baseline": 0.03,
-   "ratio": 0.04
+   "ratio": 0.06
   },
   "LG생활건강": {
-   "latest": 0.47,
+   "latest": 1.04,
    "baseline": 1.14,
-   "ratio": 0.41
+   "ratio": 0.91
   },
   "올리브영": {
-   "latest": 39.25,
-   "baseline": 56.52,
-   "ratio": 0.69
-  },
-  "스타벅스": {
-   "latest": 26.38,
-   "baseline": 29.39,
-   "ratio": 0.9
+   "latest": 44.84,
+   "baseline": 56.07,
+   "ratio": 0.8
   },
   "포켓몬": {
-   "latest": 0.51,
-   "baseline": 0.52,
-   "ratio": 0.99
+   "latest": 2.18,
+   "baseline": 2.44,
+   "ratio": 0.89
   },
   "삼성전자": {
-   "latest": 8.25,
-   "baseline": 59.1,
-   "ratio": 0.14
+   "latest": 68.16,
+   "baseline": 58.78,
+   "ratio": 1.16
   },
   "맥도날드×치이카와": {
-   "latest": 0.37,
-   "baseline": 3.41,
-   "ratio": 0.11
-  },
-  "페스티벌": {
-   "latest": 0.02,
-   "baseline": 0.03,
-   "ratio": 0.05
+   "latest": 0.3,
+   "baseline": 3.42,
+   "ratio": 0.09
   },
   "스타벅스×헬로키티": {
    "latest": 0.16,
-   "baseline": 1.83,
+   "baseline": 1.79,
    "ratio": 0.09
   },
-  "뚜레쥬르": {
-   "latest": 19.78,
-   "baseline": 22.79,
-   "ratio": 0.87
-  },
-  "롯데백화점": {
-   "latest": 22.57,
-   "baseline": 19.79,
-   "ratio": 1.14
-  },
-  "신세계": {
-   "latest": 8.47,
-   "baseline": 9.53,
-   "ratio": 0.89
-  },
   "메가커피": {
-   "latest": 56.49,
-   "baseline": 52.71,
-   "ratio": 1.07
+   "latest": 5.64,
+   "baseline": 5.4,
+   "ratio": 1.04
   },
-  "잔망루피": {
-   "latest": 1.35,
-   "baseline": 1.31,
-   "ratio": 1.03
-  },
-  "맥도날드": {
-   "latest": 16.35,
-   "baseline": 23.63,
-   "ratio": 0.69
-  },
-  "LG전자": {
-   "latest": 8.99,
-   "baseline": 23.0,
-   "ratio": 0.39
+  "스타벅스": {
+   "latest": 4.99,
+   "baseline": 6.16,
+   "ratio": 0.81
   },
   "롯데웰푸드": {
-   "latest": 0.28,
-   "baseline": 0.63,
-   "ratio": 0.44
+   "latest": 1.47,
+   "baseline": 1.87,
+   "ratio": 0.78
   },
-  "클리오": {
-   "latest": 0.64,
-   "baseline": 0.77,
-   "ratio": 0.84
+  "김용빈": {
+   "latest": 16.97,
+   "baseline": 15.68,
+   "ratio": 1.08
   },
   "설화수": {
-   "latest": 1.75,
-   "baseline": 2.08,
-   "ratio": 0.84
+   "latest": 5.88,
+   "baseline": 6.23,
+   "ratio": 0.94
   },
   "세븐일레븐": {
-   "latest": 5.97,
-   "baseline": 7.98,
-   "ratio": 0.75
+   "latest": 9.72,
+   "baseline": 12.33,
+   "ratio": 0.79
   },
-  "라부부": {
-   "latest": 0.83,
-   "baseline": 0.86,
-   "ratio": 0.97
-  },
-  "이마트": {
-   "latest": 58.75,
-   "baseline": 52.05,
-   "ratio": 1.13
-  },
-  "아시아": {
-   "latest": 0.21,
-   "baseline": 0.26,
-   "ratio": 0.42
-  },
-  "아이브": {
-   "latest": 5.42,
-   "baseline": 5.13,
-   "ratio": 1.06
+  "맘스터치": {
+   "latest": 56.1,
+   "baseline": 43.01,
+   "ratio": 1.3
   }
  }
 }
