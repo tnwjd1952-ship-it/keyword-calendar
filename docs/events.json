@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T10:16:49+09:00",
+ "updated_at": "2026-12-29T12:26:17+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -26,75 +26,75 @@
   },
   {
    "rank": 3,
-   "keyword": "삼성전자 세일 페스타",
-   "change": "same",
+   "keyword": "파리바게뜨×카카오프렌즈",
+   "change": "new",
    "diff": 0,
+   "articles": 12,
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518629",
+   "search": "https://search.naver.com/search.naver?where=news&query=%ED%8C%8C%EB%A6%AC%EB%B0%94%EA%B2%8C%EB%9C%A8%20%EC%B9%B4%EC%B9%B4%EC%98%A4%ED%94%84%EB%A0%8C%EC%A6%88"
+  },
+  {
+   "rank": 4,
+   "keyword": "삼성전자 세일 페스타",
+   "change": "down",
+   "diff": 1,
    "articles": 12,
    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518175",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EC%84%B8%EC%9D%BC%20%ED%8E%98%EC%8A%A4%ED%83%80"
   },
   {
-   "rank": 4,
-   "keyword": "베이비몬스터 베이비몬스터 가오슝",
-   "change": "same",
+   "rank": 5,
+   "keyword": "이마트24 QWER",
+   "change": "new",
    "diff": 0,
+   "articles": 7,
+   "link": "https://www.slist.kr/news/articleView.html?idxno=793213",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%A7%88%ED%8A%B824%20QWER"
+  },
+  {
+   "rank": 6,
+   "keyword": "베이비몬스터 베이비몬스터 가오슝",
+   "change": "down",
+   "diff": 2,
    "articles": 7,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16311723",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%B2%A0%EC%9D%B4%EB%B9%84%EB%AA%AC%EC%8A%A4%ED%84%B0%20%EB%B2%A0%EC%9D%B4%EB%B9%84%EB%AA%AC%EC%8A%A4%ED%84%B0%20%EA%B0%80%EC%98%A4%EC%8A%9D"
   },
   {
-   "rank": 5,
+   "rank": 7,
    "keyword": "LG생활건강 붉은 양의 해",
-   "change": "same",
-   "diff": 0,
+   "change": "down",
+   "diff": 2,
    "articles": 6,
    "link": "https://view.asiae.co.kr/article/2026122808545637007",
    "search": "https://search.naver.com/search.naver?where=news&query=LG%EC%83%9D%ED%99%9C%EA%B1%B4%EA%B0%95%20%EB%B6%89%EC%9D%80%20%EC%96%91%EC%9D%98%20%ED%95%B4"
   },
   {
-   "rank": 6,
+   "rank": 8,
    "keyword": "투썸플레이스 딸기 음료",
-   "change": "same",
-   "diff": 0,
+   "change": "down",
+   "diff": 2,
    "articles": 6,
    "link": "https://www.news1.kr/industry/distribution/6399795",
    "search": "https://search.naver.com/search.naver?where=news&query=%ED%88%AC%EC%8D%B8%ED%94%8C%EB%A0%88%EC%9D%B4%EC%8A%A4%20%EB%94%B8%EA%B8%B0%20%EC%9D%8C%EB%A3%8C"
   },
   {
-   "rank": 7,
+   "rank": 9,
    "keyword": "올리브영 해리포터 에디션",
-   "change": "up",
-   "diff": 1,
+   "change": "down",
+   "diff": 2,
    "articles": 5,
    "link": "https://www.medipana.com/news/articleView.html?idxno=425005",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0%20%EC%97%90%EB%94%94%EC%85%98"
   },
   {
-   "rank": 8,
+   "rank": 10,
    "keyword": "삼성전자 QD OLED",
    "change": "down",
-   "diff": 1,
+   "diff": 2,
    "articles": 5,
    "link": "https://www.yna.co.kr/view/AKR20261223026900003?input=1195m",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20QD%20OLED"
-  },
-  {
-   "rank": 9,
-   "keyword": "이마트24 샌드위치 QWER",
-   "change": "new",
-   "diff": 0,
-   "articles": 5,
-   "link": "https://www.slist.kr/news/articleView.html?idxno=793213",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%A7%88%ED%8A%B824%20%EC%83%8C%EB%93%9C%EC%9C%84%EC%B9%98%20QWER"
-  },
-  {
-   "rank": 10,
-   "keyword": "클리오 해리포터 에디션",
-   "change": "down",
-   "diff": 1,
-   "articles": 4,
-   "link": "http://www.beyondpost.co.kr/view.php?ud=20261224102248850546a9e4dd7f_30",
-   "search": "https://search.naver.com/search.naver?where=news&query=%ED%81%B4%EB%A6%AC%EC%98%A4%20%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0%20%EC%97%90%EB%94%94%EC%85%98"
   }
  ],
  "events": [
@@ -745,7 +745,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 4,
+   "recent_articles": 3,
    "signal": 10,
    "spread": false,
    "score": 33,
@@ -923,13 +923,13 @@
    "important": true
   },
   {
-   "id": "07c621fa5a",
-   "brand": "김용빈",
+   "id": "66a2a4b1b3",
+   "brand": "매진",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[김용빈] 2초 매진",
+   "title": "[매진] 2초 매진",
    "date": "2026-12-28",
    "end": null,
    "first_seen": "2026-12-28",
@@ -968,9 +968,9 @@
     "기사 4건"
    ],
    "trend": {
-    "latest": 16.97,
-    "baseline": 15.68,
-    "ratio": 1.08
+    "latest": 0.03,
+    "baseline": 0.03,
+    "ratio": 0.06
    },
    "important": false
   },
@@ -1032,6 +1032,60 @@
    "ongoing": true
   },
   {
+   "id": "518fb1e13a",
+   "brand": "파리바게뜨",
+   "ip": "카카오프렌즈",
+   "round": null,
+   "group": "출시",
+   "category": "캐릭터",
+   "title": "[파리바게뜨×카카오프렌즈] MD 출시",
+   "date": "2026-12-29",
+   "end": "2027-01-03",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "limited": "수량한정",
+   "has_date": true,
+   "article_count": 12,
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518629",
+   "articles": [
+    {
+     "title": "파리바게뜨, 카카오프렌즈 협업 ‘춘식이 행복 키링 세트’ 출시",
+     "link": "http://www.beyondpost.co.kr/view.php?ud=20261229120146239246a9e4dd7f_30"
+    },
+    {
+     "title": "파리바게뜨, 붉은 양의 해 맞아 '춘식이 행복 키링' 한정 출시",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/29/2026122990125.html"
+    },
+    {
+     "title": "파리바게뜨, '춘식이 행복 키링 세트' 한정 출시…카카오프렌즈와 협업",
+     "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215726"
+    },
+    {
+     "title": "[유통갤러리] 파리바게뜨, ‘춘식이 행복 키링 세트’ 한정 출시 外",
+     "link": "https://theviewers.co.kr/View.aspx?No=4377918"
+    },
+    {
+     "title": "파리바게뜨, 카카오프렌즈 협업 강화...춘식이 새해 굿즈 선보여",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143314"
+    }
+   ],
+   "verified": true,
+   "collab": true,
+   "label_ok": true,
+   "recent_articles": 12,
+   "signal": 40,
+   "spread": false,
+   "score": 87,
+   "reasons": [
+    "콜라보",
+    "한정",
+    "캐릭터",
+    "일정 확정",
+    "기사 12건"
+   ],
+   "important": true
+  },
+  {
    "id": "14d0018725",
    "brand": "롯데백화점",
    "ip": null,
@@ -1067,59 +1121,6 @@
     {
      "title": "롯데백화점, 국내 최초 '듀오링고' 팝업스토어 오픈",
      "link": "https://www.yna.co.kr/view/PYH20261221125200013?input=1196m"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 35,
-   "spread": false,
-   "score": 72,
-   "reasons": [
-    "이벤트·발표",
-    "일정 확정",
-    "기사 12건"
-   ],
-   "important": true,
-   "ongoing": true
-  },
-  {
-   "id": "9fbcf19ca7",
-   "brand": "신세계",
-   "ip": null,
-   "round": null,
-   "group": "팝업",
-   "category": "유통·식음료",
-   "title": "[신세계] 빵고미",
-   "date": "2026-12-21",
-   "end": "2026-12-31",
-   "first_seen": "2026-12-20",
-   "last_seen": "2026-12-21",
-   "limited": "기간한정",
-   "has_date": true,
-   "article_count": 12,
-   "link": "https://www.slist.kr/news/articleView.html?idxno=791142",
-   "articles": [
-    {
-     "title": "신세계百 강남점 '빵고미 홀리데이 빵집'…31일까지 팝업",
-     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307473"
-    },
-    {
-     "title": "신세계백화점 강남점, 크리스마스 맞아 '빵고미 홀리데이 빵집' 팝업",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126032"
-    },
-    {
-     "title": "[포토] 신세계백화점,'빵없는 빵집' 팝업스토어 오픈",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097255"
-    },
-    {
-     "title": "빵 대신 곰인형 판다…신세계百 강남점, 팝업스토어 '빵고미 홀리데이 ...",
-     "link": "https://www.socialvalue.kr/news/view/1065578936615851"
-    },
-    {
-     "title": "신세계 강남점에 돌아온 '빵고미'…31일까지 팝업 스토어 운영",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=307784"
     }
    ],
    "verified": true,
@@ -1468,13 +1469,13 @@
    "important": false
   },
   {
-   "id": "ac238f39db",
-   "brand": "키즈",
+   "id": "392c230eaa",
+   "brand": "스트레이",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -1789,13 +1790,13 @@
    "important": true
   },
   {
-   "id": "6a714fe8c7",
-   "brand": "입성",
+   "id": "a915612f39",
+   "brand": "헤비",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[입성] 헤비, 女 버추얼 솔로 최초 올림픽홀 입성…내년…",
+   "title": "[헤비] 女 버추얼 솔로 최초 올림픽홀 입성…내년…",
    "date": "2027-01-05",
    "end": null,
    "first_seen": "2026-12-28",
@@ -1938,22 +1939,30 @@
    "important": true
   },
   {
-   "id": "c5a124bee7",
+   "id": "9d4e1c5d7d",
    "brand": "이마트24",
    "ip": null,
    "round": null,
    "group": "출시",
    "category": "유통·식음료",
-   "title": "[이마트24] 샌드위치 경쟁력 높인다…QWER 협…",
+   "title": "[이마트24] QWER",
    "date": "2027-01-06",
    "end": null,
    "first_seen": "2026-12-29",
    "last_seen": "2026-12-29",
    "limited": "상시",
    "has_date": true,
-   "article_count": 5,
+   "article_count": 7,
    "link": "https://www.slist.kr/news/articleView.html?idxno=793213",
    "articles": [
+    {
+     "title": "이마트24, 샌드위치에 ‘QWER’ 포토카드 담는다…협업 신제품 3종 출격",
+     "link": "https://www.mydaily.co.kr/page/view/2026122911094840667"
+    },
+    {
+     "title": "이마트24, 샌드위치 성장세 QWER 협업으로 이어간다",
+     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=143582"
+    },
     {
      "title": "이마트24, 샌드위치 경쟁력 높인다…QWER 협업도 확대",
      "link": "https://www.newsis.com/view/NISX20261229_0003927098"
@@ -1965,27 +1974,19 @@
     {
      "title": "이마트24, QWER 협업 샌드위치에 '포토카드' 동봉... 친필 사인 스페셜 ...",
      "link": "https://www.insight.co.kr/news/587811"
-    },
-    {
-     "title": "이마트24, 샌드위치 경쟁력 강화…QWER 협업으로 고객층 확대",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518592"
-    },
-    {
-     "title": "QWER 협업 효과...이마트24 샌드위치, 폭풍 성장세",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=793213"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 5,
+   "recent_articles": 7,
    "signal": 25,
    "spread": false,
-   "score": 51,
+   "score": 55,
    "reasons": [
     "콜라보",
     "일정 확정",
-    "기사 5건"
+    "기사 7건"
    ],
    "important": false
   },
