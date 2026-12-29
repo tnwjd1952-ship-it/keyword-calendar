@@ -1,7 +1,43 @@
 {
- "updated_at": "2026-12-30T04:45:24+09:00",
- "count": 21628,
+ "updated_at": "2026-12-30T05:38:35+09:00",
+ "count": 21631,
  "articles": [
+  {
+   "title": "아이폰18은 A20 칩·120Hz 탑재설, 18e는 48MP 단일 카메라…699달러부터",
+   "link": "https://www.wikitree.co.kr/articles/1187509",
+   "published_at": "2026-12-30T05:10:00+09:00",
+   "queries": [
+    "애플 신제품 발표",
+    "아이폰 공개",
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-30T05:38:35+09:00",
+   "event_start": "2027-03-02",
+   "event_end": null
+  },
+  {
+   "title": "바운스, CJ프레시웨이와 식음료 협력 본격화",
+   "link": "https://sports.khan.co.kr/article/202612300507003?pt=nv",
+   "published_at": "2026-12-30T05:08:00+09:00",
+   "queries": [
+    "신메뉴 출시"
+   ],
+   "collected_at": "2026-12-30T05:38:35+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "카카오게임즈 ‘오딘Q’, 한국·대만·일본 동시 사전예약[오늘의 게임...",
+   "link": "https://www.sedaily.com/article/20132202?ref=naver",
+   "published_at": "2026-12-30T05:01:00+09:00",
+   "queries": [
+    "아이폰 공개",
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-30T05:38:35+09:00",
+   "event_start": "2027-01-26",
+   "event_end": null
+  },
   {
    "title": "이탈리아, 오픈SSH '인증 우회 취약점' 경보 발령",
    "link": "https://zdnet.co.kr/view/?no=20261230041806",
