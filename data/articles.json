@@ -1,7 +1,18 @@
 {
- "updated_at": "2026-12-30T03:44:15+09:00",
- "count": 21627,
+ "updated_at": "2026-12-30T04:45:24+09:00",
+ "count": 21628,
  "articles": [
+  {
+   "title": "이탈리아, 오픈SSH '인증 우회 취약점' 경보 발령",
+   "link": "https://zdnet.co.kr/view/?no=20261230041806",
+   "published_at": "2026-12-30T04:18:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-30T04:45:24+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "에볼루스, FDA서 볼 필러 '에볼리제 스컬프트' 승인…내년 초 출시",
    "link": "https://www.jemin.com/news/articleView.html?idxno=856136",
