@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T14:29:21+09:00",
+ "updated_at": "2026-12-29T15:52:48+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -17,21 +17,21 @@
   },
   {
    "rank": 2,
-   "keyword": "삼성전자 EHS 올인원",
-   "change": "same",
-   "diff": 0,
+   "keyword": "파리바게뜨×카카오프렌즈",
+   "change": "up",
+   "diff": 1,
    "articles": 17,
-   "link": "http://www.kdfnews.com/news/articleView.html?idxno=192781",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20EHS%20%EC%98%AC%EC%9D%B8%EC%9B%90"
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518629",
+   "search": "https://search.naver.com/search.naver?where=news&query=%ED%8C%8C%EB%A6%AC%EB%B0%94%EA%B2%8C%EB%9C%A8%20%EC%B9%B4%EC%B9%B4%EC%98%A4%ED%94%84%EB%A0%8C%EC%A6%88"
   },
   {
    "rank": 3,
-   "keyword": "파리바게뜨×카카오프렌즈",
-   "change": "same",
-   "diff": 0,
-   "articles": 15,
-   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518629",
-   "search": "https://search.naver.com/search.naver?where=news&query=%ED%8C%8C%EB%A6%AC%EB%B0%94%EA%B2%8C%EB%9C%A8%20%EC%B9%B4%EC%B9%B4%EC%98%A4%ED%94%84%EB%A0%8C%EC%A6%88"
+   "keyword": "삼성전자 EHS 올인원",
+   "change": "down",
+   "diff": 1,
+   "articles": 17,
+   "link": "http://www.kdfnews.com/news/articleView.html?idxno=192781",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20EHS%20%EC%98%AC%EC%9D%B8%EC%9B%90"
   },
   {
    "rank": 4,
@@ -44,17 +44,17 @@
   },
   {
    "rank": 5,
-   "keyword": "이마트24 QWER",
-   "change": "same",
+   "keyword": "이마트24 샌드위치 QWER",
+   "change": "new",
    "diff": 0,
-   "articles": 8,
+   "articles": 9,
    "link": "https://www.slist.kr/news/articleView.html?idxno=793213",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%A7%88%ED%8A%B824%20QWER"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%A7%88%ED%8A%B824%20%EC%83%8C%EB%93%9C%EC%9C%84%EC%B9%98%20QWER"
   },
   {
    "rank": 6,
    "keyword": "가오슝 베이비몬스터 가오슝",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 7,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16311723",
@@ -571,13 +571,13 @@
    "important": false
   },
   {
-   "id": "5aa5e26c00",
-   "brand": "크러쉬",
+   "id": "cfd6b1385e",
+   "brand": "아이유",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[크러쉬] 아이유 6집 작곡·연말 콘서트",
+   "title": "[아이유] 크러쉬, 아이유 6집 작곡·연말 콘서트",
    "date": "2026-12-25",
    "end": "2026-12-27",
    "first_seen": "2026-12-22",
@@ -614,13 +614,13 @@
    "important": false
   },
   {
-   "id": "b02dd04a84",
-   "brand": "크리스마스",
+   "id": "60d25c53fc",
+   "brand": "양준일",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
+   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
    "date": "2026-12-25",
    "end": null,
    "first_seen": "2026-11-17",
@@ -709,13 +709,13 @@
    "important": false
   },
   {
-   "id": "317ba64d3c",
-   "brand": "음악중심",
+   "id": "465b2b9728",
+   "brand": "JAPAN",
    "ip": null,
    "round": 1,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[음악중심] 2027 쇼! 음악중심 in JAPAN",
+   "title": "[JAPAN] 2027 쇼! 음악중심 in JAPAN",
    "date": "2026-12-26",
    "end": null,
    "first_seen": "2026-12-26",
@@ -1045,9 +1045,17 @@
    "last_seen": "2026-12-29",
    "limited": "수량한정",
    "has_date": true,
-   "article_count": 15,
+   "article_count": 17,
    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518629",
    "articles": [
+    {
+     "title": "파리바게뜨, 카카오프렌즈 협업 '춘식이 행복 키링 세트' 한정 출시",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127708"
+    },
+    {
+     "title": "파리바게뜨, 카카오프렌즈 협업 '춘식이 행복 키링 세트' 한정 출시",
+     "link": "http://www.finomy.com/news/articleView.html?idxno=271317"
+    },
     {
      "title": "파리바게뜨, 붉은 양의 해 맞아 '춘식이 행복 키링' 한정 출시",
      "link": "https://www.job-post.co.kr/news/articleView.html?idxno=248330"
@@ -1059,20 +1067,12 @@
     {
      "title": "파리바게뜨, 카카오프렌즈와 협업 '춘식이 행복 키링 세트' 한정 출시",
      "link": "http://www.econonews.co.kr/news/articleView.html?idxno=449348"
-    },
-    {
-     "title": "파리바게뜨, 카카오프렌즈 협업 ‘춘식이 행복 키링 세트’ 출시",
-     "link": "http://www.beyondpost.co.kr/view.php?ud=20261229120146239246a9e4dd7f_30"
-    },
-    {
-     "title": "파리바게뜨, 붉은 양의 해 맞아 '춘식이 행복 키링' 한정 출시",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/29/2026122990125.html"
     }
    ],
    "verified": true,
    "collab": true,
    "label_ok": true,
-   "recent_articles": 15,
+   "recent_articles": 17,
    "signal": 40,
    "spread": false,
    "score": 90,
@@ -1081,7 +1081,7 @@
     "한정",
     "캐릭터",
     "일정 확정",
-    "기사 15건"
+    "기사 17건"
    ],
    "important": true
   },
@@ -1246,54 +1246,53 @@
    "important": false
   },
   {
-   "id": "be30a682e6",
-   "brand": "전석",
+   "id": "4fdfba333a",
+   "brand": "변우석",
    "ip": null,
-   "round": 2,
+   "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[전석] 변우석, 서울 앙코르 팬미팅도 전석 매진…강력한…",
+   "title": "[변우석] 사전 안내 없이 강제 취소",
    "date": "2026-12-30",
    "end": null,
-   "first_seen": "2026-11-13",
-   "last_seen": "2026-12-08",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
    "limited": "상시",
    "has_date": true,
-   "article_count": 5,
-   "link": "https://enter.etoday.co.kr/news/view/305164",
+   "article_count": 7,
+   "link": "https://www.mk.co.kr/article/12239281",
    "articles": [
     {
-     "title": "변우석, 서울 앙코르 팬미팅도 전석 매진…강력한 티켓 파워",
-     "link": "https://www.news1.kr/entertain/celebrity-topic/6379529"
+     "title": "변우석 팬미팅 티켓 부정 거래 적발…소속사 \"강제 취소\" [공식]",
+     "link": "http://www.stoo.com/article.php?aid=110466954085"
     },
     {
-     "title": "변우석 ‘2026 MBC 연기대상’ 불참→시상식 당일 개최 팬미팅 전석 매진",
-     "link": "https://www.newsen.com/news_view.php?uid=202612081105250310"
+     "title": "변우석 팬미팅, 부정 예매 적발… 해당 티켓 취소 조치",
+     "link": "https://www.hankookilbo.com/news/article/A2026122117540005012?did=NA"
     },
     {
-     "title": "변우석, 서울 앙코르 팬미팅 전석 매진…시제석까지 '완판'",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=788087"
+     "title": "변우석 팬미팅서 불법 거래 한 팬들 적발… 소속사 측 “강제 취소” [...",
+     "link": "https://isplus.com/article/view/isp202612210146"
     },
     {
-     "title": "DAY6, 연말 360도 콘서트 ‘The Present' 전석 매진 [공식]",
-     "link": "http://www.osen.co.kr/article/G1112913320"
+     "title": "변우석 측, 팬미팅 부정 거래 적발.. \"티켓 취소하고 판매석 전환\"",
+     "link": "https://www.tvreport.co.kr/star/article/1100306/"
     },
     {
-     "title": "성시경, 연말 콘서트 ‘성시경’ 전석 매진 \"티켓 파워\"",
-     "link": "https://enter.etoday.co.kr/news/view/305164"
+     "title": "변우석 팬미팅 부정 예매 적발…소속사 \"사전 안내 없이 강제 취소\" [공...",
+     "link": "https://mhnse.com/news/articleView.html?idxno=1744474"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
    "recent_articles": 0,
-   "signal": 50,
-   "spread": true,
-   "score": 76,
+   "signal": 10,
+   "spread": false,
+   "score": 40,
    "reasons": [
-    "확산",
     "일정 확정",
-    "기사 5건"
+    "기사 7건"
    ],
    "important": false
   },
@@ -1470,13 +1469,13 @@
    "important": false
   },
   {
-   "id": "ac238f39db",
-   "brand": "키즈",
+   "id": "392c230eaa",
+   "brand": "스트레이",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -1791,13 +1790,13 @@
    "important": true
   },
   {
-   "id": "a915612f39",
-   "brand": "헤비",
+   "id": "6a714fe8c7",
+   "brand": "입성",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[헤비] 女 버추얼 솔로 최초 올림픽홀 입성…내년…",
+   "title": "[입성] 헤비, 女 버추얼 솔로 최초 올림픽홀 입성…내년…",
    "date": "2027-01-05",
    "end": null,
    "first_seen": "2026-12-28",
@@ -1953,9 +1952,13 @@
    "last_seen": "2026-12-29",
    "limited": "상시",
    "has_date": true,
-   "article_count": 8,
+   "article_count": 9,
    "link": "https://www.slist.kr/news/articleView.html?idxno=793213",
    "articles": [
+    {
+     "title": "이마트24, 샌드위치 매출 두 자릿수 성장…QWER 협업 확대",
+     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7201034"
+    },
     {
      "title": "이마트24, 샌드위치 경쟁력 강화…QWER 협업으로 팬덤 공략",
      "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127640"
@@ -1971,23 +1974,19 @@
     {
      "title": "이마트24, 샌드위치 경쟁력 높인다…QWER 협업도 확대",
      "link": "https://www.newsis.com/view/NISX20261229_0003927098"
-    },
-    {
-     "title": "이마트24, 걸밴드 'QWER' 협업 확대…포토카드 담은 샌드위치 출시",
-     "link": "https://www.etnews.com/20261229000096"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 8,
+   "recent_articles": 9,
    "signal": 25,
    "spread": false,
-   "score": 57,
+   "score": 58,
    "reasons": [
     "콜라보",
     "일정 확정",
-    "기사 8건"
+    "기사 9건"
    ],
    "important": false
   },
@@ -2090,13 +2089,13 @@
    "important": true
   },
   {
-   "id": "38f9c97386",
-   "brand": "가오슝",
+   "id": "1a3944553b",
+   "brand": "매진",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[가오슝] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
+   "title": "[매진] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
    "date": "2027-01-13",
    "end": null,
    "first_seen": "2026-12-17",
@@ -2125,23 +2124,24 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 85,
+   "score": 105,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건"
+    "기사 3건",
+    "후속 차수"
    ],
    "important": false
   },
   {
-   "id": "95e390cf76",
-   "brand": "매진",
+   "id": "216777c3f6",
+   "brand": "키라스",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[키라스] 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -2170,13 +2170,12 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 105,
+   "score": 85,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건",
-    "후속 차수"
+    "기사 3건"
    ],
    "important": false
   },
