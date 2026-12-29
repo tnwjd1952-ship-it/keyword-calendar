@@ -1,7 +1,447 @@
 {
- "updated_at": "2026-12-30T05:38:35+09:00",
- "count": 21631,
+ "updated_at": "2026-12-30T06:35:20+09:00",
+ "count": 21667,
  "articles": [
+  {
+   "title": "SNS 있는데 왜?…케이팝이 '공식 홈페이지'에 공들이는 이유는 [가요 뷰...",
+   "link": "https://www.dailian.co.kr/news/view/1733346/?sc=Naver",
+   "published_at": "2026-12-30T06:36:00+09:00",
+   "queries": [
+    "연말 세일"
+   ],
+   "collected_at": "2026-12-30T06:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "진화하는 포티투닷 '아트리아 AI'…자율주행 기술 격차 얼마나 좁혔나",
+   "link": "https://www.newsway.co.kr/news/view?ud=2026122913440346297",
+   "published_at": "2026-12-30T06:32:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-30T06:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "올림픽 없어도 빼곡한 2027년 스포츠 달력…8월 충청 하계 U대회",
+   "link": "https://www.yna.co.kr/view/AKR20261229104300007?input=1195m",
+   "published_at": "2026-12-30T06:30:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-30T06:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "앤트로픽, 클로드 데스크톱 '몰래 수집' 논란에 데이터 삭제…\"코드 범...",
+   "link": "https://www.ddaily.co.kr/page/view/2026123006264569203",
+   "published_at": "2026-12-30T06:27:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-30T06:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'오딘' 흥행 잇는다…카카오게임즈, '오딘Q' 사전예약 개시",
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899275",
+   "published_at": "2026-12-30T06:22:00+09:00",
+   "queries": [
+    "아이폰 공개",
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-30T06:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "쇼피파이, AI 기반 온라인 유통 혁신 가속…전자상거래 성장성 부각",
+   "link": "https://www.jemin.com/news/articleView.html?idxno=856177",
+   "published_at": "2026-12-30T06:20:00+09:00",
+   "queries": [
+    "블랙프라이데이"
+   ],
+   "collected_at": "2026-12-30T06:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "13배 가벼워진 ‘눈앞의 AI 비서’…삼성 글로벌 데뷔 vs 中 26g 초경량 ...",
+   "link": "https://www.sedaily.com/article/20132379?ref=naver",
+   "published_at": "2026-12-30T06:16:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "삼성전자 발표회",
+    "애플 신제품 발표",
+    "아이폰 공개",
+    "신제품 발표회"
+   ],
+   "collected_at": "2026-12-30T06:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "중국車 대응에 자율주행·로봇까지..2027년, 현대차그룹 '새 도약' 분기...",
+   "link": "https://www.mt.co.kr/industry/2026/12/30/2026122916011715134",
+   "published_at": "2026-12-30T06:05:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-30T06:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "음식물처리기 팔던 앳홈 '약국 화장품' 키운다",
+   "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010659",
+   "published_at": "2026-12-30T06:02:00+09:00",
+   "queries": [
+    "올리브영 단독 출시"
+   ],
+   "collected_at": "2026-12-30T06:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "로봇 관절 만드는 車 부품사, 휴머노이드 얼굴 만드는 디스플레이 업체...",
+   "link": "https://biz.chosun.com/it-science/ict/2026/12/30/MUOMA5YZCJF7TDQFV64WL4EH6Q/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "published_at": "2026-12-30T06:01:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-30T06:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"돈 쉽게 버네\" 플라이투더스카이 '날먹' 논란, 14만 원 콘서트에서 CD ...",
+   "link": "https://www.mydaily.co.kr/page/view/2026122821254189892",
+   "published_at": "2026-12-30T06:01:00+09:00",
+   "queries": [
+    "팬미팅 예매"
+   ],
+   "collected_at": "2026-12-30T06:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "롯데하이마트, 새해 첫 세일…가전 할인에 '0원 구독'·포인트 적립까지",
+   "link": "https://www.etnews.com/20261229000415",
+   "published_at": "2026-12-30T06:01:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-30T06:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"할인에 행운까지 잡아라\" 백화점 3사, 새해 첫 정기세일 돌입",
+   "link": "https://www.newsis.com/view/NISX20261229_0003928396",
+   "published_at": "2026-12-30T06:00:00+09:00",
+   "queries": [
+    "설화수 한정판",
+    "아이폰 공개",
+    "명품 뷰티 한정판"
+   ],
+   "collected_at": "2026-12-30T06:35:20+09:00",
+   "event_start": "2027-01-06",
+   "event_end": "2027-01-10"
+  },
+  {
+   "title": "롯데백화점, 새해 첫 정기 세일…400개 브랜드 최대 50% 할인",
+   "link": "https://www.news1.kr/industry/distribution/6402204",
+   "published_at": "2026-12-30T06:00:00+09:00",
+   "queries": [
+    "설화수 한정판"
+   ],
+   "collected_at": "2026-12-30T06:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "유통업계, 새해 할인전…백화점 최대 70%·대형마트 한우 반값",
+   "link": "https://www.yna.co.kr/view/AKR20261229156800030?input=1195m",
+   "published_at": "2026-12-30T06:00:00+09:00",
+   "queries": [
+    "설화수 한정판"
+   ],
+   "collected_at": "2026-12-30T06:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "수영장 락스 냄새 잡은 샴푸로 전세계 놀라게 한 한국 스타트업",
+   "link": "https://www.chosun.com/economy/startup_story/2026/12/30/C7XNDKYBQZAKNDH2VOKY5LCEWI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "published_at": "2026-12-30T06:00:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2026-12-30T06:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "카카오게임즈, '오딘Q'로 흥행 재도전 … 韓·대만·日 동시 공략",
+   "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950283.html",
+   "published_at": "2026-12-30T06:00:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-30T06:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "비수기 옛말…1월 콘서트 티켓 판매액 2년 새 94% 늘었다",
+   "link": "https://view.asiae.co.kr/article/2026122909441096766",
+   "published_at": "2026-12-30T06:00:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-30T06:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "이마트·신세계百, 새해 맞아 대형 유통 행사 진행",
+   "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=213792",
+   "published_at": "2026-12-30T06:00:00+09:00",
+   "queries": [
+    "연말 세일"
+   ],
+   "collected_at": "2026-12-30T06:35:20+09:00",
+   "event_start": "2027-01-02",
+   "event_end": "2027-01-17"
+  },
+  {
+   "title": "이마트, 새해 첫 '고래잇 페스타'…한우·대게 반값",
+   "link": "http://www.issuenbiz.com/news/articleView.html?idxno=83126",
+   "published_at": "2026-12-30T06:00:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-30T06:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "한우·대게 반값…이마트, 새해 첫 ‘고래잇 페스타’ 연다",
+   "link": "https://zdnet.co.kr/view/?no=20261229165824",
+   "published_at": "2026-12-30T06:00:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-30T06:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "이마트, 새해 첫 '고래잇 페스타'…한우·대게 반값",
+   "link": "https://www.sidae.com/article/2026122918052232376",
+   "published_at": "2026-12-30T06:00:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-30T06:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "현대백화점, 내년 1월2일 '더 세일' 시작…점포별 할인전부터 '포켓몬 포...",
+   "link": "https://www.consumernews.co.kr/news/articleView.html?idxno=771570",
+   "published_at": "2026-12-30T06:00:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-30T06:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "이마트, 31일부터 나흘간 2027년 첫 '고래잇 페스타' 포문",
+   "link": "https://www.businessplus.kr/news/articleView.html?idxno=122260",
+   "published_at": "2026-12-30T06:00:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-30T06:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "정초 장바구니 쟁탈전…이마트, 연말연시 '고래잇 페스타' 가동",
+   "link": "http://www.newsdream.kr/news/articleView.html?idxno=125339",
+   "published_at": "2026-12-30T06:00:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-30T06:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "이마트, 2027년 첫 '고래잇 페스타' 개최…한우·대게 최대 반값 할인",
+   "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127765",
+   "published_at": "2026-12-30T06:00:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-30T06:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "롯데하이마트, 새해 첫 세일 시작…\"새해엔 하이마트로 가요\"",
+   "link": "https://www.businessplus.kr/news/articleView.html?idxno=122258",
+   "published_at": "2026-12-30T06:00:00+09:00",
+   "queries": [
+    "할인 행사 시작",
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-30T06:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "이마트, 새해 첫 '고래잇 페스타' 개최 … 한우·대게 최대 반값 할인",
+   "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=94596",
+   "published_at": "2026-12-30T06:00:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-30T06:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"보조개사과3kg 9980원\" 이마트, 새해 첫 '고래잇 페스타'",
+   "link": "https://www.catchnews.kr/news/articleView.html?idxno=132201",
+   "published_at": "2026-12-30T06:00:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-30T06:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "롯데하이마트, 새해 가전 할인전...'0원 구독'·멤버십 혜택 강화",
+   "link": "http://www.popcornnews.net/news/articleView.html?idxno=145824",
+   "published_at": "2026-12-30T06:00:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-30T06:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "청소기·밥솥 구독료가 '0원'…롯데하이마트, 새해 첫 가전 할인전",
+   "link": "https://www.newsis.com/view/NISX20261229_0003928302",
+   "published_at": "2026-12-30T06:00:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-30T06:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "갤럭시Z폴드8 107만원에…롯데하이마트, 새해 첫 세일",
+   "link": "https://view.asiae.co.kr/article/2026122917130600089",
+   "published_at": "2026-12-30T06:00:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-30T06:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "롯데하이마트, 새해 첫 세일 시작… \"인기 상품 파격 할인\"",
+   "link": "http://www.newsdream.kr/news/articleView.html?idxno=125331",
+   "published_at": "2026-12-30T06:00:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-30T06:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "롯데하이마트, 새해 첫 세일…인기 가전 대폭 할인",
+   "link": "https://www.news1.kr/industry/distribution/6402208",
+   "published_at": "2026-12-30T06:00:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-30T06:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "롯데하이마트, 내년 1월 신년 세일...갤럭시Z폴드8 107만 원·다이슨·쿠...",
+   "link": "https://www.consumernews.co.kr/news/articleView.html?idxno=771573",
+   "published_at": "2026-12-30T06:00:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-30T06:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "롯데하이마트, 새해 첫 할인전 '새해엔 하이마트로 가요' 진행",
+   "link": "https://www.nextdaily.co.kr/news/articleView.html?idxno=256451",
+   "published_at": "2026-12-30T06:00:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-30T06:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"현대차, 2027년 하이브리드 신차로 반등 기대\" 한화투자證",
+   "link": "https://www.fnnews.com/news/202612291218290333",
+   "published_at": "2026-12-30T05:59:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-30T06:35:20+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "‘먼작귀’가 부른 한겨울 오픈런…색다른 매력의 에버랜드",
+   "link": "https://www.sedaily.com/article/20132323?ref=naver",
+   "published_at": "2026-12-30T05:52:00+09:00",
+   "queries": [
+    "굿즈 오픈런",
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-30T06:35:20+09:00",
+   "event_start": "2026-12-19",
+   "event_end": null
+  },
+  {
+   "title": "삼성·LG, CES 단독 무대서 'AI 가전' 선공개",
+   "link": "https://www.sidae.com/article/2026122912574414245",
+   "published_at": "2026-12-30T05:40:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-30T06:35:20+09:00",
+   "event_start": "2027-01-04",
+   "event_end": "2027-01-07"
+  },
   {
    "title": "아이폰18은 A20 칩·120Hz 탑재설, 18e는 48MP 단일 카메라…699달러부터",
    "link": "https://www.wikitree.co.kr/articles/1187509",
@@ -240075,39 +240515,6 @@
    "collected_at": "2026-12-03T21:51:14+09:00",
    "event_start": null,
    "event_end": "2026-10-07"
-  },
-  {
-   "title": "[소셜＋] \"6천개 들어왔는데 하루만에 끝\"…'공덕 키링' 사찰 가보니",
-   "link": "https://www.yna.co.kr/view/AKR20260930123600505?input=1195m",
-   "published_at": "2026-10-01T06:00:00+09:00",
-   "queries": [
-    "굿즈 품절 대란"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00",
-   "event_start": null,
-   "event_end": null
-  },
-  {
-   "title": "[유통소식] 이마트, '와인그랩 페스타' 2일부터 사전예약",
-   "link": "http://www.4th.kr/news/articleView.html?idxno=2118958",
-   "published_at": "2026-10-01T06:00:00+09:00",
-   "queries": [
-    "명품 뷰티 한정판"
-   ],
-   "collected_at": "2026-12-03T22:22:48+09:00",
-   "event_start": null,
-   "event_end": null
-  },
-  {
-   "title": "맥도날드 스폰지밥X원피스 굿즈 가격은",
-   "link": "https://www.bntnews.co.kr/article/view/bnt202609300276",
-   "published_at": "2026-10-01T05:46:00+09:00",
-   "queries": [
-    "해피밀 출시"
-   ],
-   "collected_at": "2026-12-11T17:54:26+09:00",
-   "event_start": null,
-   "event_end": null
   }
  ]
 }
