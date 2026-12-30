@@ -1,7 +1,29 @@
 {
- "updated_at": "2026-12-31T03:08:36+09:00",
- "count": 22717,
+ "updated_at": "2026-12-31T04:26:47+09:00",
+ "count": 22720,
  "articles": [
+  {
+   "title": "[전망 2027·피지컬AI 리포트②] 엔비디아 로봇 플랫폼 확대…셰플러 수...",
+   "link": "https://www.g-enews.com/view.php?ud=2026123018134960562bd56fbc3c_1",
+   "published_at": "2026-12-31T03:40:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-31T04:26:47+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "‘신세계家 3세’ 애니, 명품 지갑 속 현금 2000원…부모님 당부 때문",
+   "link": "https://sports.donga.com/ent/article/all/20261230/135294935/1",
+   "published_at": "2026-12-31T03:31:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-31T04:26:47+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "얼음낚시부터 초대형 눈조각까지… 강원 은빛 축제 펼쳐진다",
    "link": "https://www.kmib.co.kr/article/20261230501813",
@@ -9297,6 +9319,17 @@
    ],
    "collected_at": "2026-12-30T10:38:41+09:00",
    "event_start": "2027-01-23",
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 'CES 2027'서 오디세이 게이밍 모니터 6종 공개",
+   "link": "https://www.mt.co.kr/industry/2026/12/31/2026123008593137764",
+   "published_at": "2026-12-30T09:54:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-31T04:26:47+09:00",
+   "event_start": null,
    "event_end": null
   },
   {
