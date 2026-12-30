@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T20:13:18+09:00",
+ "updated_at": "2026-12-30T21:10:24+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -53,45 +53,45 @@
   },
   {
    "rank": 6,
-   "keyword": "올리브영 해리포터 에디션",
-   "change": "same",
-   "diff": 0,
-   "articles": 9,
-   "link": "https://www.medipana.com/news/articleView.html?idxno=425005",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0%20%EC%97%90%EB%94%94%EC%85%98"
-  },
-  {
-   "rank": 7,
    "keyword": "이마트24 샌드위치 QWER",
-   "change": "same",
-   "diff": 0,
+   "change": "up",
+   "diff": 1,
    "articles": 9,
    "link": "https://www.slist.kr/news/articleView.html?idxno=793213",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%A7%88%ED%8A%B824%20%EC%83%8C%EB%93%9C%EC%9C%84%EC%B9%98%20QWER"
   },
   {
+   "rank": 7,
+   "keyword": "올리브영 해리포터 에디션",
+   "change": "down",
+   "diff": 1,
+   "articles": 8,
+   "link": "https://www.medipana.com/news/articleView.html?idxno=425005",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0%20%EC%97%90%EB%94%94%EC%85%98"
+  },
+  {
    "rank": 8,
    "keyword": "데뷔 데뷔 매진",
-   "change": "up",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 7,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16313608",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%8D%B0%EB%B7%94%20%EB%8D%B0%EB%B7%94%20%EB%A7%A4%EC%A7%84"
   },
   {
    "rank": 9,
-   "keyword": "베이비몬스터 베이비몬스터 가오슝",
-   "change": "up",
-   "diff": 1,
+   "keyword": "가오슝 베이비몬스터 가오슝",
+   "change": "new",
+   "diff": 0,
    "articles": 7,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16311723",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%B2%A0%EC%9D%B4%EB%B9%84%EB%AA%AC%EC%8A%A4%ED%84%B0%20%EB%B2%A0%EC%9D%B4%EB%B9%84%EB%AA%AC%EC%8A%A4%ED%84%B0%20%EA%B0%80%EC%98%A4%EC%8A%9D"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EA%B0%80%EC%98%A4%EC%8A%9D%20%EB%B2%A0%EC%9D%B4%EB%B9%84%EB%AA%AC%EC%8A%A4%ED%84%B0%20%EA%B0%80%EC%98%A4%EC%8A%9D"
   },
   {
    "rank": 10,
    "keyword": "LG생활건강 해리포터",
-   "change": "down",
-   "diff": 2,
+   "change": "same",
+   "diff": 0,
    "articles": 6,
    "link": "http://www.popcornnews.net/news/articleView.html?idxno=145537",
    "search": "https://search.naver.com/search.naver?where=news&query=LG%EC%83%9D%ED%99%9C%EA%B1%B4%EA%B0%95%20%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0"
@@ -324,13 +324,13 @@
    "important": false
   },
   {
-   "id": "ea26eaa77b",
-   "brand": "아시아",
+   "id": "45c9b21cb2",
+   "brand": "유아",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아시아] 유아, 첫 아시아 팬미팅 투어 개최",
+   "title": "[유아] 첫 아시아 팬미팅 투어 개최",
    "date": "2026-12-24",
    "end": null,
    "first_seen": "2026-12-23",
@@ -423,13 +423,13 @@
    "important": false
   },
   {
-   "id": "5aa5e26c00",
-   "brand": "크러쉬",
+   "id": "cfd6b1385e",
+   "brand": "아이유",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[크러쉬] 아이유 6집 작곡·연말 콘서트",
+   "title": "[아이유] 크러쉬, 아이유 6집 작곡·연말 콘서트",
    "date": "2026-12-25",
    "end": "2026-12-27",
    "first_seen": "2026-12-22",
@@ -561,13 +561,13 @@
    "important": false
   },
   {
-   "id": "f47d787d0c",
-   "brand": "in",
+   "id": "465b2b9728",
+   "brand": "JAPAN",
    "ip": null,
    "round": 1,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[in] 2027 쇼! 음악중심 in JAPAN",
+   "title": "[JAPAN] 2027 쇼! 음악중심 in JAPAN",
    "date": "2026-12-26",
    "end": null,
    "first_seen": "2026-12-26",
@@ -1248,7 +1248,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 9,
+   "recent_articles": 8,
    "signal": 55,
    "spread": false,
    "score": 105,
@@ -2270,13 +2270,13 @@
    "important": false
   },
   {
-   "id": "a75da9c08e",
-   "brand": "말레이시아",
+   "id": "95e390cf76",
+   "brand": "매진",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[말레이시아] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[매진] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -2305,12 +2305,13 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 85,
+   "score": 105,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건"
+    "기사 3건",
+    "후속 차수"
    ],
    "important": false
   },
@@ -2418,13 +2419,13 @@
    "important": true
   },
   {
-   "id": "7c2c3c199b",
-   "brand": "아이브",
+   "id": "c2da151c7e",
+   "brand": "포스터",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아이브] 쇼 왓 아이 엠",
+   "title": "[포스터] 쇼 왓 아이 엠",
    "date": "2027-01-29",
    "end": "2026-12-31",
    "first_seen": "2026-12-11",
