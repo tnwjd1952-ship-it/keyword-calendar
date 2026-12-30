@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T23:28:17+09:00",
+ "updated_at": "2026-12-31T00:21:00+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -20,7 +20,7 @@
    "keyword": "LG생활건강 블루 펩타이드 에센스",
    "change": "same",
    "diff": 0,
-   "articles": 20,
+   "articles": 21,
    "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160644",
    "search": "https://search.naver.com/search.naver?where=news&query=LG%EC%83%9D%ED%99%9C%EA%B1%B4%EA%B0%95%20%EB%B8%94%EB%A3%A8%20%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C%20%EC%97%90%EC%84%BC%EC%8A%A4"
   },
@@ -71,201 +71,33 @@
   },
   {
    "rank": 8,
-   "keyword": "FT아일랜드 FT아일랜드 매진",
+   "keyword": "데뷔 FT아일랜드 데뷔",
    "change": "new",
    "diff": 0,
    "articles": 7,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16313608",
-   "search": "https://search.naver.com/search.naver?where=news&query=FT%EC%95%84%EC%9D%BC%EB%9E%9C%EB%93%9C%20FT%EC%95%84%EC%9D%BC%EB%9E%9C%EB%93%9C%20%EB%A7%A4%EC%A7%84"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%8D%B0%EB%B7%94%20FT%EC%95%84%EC%9D%BC%EB%9E%9C%EB%93%9C%20%EB%8D%B0%EB%B7%94"
   },
   {
    "rank": 9,
-   "keyword": "베이비몬스터 베이비몬스터 가오슝",
-   "change": "same",
+   "keyword": "가오슝 베이비몬스터 가오슝",
+   "change": "new",
    "diff": 0,
    "articles": 7,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16311723",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%B2%A0%EC%9D%B4%EB%B9%84%EB%AA%AC%EC%8A%A4%ED%84%B0%20%EB%B2%A0%EC%9D%B4%EB%B9%84%EB%AA%AC%EC%8A%A4%ED%84%B0%20%EA%B0%80%EC%98%A4%EC%8A%9D"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EA%B0%80%EC%98%A4%EC%8A%9D%20%EB%B2%A0%EC%9D%B4%EB%B9%84%EB%AA%AC%EC%8A%A4%ED%84%B0%20%EA%B0%80%EC%98%A4%EC%8A%9D"
   },
   {
    "rank": 10,
-   "keyword": "페스티벌 페스티벌 매출",
+   "keyword": "그랜드 그랜드 매출",
    "change": "new",
    "diff": 0,
    "articles": 7,
    "link": "http://www.osen.co.kr/article/G1112928575",
-   "search": "https://search.naver.com/search.naver?where=news&query=%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20%EB%A7%A4%EC%B6%9C"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EA%B7%B8%EB%9E%9C%EB%93%9C%20%EA%B7%B8%EB%9E%9C%EB%93%9C%20%EB%A7%A4%EC%B6%9C"
   }
  ],
  "events": [
-  {
-   "id": "c9f6854a17",
-   "brand": "세븐일레븐",
-   "ip": "헬로키티",
-   "round": null,
-   "group": "출시",
-   "category": "캐릭터",
-   "title": "[세븐일레븐×헬로키티] 케이크 크리스마스",
-   "date": "2026-12-23",
-   "end": "2026-12-31",
-   "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
-   "limited": "기간한정",
-   "has_date": false,
-   "article_count": 13,
-   "link": "https://www.newsis.com/view/NISX20261223_0003920361",
-   "articles": [
-    {
-     "title": "세븐일레븐, 헬로키티 크리스마스 케이크 판매…깨먹는 하트 티라미수에...",
-     "link": "https://www.consumernews.co.kr/news/articleView.html?idxno=771248"
-    },
-    {
-     "title": "세븐일레븐, 헬로키티 협업 케이크로 크리스마스 수요 공략",
-     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=94348"
-    },
-    {
-     "title": "세븐일레븐, 헬로키티 케이크 2만 5000개 완판...크리스마스 수요 공략",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142970"
-    },
-    {
-     "title": "세븐일레븐 헬로키티 케이크, 사전예약 2만5000개 소진...현장 판매 돌입",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=202612230826089397204ead0791_7"
-    },
-    {
-     "title": "세븐일레븐, 1만원대 헬로키티 케이크 출시…크리스마스 수요 공략",
-     "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=134497"
-    }
-   ],
-   "verified": true,
-   "collab": true,
-   "label_ok": false,
-   "recent_articles": 0,
-   "signal": 85,
-   "spread": true,
-   "score": 133,
-   "reasons": [
-    "확산",
-    "콜라보",
-    "한정",
-    "대형 IP·유통",
-    "캐릭터",
-    "기사 13건"
-   ],
-   "trend": {
-    "latest": 0.11,
-    "baseline": 0.37,
-    "ratio": 0.23
-   },
-   "important": true
-  },
-  {
-   "id": "59c3e23425",
-   "brand": "삼성전자",
-   "ip": null,
-   "round": null,
-   "group": "발표",
-   "category": "테크",
-   "title": "[삼성전자] 삼성D, CES 2027서 최대 밝기 5천200…",
-   "date": "2026-12-23",
-   "end": null,
-   "first_seen": "2026-12-23",
-   "last_seen": "2026-12-27",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 11,
-   "link": "https://www.yna.co.kr/view/AKR20261223026900003?input=1195m",
-   "articles": [
-    {
-     "title": "삼성디스플레이, 1100㎐ㆍ5K QD-OLED 모니터 패널 CES서 첫 공개",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612271433374660889"
-    },
-    {
-     "title": "삼성디스플레이, ’1100Hz 초고주사율’ QD-OLED 신제품 공개",
-     "link": "https://biz.chosun.com/it-science/ict/2026/12/27/ECRX7QPAKJHUJBMBSMDBV33WBM/?utm_source=naver&utm_medium=original&utm_campaign=biz"
-    },
-    {
-     "title": "[CES2027] 삼성D, 1100Hz QD-OLED 첫 공개",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=762317"
-    },
-    {
-     "title": "삼성디스플레이, OLED 모니터 1100Hz 시대 연다…CES 2027서 첫 공개",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=573616"
-    },
-    {
-     "title": "삼성D, CES 2027서 '1100㎐ 초고주사율' QD-OLED 등 모니터 신제품 공개",
-     "link": "https://www.etnews.com/20261227000011"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 30,
-   "spread": false,
-   "score": 76,
-   "reasons": [
-    "대형 IP·유통",
-    "대형 발표회",
-    "테크",
-    "기사 11건"
-   ],
-   "trend": {
-    "latest": 68.16,
-    "baseline": 58.65,
-    "ratio": 1.16
-   },
-   "important": true
-  },
-  {
-   "id": "01d41961a0",
-   "brand": "스타벅스",
-   "ip": null,
-   "round": null,
-   "group": "증정",
-   "category": "유통·식음료",
-   "title": "[스타벅스] 마이 스타 커피",
-   "date": "2026-12-23",
-   "end": null,
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
-   "limited": "상시",
-   "has_date": true,
-   "article_count": 3,
-   "link": "https://www.fnnews.com/news/202612240957486783",
-   "articles": [
-    {
-     "title": "스타벅스, 해양경찰관에 전국 매장서 '마이 스타 커피' 무료 증정",
-     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3175487"
-    },
-    {
-     "title": "스타벅스 코리아, 해경에 '마이 스타 커피' 증정 및 5000만원 기부",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=733306"
-    },
-    {
-     "title": "바다 지키는 해양경찰 응원...스타벅스, 전국 매장서 커피 무료 증정",
-     "link": "https://www.fnnews.com/news/202612240957486783"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 50,
-   "spread": false,
-   "score": 70,
-   "reasons": [
-    "이벤트·발표",
-    "대형 IP·유통",
-    "일정 확정",
-    "기사 3건"
-   ],
-   "trend": {
-    "latest": 20.51,
-    "baseline": 26.75,
-    "ratio": 0.77
-   },
-   "important": false
-  },
   {
    "id": "1cc9c97ce2",
    "brand": "세븐일레븐",
@@ -324,13 +156,13 @@
    "important": false
   },
   {
-   "id": "45c9b21cb2",
-   "brand": "유아",
+   "id": "ea26eaa77b",
+   "brand": "아시아",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[유아] 첫 아시아 팬미팅 투어 개최",
+   "title": "[아시아] 유아, 첫 아시아 팬미팅 투어 개최",
    "date": "2026-12-24",
    "end": null,
    "first_seen": "2026-12-23",
@@ -423,13 +255,13 @@
    "important": false
   },
   {
-   "id": "5aa5e26c00",
-   "brand": "크러쉬",
+   "id": "cfd6b1385e",
+   "brand": "아이유",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[크러쉬] 아이유 6집 작곡·연말 콘서트",
+   "title": "[아이유] 크러쉬, 아이유 6집 작곡·연말 콘서트",
    "date": "2026-12-25",
    "end": "2026-12-27",
    "first_seen": "2026-12-22",
@@ -466,13 +298,13 @@
    "important": false
   },
   {
-   "id": "b02dd04a84",
-   "brand": "크리스마스",
+   "id": "60d25c53fc",
+   "brand": "양준일",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
+   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
    "date": "2026-12-25",
    "end": null,
    "first_seen": "2026-11-17",
@@ -561,13 +393,13 @@
    "important": false
   },
   {
-   "id": "f47d787d0c",
-   "brand": "in",
+   "id": "317ba64d3c",
+   "brand": "음악중심",
    "ip": null,
    "round": 1,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[in] 2027 쇼! 음악중심 in JAPAN",
+   "title": "[음악중심] 2027 쇼! 음악중심 in JAPAN",
    "date": "2026-12-26",
    "end": null,
    "first_seen": "2026-12-26",
@@ -597,7 +429,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 2,
+   "recent_articles": 1,
    "signal": 10,
    "spread": false,
    "score": 33,
@@ -648,7 +480,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 4,
+   "recent_articles": 3,
    "signal": 15,
    "spread": false,
    "score": 65,
@@ -665,13 +497,13 @@
    "important": true
   },
   {
-   "id": "db71c1f1c1",
-   "brand": "페스티벌",
+   "id": "85a1120eec",
+   "brand": "그랜드",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[페스티벌] 코리아 그랜드 페스티벌 매출 9.2조원…전년比…",
+   "title": "[그랜드] 코리아 그랜드 페스티벌 매출 9.2조원…전년比…",
    "date": "2026-12-27",
    "end": null,
    "first_seen": "2026-12-27",
@@ -941,13 +773,13 @@
    "important": true
   },
   {
-   "id": "5920f3b0d3",
-   "brand": "FT아일랜드",
+   "id": "7e30402918",
+   "brand": "데뷔",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[FT아일랜드] 데뷔 20주년 콘서트 양일권 오픈…",
+   "title": "[데뷔] FT아일랜드, 데뷔 20주년 콘서트 양일권 오픈…",
    "date": "2026-12-29",
    "end": null,
    "first_seen": "2026-12-30",
@@ -1041,63 +873,6 @@
     "ratio": 0.53
    },
    "important": false
-  },
-  {
-   "id": "8cd53db338",
-   "brand": "스타벅스",
-   "ip": "헬로키티",
-   "round": null,
-   "group": "출시",
-   "category": "캐릭터",
-   "title": "[스타벅스×헬로키티] MD 출시",
-   "date": "2026-11-19",
-   "end": "2026-12-31",
-   "first_seen": "2026-11-16",
-   "last_seen": "2026-11-25",
-   "limited": "기간한정",
-   "has_date": true,
-   "article_count": 23,
-   "link": "https://www.insight.co.kr/news/582211",
-   "articles": [
-    {
-     "title": "헬로키티와 손잡은 스타벅스 … \"연말 한정음료·굿즈 즐기세요\"",
-     "link": "https://www.mk.co.kr/article/12218224"
-    },
-    {
-     "title": "스타벅스, 헬로키티와 만났다... 크리스마스 한정 라인업은?",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1193418"
-    },
-    {
-     "title": "\"1분 만에 품절\"...스타벅스 헬로키티 굿즈, 오픈런에 리셀까지",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=321956"
-    },
-    {
-     "title": "스타벅스-헬로키티 협업, 품절대란과 '리셀' 열풍으로 뜨겁다",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=886452"
-    },
-    {
-     "title": "인기 되찾은 스타벅스 굿즈...'헬로키티 굿즈'에 오픈런",
-     "link": "https://www.livebiz.today/news/articleView.html?idxno=206688"
-    }
-   ],
-   "verified": true,
-   "collab": true,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 95,
-   "spread": true,
-   "score": 145,
-   "reasons": [
-    "확산",
-    "콜라보",
-    "한정",
-    "대형 IP·유통",
-    "캐릭터",
-    "일정 확정",
-    "기사 23건"
-   ],
-   "important": true,
-   "ongoing": true
   },
   {
    "id": "e58925453a",
@@ -1207,6 +982,174 @@
    "important": false
   },
   {
+   "id": "9e2aa10f63",
+   "brand": "LG생활건강",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "뷰티",
+   "title": "[LG생활건강] 닥터노비드",
+   "date": "2026-12-30",
+   "end": null,
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 4,
+   "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143357",
+   "articles": [
+    {
+     "title": "LG생활건강, 닥터노비드 새 얼굴로 존박 발탁...SNS 협업 나선다",
+     "link": "http://www.bizwnews.com/news/articleView.html?idxno=156842"
+    },
+    {
+     "title": "LG생활건강 '닥터노비드', 가수 존박과 협업… 소비자와 소통 확대",
+     "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215750"
+    },
+    {
+     "title": "[뉴스워커_LG생활건강] 닥터노비드 앰버서더에 존박 발탁…SNS 협업 콘텐...",
+     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=522156"
+    },
+    {
+     "title": "LG생활건강, 존박의 반전 매력에 두피과학을 더하다…'닥터노비드' 협업",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143357"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 4,
+   "signal": 40,
+   "spread": false,
+   "score": 73,
+   "reasons": [
+    "콜라보",
+    "대형 IP·유통",
+    "뷰티",
+    "일정 확정",
+    "기사 4건"
+   ],
+   "trend": {
+    "latest": 1.17,
+    "baseline": 1.14,
+    "ratio": 1.03
+   },
+   "important": false
+  },
+  {
+   "id": "8cd53db338",
+   "brand": "스타벅스",
+   "ip": "헬로키티",
+   "round": null,
+   "group": "출시",
+   "category": "캐릭터",
+   "title": "[스타벅스×헬로키티] MD 출시",
+   "date": "2026-11-19",
+   "end": "2026-12-31",
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-25",
+   "limited": "기간한정",
+   "has_date": true,
+   "article_count": 23,
+   "link": "https://www.insight.co.kr/news/582211",
+   "articles": [
+    {
+     "title": "헬로키티와 손잡은 스타벅스 … \"연말 한정음료·굿즈 즐기세요\"",
+     "link": "https://www.mk.co.kr/article/12218224"
+    },
+    {
+     "title": "스타벅스, 헬로키티와 만났다... 크리스마스 한정 라인업은?",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1193418"
+    },
+    {
+     "title": "\"1분 만에 품절\"...스타벅스 헬로키티 굿즈, 오픈런에 리셀까지",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=321956"
+    },
+    {
+     "title": "스타벅스-헬로키티 협업, 품절대란과 '리셀' 열풍으로 뜨겁다",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=886452"
+    },
+    {
+     "title": "인기 되찾은 스타벅스 굿즈...'헬로키티 굿즈'에 오픈런",
+     "link": "https://www.livebiz.today/news/articleView.html?idxno=206688"
+    }
+   ],
+   "verified": true,
+   "collab": true,
+   "label_ok": true,
+   "recent_articles": 0,
+   "signal": 95,
+   "spread": true,
+   "score": 145,
+   "reasons": [
+    "확산",
+    "콜라보",
+    "한정",
+    "대형 IP·유통",
+    "캐릭터",
+    "일정 확정",
+    "기사 23건"
+   ],
+   "important": true,
+   "ongoing": true
+  },
+  {
+   "id": "c9f6854a17",
+   "brand": "세븐일레븐",
+   "ip": "헬로키티",
+   "round": null,
+   "group": "출시",
+   "category": "캐릭터",
+   "title": "[세븐일레븐×헬로키티] 케이크 크리스마스",
+   "date": "2026-12-23",
+   "end": "2026-12-31",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "limited": "기간한정",
+   "has_date": false,
+   "article_count": 13,
+   "link": "https://www.newsis.com/view/NISX20261223_0003920361",
+   "articles": [
+    {
+     "title": "세븐일레븐, 헬로키티 크리스마스 케이크 판매…깨먹는 하트 티라미수에...",
+     "link": "https://www.consumernews.co.kr/news/articleView.html?idxno=771248"
+    },
+    {
+     "title": "세븐일레븐, 헬로키티 협업 케이크로 크리스마스 수요 공략",
+     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=94348"
+    },
+    {
+     "title": "세븐일레븐, 헬로키티 케이크 2만 5000개 완판...크리스마스 수요 공략",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142970"
+    },
+    {
+     "title": "세븐일레븐 헬로키티 케이크, 사전예약 2만5000개 소진...현장 판매 돌입",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=202612230826089397204ead0791_7"
+    },
+    {
+     "title": "세븐일레븐, 1만원대 헬로키티 케이크 출시…크리스마스 수요 공략",
+     "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=134497"
+    }
+   ],
+   "verified": true,
+   "collab": true,
+   "label_ok": false,
+   "recent_articles": 0,
+   "signal": 85,
+   "spread": true,
+   "score": 133,
+   "reasons": [
+    "확산",
+    "콜라보",
+    "한정",
+    "대형 IP·유통",
+    "캐릭터",
+    "기사 13건"
+   ],
+   "important": true,
+   "ongoing": true
+  },
+  {
    "id": "e5ecb84644",
    "brand": "올리브영",
    "ip": null,
@@ -1263,126 +1206,6 @@
     "latest": 45.36,
     "baseline": 54.41,
     "ratio": 0.83
-   },
-   "important": true
-  },
-  {
-   "id": "987a581c8e",
-   "brand": "LG생활건강",
-   "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "뷰티",
-   "title": "[LG생활건강] 해리포터",
-   "date": "2026-12-31",
-   "end": "2026-12-31",
-   "first_seen": "2026-12-27",
-   "last_seen": "2026-12-29",
-   "limited": "수량한정",
-   "has_date": true,
-   "article_count": 34,
-   "link": "http://www.popcornnews.net/news/articleView.html?idxno=145537",
-   "articles": [
-    {
-     "title": "LG생활건강, 해리포터 한정판…비욘드·유시몰 제품 선봬",
-     "link": "https://www.handmk.com/news/articleView.html?idxno=46397"
-    },
-    {
-     "title": "LG생활건강 비욘드·유시몰, 해리포터 한정판 출시…31일 올리브영 판매",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3794758"
-    },
-    {
-     "title": "LG생활건강, 비욘드·유시몰 '해리포터' 한정판",
-     "link": "http://www.ktnews.com/news/articleView.html?idxno=151192"
-    },
-    {
-     "title": "'LG생건·신세계인터'도 있다…올리브영 '해리포터 컬래버 에디션'",
-     "link": "https://www.asiatime.co.kr/article/20261228500085"
-    },
-    {
-     "title": "LG생활건강 비욘드·유시몰, '해리포터' 에디션 출시",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=365149"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 6,
-   "signal": 55,
-   "spread": false,
-   "score": 105,
-   "reasons": [
-    "콜라보",
-    "한정",
-    "대형 IP·유통",
-    "뷰티",
-    "일정 확정",
-    "기사 34건"
-   ],
-   "trend": {
-    "latest": 1.17,
-    "baseline": 1.14,
-    "ratio": 1.03
-   },
-   "important": true
-  },
-  {
-   "id": "79769b15e0",
-   "brand": "아모레퍼시픽",
-   "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "뷰티",
-   "title": "[아모레퍼시픽] 해리포터 콜라보 에디션",
-   "date": "2026-12-31",
-   "end": null,
-   "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
-   "limited": "수량한정",
-   "has_date": true,
-   "article_count": 21,
-   "link": "https://hbnpress.com/news/view/1065573697422980",
-   "articles": [
-    {
-     "title": "아모레퍼시픽 ‘일리윤’, ‘해리포터 협업 에디션’ 3종 출시",
-     "link": "https://www.swtvnews.com/news/newsview.php?ncode=1065600827474773"
-    },
-    {
-     "title": "아모레퍼시픽 일리윤, '해리포터' 협업 한정판 3종 출시",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=159117"
-    },
-    {
-     "title": "아모레퍼시픽 일리윤, 해리포터 한정판 3종 출시",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000101076"
-    },
-    {
-     "title": "아모레퍼시픽 일리윤, 해리포터 협업 제품 3종 선봬",
-     "link": "https://www.newspost.kr/news/articleView.html?idxno=228956"
-    },
-    {
-     "title": "아모레퍼시픽 일리윤, 해리포터 협업 상품 3종 공개",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5101019"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 13,
-   "signal": 55,
-   "spread": false,
-   "score": 105,
-   "reasons": [
-    "콜라보",
-    "한정",
-    "대형 IP·유통",
-    "뷰티",
-    "일정 확정",
-    "기사 21건"
-   ],
-   "trend": {
-    "latest": 0.62,
-    "baseline": 0.85,
-    "ratio": 0.73
    },
    "important": true
   },
@@ -1653,9 +1476,13 @@
    "last_seen": "2026-12-30",
    "limited": "상시",
    "has_date": true,
-   "article_count": 20,
+   "article_count": 21,
    "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160644",
    "articles": [
+    {
+     "title": "[LG생활건강] 실크테라피 '블루 펩타이드 에센스' 출시…닥터노비드 앰...",
+     "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2434688"
+    },
     {
      "title": "LG생활건강 실크테라피, 41주년 신제품 '블루 펩타이드 에센스' 출시......",
      "link": "https://www.thebigdata.co.kr/view.php?ud=202612301320565120d0a8833aad_23"
@@ -1671,16 +1498,12 @@
     {
      "title": "LG생활건강 실크테라피, 41주년 기념 '블루 펩타이드 에센스' 출시",
      "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=413385"
-    },
-    {
-     "title": "LG생활건강 실크테라피, '블루 펩타이드 에센스' 출시",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=365339"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 20,
+   "recent_articles": 21,
    "signal": 25,
    "spread": false,
    "score": 75,
@@ -1688,7 +1511,7 @@
     "대형 IP·유통",
     "뷰티",
     "일정 확정",
-    "기사 20건"
+    "기사 21건"
    ],
    "trend": {
     "latest": 1.17,
@@ -2224,13 +2047,13 @@
    "important": true
   },
   {
-   "id": "1a3944553b",
-   "brand": "매진",
+   "id": "38f9c97386",
+   "brand": "가오슝",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
+   "title": "[가오슝] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
    "date": "2027-01-13",
    "end": null,
    "first_seen": "2026-12-17",
@@ -2259,24 +2082,23 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 105,
+   "score": 85,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건",
-    "후속 차수"
+    "기사 3건"
    ],
    "important": false
   },
   {
-   "id": "95e390cf76",
-   "brand": "매진",
+   "id": "216777c3f6",
+   "brand": "키라스",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[키라스] 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -2305,13 +2127,12 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 105,
+   "score": 85,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건",
-    "후속 차수"
+    "기사 3건"
    ],
    "important": false
   },
@@ -2419,13 +2240,13 @@
    "important": true
   },
   {
-   "id": "c2da151c7e",
-   "brand": "포스터",
+   "id": "7c2c3c199b",
+   "brand": "아이브",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[포스터] 쇼 왓 아이 엠",
+   "title": "[아이브] 쇼 왓 아이 엠",
    "date": "2027-01-29",
    "end": "2026-12-31",
    "first_seen": "2026-12-11",
