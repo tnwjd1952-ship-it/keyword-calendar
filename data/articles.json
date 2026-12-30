@@ -1,7 +1,251 @@
 {
- "updated_at": "2026-12-30T21:08:31+09:00",
- "count": 22661,
+ "updated_at": "2026-12-30T22:30:06+09:00",
+ "count": 22681,
  "articles": [
+  {
+   "title": "\"국내 팬들 위해\"…아이유 6년 만에 지상파 음방 출격",
+   "link": "https://www.hankyung.com/article/2026123022587",
+   "published_at": "2026-12-30T22:28:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-30T22:30:06+09:00",
+   "event_start": "2027-01-16",
+   "event_end": "2027-01-17"
+  },
+  {
+   "title": "[유통] 롯데백화점 최대 50%·롯데마트 한우 반값…현대·신세계백화점...",
+   "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2434685",
+   "published_at": "2026-12-30T22:28:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-30T22:30:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "코리아 그랜드 페스티벌 매출 9조 2천억 원…하루 평균 6.6% 늘어",
+   "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=73254",
+   "published_at": "2026-12-30T22:26:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-30T22:30:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "돔 다음은 국립경기장… 아이브, 일본서 판 키웠다",
+   "link": "https://www.ggilbo.com/news/articleView.html?idxno=1201544",
+   "published_at": "2026-12-30T22:20:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-30T22:30:06+09:00",
+   "event_start": "2026-12-29",
+   "event_end": "2026-12-31"
+  },
+  {
+   "title": "논산시-장충동왕족발, 딸기 신메뉴 개발…전국 가맹점 출시 추진",
+   "link": "https://www.newstnt.com/news/articleView.html?idxno=736535",
+   "published_at": "2026-12-30T22:10:00+09:00",
+   "queries": [
+    "신메뉴 출시"
+   ],
+   "collected_at": "2026-12-30T22:30:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "Y-3, 롯데百 에비뉴엘 잠실점 팝업→불가리, '비제로원 익스피리언스 팝...",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=793725",
+   "published_at": "2026-12-30T22:04:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-30T22:30:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'5조 눈앞' 다이소, 패션·뷰티도 대박",
+   "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229948",
+   "published_at": "2026-12-30T22:02:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시",
+    "LG생활건강 출시"
+   ],
+   "collected_at": "2026-12-30T22:30:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "LG생활건강 실크테라피, 41주년 신제품 '블루 펩타이드 에센스' 출시......",
+   "link": "https://www.thebigdata.co.kr/view.php?ud=202612301320565120d0a8833aad_23",
+   "published_at": "2026-12-30T22:02:00+09:00",
+   "queries": [
+    "LG생활건강 출시"
+   ],
+   "collected_at": "2026-12-30T22:30:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "아이유, 내년 1월 정규 6집 발매…6년 만의 지상파 음악방송 출연",
+   "link": "https://www.g-enews.com/view.php?ud=202612302154442432056c162803_1",
+   "published_at": "2026-12-30T21:56:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-30T22:30:06+09:00",
+   "event_start": "2027-01-16",
+   "event_end": "2027-01-17"
+  },
+  {
+   "title": "엔제리너스, 청년농부가 키운 딸기로 겨울 신제품 7종 출시...11월 '딸기...",
+   "link": "https://www.thebigdata.co.kr/view.php?ud=202612301319093963d0a8833aad_23",
+   "published_at": "2026-12-30T21:54:00+09:00",
+   "queries": [
+    "신메뉴 출시",
+    "커피 신메뉴"
+   ],
+   "collected_at": "2026-12-30T22:30:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "센텔리안24X리락쿠마, 한정판 콜라보→실크테라피, '블루 펩타이드 에센...",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=793722",
+   "published_at": "2026-12-30T21:50:00+09:00",
+   "queries": [
+    "뷰티 한정판 출시",
+    "한정판 콜라보",
+    "뷰티 콜라보",
+    "콜라보 출시",
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-30T22:30:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "롯데하이마트, 새해 첫 세일에 밥솥·청소기 '0원 구독'…1% 적립도 신설",
+   "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=908683",
+   "published_at": "2026-12-30T21:50:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-30T22:30:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "DK센텔리안, 센텔리안24 '리락쿠마 콜라보 에디션' 한정 출시",
+   "link": "http://www.ttlnews.com/news/articleView.html?idxno=3176862",
+   "published_at": "2026-12-30T21:44:00+09:00",
+   "queries": [
+    "올리브영 한정판",
+    "올리브영 콜라보",
+    "뷰티 한정판 출시",
+    "한정판 콜라보",
+    "뷰티 콜라보",
+    "올리브영 단독 출시",
+    "콜라보 출시",
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-30T22:30:06+09:00",
+   "event_start": "2026-12-31",
+   "event_end": null
+  },
+  {
+   "title": "부산창조경제혁신센터, 지역 소상공인 기술사업화 지원…매출 30.6%·고용...",
+   "link": "https://www.venturesquare.net/1141089/",
+   "published_at": "2026-12-30T21:44:00+09:00",
+   "queries": [
+    "신제품 발표회"
+   ],
+   "collected_at": "2026-12-30T22:30:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "아이유, 컴백 5일 앞 '뜻밖의 변수'…가사 고쳐 무대 오른다",
+   "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612300176&t=NN",
+   "published_at": "2026-12-30T21:44:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-30T22:30:06+09:00",
+   "event_start": "2027-01-16",
+   "event_end": "2027-01-17"
+  },
+  {
+   "title": "갤럭시코퍼레이션, 휴머노이드 걸그룹 ‘오로라 소울’로 로봇 아티스트...",
+   "link": "https://www.venturesquare.net/1141083/",
+   "published_at": "2026-12-30T21:40:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-30T22:30:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "아이유, 6년만에 지상파 3사 음방 출연...정규6집 홍보",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=793719",
+   "published_at": "2026-12-30T21:36:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-30T22:30:06+09:00",
+   "event_start": "2027-01-16",
+   "event_end": "2027-01-17"
+  },
+  {
+   "title": "센트비, 새해 해외송금 프로모션…메타 AI 안경부터 최대 100만 원 캐시...",
+   "link": "https://www.venturesquare.net/1141065/",
+   "published_at": "2026-12-30T21:29:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-30T22:30:06+09:00",
+   "event_start": "2027-02-09",
+   "event_end": "2027-03-31"
+  },
+  {
+   "title": "아이유, 6년 만에 지상파 음악방송 출연키로",
+   "link": "https://biz.heraldcorp.com/article/10984688?ref=naver",
+   "published_at": "2026-12-30T21:29:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-30T22:30:06+09:00",
+   "event_start": "2027-01-16",
+   "event_end": "2027-01-17"
+  },
+  {
+   "title": "배스킨라빈스, 올해 마지막 '31데이'...패밀리 사면 하프갤론으로 업그...",
+   "link": "http://www.bizwnews.com/news/articleView.html?idxno=157004",
+   "published_at": "2026-12-30T21:22:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-30T22:30:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'새해 컴백' 아이유, 6년 만에 지상파 음악방송 출연",
+   "link": "https://www.yna.co.kr/view/AKR20261230178100005?input=1195m",
+   "published_at": "2026-12-30T21:20:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-30T22:30:06+09:00",
+   "event_start": "2027-01-16",
+   "event_end": "2027-01-17"
+  },
   {
    "title": "엔씨, '길드워' 카드게임 '미스트바운드' 중국 판호 획득",
    "link": "https://www.inven.co.kr/webzine/news/?news=325050",
@@ -252023,17 +252267,6 @@
    "title": "한화투자증권, CD금리 연동 원금지급형 'PLUS DLB 2호' 출시 外",
    "link": "https://www.rcast.co.kr/news/articleView.html?idxno=31752",
    "published_at": "2026-10-02T07:00:00+09:00",
-   "queries": [
-    "올리브영 콜라보"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00",
-   "event_start": null,
-   "event_end": null
-  },
-  {
-   "title": "라보에이치, 몬치치 콜라보 에디션 출시",
-   "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=359947",
-   "published_at": "2026-10-01T22:30:00+09:00",
    "queries": [
     "올리브영 콜라보"
    ],
