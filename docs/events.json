@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T11:47:26+09:00",
+ "updated_at": "2026-12-30T12:49:51+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -20,33 +20,33 @@
    "keyword": "LG생활건강 해리포터",
    "change": "same",
    "diff": 0,
-   "articles": 15,
+   "articles": 14,
    "link": "http://www.popcornnews.net/news/articleView.html?idxno=145537",
    "search": "https://search.naver.com/search.naver?where=news&query=LG%EC%83%9D%ED%99%9C%EA%B1%B4%EA%B0%95%20%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0"
   },
   {
    "rank": 3,
+   "keyword": "LG생활건강 블루 펩타이드 에센스",
+   "change": "up",
+   "diff": 1,
+   "articles": 12,
+   "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160644",
+   "search": "https://search.naver.com/search.naver?where=news&query=LG%EC%83%9D%ED%99%9C%EA%B1%B4%EA%B0%95%20%EB%B8%94%EB%A3%A8%20%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C%20%EC%97%90%EC%84%BC%EC%8A%A4"
+  },
+  {
+   "rank": 4,
    "keyword": "삼성전자 세일 페스타",
-   "change": "same",
-   "diff": 0,
+   "change": "down",
+   "diff": 1,
    "articles": 12,
    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518175",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EC%84%B8%EC%9D%BC%20%ED%8E%98%EC%8A%A4%ED%83%80"
   },
   {
-   "rank": 4,
-   "keyword": "LG생활건강 블루 펩타이드 에센스",
-   "change": "up",
-   "diff": 6,
-   "articles": 11,
-   "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160644",
-   "search": "https://search.naver.com/search.naver?where=news&query=LG%EC%83%9D%ED%99%9C%EA%B1%B4%EA%B0%95%20%EB%B8%94%EB%A3%A8%20%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C%20%EC%97%90%EC%84%BC%EC%8A%A4"
-  },
-  {
    "rank": 5,
    "keyword": "올리브영 해리포터 에디션",
-   "change": "up",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 9,
    "link": "https://www.medipana.com/news/articleView.html?idxno=425005",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0%20%EC%97%90%EB%94%94%EC%85%98"
@@ -54,34 +54,34 @@
   {
    "rank": 6,
    "keyword": "삼성전자 오디세이 게이밍 모니터",
-   "change": "up",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 9,
    "link": "https://www.news1.kr/photos/8286461",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EC%98%A4%EB%94%94%EC%84%B8%EC%9D%B4%20%EA%B2%8C%EC%9D%B4%EB%B0%8D%20%EB%AA%A8%EB%8B%88%ED%84%B0"
   },
   {
    "rank": 7,
-   "keyword": "삼성전자 EHS 올인원",
-   "change": "down",
-   "diff": 3,
-   "articles": 9,
-   "link": "http://www.kdfnews.com/news/articleView.html?idxno=192781",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20EHS%20%EC%98%AC%EC%9D%B8%EC%9B%90"
-  },
-  {
-   "rank": 8,
    "keyword": "이마트24 샌드위치 QWER",
-   "change": "down",
-   "diff": 3,
+   "change": "up",
+   "diff": 1,
    "articles": 9,
    "link": "https://www.slist.kr/news/articleView.html?idxno=793213",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%A7%88%ED%8A%B824%20%EC%83%8C%EB%93%9C%EC%9C%84%EC%B9%98%20QWER"
   },
   {
+   "rank": 8,
+   "keyword": "삼성전자 EHS 올인원",
+   "change": "down",
+   "diff": 1,
+   "articles": 7,
+   "link": "http://www.kdfnews.com/news/articleView.html?idxno=192781",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20EHS%20%EC%98%AC%EC%9D%B8%EC%9B%90"
+  },
+  {
    "rank": 9,
    "keyword": "가오슝 베이비몬스터 가오슝",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 7,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16311723",
@@ -90,8 +90,8 @@
   {
    "rank": 10,
    "keyword": "LG생활건강 붉은 양의 해",
-   "change": "down",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 6,
    "link": "https://view.asiae.co.kr/article/2026122808545637007",
    "search": "https://search.naver.com/search.naver?where=news&query=LG%EC%83%9D%ED%99%9C%EA%B1%B4%EA%B0%95%20%EB%B6%89%EC%9D%80%20%EC%96%91%EC%9D%98%20%ED%95%B4"
@@ -466,13 +466,13 @@
    "important": false
   },
   {
-   "id": "60d25c53fc",
-   "brand": "양준일",
+   "id": "b02dd04a84",
+   "brand": "크리스마스",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
+   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
    "date": "2026-12-25",
    "end": null,
    "first_seen": "2026-11-17",
@@ -648,7 +648,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 9,
+   "recent_articles": 7,
    "signal": 15,
    "spread": false,
    "score": 65,
@@ -663,6 +663,56 @@
     "ratio": 1.16
    },
    "important": true
+  },
+  {
+   "id": "85a1120eec",
+   "brand": "그랜드",
+   "ip": null,
+   "round": null,
+   "group": "공연",
+   "category": "공연·티켓",
+   "title": "[그랜드] 코리아 그랜드 페스티벌 매출 9.2조원…전년比…",
+   "date": "2026-12-27",
+   "end": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-30",
+   "limited": "상시",
+   "has_date": false,
+   "article_count": 5,
+   "link": "http://www.osen.co.kr/article/G1112928575",
+   "articles": [
+    {
+     "title": "코리아 그랜드 페스티벌, 18일간 9.2조 매출…소비 진작 견인",
+     "link": "https://biz.chosun.com/industry/business-venture/2026/12/30/2PJYVW5JDRGYNG7SXGIR5RCHHQ/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+    },
+    {
+     "title": "중기부 \"코리아 그랜드 페스티벌 총매출 9조2천억…59.9% 증가\"",
+     "link": "https://www.yna.co.kr/view/AKR20261230064000030?input=1195m"
+    },
+    {
+     "title": "‘코리아 그랜드 페스티벌’ 매출 9.2조원 기록…내수 한파 속 선방",
+     "link": "https://biz.heraldcorp.com/article/10983608?ref=naver"
+    },
+    {
+     "title": "코리아 그랜드 페스티벌 매출 9.2조원…전년比 59.9% 증가",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2036568"
+    },
+    {
+     "title": "‘일곱 개의 대죄: 그랜드 크로스’, 신년 페스티벌 업데이트… 첫 태그...",
+     "link": "http://www.osen.co.kr/article/G1112928575"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 5,
+   "signal": 0,
+   "spread": false,
+   "score": 26,
+   "reasons": [
+    "기사 5건"
+   ],
+   "important": false
   },
   {
    "id": "8c297baa0e",
@@ -891,6 +941,50 @@
    "important": true
   },
   {
+   "id": "7e30402918",
+   "brand": "데뷔",
+   "ip": null,
+   "round": null,
+   "group": "공연",
+   "category": "공연·티켓",
+   "title": "[데뷔] FT아일랜드, 데뷔 20주년 콘서트 양일권 오픈…",
+   "date": "2026-12-29",
+   "end": null,
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 3,
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16313608",
+   "articles": [
+    {
+     "title": "FT아일랜드, 데뷔 20주년 기념 콘서트 특별 할인 양일권 매진…티켓 파...",
+     "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=605709"
+    },
+    {
+     "title": "FT아일랜드, 데뷔 20주년 콘서트 양일권 오픈과 동시에 매진",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=793629"
+    },
+    {
+     "title": "FT아일랜드, 데뷔 20주년 콘서트 양일권 '완판'",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16313608"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 3,
+   "signal": 50,
+   "spread": true,
+   "score": 70,
+   "reasons": [
+    "확산",
+    "일정 확정",
+    "기사 3건"
+   ],
+   "important": false
+  },
+  {
    "id": "435d1b7527",
    "brand": "KFC",
    "ip": "산리오",
@@ -934,54 +1028,6 @@
     "baseline": 0.0,
     "ratio": 0.53
    },
-   "important": false
-  },
-  {
-   "id": "990015e7e9",
-   "brand": "아이브",
-   "ip": null,
-   "round": null,
-   "group": "공연",
-   "category": "공연·티켓",
-   "title": "[아이브] 내년 7월 도쿄 국립경기장 단독 공연.…",
-   "date": "2026-12-29",
-   "end": "2026-12-31",
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
-   "limited": "기간한정",
-   "has_date": true,
-   "article_count": 4,
-   "link": "https://www.mk.co.kr/article/12242337",
-   "articles": [
-    {
-     "title": "아이브 새해 서울 콘서트…7월 도쿄 국립경기장 해외 가수 최단 입성",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000099076"
-    },
-    {
-     "title": "아이브, 日 국립경기장 단독 콘서트…해외 아티스트 데뷔 후 최단기간",
-     "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1026693"
-    },
-    {
-     "title": "아이브, 내년 7월 도쿄 국립경기장 단독 공연... 해외 아티스트 최단기...",
-     "link": "https://www.insight.co.kr/news/587454"
-    },
-    {
-     "title": "아이브, 내년 7월 도쿄 국립경기장서 단독 콘서트 개최",
-     "link": "https://www.mk.co.kr/article/12242337"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 1,
-   "signal": 25,
-   "spread": false,
-   "score": 48,
-   "reasons": [
-    "한정",
-    "일정 확정",
-    "기사 4건"
-   ],
    "important": false
   },
   {
@@ -1249,7 +1295,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 15,
+   "recent_articles": 14,
    "signal": 55,
    "spread": false,
    "score": 105,
@@ -1329,13 +1375,13 @@
    "important": false
   },
   {
-   "id": "ac238f39db",
-   "brand": "키즈",
+   "id": "392c230eaa",
+   "brand": "스트레이",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -1495,9 +1541,13 @@
    "last_seen": "2026-12-30",
    "limited": "상시",
    "has_date": true,
-   "article_count": 11,
+   "article_count": 12,
    "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160644",
    "articles": [
+    {
+     "title": "LG생활건강, 실크테라피 41주년 기념 '블루 펩타이드 에센스' 선보여",
+     "link": "https://www.hg-times.com/news/articleView.html?idxno=308266"
+    },
     {
      "title": "LG생활건강 실크테라피, 41주년 맞아 '블루 펩타이드 에센스' 출시",
      "link": "https://www.eroun.net/news/articleView.html?idxno=101055"
@@ -1513,24 +1563,20 @@
     {
      "title": "LG생건, 실크테라피 '블루 펩타이드 에센스' 출시…고기능 헤어케어 시...",
      "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=134759"
-    },
-    {
-     "title": "LG생활건강, 모발 에센스 '블루 펩타이드 에센스' 출시",
-     "link": "https://www.yna.co.kr/view/AKR20261230036700030?input=1195m"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 11,
+   "recent_articles": 12,
    "signal": 25,
    "spread": false,
-   "score": 71,
+   "score": 72,
    "reasons": [
     "대형 IP·유통",
     "뷰티",
     "일정 확정",
-    "기사 11건"
+    "기사 12건"
    ],
    "trend": {
     "latest": 1.17,
@@ -2106,13 +2152,13 @@
    "important": false
   },
   {
-   "id": "95e390cf76",
-   "brand": "매진",
+   "id": "a75da9c08e",
+   "brand": "말레이시아",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[말레이시아] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -2141,13 +2187,12 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 105,
+   "score": 85,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건",
-    "후속 차수"
+    "기사 3건"
    ],
    "important": false
   },
@@ -2255,13 +2300,13 @@
    "important": true
   },
   {
-   "id": "c2da151c7e",
-   "brand": "포스터",
+   "id": "7c2c3c199b",
+   "brand": "아이브",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[포스터] 쇼 왓 아이 엠",
+   "title": "[아이브] 쇼 왓 아이 엠",
    "date": "2027-01-29",
    "end": "2026-12-31",
    "first_seen": "2026-12-11",
