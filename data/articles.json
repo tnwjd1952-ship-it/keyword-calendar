@@ -1,7 +1,1154 @@
 {
- "updated_at": "2026-12-30T08:06:16+09:00",
- "count": 21698,
+ "updated_at": "2026-12-30T09:02:18+09:00",
+ "count": 21801,
  "articles": [
+  {
+   "title": "히든, 해리포터 콜라보 한정판 바디로션 출시…31일부터 올리브영 판매",
+   "link": "https://www.sportsworldi.com/newsView/20261229515035",
+   "published_at": "2026-12-30T09:02:00+09:00",
+   "queries": [
+    "한정판 콜라보",
+    "콜라보 출시"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "게임 따라 해상도·주사율 바꾼다…삼성전자, 오디세이 게이밍 모니터 ...",
+   "link": "https://www.ziksir.com/news/articleView.html?idxno=158934",
+   "published_at": "2026-12-30T09:02:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 내달 4일 2027년형 오디세이 게이밍 모니터 6종 공개",
+   "link": "https://hbnpress.com/news/view/1065571192925682",
+   "published_at": "2026-12-30T09:02:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "메노킨, ‘해리포터 콜라보 에디션’ 굿즈 공개",
+   "link": "http://www.segyebiz.com/newsView/20261228514447?OutUrl=naver",
+   "published_at": "2026-12-30T09:02:00+09:00",
+   "queries": [
+    "콜라보 출시",
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "코스알엑스, 가나디와 두 번째 협업…31일 한정 출시",
+   "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229919",
+   "published_at": "2026-12-30T09:02:00+09:00",
+   "queries": [
+    "협업 굿즈 출시",
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "강원한우, 감자밭과 협업한 ‘한우감자빵’ 출시...지역 대표 브랜드 시...",
+   "link": "https://www.thebigdata.co.kr/view.php?ud=2026122913395060219aeda69934_23",
+   "published_at": "2026-12-30T09:02:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": "2027-01-24",
+   "event_end": "2027-01-25"
+  },
+  {
+   "title": "찬바람 불자 가격도 '뚝뚝'…중고 아반떼·싼타페·벤츠 E클래스 싸졌다",
+   "link": "https://www.ajunews.com/view/20261230085308851",
+   "published_at": "2026-12-30T09:02:00+09:00",
+   "queries": [
+    "연말 세일"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "코스알엑스, ‘베이비 가나디’ 컬래버레이션 에디션 공개",
+   "link": "https://sports.donga.com/life/article/all/20261229/135283919/1",
+   "published_at": "2026-12-30T09:01:00+09:00",
+   "queries": [
+    "올리브영 한정판",
+    "뷰티 한정판 출시",
+    "협업 굿즈 출시",
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": "2027-01-31"
+  },
+  {
+   "title": "롤러코스터 탄 2026…사진으로 돌아보는 한 해上[노컷한컷]",
+   "link": "https://www.nocutnews.co.kr/news/6628755?utm_source=naver&utm_medium=article&utm_campaign=20261230090026",
+   "published_at": "2026-12-30T09:01:00+09:00",
+   "queries": [
+    "스타벅스 증정"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "LG전자 베스트샵 신세계 센텀점, 팝업스토어 GRAND OPEN… 특별 혜택 마...",
+   "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=70415",
+   "published_at": "2026-12-30T09:00:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES 2027서 차세대 오디세이 공개…최대 720Hz 구현",
+   "link": "https://www.epnc.co.kr/news/articleView.html?idxno=411952",
+   "published_at": "2026-12-30T09:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
+  {
+   "title": "삼성 SSAFY, 누적 취업자 1만명 돌파…취업률 85%",
+   "link": "http://www.newscape.co.kr/news/articleView.html?idxno=126820",
+   "published_at": "2026-12-30T09:00:00+09:00",
+   "queries": [
+    "삼성전자 발표회"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[인벤어워드] 올해의 사건: 딸깍, 'AI 카피캣'",
+   "link": "https://www.inven.co.kr/webzine/news/?news=323499",
+   "published_at": "2026-12-30T09:00:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "코스알엑스, 가나디와 두 번째 만난 '베이비 가나디' 에디션 출시",
+   "link": "http://www.medisobizanews.com/news/articleView.html?idxno=146095",
+   "published_at": "2026-12-30T09:00:00+09:00",
+   "queries": [
+    "협업 굿즈 출시",
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": "2026-12-31",
+   "event_end": null
+  },
+  {
+   "title": "코스알엑스, 캐릭터 '가나디'와 두 번째 협업 에디션 공개",
+   "link": "https://www.mydaily.co.kr/page/view/2026122910562942702",
+   "published_at": "2026-12-30T09:00:00+09:00",
+   "queries": [
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "코스알엑스, ‘베이비 가나디’ 에디션 출시... 한정 굿즈 구성",
+   "link": "https://www.fashionbiz.co.kr/article/232183",
+   "published_at": "2026-12-30T09:00:00+09:00",
+   "queries": [
+    "협업 굿즈 출시",
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": "2026-12-31",
+   "event_end": null
+  },
+  {
+   "title": "코스알엑스, 캐릭터 가나디와 협업한 ‘베이비 가나디’ 2차 에디션 발...",
+   "link": "https://www.etoday.co.kr/news/view/2666289",
+   "published_at": "2026-12-30T09:00:00+09:00",
+   "queries": [
+    "협업 굿즈 출시",
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "코스알엑스, '베이비 가나디' 한정 에디션 6종 공개",
+   "link": "https://www.apnews.kr/news/articleView.html?idxno=3054703",
+   "published_at": "2026-12-30T09:00:00+09:00",
+   "queries": [
+    "협업 굿즈 출시",
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": "2026-12-31",
+   "event_end": null
+  },
+  {
+   "title": "코스알엑스, 가나디와 두번째 에디션 '베이비 가나디' 출시",
+   "link": "http://www.bokuennews.com/news/article.html?no=289378",
+   "published_at": "2026-12-30T09:00:00+09:00",
+   "queries": [
+    "협업 굿즈 출시",
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": "2026-12-31",
+   "event_end": null
+  },
+  {
+   "title": "뮤즈엠, 세븐틴·스머프 협업 콘텐츠로 중국 진출…난징 더지 플라자서...",
+   "link": "https://view.asiae.co.kr/article/2026122910372305177",
+   "published_at": "2026-12-30T09:00:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[연말 소식] 소노인터내셔널 비발디파크 카운트다운·컴투스 서머너즈 ...",
+   "link": "http://www.dailypop.kr/news/articleView.html?idxno=106420",
+   "published_at": "2026-12-30T09:00:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": "2026-12-31",
+   "event_end": null
+  },
+  {
+   "title": "엑스트론, 2027 신제품 컨퍼런스 성료…자동변속 전기자전거 4종 선보여",
+   "link": "https://www.itbiznews.com/news/articleView.html?idxno=236017",
+   "published_at": "2026-12-30T09:00:00+09:00",
+   "queries": [
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'2026 가요계 연말결산'...BTS 완전체 귀환→송민호 '추가 복무'·양홍원...",
+   "link": "http://www.starnewsk.com/news/articleView.html?idxno=62594",
+   "published_at": "2026-12-30T09:00:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "LG베스트샵 불당대로점, 천안·아산 신규 아파트 입주민 대상 할인행사...",
+   "link": "https://www.epnc.co.kr/news/articleView.html?idxno=411858",
+   "published_at": "2026-12-30T09:00:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": "2027-01-01",
+   "event_end": null
+  },
+  {
+   "title": "세븐일레븐, '붉은 양의 해' 맞아 양 30% 늘린 비빕밥 출시",
+   "link": "https://view.asiae.co.kr/article/2026123008541500461",
+   "published_at": "2026-12-30T08:59:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "히든, 올리브영 ‘해리포터 콜라보’ 캠페인 참여…퀴디치 모티브 한정...",
+   "link": "https://sports.khan.co.kr/article/202612300855028?pt=nv",
+   "published_at": "2026-12-30T08:56:00+09:00",
+   "queries": [
+    "올리브영 한정판",
+    "올리브영 콜라보",
+    "한정판 콜라보",
+    "콜라보 출시"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[모닝 리포트] \"바이오포트, 영업익 늘어도 주가 35%↓…스낵·화장품서...",
+   "link": "https://www.newspim.com/news/view/20261230000120",
+   "published_at": "2026-12-30T08:55:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "스킨푸드, 2026년 국내외 뷰티 어워즈 37관왕 달성",
+   "link": "http://www.beyondpost.co.kr/view.php?ud=20261230085041456746a9e4dd7f_30",
+   "published_at": "2026-12-30T08:54:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES 2027서 차세대 ‘오디세이’ 게이밍 모니터 6종 공개",
+   "link": "https://biz.heraldcorp.com/article/10983615?ref=naver",
+   "published_at": "2026-12-30T08:52:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[뷰티브리핑] 한국콜마, 유튜브 구독자 10만명 달성 외",
+   "link": "https://www.seoulfn.com/news/articleView.html?idxno=647195",
+   "published_at": "2026-12-30T08:51:00+09:00",
+   "queries": [
+    "연말 세일"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES 2027서 차세대 오디세이 게이밍 모니터 6종 공개",
+   "link": "https://www.etoday.co.kr/news/view/2666682",
+   "published_at": "2026-12-30T08:50:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES 2027서 게이밍 모니터 6종 공개…해상도·주사율 선택 폭...",
+   "link": "https://www.ddaily.co.kr/page/view/2026123008404930186",
+   "published_at": "2026-12-30T08:50:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
+  {
+   "title": "코스알엑스, 가나디와 함께 ‘베이비 가나디’ 에디션 공개",
+   "link": "https://www.dt.co.kr/article/12103038?ref=naver",
+   "published_at": "2026-12-30T08:50:00+09:00",
+   "queries": [
+    "협업 굿즈 출시",
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": "2026-12-31",
+   "event_end": null
+  },
+  {
+   "title": "서울형 키즈카페 인증형 선정된 금천구 놀이터 2곳…각 3천만 원 지원",
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3796115",
+   "published_at": "2026-12-30T08:50:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "롯데하이마트, 새해 첫 할인 행사…갤럭시 Z폴드8 107만원에",
+   "link": "https://www.ddaily.co.kr/page/view/2026123008355479842",
+   "published_at": "2026-12-30T08:50:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"갤럭시 닮았네\" 아이폰18 모형 유출…카메라 섬 사라져 [IT썰]",
+   "link": "https://www.mt.co.kr/tech/2026/12/30/2026123008185021251",
+   "published_at": "2026-12-30T08:49:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"게임 따라 화면 바꾼다\"…삼성전자, 게이밍 모니터 6종 공개",
+   "link": "https://www.g-enews.com/view.php?ud=20261230082951262b90aa72290_1",
+   "published_at": "2026-12-30T08:48:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
+  {
+   "title": "[수소차의 역설] 세계는 전기차로 달리는데 한국은 왜 수소에 투자하는...",
+   "link": "https://www.newspenguin.com/news/articleView.html?idxno=22652",
+   "published_at": "2026-12-30T08:48:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "더샘, 연말 감사 세일…인기 뷰티템 최대 50% 할인",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=793547",
+   "published_at": "2026-12-30T08:48:00+09:00",
+   "queries": [
+    "연말 세일"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": "2026-12-30",
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES 2027서 차세대 '오디세이 게이밍 모니터' 신제품 공개",
+   "link": "https://www.news1.kr/industry/general-industry/6402513",
+   "published_at": "2026-12-30T08:46:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 최대 720Hz 게이밍 모니터 공개…CES 2027서 '오디세이' 6종 출...",
+   "link": "https://www.businessplus.kr/news/articleView.html?idxno=122289",
+   "published_at": "2026-12-30T08:46:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "뚜레쥬르, 상하목장과 케이크·모찌볼·크림빵 등 협업 신제품 출시",
+   "link": "https://www.news1.kr/industry/food-drink/6402519",
+   "published_at": "2026-12-30T08:46:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": "2026-12-31"
+  },
+  {
+   "title": "앤트로픽, '스파이웨어' 논란에 결국…클로드 비밀 기능 껐다",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=02601046645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "published_at": "2026-12-30T08:45:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "유통업계, 대규모 할인전으로 정미년 개시...백화점 최대 70%↓·한우 반...",
+   "link": "https://www.livebiz.today/news/articleView.html?idxno=208196",
+   "published_at": "2026-12-30T08:44:00+09:00",
+   "queries": [
+    "설화수 한정판",
+    "뷰티 한정판 출시",
+    "출시 기념 이벤트",
+    "연말 세일"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[박정식의 국내 주식시황] 美 기술주에 겹악재…구글 해킹·국채금리 급...",
+   "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307936",
+   "published_at": "2026-12-30T08:44:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES 2027서 '오디세이' 신제품 6종 공개",
+   "link": "http://www.newsdream.kr/news/articleView.html?idxno=125353",
+   "published_at": "2026-12-30T08:44:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "하남시 최초 '몰입형' 어린이 특화 영어도서관 개관",
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899566",
+   "published_at": "2026-12-30T08:44:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": "2027-02-28"
+  },
+  {
+   "title": "롯데免, 외국인 관광객 잡는다…전용 쿠폰 2만5000부·경품 4054매 지원",
+   "link": "https://www.news1.kr/industry/distribution/6402514",
+   "published_at": "2026-12-30T08:43:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "게임 따라 화질·속도 바꾼다…삼성전자, CES서 '오디세이' 6종 공개",
+   "link": "https://www.dailian.co.kr/news/view/1733550/?sc=Naver",
+   "published_at": "2026-12-30T08:42:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES 2027서 게이밍 모니터 6종 공개…최대 720Hz 지원",
+   "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=94603",
+   "published_at": "2026-12-30T08:40:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "키라스, 말레이시아 팬콘 10분 매진…추가 공연까지",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16313363",
+   "published_at": "2026-12-30T08:40:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "롯데하이마트, 새해 첫 할인 행사…가전 할인·구독 혜택 강화",
+   "link": "https://www.m-i.kr/news/articleView.html?idxno=2036565",
+   "published_at": "2026-12-30T08:40:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 내달 4일 '오디세이 게이밍 모니터' 신제품 공개",
+   "link": "https://www.yna.co.kr/view/AKR20261230027400003?input=1195m",
+   "published_at": "2026-12-30T08:39:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES 2027서 ‘차세대 오디세이 게이밍 모니터’ 6종 공개",
+   "link": "https://www.viva100.com/article/20261230500103",
+   "published_at": "2026-12-30T08:38:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES 2027서 게이밍 모니터 6종 공개…최대 720Hz 지원",
+   "link": "https://www.gpkorea.com/news/articleView.html?idxno=150085",
+   "published_at": "2026-12-30T08:38:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES 2027서 차세대 오디세이 6종 공개…최대 720Hz 주사율 구현",
+   "link": "http://www.popcornnews.net/news/articleView.html?idxno=145882",
+   "published_at": "2026-12-30T08:38:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
+  {
+   "title": "롯데렌터카 T car, 올해 중고차 판매 1위 그랜저…신차보다 평균 40% 저렴",
+   "link": "https://www.g-enews.com/view.php?ud=202612300834015788112616b072_1",
+   "published_at": "2026-12-30T08:38:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "백스다임, 피부과학 브랜드 ‘더마다임’ 론칭",
+   "link": "http://www.beyondpost.co.kr/view.php?ud=20261230083630119746a9e4dd7f_30",
+   "published_at": "2026-12-30T08:38:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES서 2027년형 ‘오디세이’ 게이밍 모니터 신제품 공개",
+   "link": "https://www.busan.com/view/busan/view.php?code=2026123008295002370",
+   "published_at": "2026-12-30T08:36:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
+  {
+   "title": "“패딩 장만하려면 지금?”…새해부터 최대 70% 할인하는 백화점들",
+   "link": "https://www.mk.co.kr/article/12245706",
+   "published_at": "2026-12-30T08:36:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[내가 쓰는 반도체③] 벤츠·BMW·볼보에 테슬라까지…전 세계 자동차 5...",
+   "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322921",
+   "published_at": "2026-12-30T08:36:00+09:00",
+   "queries": [
+    "테슬라 공개 행사",
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "KFC, 산리오 ‘폼폼푸린’과 협업…신메뉴 ‘올댓치즈’ 출시",
+   "link": "http://www.beyondpost.co.kr/view.php?ud=20261230083343799546a9e4dd7f_30",
+   "published_at": "2026-12-30T08:36:00+09:00",
+   "queries": [
+    "신메뉴 출시",
+    "한정 메뉴 출시",
+    "버거 신메뉴"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "이마트, 새해 첫 '고래잇 페스타' 개최…한우·대게 반값에 e머니 최대 ...",
+   "link": "https://www.thepublic.kr/news/articleView.html?idxno=333713",
+   "published_at": "2026-12-30T08:36:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "롯데하이마트, 새해 가전 할인전…삼성·LG 행사상품 최대 22% 추가 혜택",
+   "link": "https://www.thepublic.kr/news/articleView.html?idxno=333696",
+   "published_at": "2026-12-30T08:36:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES 2027서 오디세이 게이밍 모니터 공개…최대 주사율 720Hz",
+   "link": "https://www.kizmom.com/news/articleView.html?idxno=114980",
+   "published_at": "2026-12-30T08:35:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "플라이투더스카이, 14만원 콘서트 첫날부터 불만 폭발…“미싱유도 안 ...",
+   "link": "https://www.sportschosun.com/entertainment/2026-12-30/202612300100171220012709",
+   "published_at": "2026-12-30T08:35:00+09:00",
+   "queries": [
+    "티켓 오픈",
+    "팬미팅 예매"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "백화점 3사, 새해 첫 할인 경쟁…최대 70% 세일",
+   "link": "https://www.newsinside.kr/news/articleView.html?idxno=5082721",
+   "published_at": "2026-12-30T08:34:00+09:00",
+   "queries": [
+    "설화수 한정판",
+    "아이폰 공개",
+    "명품 뷰티 한정판"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": "2027-01-06",
+   "event_end": "2027-01-10"
+  },
+  {
+   "title": "720Hz 주사율 지원...삼성전자, CES 2027서 오디세이 게이밍 모니터 6종 ...",
+   "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322924",
+   "published_at": "2026-12-30T08:34:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "롯데면세점, '코리아그랜드세일' 맞아 외국인 쇼핑 혜택 마련",
+   "link": "https://www.yna.co.kr/view/AKR20261230024300030?input=1195m",
+   "published_at": "2026-12-30T08:34:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": "2027-02-13"
+  },
+  {
+   "title": "쇼 넘어 실전으로…CES에서 베일 벗는 'K-로봇'",
+   "link": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5238965",
+   "published_at": "2026-12-30T08:33:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "아이폰18 닮은 아이폰18e, 카메라 제어 버튼까지 탑재하나",
+   "link": "https://zdnet.co.kr/view/?no=20261230080820",
+   "published_at": "2026-12-30T08:33:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[송년특집 3] 오토타임즈 선정 2026 아쉬운 차 톱 5",
+   "link": "http://autotimes.co.kr/detail.php?number=690539&thread=27",
+   "published_at": "2026-12-30T08:32:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[국제금융 브리핑] 알파벳 AI 모델 코드 탈취...주가 1.4% 하락·미국 금...",
+   "link": "https://www.tokenpost.kr/news/economy/462102",
+   "published_at": "2026-12-30T08:32:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "원주 상지델리마켓, 델리·수산코너 강화로 고객 발길 늘어... 18인치 수...",
+   "link": "https://www.thepowernews.co.kr/view.php?ud=2026122919122418186cf2d78c68_7",
+   "published_at": "2026-12-30T08:32:00+09:00",
+   "queries": [
+    "신메뉴 출시"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "롯데하이마트, 새해 첫 할인 행사 '새해엔 하이마트로 가요~!' 진행",
+   "link": "http://www.newsdream.kr/news/articleView.html?idxno=125346",
+   "published_at": "2026-12-30T08:32:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 49형 OLED에 최대 720Hz…CES서 오디세이 6종 공개",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=02564966645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "published_at": "2026-12-30T08:31:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'붉은 양' 업고 앞당겨진 신년 특수… 유통가 '포스트 크리스마스' 선점...",
+   "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029864",
+   "published_at": "2026-12-30T08:30:00+09:00",
+   "queries": [
+    "스타벅스 굿즈",
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES 2027서 '2027년형 오디세이 게이밍 모니터' 신제품 6종 공...",
+   "link": "http://www.econonews.co.kr/news/articleView.html?idxno=449427",
+   "published_at": "2026-12-30T08:30:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
+  {
+   "title": "\"연초 지갑 열어라\"…백화점 3사, 내년 2일부터 신년세일 돌입",
+   "link": "https://view.asiae.co.kr/article/2026123008121481602",
+   "published_at": "2026-12-30T08:30:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "롯데하이마트, 1월 가전 할인 행사…신규 포인트 적립제도 도입",
+   "link": "https://www.lawissue.co.kr/view.php?ud=20261230082821388204ead0791_12",
+   "published_at": "2026-12-30T08:30:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 최대 720Hz 게이밍 모니터 공개…CES서 오디세이 신제품 6종 ...",
+   "link": "https://www.ajunews.com/view/20261230082455738",
+   "published_at": "2026-12-30T08:28:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
+  {
+   "title": "롯데렌터카, 2026 중고차 판매 1위 '검정 그랜저'…신차보다 평균 40% 저...",
+   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100729",
+   "published_at": "2026-12-30T08:28:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "롯데하이마트, 새해 첫 세일…밥솥·청소기 ‘0원 구독’",
+   "link": "https://biz.heraldcorp.com/article/10983589?ref=naver",
+   "published_at": "2026-12-30T08:28:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[미국 특징주] 쇼피파이 주가 최고치 경신...AI 쇼핑 수혜 기대",
+   "link": "https://www.newspim.com/news/view/20261230000132",
+   "published_at": "2026-12-30T08:25:00+09:00",
+   "queries": [
+    "블랙프라이데이"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "노랑풍선, 새해 해외여행 기획전…1~2월 주요 연휴 상품 출발 확정",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519049",
+   "published_at": "2026-12-30T08:24:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "종로구, 새해 민생·복지정책 확대…소상공인·청년 지원 강화",
+   "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1327360",
+   "published_at": "2026-12-30T08:24:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "롯데免, '코리아그랜드세일'서 외국인 관광객에 특별 혜택",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=793531",
+   "published_at": "2026-12-30T08:24:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": "2027-02-13"
+  },
+  {
+   "title": "러블리즈 케이, 단독 팬미팅 '리틀 플래닛'…서울 이어 도쿄 개최",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=793530",
+   "published_at": "2026-12-30T08:22:00+09:00",
+   "queries": [
+    "팬미팅 예매"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": "2026-12-31",
+   "event_end": null
+  },
+  {
+   "title": "롯데백화점-롯데하이마트, 명동서 2027 새해맞이 카운트다운 개최... 신...",
+   "link": "https://www.wsobi.com/news/articleView.html?idxno=400982",
+   "published_at": "2026-12-30T08:22:00+09:00",
+   "queries": [
+    "할인 행사 시작",
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": "2026-12-31",
+   "event_end": null
+  },
+  {
+   "title": "강원문화재단, 2027년 강원문화예술지원사업 공모",
+   "link": "https://www.sportsseoul.com/news/read/1659623?ref=naver",
+   "published_at": "2026-12-30T08:21:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "롯데·현대·신세계百, 새해 첫 정기세일 돌입…최대 70% 할인에 팝업까...",
+   "link": "https://www.news2day.co.kr/article/20261230500012",
+   "published_at": "2026-12-30T08:20:00+09:00",
+   "queries": [
+    "설화수 한정판",
+    "아이폰 공개",
+    "명품 뷰티 한정판"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "내년 외식시장, 건강·실속 소비 확대",
+   "link": "http://www.fsnews.co.kr/news/articleView.html?idxno=63058",
+   "published_at": "2026-12-30T08:20:00+09:00",
+   "queries": [
+    "신메뉴 출시"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 2027년형 ‘오디세이 모니터’ 공개…게임 장르 따라 화질·속...",
+   "link": "https://view.asiae.co.kr/article/2026123008194327616",
+   "published_at": "2026-12-30T08:19:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "매일 오전 11시 앱 열면 공짜…샤브샤브집이 손님 붙잡는 법",
+   "link": "https://www.segye.com/newsView/20261230502900?OutUrl=naver",
+   "published_at": "2026-12-30T08:17:00+09:00",
+   "queries": [
+    "스타벅스 증정",
+    "프리퀀시 증정",
+    "신메뉴 출시",
+    "커피 신메뉴"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": "2026-10-22",
+   "event_end": "2026-12-31"
+  },
+  {
+   "title": "14만원짜리 콘서트서 CD로 10곡...플라이투더스카이 \"발라드 듣고 싶으면...",
+   "link": "https://www.insight.co.kr/news/587921",
+   "published_at": "2026-12-30T08:16:00+09:00",
+   "queries": [
+    "팬미팅 예매"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "롯데면세점, '2027 코리아그랜드세일' 참여…외국인 관광객 공략",
+   "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322920",
+   "published_at": "2026-12-30T08:14:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": "2027-01-23",
+   "event_end": "2027-02-13"
+  },
+  {
+   "title": "KFC, '올댓치즈' 출시 맞아 앱 이벤트→선공개 프로모션",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=793516",
+   "published_at": "2026-12-30T08:12:00+09:00",
+   "queries": [
+    "신메뉴 출시",
+    "한정 메뉴 출시",
+    "버거 신메뉴"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": "2027-01-05",
+   "event_end": null
+  },
+  {
+   "title": "\"구매전환율 2배\"… 신세계V, AI 쇼핑파트너 도입 첫달 성과는?",
+   "link": "https://www.economytalk.kr/news/articleView.html?idxno=426155",
+   "published_at": "2026-12-30T08:10:00+09:00",
+   "queries": [
+    "연말 세일"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "롯데마트, 새해 첫 ‘통큰데이’… 반값 한우부터 떡국 재료까지 총출동",
+   "link": "https://www.viva100.com/article/20261230500076",
+   "published_at": "2026-12-30T08:10:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES 2027서 '오디세이 게이밍 모니터' 6종 공개",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=793511",
+   "published_at": "2026-12-30T08:08:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "BYD코리아, 보조금 제외 후 아토3 판매 14% 감소…\"내년 자체 지원금 논...",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518864",
+   "published_at": "2026-12-30T08:08:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "[2027 정미년 전망] 봄엔 갤S27, 가을엔 20주년 아이폰…내년 소비자 선...",
    "link": "https://dealsite.co.kr/articles/175319",
@@ -2615,6 +3762,28 @@
    "event_end": null
   },
   {
+   "title": "삼성전자, CES 2027서 차세대 '오디세이 게이밍 모니터' 신제품 공개",
+   "link": "https://www.news1.kr/photos/8286463",
+   "published_at": "2026-12-29T17:04:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성, CES서 차세대 '오디세이 게이밍 모니터' 신제품 공개",
+   "link": "https://www.news1.kr/photos/8286465",
+   "published_at": "2026-12-29T17:04:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
    "title": "LG생활건강, '닥터노비드' 브랜드 모델 가수 존박 발탁",
    "link": "https://www.kpinews.kr/newsView/1065599061266723",
    "published_at": "2026-12-29T17:03:00+09:00",
@@ -2622,6 +3791,17 @@
     "LG생활건강 출시"
    ],
    "collected_at": "2026-12-29T17:07:59+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, CES 2027서 게이밍 모니터 신제품 공개",
+   "link": "https://www.news1.kr/photos/8286461",
+   "published_at": "2026-12-29T17:03:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-30T09:02:18+09:00",
    "event_start": null,
    "event_end": null
   },
@@ -240857,17 +242037,6 @@
     "화장품 콜라보 출시"
    ],
    "collected_at": "2026-12-03T21:51:14+09:00",
-   "event_start": null,
-   "event_end": null
-  },
-  {
-   "title": "애플, 스마트홈 허브도 준비…\"아이맥 G4 닮았네\"",
-   "link": "https://zdnet.co.kr/view/?no=20261001081725",
-   "published_at": "2026-10-01T08:32:00+09:00",
-   "queries": [
-    "애플 신제품 공개 행사"
-   ],
-   "collected_at": "2026-12-11T17:54:26+09:00",
    "event_start": null,
    "event_end": null
   }
