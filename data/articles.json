@@ -1,7 +1,124 @@
 {
- "updated_at": "2026-12-30T22:30:06+09:00",
- "count": 22681,
+ "updated_at": "2026-12-30T23:26:34+09:00",
+ "count": 22691,
  "articles": [
+  {
+   "title": "720Hz 초고주사율…삼성전자, CES서 '게이밍 오디세이' 대거 공개한다",
+   "link": "https://www.apnews.kr/news/articleView.html?idxno=3054776",
+   "published_at": "2026-12-30T23:26:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-30T23:26:34+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
+  {
+   "title": "SM, JYP, YG, 하이브의 2027년 플랜으로 예측한 K팝.",
+   "link": "https://www.marieclairekorea.com/celebrity/2026/12/kpop-nextip/?utm_source=naver&utm_medium=partnership",
+   "published_at": "2026-12-30T23:12:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-30T23:26:34+09:00",
+   "event_start": "2026-12-18",
+   "event_end": "2027-01-11"
+  },
+  {
+   "title": "아이유, 6년 만에 지상파 음악방송 출연…새해 신보 발매",
+   "link": "https://www.newsis.com/view/NISX20261230_0003930318",
+   "published_at": "2026-12-30T23:07:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-30T23:26:34+09:00",
+   "event_start": "2027-01-16",
+   "event_end": "2027-01-17"
+  },
+  {
+   "title": "EMK, 2027년 뮤지컬 라인업 발표…'모차르트!' 등 대작들 포진",
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3797194",
+   "published_at": "2026-12-30T23:06:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-30T23:26:34+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "센텔리안24, '리락쿠마' 협업 한정판 출시..파우치·장갑 굿즈 구성",
+   "link": "http://www.breaknews.com/1265710",
+   "published_at": "2026-12-30T22:56:00+09:00",
+   "queries": [
+    "올리브영 한정판",
+    "올리브영 콜라보",
+    "한정판 콜라보",
+    "올리브영 단독 출시",
+    "콜라보 출시",
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-30T23:26:34+09:00",
+   "event_start": "2026-12-31",
+   "event_end": null
+  },
+  {
+   "title": "일리윤, 해리포터 세계관 입힌 한정판 3종으로 새해 고객 공략",
+   "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=217666",
+   "published_at": "2026-12-30T22:56:00+09:00",
+   "queries": [
+    "올리브영 한정판",
+    "올리브영 콜라보",
+    "한정판 콜라보"
+   ],
+   "collected_at": "2026-12-30T23:26:34+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "엔제리너스, 청년농부가 키운 딸기로 겨울 신메뉴 7종 선봬",
+   "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=217674",
+   "published_at": "2026-12-30T22:56:00+09:00",
+   "queries": [
+    "커피 신메뉴"
+   ],
+   "collected_at": "2026-12-30T23:26:34+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "이마트, 한우 18톤·사과 20만봉 앞세워 새해 장바구니 수요 잡는다",
+   "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=217632",
+   "published_at": "2026-12-30T22:56:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-30T23:26:34+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "아이브, '애프터 라이크' 5억·'뱅뱅' 1억 재생…안유진, 가을, 레이, 장...",
+   "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640202",
+   "published_at": "2026-12-30T22:44:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-30T23:26:34+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 2027년형 '오디세이' 게이밍 모니터 6종 공개…최대 720Hz 지원",
+   "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2434711",
+   "published_at": "2026-12-30T22:34:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-30T23:26:34+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "\"국내 팬들 위해\"…아이유 6년 만에 지상파 음방 출격",
    "link": "https://www.hankyung.com/article/2026123022587",
