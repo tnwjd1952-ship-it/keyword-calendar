@@ -1,7 +1,245 @@
 {
- "updated_at": "2026-12-31T07:11:26+09:00",
- "count": 22758,
+ "updated_at": "2026-12-31T08:06:31+09:00",
+ "count": 22778,
  "articles": [
+  {
+   "title": "케이, 2027 단독 팬미팅 '리틀 플래닛' 연다",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16314691",
+   "published_at": "2026-12-31T08:06:00+09:00",
+   "queries": [
+    "티켓 오픈",
+    "팬미팅 예매"
+   ],
+   "collected_at": "2026-12-31T08:06:31+09:00",
+   "event_start": "2026-12-31",
+   "event_end": null
+  },
+  {
+   "title": "K브랜드 해외서 질주…국내선 외국인 '큰손'",
+   "link": "https://www.cstimes.com/news/articleView.html?idxno=733871",
+   "published_at": "2026-12-31T08:06:00+09:00",
+   "queries": [
+    "블랙프라이데이"
+   ],
+   "collected_at": "2026-12-31T08:06:31+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "제로베이스원, 새해 앞두고 거침없는 행보…서울 콘서트 3회 전석 매진",
+   "link": "https://star.ytn.co.kr/_sn/0117_202612310804179028",
+   "published_at": "2026-12-31T08:04:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-31T08:06:31+09:00",
+   "event_start": "2027-02-05",
+   "event_end": null
+  },
+  {
+   "title": "[2027 산업 전망 - 게임] K-게임 신작 대공세 예고…반등 열쇠는 '수익성...",
+   "link": "https://www.youthdaily.co.kr/news/article.html?no=231815",
+   "published_at": "2026-12-31T08:02:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개",
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-31T08:06:31+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "페스티버, 웹툰 '재혼 황후' 굿즈 10종 선봬…스페셜 패키지 100세트 한...",
+   "link": "https://www.etnews.com/20261230000186",
+   "published_at": "2026-12-31T08:01:00+09:00",
+   "queries": [
+    "협업 굿즈 출시",
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-31T08:06:31+09:00",
+   "event_start": "2026-12-31",
+   "event_end": null
+  },
+  {
+   "title": "CJ올리브영, '해리포터'와 새해 첫 협업… 일본 시장 정조준",
+   "link": "https://www.theguru.co.kr/news/article.html?no=111739",
+   "published_at": "2026-12-31T08:00:00+09:00",
+   "queries": [
+    "헬로키티 한정",
+    "올리브영 한정판",
+    "블랙프라이데이"
+   ],
+   "collected_at": "2026-12-31T08:06:31+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[신년인터뷰] 강진원 강진군수 \"자립형 경제순환망 구축할 것\"",
+   "link": "https://www.yna.co.kr/view/AKR20261228102600054?input=1195m",
+   "published_at": "2026-12-31T08:00:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-31T08:06:31+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "‘러브 다이브’ 혼자 아니었다···아이브 ‘애프터 라이크’도 5억회",
+   "link": "https://sports.khan.co.kr/article/202612310758003?pt=nv",
+   "published_at": "2026-12-31T07:59:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-31T08:06:31+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[체험] AI 플랫폼서 'CU' 편의점 쇼핑… 피클까지 접점 확대 '속도'·사용...",
+   "link": "https://www.economytalk.kr/news/articleView.html?idxno=426172",
+   "published_at": "2026-12-31T07:58:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-31T08:06:31+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "누에라, 새 미니앨범 ‘토스트’ 프리뷰 공개…레트로 무드로 완성한 특...",
+   "link": "https://swtvnews.com/news/newsview.php?ncode=1065563839570856",
+   "published_at": "2026-12-31T07:56:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-31T08:06:31+09:00",
+   "event_start": "2027-02-21",
+   "event_end": null
+  },
+  {
+   "title": "제베원, 단독 공연 3회차 전석 매진 '막강한 티켓파워'",
+   "link": "https://www.sportschosun.com/entertainment/2026-12-31/202612310100177730013201",
+   "published_at": "2026-12-31T07:55:00+09:00",
+   "queries": [
+    "티켓 오픈",
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-31T08:06:31+09:00",
+   "event_start": "2026-12-30",
+   "event_end": null
+  },
+  {
+   "title": "이찬원, 2027 새해 카운트다운 쇼 MC",
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612310028",
+   "published_at": "2026-12-31T07:54:00+09:00",
+   "queries": [
+    "페스티벌 라인업"
+   ],
+   "collected_at": "2026-12-31T08:06:31+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "제로베이스원, 서울 콘서트 전석 매진",
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612310036",
+   "published_at": "2026-12-31T07:50:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-31T08:06:31+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "에스파 브랜드평판 20위… 카리나 연말 무대 첫 MC·유럽 투어 개막",
+   "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089348",
+   "published_at": "2026-12-31T07:46:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-31T08:06:31+09:00",
+   "event_start": "2027-01-14",
+   "event_end": null
+  },
+  {
+   "title": "블랙핑크 브랜드평판 10위·걸그룹 3위… 제니 로제 지수 리사 근황",
+   "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089337",
+   "published_at": "2026-12-31T07:46:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-31T08:06:31+09:00",
+   "event_start": "2026-08-08",
+   "event_end": null
+  },
+  {
+   "title": "아이브 브랜드평판 7위… 장원영 근황·연말 무대·그래미 후보까지",
+   "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089338",
+   "published_at": "2026-12-31T07:46:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-31T08:06:31+09:00",
+   "event_start": "2026-12-29",
+   "event_end": "2026-12-31"
+  },
+  {
+   "title": "권은비, 오늘 명동서 KBS 카운트다운 쇼 출격",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16314666",
+   "published_at": "2026-12-31T07:46:00+09:00",
+   "queries": [
+    "페스티벌 라인업"
+   ],
+   "collected_at": "2026-12-31T08:06:31+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "제로베이스원, 2027년 월드투어 서울 공연 전석 매진…막강한 티켓 파워...",
+   "link": "http://www.beyondpost.co.kr/view.php?ud=202612310736472714d3244b4fed_30",
+   "published_at": "2026-12-31T07:38:00+09:00",
+   "queries": [
+    "티켓 오픈",
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-31T08:06:31+09:00",
+   "event_start": "2027-02-05",
+   "event_end": null
+  },
+  {
+   "title": "제로베이스원, 2027 월드투어 서울 3회 전석 매진",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16314652",
+   "published_at": "2026-12-31T07:36:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-31T08:06:31+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "제로베이스원, 월드투어 서울 3회 공연 '전석 매진'…1월 컴백",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=793779",
+   "published_at": "2026-12-31T07:32:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-31T08:06:31+09:00",
+   "event_start": "2027-01-05",
+   "event_end": "2027-01-07"
+  },
+  {
+   "title": "네이버·카카오 이을 차세대 플랫폼 나올까...퍼스널 AI 에이전트 '별들...",
+   "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726538",
+   "published_at": "2026-12-31T07:30:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-31T08:06:31+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "[먹어보니]2026년 마지막 밤, 바싹 꾸덕한 '치즈 피자' 한 판",
    "link": "https://view.asiae.co.kr/article/2026123011332545282",
@@ -253140,17 +253378,6 @@
    "published_at": "2026-10-02T08:50:00+09:00",
    "queries": [
     "올리브영 콜라보"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00",
-   "event_start": null,
-   "event_end": null
-  },
-  {
-   "title": "[마케팅 인사이트] 품절 대란 '민음사빵'...책갈피는 어떻게 'MZ 최애 굿...",
-   "link": "https://www.banronbodo.com/news/articleView.html?idxno=33108",
-   "published_at": "2026-10-02T08:00:00+09:00",
-   "queries": [
-    "굿즈 품절 대란"
    ],
    "collected_at": "2026-12-03T21:51:14+09:00",
    "event_start": null,
