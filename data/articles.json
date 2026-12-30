@@ -1,7 +1,143 @@
 {
- "updated_at": "2026-12-31T05:15:55+09:00",
- "count": 22732,
+ "updated_at": "2026-12-31T06:12:28+09:00",
+ "count": 22744,
  "articles": [
+  {
+   "title": "삼성 오디세이 네오 G9 57인치, 360Hz는 화소 1/4일 때만…풀 해상도는 ...",
+   "link": "https://www.wikitree.co.kr/articles/1187872",
+   "published_at": "2026-12-31T06:10:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-31T06:12:28+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "돌아보는 2026 가요계 : 왕들의 귀환과 레전드의 증명 ① [2026 연말결산...",
+   "link": "https://isplus.com/article/view/isp202612290104",
+   "published_at": "2026-12-31T06:10:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-31T06:12:28+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[CES 프리뷰①]'손끝' 삼성 vs '두 발' LG…휴머노이드 첫 맞대결",
+   "link": "https://www.newsway.co.kr/news/view?ud=2026122911313425445",
+   "published_at": "2026-12-31T06:02:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-31T06:12:28+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
+  {
+   "title": "새해 스마트폰 더 비싸진다…삼성 갤S27 인상, 중국은 메모리 다이어트...",
+   "link": "https://www.sedaily.com/article/20132875?ref=naver",
+   "published_at": "2026-12-31T06:01:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2026-12-31T06:12:28+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[2027 신차] 코나·스포티지 줄줄이 새단장… 주력 모델 총출격",
+   "link": "https://biz.chosun.com/industry/car/2026/12/31/ZGN33O7TBJE5JGDZCGEM3HAORY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "published_at": "2026-12-31T06:01:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-31T06:12:28+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "건재했던 BTS 귀환, 뭉클했던 리센느·베스티 역주행 [2026 연예계 결산...",
+   "link": "https://www.starnewskorea.com/music/2026/12/31/2026122717211773702",
+   "published_at": "2026-12-31T06:01:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-31T06:12:28+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "TV는 수성, 로봇은 추격…K전자의 두 과제 [CES 2027]",
+   "link": "https://www.dailian.co.kr/news/view/1734052/?sc=Naver",
+   "published_at": "2026-12-31T06:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-31T06:12:28+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "이마트, 한우 등심·대게 반값에 사과 20만봉...새해 첫 '고래잇 페스타...",
+   "link": "http://www.bizwnews.com/news/articleView.html?idxno=156968",
+   "published_at": "2026-12-31T05:48:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2026-12-31T06:12:28+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "선우예권·양인모 등 2027년 국내 ‘상주 음악가’ 라인업",
+   "link": "https://www.kmib.co.kr/article/20261231500006",
+   "published_at": "2026-12-31T05:32:00+09:00",
+   "queries": [
+    "페스티벌 라인업"
+   ],
+   "collected_at": "2026-12-31T06:12:28+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성·LG, '취향 읽는 AI 가전'으로 중국 추격 따돌린다",
+   "link": "https://www.sidae.com/article/2026123013342859235",
+   "published_at": "2026-12-31T05:30:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-31T06:12:28+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "27만원 양 키링부터 '의기양양' 비빔밥까지…유통가 '붉은 양' 열풍",
+   "link": "https://www.newsis.com/view/NISX20261230_0003929974",
+   "published_at": "2026-12-31T05:30:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2026-12-31T06:12:28+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[CES 2027 프리뷰]③ 60돌 맞은 CES, 삼성이 포문 연다",
+   "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612301202386220344",
+   "published_at": "2026-12-31T05:22:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2026-12-31T06:12:28+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
   {
    "title": "[주간 거래소 외국인] AI 열풍에 전력기기까지…효성중공업·HD현대일렉...",
    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519429",
