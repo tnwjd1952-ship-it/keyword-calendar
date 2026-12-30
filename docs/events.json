@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T04:28:32+09:00",
+ "updated_at": "2026-12-31T05:17:45+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -72,7 +72,7 @@
   {
    "rank": 8,
    "keyword": "FT아일랜드 FT아일랜드 매진",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 7,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16313608",
@@ -80,21 +80,21 @@
   },
   {
    "rank": 9,
-   "keyword": "베이비몬스터 베이비몬스터 가오슝",
-   "change": "same",
+   "keyword": "가오슝 베이비몬스터 가오슝",
+   "change": "new",
    "diff": 0,
    "articles": 7,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16311723",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%B2%A0%EC%9D%B4%EB%B9%84%EB%AA%AC%EC%8A%A4%ED%84%B0%20%EB%B2%A0%EC%9D%B4%EB%B9%84%EB%AA%AC%EC%8A%A4%ED%84%B0%20%EA%B0%80%EC%98%A4%EC%8A%9D"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EA%B0%80%EC%98%A4%EC%8A%9D%20%EB%B2%A0%EC%9D%B4%EB%B9%84%EB%AA%AC%EC%8A%A4%ED%84%B0%20%EA%B0%80%EC%98%A4%EC%8A%9D"
   },
   {
    "rank": 10,
-   "keyword": "그랜드 그랜드 페스티벌",
+   "keyword": "그랜드 코리아 그랜드",
    "change": "new",
    "diff": 0,
    "articles": 7,
    "link": "http://www.osen.co.kr/article/G1112928575",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EA%B7%B8%EB%9E%9C%EB%93%9C%20%EA%B7%B8%EB%9E%9C%EB%93%9C%20%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EA%B7%B8%EB%9E%9C%EB%93%9C%20%EC%BD%94%EB%A6%AC%EC%95%84%20%EA%B7%B8%EB%9E%9C%EB%93%9C"
   }
  ],
  "events": [
@@ -255,13 +255,13 @@
    "important": false
   },
   {
-   "id": "cfd6b1385e",
-   "brand": "아이유",
+   "id": "5aa5e26c00",
+   "brand": "크러쉬",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아이유] 크러쉬, 아이유 6집 작곡·연말 콘서트",
+   "title": "[크러쉬] 아이유 6집 작곡·연말 콘서트",
    "date": "2026-12-25",
    "end": "2026-12-27",
    "first_seen": "2026-12-22",
@@ -298,13 +298,13 @@
    "important": false
   },
   {
-   "id": "b02dd04a84",
-   "brand": "크리스마스",
+   "id": "60d25c53fc",
+   "brand": "양준일",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
+   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
    "date": "2026-12-25",
    "end": null,
    "first_seen": "2026-11-17",
@@ -929,57 +929,56 @@
    "important": true
   },
   {
-   "id": "be770ab9e2",
+   "id": "f85af2069c",
    "brand": "매진",
    "ip": null,
-   "round": null,
+   "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] 유아, 첫 아시아 팬미팅 서울 2회 전석 매진",
+   "title": "[매진] 변우석, 서울 앙코르 팬미팅도 전석 매진…강력한…",
    "date": "2026-12-30",
    "end": null,
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-28",
+   "first_seen": "2026-11-13",
+   "last_seen": "2026-12-08",
    "limited": "상시",
    "has_date": true,
-   "article_count": 4,
-   "link": "https://www.bntnews.co.kr/article/view/bnt202612250090",
+   "article_count": 5,
+   "link": "https://enter.etoday.co.kr/news/view/305164",
    "articles": [
     {
-     "title": "크러쉬, 3일간 단독 콘서트 전석 매진",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16311572"
+     "title": "변우석, 서울 앙코르 팬미팅도 전석 매진…강력한 티켓 파워",
+     "link": "https://www.news1.kr/entertain/celebrity-topic/6379529"
     },
     {
-     "title": "유아, 첫 아시아 단독 팬미팅 서울 공연 매진..예매 10분만에 완판",
-     "link": "http://www.breaknews.com/1264116"
+     "title": "변우석 ‘2026 MBC 연기대상’ 불참→시상식 당일 개최 팬미팅 전석 매진",
+     "link": "https://www.newsen.com/news_view.php?uid=202612081105250310"
     },
     {
-     "title": "유아, 첫 아시아 팬미팅 서울 2회 전석 매진",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309107"
+     "title": "변우석, 서울 앙코르 팬미팅 전석 매진…시제석까지 '완판'",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=788087"
     },
     {
-     "title": "유아, 첫 아시아 팬미팅 매진",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612250090"
+     "title": "DAY6, 연말 360도 콘서트 ‘The Present' 전석 매진 [공식]",
+     "link": "http://www.osen.co.kr/article/G1112913320"
+    },
+    {
+     "title": "성시경, 연말 콘서트 ‘성시경’ 전석 매진 \"티켓 파워\"",
+     "link": "https://enter.etoday.co.kr/news/view/305164"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 1,
-   "signal": 65,
+   "recent_articles": 0,
+   "signal": 50,
    "spread": true,
-   "score": 88,
+   "score": 96,
    "reasons": [
     "확산",
-    "한정",
     "일정 확정",
-    "기사 4건"
+    "기사 5건",
+    "후속 차수"
    ],
-   "trend": {
-    "latest": 0.04,
-    "baseline": 0.03,
-    "ratio": 0.08
-   },
    "important": false
   },
   {
@@ -1741,13 +1740,13 @@
    "important": false
   },
   {
-   "id": "6a714fe8c7",
-   "brand": "입성",
+   "id": "a915612f39",
+   "brand": "헤비",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[입성] 헤비, 女 버추얼 솔로 최초 올림픽홀 입성…내년…",
+   "title": "[헤비] 女 버추얼 솔로 최초 올림픽홀 입성…내년…",
    "date": "2027-01-05",
    "end": null,
    "first_seen": "2026-12-28",
@@ -2240,13 +2239,13 @@
    "important": true
   },
   {
-   "id": "c2da151c7e",
-   "brand": "포스터",
+   "id": "7c2c3c199b",
+   "brand": "아이브",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[포스터] 쇼 왓 아이 엠",
+   "title": "[아이브] 쇼 왓 아이 엠",
    "date": "2027-01-29",
    "end": "2026-12-31",
    "first_seen": "2026-12-11",
