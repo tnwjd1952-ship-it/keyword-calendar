@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T09:04:02+09:00",
+ "updated_at": "2026-12-30T10:40:32+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -8,39 +8,39 @@
  "trending": [
   {
    "rank": 1,
-   "keyword": "LG생활건강 해리포터",
-   "change": "same",
-   "diff": 0,
-   "articles": 24,
-   "link": "http://www.popcornnews.net/news/articleView.html?idxno=145537",
-   "search": "https://search.naver.com/search.naver?where=news&query=LG%EC%83%9D%ED%99%9C%EA%B1%B4%EA%B0%95%20%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0"
-  },
-  {
-   "rank": 2,
    "keyword": "파리바게뜨×카카오프렌즈",
-   "change": "same",
-   "diff": 0,
+   "change": "up",
+   "diff": 1,
    "articles": 20,
    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518629",
    "search": "https://search.naver.com/search.naver?where=news&query=%ED%8C%8C%EB%A6%AC%EB%B0%94%EA%B2%8C%EB%9C%A8%20%EC%B9%B4%EC%B9%B4%EC%98%A4%ED%94%84%EB%A0%8C%EC%A6%88"
   },
   {
-   "rank": 3,
-   "keyword": "삼성전자 EHS 올인원",
-   "change": "same",
-   "diff": 0,
-   "articles": 17,
-   "link": "http://www.kdfnews.com/news/articleView.html?idxno=192781",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20EHS%20%EC%98%AC%EC%9D%B8%EC%9B%90"
+   "rank": 2,
+   "keyword": "LG생활건강 해리포터",
+   "change": "down",
+   "diff": 1,
+   "articles": 16,
+   "link": "http://www.popcornnews.net/news/articleView.html?idxno=145537",
+   "search": "https://search.naver.com/search.naver?where=news&query=LG%EC%83%9D%ED%99%9C%EA%B1%B4%EA%B0%95%20%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "keyword": "삼성전자 세일 페스타",
-   "change": "same",
-   "diff": 0,
+   "change": "up",
+   "diff": 1,
    "articles": 12,
    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518175",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EC%84%B8%EC%9D%BC%20%ED%8E%98%EC%8A%A4%ED%83%80"
+  },
+  {
+   "rank": 4,
+   "keyword": "삼성전자 EHS 올인원",
+   "change": "down",
+   "diff": 1,
+   "articles": 10,
+   "link": "http://www.kdfnews.com/news/articleView.html?idxno=192781",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20EHS%20%EC%98%AC%EC%9D%B8%EC%9B%90"
   },
   {
    "rank": 5,
@@ -53,48 +53,48 @@
   },
   {
    "rank": 6,
+   "keyword": "올리브영 해리포터 에디션",
+   "change": "up",
+   "diff": 1,
+   "articles": 8,
+   "link": "https://www.medipana.com/news/articleView.html?idxno=425005",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0%20%EC%97%90%EB%94%94%EC%85%98"
+  },
+  {
+   "rank": 7,
+   "keyword": "삼성전자 오디세이 게이밍 모니터",
+   "change": "up",
+   "diff": 2,
+   "articles": 7,
+   "link": "https://www.news1.kr/photos/8286461",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EC%98%A4%EB%94%94%EC%84%B8%EC%9D%B4%20%EA%B2%8C%EC%9D%B4%EB%B0%8D%20%EB%AA%A8%EB%8B%88%ED%84%B0"
+  },
+  {
+   "rank": 8,
    "keyword": "베이비몬스터 베이비몬스터 가오슝",
-   "change": "same",
-   "diff": 0,
+   "change": "down",
+   "diff": 2,
    "articles": 7,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16311723",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%B2%A0%EC%9D%B4%EB%B9%84%EB%AA%AC%EC%8A%A4%ED%84%B0%20%EB%B2%A0%EC%9D%B4%EB%B9%84%EB%AA%AC%EC%8A%A4%ED%84%B0%20%EA%B0%80%EC%98%A4%EC%8A%9D"
   },
   {
-   "rank": 7,
-   "keyword": "올리브영 해리포터 에디션",
-   "change": "same",
-   "diff": 0,
-   "articles": 6,
-   "link": "https://www.medipana.com/news/articleView.html?idxno=425005",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0%20%EC%97%90%EB%94%94%EC%85%98"
-  },
-  {
-   "rank": 8,
+   "rank": 9,
    "keyword": "LG생활건강 붉은 양의 해",
-   "change": "same",
-   "diff": 0,
+   "change": "down",
+   "diff": 1,
    "articles": 6,
    "link": "https://view.asiae.co.kr/article/2026122808545637007",
    "search": "https://search.naver.com/search.naver?where=news&query=LG%EC%83%9D%ED%99%9C%EA%B1%B4%EA%B0%95%20%EB%B6%89%EC%9D%80%20%EC%96%91%EC%9D%98%20%ED%95%B4"
   },
   {
-   "rank": 9,
-   "keyword": "삼성전자 오디세이 게이밍 모니터",
+   "rank": 10,
+   "keyword": "LG생활건강 블루 펩타이드 에센스",
    "change": "new",
    "diff": 0,
    "articles": 6,
-   "link": "https://www.news1.kr/photos/8286461",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EC%98%A4%EB%94%94%EC%84%B8%EC%9D%B4%20%EA%B2%8C%EC%9D%B4%EB%B0%8D%20%EB%AA%A8%EB%8B%88%ED%84%B0"
-  },
-  {
-   "rank": 10,
-   "keyword": "투썸플레이스 딸기 음료",
-   "change": "down",
-   "diff": 1,
-   "articles": 6,
-   "link": "https://www.news1.kr/industry/distribution/6399795",
-   "search": "https://search.naver.com/search.naver?where=news&query=%ED%88%AC%EC%8D%B8%ED%94%8C%EB%A0%88%EC%9D%B4%EC%8A%A4%20%EB%94%B8%EA%B8%B0%20%EC%9D%8C%EB%A3%8C"
+   "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160644",
+   "search": "https://search.naver.com/search.naver?where=news&query=LG%EC%83%9D%ED%99%9C%EA%B1%B4%EA%B0%95%20%EB%B8%94%EB%A3%A8%20%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C%20%EC%97%90%EC%84%BC%EC%8A%A4"
   }
  ],
  "events": [
@@ -153,7 +153,7 @@
    ],
    "trend": {
     "latest": 0.11,
-    "baseline": 0.38,
+    "baseline": 0.37,
     "ratio": 0.23
    },
    "important": true
@@ -199,7 +199,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 5,
+   "recent_articles": 3,
    "signal": 30,
    "spread": false,
    "score": 76,
@@ -211,7 +211,7 @@
    ],
    "trend": {
     "latest": 68.16,
-    "baseline": 58.78,
+    "baseline": 58.65,
     "ratio": 1.16
    },
    "important": true
@@ -260,9 +260,9 @@
     "기사 3건"
    ],
    "trend": {
-    "latest": 4.99,
-    "baseline": 6.16,
-    "ratio": 0.81
+    "latest": 20.51,
+    "baseline": 26.75,
+    "ratio": 0.77
    },
    "important": false
   },
@@ -317,20 +317,20 @@
     "기사 6건"
    ],
    "trend": {
-    "latest": 9.72,
-    "baseline": 12.33,
-    "ratio": 0.79
+    "latest": 23.84,
+    "baseline": 29.85,
+    "ratio": 0.8
    },
    "important": false
   },
   {
-   "id": "ea26eaa77b",
-   "brand": "아시아",
+   "id": "45c9b21cb2",
+   "brand": "유아",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아시아] 유아, 첫 아시아 팬미팅 투어 개최",
+   "title": "[유아] 첫 아시아 팬미팅 투어 개최",
    "date": "2026-12-24",
    "end": null,
    "first_seen": "2026-12-23",
@@ -423,13 +423,13 @@
    "important": false
   },
   {
-   "id": "cfd6b1385e",
-   "brand": "아이유",
+   "id": "5aa5e26c00",
+   "brand": "크러쉬",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아이유] 크러쉬, 아이유 6집 작곡·연말 콘서트",
+   "title": "[크러쉬] 아이유 6집 작곡·연말 콘서트",
    "date": "2026-12-25",
    "end": "2026-12-27",
    "first_seen": "2026-12-22",
@@ -466,13 +466,13 @@
    "important": false
   },
   {
-   "id": "60d25c53fc",
-   "brand": "양준일",
+   "id": "b02dd04a84",
+   "brand": "크리스마스",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
+   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
    "date": "2026-12-25",
    "end": null,
    "first_seen": "2026-11-17",
@@ -561,13 +561,13 @@
    "important": false
   },
   {
-   "id": "317ba64d3c",
-   "brand": "음악중심",
+   "id": "465b2b9728",
+   "brand": "JAPAN",
    "ip": null,
    "round": 1,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[음악중심] 2027 쇼! 음악중심 in JAPAN",
+   "title": "[JAPAN] 2027 쇼! 음악중심 in JAPAN",
    "date": "2026-12-26",
    "end": null,
    "first_seen": "2026-12-26",
@@ -597,7 +597,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 3,
+   "recent_articles": 2,
    "signal": 10,
    "spread": false,
    "score": 33,
@@ -648,7 +648,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 17,
+   "recent_articles": 10,
    "signal": 15,
    "spread": false,
    "score": 65,
@@ -659,7 +659,7 @@
    ],
    "trend": {
     "latest": 68.16,
-    "baseline": 58.78,
+    "baseline": 58.65,
     "ratio": 1.16
    },
    "important": true
@@ -716,9 +716,9 @@
     "기사 17건"
    ],
    "trend": {
-    "latest": 1.04,
+    "latest": 1.17,
     "baseline": 1.14,
-    "ratio": 0.91
+    "ratio": 1.03
    },
    "important": true
   },
@@ -772,16 +772,21 @@
     "일정 확정",
     "기사 25건"
    ],
+   "trend": {
+    "latest": 20.51,
+    "baseline": 23.45,
+    "ratio": 0.87
+   },
    "important": true
   },
   {
-   "id": "66a2a4b1b3",
-   "brand": "매진",
+   "id": "07c621fa5a",
+   "brand": "김용빈",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] 2초 매진",
+   "title": "[김용빈] 2초 매진",
    "date": "2026-12-28",
    "end": null,
    "first_seen": "2026-12-28",
@@ -820,9 +825,9 @@
     "기사 4건"
    ],
    "trend": {
-    "latest": 0.03,
-    "baseline": 0.03,
-    "ratio": 0.06
+    "latest": 14.63,
+    "baseline": 15.75,
+    "ratio": 0.93
    },
    "important": false
   },
@@ -878,6 +883,11 @@
     "일정 확정",
     "기사 20건"
    ],
+   "trend": {
+    "latest": 0.0,
+    "baseline": 0.0,
+    "ratio": 0.0
+   },
    "important": true
   },
   {
@@ -919,6 +929,11 @@
     "캐릭터",
     "기사 2건"
    ],
+   "trend": {
+    "latest": 0.27,
+    "baseline": 0.0,
+    "ratio": 0.53
+   },
    "important": false
   },
   {
@@ -1081,57 +1096,118 @@
    "important": true
   },
   {
-   "id": "016944c911",
+   "id": "be770ab9e2",
    "brand": "매진",
    "ip": null,
-   "round": 2,
-   "group": "티켓팅",
+   "round": null,
+   "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
+   "title": "[매진] 유아, 첫 아시아 팬미팅 서울 2회 전석 매진",
    "date": "2026-12-30",
    "end": null,
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-15",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-28",
    "limited": "상시",
    "has_date": true,
-   "article_count": 8,
-   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296372",
+   "article_count": 4,
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612250090",
    "articles": [
     {
-     "title": "변우석, 선예매부터 전석 매진…스타트렌드서 인기 폭발",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=571234"
+     "title": "크러쉬, 3일간 단독 콘서트 전석 매진",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16311572"
     },
     {
-     "title": "몬스타엑스 기현, 너무 겸손했네…팬미팅 선예매로 ‘전석 매진’ [종합...",
-     "link": "https://sports.donga.com/ent/article/all/20261212/135188007/1"
+     "title": "유아, 첫 아시아 단독 팬미팅 서울 공연 매진..예매 10분만에 완판",
+     "link": "http://www.breaknews.com/1264116"
     },
     {
-     "title": "김재원, 연말 팬미팅 예매 오픈 직후 전석 매진",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612110192"
+     "title": "유아, 첫 아시아 팬미팅 서울 2회 전석 매진",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309107"
     },
     {
-     "title": "박시우 홍콩 팬미팅, 예매 시작과 동시에 전석 매진",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296985"
-    },
-    {
-     "title": "변우석, 서울서 앵콜 팬미팅…선예매 전석 매진",
-     "link": "https://www.xportsnews.com/article/2227097"
+     "title": "유아, 첫 아시아 팬미팅 매진",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612250090"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 0,
-   "signal": 50,
+   "recent_articles": 1,
+   "signal": 65,
    "spread": true,
-   "score": 102,
+   "score": 88,
    "reasons": [
     "확산",
+    "한정",
     "일정 확정",
-    "기사 8건",
-    "후속 차수"
+    "기사 4건"
    ],
+   "trend": {
+    "latest": 0.04,
+    "baseline": 0.03,
+    "ratio": 0.08
+   },
    "important": false
+  },
+  {
+   "id": "e5ecb84644",
+   "brand": "올리브영",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "뷰티",
+   "title": "[올리브영] 해리포터 에디션",
+   "date": "2026-12-31",
+   "end": null,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-30",
+   "limited": "수량한정",
+   "has_date": true,
+   "article_count": 37,
+   "link": "https://www.medipana.com/news/articleView.html?idxno=425005",
+   "articles": [
+    {
+     "title": "일리윤, 해리포터 콜라보 에디션 3종 한정 출시…12월 31일 올리브영 판...",
+     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307958"
+    },
+    {
+     "title": "일리윤, 해리포터 콜라보 에디션 3종 한정 출시…31일부터 올리브영서 ...",
+     "link": "https://www.nextdaily.co.kr/news/articleView.html?idxno=256459"
+    },
+    {
+     "title": "어뮤즈, 올리브영과 '해리포터 에디션' 퍼퓸 출시",
+     "link": "http://www.bokuennews.com/news/article.html?no=289402"
+    },
+    {
+     "title": "비욘드·유시몰 '해리포터 에디션' 올리브영 출시",
+     "link": "http://www.bokuennews.com/news/article.html?no=289391"
+    },
+    {
+     "title": "힌스, 해리포터 세계관 담은 한정판 에디션 선봬…내년 1월 올리브영 론...",
+     "link": "http://www.segyebiz.com/newsView/20261229504173?OutUrl=naver"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 8,
+   "signal": 55,
+   "spread": false,
+   "score": 105,
+   "reasons": [
+    "콜라보",
+    "한정",
+    "대형 IP·유통",
+    "뷰티",
+    "일정 확정",
+    "기사 37건"
+   ],
+   "trend": {
+    "latest": 45.36,
+    "baseline": 54.41,
+    "ratio": 0.83
+   },
+   "important": true
   },
   {
    "id": "987a581c8e",
@@ -1174,7 +1250,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 24,
+   "recent_articles": 16,
    "signal": 55,
    "spread": false,
    "score": 105,
@@ -1187,110 +1263,51 @@
     "기사 34건"
    ],
    "trend": {
-    "latest": 1.04,
+    "latest": 1.17,
     "baseline": 1.14,
-    "ratio": 0.91
+    "ratio": 1.03
    },
    "important": true
   },
   {
-   "id": "e5ecb84644",
-   "brand": "올리브영",
+   "id": "a0b730bf69",
+   "brand": "아모레퍼시픽",
    "ip": null,
    "round": null,
    "group": "출시",
    "category": "뷰티",
-   "title": "[올리브영] 해리포터 에디션",
+   "title": "[아모레퍼시픽] 일리윤, 새해 맞아 ‘해리포터 콜라…",
    "date": "2026-12-31",
    "end": null,
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-29",
-   "limited": "수량한정",
-   "has_date": true,
-   "article_count": 34,
-   "link": "https://www.medipana.com/news/articleView.html?idxno=425005",
-   "articles": [
-    {
-     "title": "어뮤즈, 올리브영과 '해리포터 에디션' 퍼퓸 출시",
-     "link": "http://www.bokuennews.com/news/article.html?no=289402"
-    },
-    {
-     "title": "비욘드·유시몰 '해리포터 에디션' 올리브영 출시",
-     "link": "http://www.bokuennews.com/news/article.html?no=289391"
-    },
-    {
-     "title": "힌스, 해리포터 세계관 담은 한정판 에디션 선봬…내년 1월 올리브영 론...",
-     "link": "http://www.segyebiz.com/newsView/20261229504173?OutUrl=naver"
-    },
-    {
-     "title": "힌스, 해리포터 IP 협업 ‘골든 스니치 에디션’ 출시…31일 올리브영 론...",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612280045"
-    },
-    {
-     "title": "어뮤즈, 한정판 '해리포터 에디션' 5종 올리브영서 선봬",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=792999"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 6,
-   "signal": 55,
-   "spread": false,
-   "score": 105,
-   "reasons": [
-    "콜라보",
-    "한정",
-    "대형 IP·유통",
-    "뷰티",
-    "일정 확정",
-    "기사 34건"
-   ],
-   "trend": {
-    "latest": 44.84,
-    "baseline": 56.07,
-    "ratio": 0.8
-   },
-   "important": true
-  },
-  {
-   "id": "9002a0af62",
-   "brand": "LG생활건강",
-   "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "뷰티",
-   "title": "[LG생활건강] 호그와트 마법이 생활용품 속으로…LG생활건강,…",
-   "date": "2026-12-31",
-   "end": null,
-   "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
    "limited": "수량한정",
    "has_date": true,
    "article_count": 3,
-   "link": "https://www.apnews.kr/news/articleView.html?idxno=3054618",
+   "link": "https://hbnpress.com/news/view/1065573697422980",
    "articles": [
     {
-     "title": "LG생활건강, 해리포터 IP 활용 생활용품 한정판 출시…호그와트 4개 기숙...",
-     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=449267"
+     "title": "[뉴스워커_아모레퍼시픽] 일리윤, 해리포터 협업 에디션 3종 한정 출시",
+     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=522445"
     },
     {
-     "title": "호그와트 마법이 생활용품 속으로…LG생활건강, 해리포터 한정판 출시",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000099058"
+     "title": "아모레퍼시픽 일리윤, 해리포터 한정판 출시…올리브영 협업으로 고객층...",
+     "link": "https://thetracker.co.kr/View.aspx?No=4379610"
     },
     {
-     "title": "\"호그와트 마법을 일상에\"…LG생건, 해리포터 한정판 내놓는다",
-     "link": "https://www.apnews.kr/news/articleView.html?idxno=3054618"
+     "title": "아모레퍼시픽 일리윤, 새해 맞아 ‘해리포터 콜라보 에디션’ 한정 출시",
+     "link": "https://hbnpress.com/news/view/1065573697422980"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
    "recent_articles": 3,
-   "signal": 40,
+   "signal": 55,
    "spread": false,
-   "score": 70,
+   "score": 85,
    "reasons": [
+    "콜라보",
     "한정",
     "대형 IP·유통",
     "뷰티",
@@ -1298,20 +1315,20 @@
     "기사 3건"
    ],
    "trend": {
-    "latest": 1.04,
-    "baseline": 1.14,
-    "ratio": 0.91
+    "latest": 0.62,
+    "baseline": 0.85,
+    "ratio": 0.73
    },
    "important": false
   },
   {
-   "id": "ac238f39db",
-   "brand": "키즈",
+   "id": "392c230eaa",
+   "brand": "스트레이",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -1409,7 +1426,7 @@
    ],
    "trend": {
     "latest": 68.16,
-    "baseline": 58.78,
+    "baseline": 58.65,
     "ratio": 1.16
    },
    "important": true
@@ -1455,6 +1472,64 @@
     "일정 확정",
     "기사 3건"
    ],
+   "important": false
+  },
+  {
+   "id": "7a2f23b918",
+   "brand": "LG생활건강",
+   "ip": null,
+   "round": null,
+   "group": "출시",
+   "category": "뷰티",
+   "title": "[LG생활건강] 블루 펩타이드 에센스",
+   "date": "2027-01-03",
+   "end": null,
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 6,
+   "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160644",
+   "articles": [
+    {
+     "title": "[뉴스워커_LG생활건강] 실크테라피, 블루 펩타이드 에센스 출시…1월 GS...",
+     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=522447"
+    },
+    {
+     "title": "LG생활건강 실크테라피, 블루 펩타이드 적용 탄력 에센스 출시",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519132"
+    },
+    {
+     "title": "LG생활건강, 실크테라피 41주년 기념 '블루 펩타이드 에센스' 출시",
+     "link": "https://view.asiae.co.kr/article/2026123009040173072"
+    },
+    {
+     "title": "LG생활건강, 실크테라피 '블루 펩타이드 에센스' 1월 3일 선보여",
+     "link": "https://www.kmaeil.com/news/articleView.html?idxno=663771"
+    },
+    {
+     "title": "LG생활건강 실크테라피, 신제품 '블루 펩타이드 에센스' 출시",
+     "link": "http://www.newsdream.kr/news/articleView.html?idxno=125365"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 6,
+   "signal": 25,
+   "spread": false,
+   "score": 63,
+   "reasons": [
+    "대형 IP·유통",
+    "뷰티",
+    "일정 확정",
+    "기사 6건"
+   ],
+   "trend": {
+    "latest": 1.17,
+    "baseline": 1.14,
+    "ratio": 1.03
+   },
    "important": false
   },
   {
@@ -1819,6 +1894,11 @@
     "일정 확정",
     "기사 9건"
    ],
+   "trend": {
+    "latest": 12.71,
+    "baseline": 12.68,
+    "ratio": 1.0
+   },
    "important": false
   },
   {
@@ -1920,13 +2000,13 @@
    "important": true
   },
   {
-   "id": "1a3944553b",
-   "brand": "매진",
+   "id": "38f9c97386",
+   "brand": "가오슝",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
+   "title": "[가오슝] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
    "date": "2027-01-13",
    "end": null,
    "first_seen": "2026-12-17",
@@ -1955,24 +2035,23 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 105,
+   "score": 85,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건",
-    "후속 차수"
+    "기사 3건"
    ],
    "important": false
   },
   {
-   "id": "95e390cf76",
-   "brand": "매진",
+   "id": "216777c3f6",
+   "brand": "키라스",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[키라스] 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -2001,13 +2080,12 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 105,
+   "score": 85,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건",
-    "후속 차수"
+    "기사 3건"
    ],
    "important": false
   },
@@ -2108,9 +2186,9 @@
     "기사 19건"
    ],
    "trend": {
-    "latest": 0.03,
+    "latest": 0.04,
     "baseline": 0.03,
-    "ratio": 0.06
+    "ratio": 0.08
    },
    "important": true
   },
