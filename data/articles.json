@@ -1,7 +1,78 @@
 {
- "updated_at": "2026-12-31T19:17:22+09:00",
- "count": 23350,
+ "updated_at": "2026-12-31T20:13:45+09:00",
+ "count": 23355,
  "articles": [
+  {
+   "title": "명현관 해남군수, ‘AI·에너지’로 농어촌수도 기반 다지고 군민 살림...",
+   "link": "https://www.geconomy.co.kr/news/article.html?no=327294",
+   "published_at": "2026-12-31T20:14:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2026-12-31T20:13:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "신조차 막지 못한 종말… 카카오게임즈 '오딘Q' 첫 브랜드 필름 '결국, ...",
+   "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229898",
+   "published_at": "2026-12-31T19:40:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2026-12-31T20:13:45+09:00",
+   "event_start": "2026-12-29",
+   "event_end": null
+  },
+  {
+   "title": "연말부터 2027년 시장 선점 경쟁... 화장품 업계, 새해 공략 시동",
+   "link": "https://www.meconomynews.com/news/articleView.html?idxno=205392",
+   "published_at": "2026-12-31T19:28:00+09:00",
+   "queries": [
+    "올리브영 한정판",
+    "뷰티 한정판 출시",
+    "아모레퍼시픽 출시",
+    "LG생활건강 출시",
+    "화장품 신제품 출시",
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2026-12-31T20:13:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "뷔·장원영, 디스패치 신년 1월 1일 열애설?",
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612310253",
+   "published_at": "2026-12-31T19:26:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-31T20:13:45+09:00",
+   "event_start": "2026-12-29",
+   "event_end": "2026-12-31"
+  },
+  {
+   "title": "‘기부 천사’ 아이유, 연말 맞아 3억 쾌척…올해 알려진 기부액만 9억...",
+   "link": "https://biz.heraldcorp.com/article/10985732?ref=naver",
+   "published_at": "2026-12-31T19:25:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-31T20:13:45+09:00",
+   "event_start": "2027-01-16",
+   "event_end": "2027-01-17"
+  },
+  {
+   "title": "외형 성장 넘어 내실까지... K뷰티 기업들, 빛나는 2026년 성적표 발표",
+   "link": "https://www.meconomynews.com/news/articleView.html?idxno=205391",
+   "published_at": "2026-12-31T19:20:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2026-12-31T20:13:45+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "온누리 10% 할인·휴게소 2000원 커피…내년 생활비 혜택 쏟아진다",
    "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/31/2026123190230.html",
@@ -259875,17 +259946,6 @@
    ],
    "collected_at": "2026-12-03T21:51:14+09:00",
    "event_start": null,
-   "event_end": null
-  },
-  {
-   "title": "[뷰티 트렌드] 바이오던스, 서울 주요 대학서 'My First Collagen' 무빙 팝...",
-   "link": "https://www.ibabynews.com/news/articleView.html?idxno=154962",
-   "published_at": "2026-10-02T20:04:00+09:00",
-   "queries": [
-    "올리브영 콜라보"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00",
-   "event_start": "2026-10-01",
    "event_end": null
   }
  ]

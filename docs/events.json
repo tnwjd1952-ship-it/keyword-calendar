@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T19:19:07+09:00",
+ "updated_at": "2026-12-31T20:15:27+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -63,7 +63,7 @@
   {
    "rank": 7,
    "keyword": "페스티벌 NBA 올스타 뮤직 페…",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 10,
    "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045399",
@@ -72,8 +72,8 @@
   {
    "rank": 8,
    "keyword": "이마트24 샌드위치 QWER",
-   "change": "down",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 9,
    "link": "https://www.slist.kr/news/articleView.html?idxno=793213",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%A7%88%ED%8A%B824%20%EC%83%8C%EB%93%9C%EC%9C%84%EC%B9%98%20QWER"
@@ -90,7 +90,7 @@
   {
    "rank": 10,
    "keyword": "데뷔 데뷔 매진",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 7,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16313608",
@@ -393,13 +393,13 @@
    "important": false
   },
   {
-   "id": "f47d787d0c",
-   "brand": "in",
+   "id": "317ba64d3c",
+   "brand": "음악중심",
    "ip": null,
    "round": 1,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[in] 2027 쇼! 음악중심 in JAPAN",
+   "title": "[음악중심] 2027 쇼! 음악중심 in JAPAN",
    "date": "2026-12-26",
    "end": null,
    "first_seen": "2026-12-26",
@@ -984,62 +984,55 @@
    "important": true
   },
   {
-   "id": "9e2aa10f63",
-   "brand": "LG생활건강",
+   "id": "3c75fee565",
+   "brand": "전석",
    "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "뷰티",
-   "title": "[LG생활건강] 닥터노비드",
+   "round": 2,
+   "group": "티켓팅",
+   "category": "공연·티켓",
+   "title": "[전석] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
    "date": "2026-12-30",
    "end": null,
-   "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "limited": "상시",
    "has_date": true,
-   "article_count": 5,
-   "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143357",
+   "article_count": 8,
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296372",
    "articles": [
     {
-     "title": "LG생활건강 ‘닥터노비드’, 가수 존박과 협업",
-     "link": "https://www.sportschosun.com/life/2026-12-31/202612310100178730013465"
+     "title": "변우석, 선예매부터 전석 매진…스타트렌드서 인기 폭발",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=571234"
     },
     {
-     "title": "LG생활건강, 닥터노비드 새 얼굴로 존박 발탁...SNS 협업 나선다",
-     "link": "http://www.bizwnews.com/news/articleView.html?idxno=156842"
+     "title": "몬스타엑스 기현, 너무 겸손했네…팬미팅 선예매로 ‘전석 매진’ [종합...",
+     "link": "https://sports.donga.com/ent/article/all/20261212/135188007/1"
     },
     {
-     "title": "LG생활건강 '닥터노비드', 가수 존박과 협업… 소비자와 소통 확대",
-     "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215750"
+     "title": "김재원, 연말 팬미팅 예매 오픈 직후 전석 매진",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612110192"
     },
     {
-     "title": "[뉴스워커_LG생활건강] 닥터노비드 앰버서더에 존박 발탁…SNS 협업 콘텐...",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=522156"
+     "title": "박시우 홍콩 팬미팅, 예매 시작과 동시에 전석 매진",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296985"
     },
     {
-     "title": "LG생활건강, 존박의 반전 매력에 두피과학을 더하다…'닥터노비드' 협업",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143357"
+     "title": "변우석, 서울서 앵콜 팬미팅…선예매 전석 매진",
+     "link": "https://www.xportsnews.com/article/2227097"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 5,
-   "signal": 40,
-   "spread": false,
-   "score": 76,
+   "recent_articles": 0,
+   "signal": 50,
+   "spread": true,
+   "score": 82,
    "reasons": [
-    "콜라보",
-    "대형 IP·유통",
-    "뷰티",
+    "확산",
     "일정 확정",
-    "기사 5건"
+    "기사 8건"
    ],
-   "trend": {
-    "latest": 1.19,
-    "baseline": 1.12,
-    "ratio": 1.07
-   },
    "important": false
   },
   {
@@ -1196,7 +1189,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 2,
+   "recent_articles": 1,
    "signal": 55,
    "spread": false,
    "score": 105,
@@ -1436,13 +1429,13 @@
    "important": false
   },
   {
-   "id": "f859316f71",
-   "brand": "돌파",
+   "id": "dc4b571590",
+   "brand": "서울윈터페스티벌",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[돌파] 서울윈터페스티벌 누적 관람객 1천만명 돌파...…",
+   "title": "[서울윈터페스티벌] 누적 관람객 1천만명 돌파...…",
    "date": "2027-01-02",
    "end": "2027-01-10",
    "first_seen": "2026-12-31",
@@ -1815,13 +1808,13 @@
    "important": false
   },
   {
-   "id": "a915612f39",
-   "brand": "헤비",
+   "id": "6a714fe8c7",
+   "brand": "입성",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[헤비] 女 버추얼 솔로 최초 올림픽홀 입성…내년…",
+   "title": "[입성] 헤비, 女 버추얼 솔로 최초 올림픽홀 입성…내년…",
    "date": "2027-01-05",
    "end": null,
    "first_seen": "2026-12-28",
@@ -2119,13 +2112,13 @@
    "important": true
   },
   {
-   "id": "1a3944553b",
-   "brand": "매진",
+   "id": "38f9c97386",
+   "brand": "가오슝",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
+   "title": "[가오슝] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
    "date": "2027-01-13",
    "end": null,
    "first_seen": "2026-12-17",
@@ -2154,24 +2147,23 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 105,
+   "score": 85,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건",
-    "후속 차수"
+    "기사 3건"
    ],
    "important": false
   },
   {
-   "id": "a75da9c08e",
-   "brand": "말레이시아",
+   "id": "95e390cf76",
+   "brand": "매진",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[말레이시아] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[매진] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -2200,12 +2192,13 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 85,
+   "score": 105,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건"
+    "기사 3건",
+    "후속 차수"
    ],
    "important": false
   },
