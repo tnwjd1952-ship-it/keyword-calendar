@@ -1,7 +1,151 @@
 {
- "updated_at": "2027-01-01T05:33:23+09:00",
- "count": 23397,
+ "updated_at": "2027-01-01T06:30:38+09:00",
+ "count": 23410,
  "articles": [
+  {
+   "title": "에어팟 프로3 펌웨어 오류로 아이폰 저장공간 120GB 넘게 증발…애플 수...",
+   "link": "https://www.wikitree.co.kr/articles/1188182",
+   "published_at": "2027-01-01T06:08:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2027-01-01T06:30:38+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "아이폰 20주년 '아이폰20 프로', 4면 곡면·작아진 본체로 승부할까",
+   "link": "https://www.news1.kr/it-science/mobile/6404557",
+   "published_at": "2027-01-01T06:02:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2027-01-01T06:30:38+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"우리 올해도 같이 하자\"…게이머와 함께 나이 드는 장수 IP의 힘",
+   "link": "https://www.dailian.co.kr/news/view/1734452/?sc=Naver",
+   "published_at": "2027-01-01T06:02:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2027-01-01T06:30:38+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "2027년은 우리의 해…2003년생 양띠 아이돌이 띄우는 새해 인사[신년기획...",
+   "link": "http://www.celuvmedia.com/article.php?aid=1798750800533589007",
+   "published_at": "2027-01-01T06:02:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T06:30:38+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "임영웅·변우석부터 김희애까지…2027년 빛낼 양띠 스타들 [돌파구]",
+   "link": "https://www.mk.co.kr/article/12247201",
+   "published_at": "2027-01-01T06:01:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T06:30:38+09:00",
+   "event_start": "2026-12-29",
+   "event_end": "2026-12-31"
+  },
+  {
+   "title": "[AI 쇼핑 전쟁] ① 검색 대신 AI에 묻는다… AI 경유 쇼핑몰 방문 190% 급...",
+   "link": "https://biz.chosun.com/distribution/channel/2027/01/01/3KOIRPNIMRFSBPGVOKW5PDD6NM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "published_at": "2027-01-01T06:01:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2027-01-01T06:30:38+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[2027 신차] BMW i3·벤츠 전기 C클래스 출격… 中 공세도 지속",
+   "link": "https://biz.chosun.com/industry/car/2027/01/01/MM4PWKFP6NGVNPQ4D2BUZGEDUE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "published_at": "2027-01-01T06:00:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2027-01-01T06:30:38+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "독(獨)방으로의 초대…나 홀로 떠나는 새해맞이 ‘비움’ 여행",
+   "link": "https://www.khan.co.kr/article/202701010600005",
+   "published_at": "2027-01-01T06:00:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2027-01-01T06:30:38+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "변우석·임영웅·안유진…2027년 연예계는 '양'들의 전성시대",
+   "link": "http://www.atstar1.com/news/articleView.html?idxno=6042493",
+   "published_at": "2027-01-01T06:00:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T06:30:38+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[신년사] 강석주 통영시장 \"현장에서 답 찾고 '시민 중심, 강한 통영' 구...",
+   "link": "https://www.news1.kr/local/busan-gyeongnam/6404832",
+   "published_at": "2027-01-01T06:00:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2027-01-01T06:30:38+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[기자수첩] 골목 살리는 건 소비쿠폰 아닌 매력이다",
+   "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1735496",
+   "published_at": "2027-01-01T06:00:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2027-01-01T06:30:38+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "스타벅스코리아, 정미년 신년 메뉴 '뉴이어 라이스 크림 라떼' 출시",
+   "link": "https://www.globale.co.kr/news/articleView.html?idxno=42576",
+   "published_at": "2027-01-01T05:48:00+09:00",
+   "queries": [
+    "신메뉴 출시",
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2027-01-01T06:30:38+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[2027 신년기획①] 1세대부터 5세대까지…새해 달구는 K팝 스타들",
+   "link": "https://www.newspim.com/news/view/20261228000692",
+   "published_at": "2027-01-01T05:45:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T06:30:38+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "CU, '치트키' 라면 100만개 판매...신제품 2종·최대 66% 할인",
    "link": "http://www.bizwnews.com/news/articleView.html?idxno=156800",
