@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T22:32:14+09:00",
+ "updated_at": "2026-12-31T23:49:27+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -62,12 +62,12 @@
   },
   {
    "rank": 7,
-   "keyword": "페스티벌 NBA 올스타 뮤직 페…",
+   "keyword": "올스타 NBA 올스타 뮤직 페…",
    "change": "new",
    "diff": 0,
    "articles": 10,
    "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045399",
-   "search": "https://search.naver.com/search.naver?where=news&query=%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20NBA%20%EC%98%AC%EC%8A%A4%ED%83%80%20%EB%AE%A4%EC%A7%81%20%ED%8E%98%E2%80%A6"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%98%AC%EC%8A%A4%ED%83%80%20NBA%20%EC%98%AC%EC%8A%A4%ED%83%80%20%EB%AE%A4%EC%A7%81%20%ED%8E%98%E2%80%A6"
   },
   {
    "rank": 8,
@@ -89,12 +89,12 @@
   },
   {
    "rank": 10,
-   "keyword": "데뷔 데뷔 매진",
+   "keyword": "FT아일랜드 FT아일랜드 매진",
    "change": "new",
    "diff": 0,
    "articles": 7,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16313608",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%8D%B0%EB%B7%94%20%EB%8D%B0%EB%B7%94%20%EB%A7%A4%EC%A7%84"
+   "search": "https://search.naver.com/search.naver?where=news&query=FT%EC%95%84%EC%9D%BC%EB%9E%9C%EB%93%9C%20FT%EC%95%84%EC%9D%BC%EB%9E%9C%EB%93%9C%20%EB%A7%A4%EC%A7%84"
   }
  ],
  "events": [
@@ -298,13 +298,13 @@
    "important": false
   },
   {
-   "id": "b02dd04a84",
-   "brand": "크리스마스",
+   "id": "60d25c53fc",
+   "brand": "양준일",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
+   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
    "date": "2026-12-25",
    "end": null,
    "first_seen": "2026-11-17",
@@ -393,13 +393,13 @@
    "important": false
   },
   {
-   "id": "317ba64d3c",
-   "brand": "음악중심",
+   "id": "f47d787d0c",
+   "brand": "in",
    "ip": null,
    "round": 1,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[음악중심] 2027 쇼! 음악중심 in JAPAN",
+   "title": "[in] 2027 쇼! 음악중심 in JAPAN",
    "date": "2026-12-26",
    "end": null,
    "first_seen": "2026-12-26",
@@ -497,13 +497,13 @@
    "important": true
   },
   {
-   "id": "85a1120eec",
-   "brand": "그랜드",
+   "id": "db71c1f1c1",
+   "brand": "페스티벌",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[그랜드] 코리아 그랜드 페스티벌 매출 9.2조원…전년比…",
+   "title": "[페스티벌] 코리아 그랜드 페스티벌 매출 9.2조원…전년比…",
    "date": "2026-12-27",
    "end": null,
    "first_seen": "2026-12-27",
@@ -544,6 +544,11 @@
    "reasons": [
     "기사 8건"
    ],
+   "trend": {
+    "latest": 1.06,
+    "baseline": 0.88,
+    "ratio": 1.2
+   },
    "important": false
   },
   {
@@ -605,13 +610,13 @@
    "important": true
   },
   {
-   "id": "e08cb62962",
-   "brand": "밀리언셀러",
+   "id": "8389adf4a2",
+   "brand": "에스파",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[밀리언셀러] 에스파, 8번째 밀리언셀러·월드투어 매진…넓어진…",
+   "title": "[에스파] 8번째 밀리언셀러·월드투어 매진…넓어진…",
    "date": "2026-12-28",
    "end": "2026-12-29",
    "first_seen": "2026-12-31",
@@ -765,13 +770,13 @@
    "important": true
   },
   {
-   "id": "7e30402918",
-   "brand": "데뷔",
+   "id": "5920f3b0d3",
+   "brand": "FT아일랜드",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[데뷔] FT아일랜드, 데뷔 20주년 콘서트 양일권 오픈…",
+   "title": "[FT아일랜드] 데뷔 20주년 콘서트 양일권 오픈…",
    "date": "2026-12-29",
    "end": null,
    "first_seen": "2026-12-30",
@@ -814,6 +819,11 @@
     "일정 확정",
     "기사 7건"
    ],
+   "trend": {
+    "latest": 0.08,
+    "baseline": 0.08,
+    "ratio": 0.16
+   },
    "important": false
   },
   {
@@ -1424,13 +1434,13 @@
    "important": false
   },
   {
-   "id": "f859316f71",
-   "brand": "돌파",
+   "id": "dc4b571590",
+   "brand": "서울윈터페스티벌",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[돌파] 서울윈터페스티벌 누적 관람객 1천만명 돌파...…",
+   "title": "[서울윈터페스티벌] 누적 관람객 1천만명 돌파...…",
    "date": "2027-01-02",
    "end": "2027-01-10",
    "first_seen": "2026-12-31",
@@ -1803,13 +1813,13 @@
    "important": false
   },
   {
-   "id": "6a714fe8c7",
-   "brand": "입성",
+   "id": "a915612f39",
+   "brand": "헤비",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[입성] 헤비, 女 버추얼 솔로 최초 올림픽홀 입성…내년…",
+   "title": "[헤비] 女 버추얼 솔로 최초 올림픽홀 입성…내년…",
    "date": "2027-01-05",
    "end": null,
    "first_seen": "2026-12-28",
