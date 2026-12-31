@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T18:19:16+09:00",
+ "updated_at": "2026-12-31T19:19:07+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -62,21 +62,21 @@
   },
   {
    "rank": 7,
+   "keyword": "페스티벌 NBA 올스타 뮤직 페…",
+   "change": "new",
+   "diff": 0,
+   "articles": 10,
+   "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045399",
+   "search": "https://search.naver.com/search.naver?where=news&query=%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20NBA%20%EC%98%AC%EC%8A%A4%ED%83%80%20%EB%AE%A4%EC%A7%81%20%ED%8E%98%E2%80%A6"
+  },
+  {
+   "rank": 8,
    "keyword": "이마트24 샌드위치 QWER",
-   "change": "up",
+   "change": "down",
    "diff": 1,
    "articles": 9,
    "link": "https://www.slist.kr/news/articleView.html?idxno=793213",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%A7%88%ED%8A%B824%20%EC%83%8C%EB%93%9C%EC%9C%84%EC%B9%98%20QWER"
-  },
-  {
-   "rank": 8,
-   "keyword": "페스티벌 NBA 페스티벌",
-   "change": "new",
-   "diff": 0,
-   "articles": 9,
-   "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045399",
-   "search": "https://search.naver.com/search.naver?where=news&query=%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20NBA%20%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C"
   },
   {
    "rank": 9,
@@ -89,12 +89,12 @@
   },
   {
    "rank": 10,
-   "keyword": "데뷔 FT아일랜드 데뷔",
+   "keyword": "데뷔 데뷔 매진",
    "change": "new",
    "diff": 0,
    "articles": 7,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16313608",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%8D%B0%EB%B7%94%20FT%EC%95%84%EC%9D%BC%EB%9E%9C%EB%93%9C%20%EB%8D%B0%EB%B7%94"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%8D%B0%EB%B7%94%20%EB%8D%B0%EB%B7%94%20%EB%A7%A4%EC%A7%84"
   }
  ],
  "events": [
@@ -156,13 +156,13 @@
    "important": false
   },
   {
-   "id": "45c9b21cb2",
-   "brand": "유아",
+   "id": "ea26eaa77b",
+   "brand": "아시아",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[유아] 첫 아시아 팬미팅 투어 개최",
+   "title": "[아시아] 유아, 첫 아시아 팬미팅 투어 개최",
    "date": "2026-12-24",
    "end": null,
    "first_seen": "2026-12-23",
@@ -497,13 +497,13 @@
    "important": true
   },
   {
-   "id": "85a1120eec",
-   "brand": "그랜드",
+   "id": "db71c1f1c1",
+   "brand": "페스티벌",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[그랜드] 코리아 그랜드 페스티벌 매출 9.2조원…전년比…",
+   "title": "[페스티벌] 코리아 그랜드 페스티벌 매출 9.2조원…전년比…",
    "date": "2026-12-27",
    "end": null,
    "first_seen": "2026-12-27",
@@ -544,6 +544,11 @@
    "reasons": [
     "기사 8건"
    ],
+   "trend": {
+    "latest": 1.06,
+    "baseline": 0.88,
+    "ratio": 1.2
+   },
    "important": false
   },
   {
@@ -1431,22 +1436,26 @@
    "important": false
   },
   {
-   "id": "dc4b571590",
-   "brand": "서울윈터페스티벌",
+   "id": "f859316f71",
+   "brand": "돌파",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[서울윈터페스티벌] 누적 관람객 1천만명 돌파...…",
+   "title": "[돌파] 서울윈터페스티벌 누적 관람객 1천만명 돌파...…",
    "date": "2027-01-02",
    "end": "2027-01-10",
    "first_seen": "2026-12-31",
    "last_seen": "2026-12-31",
    "limited": "기간한정",
    "has_date": true,
-   "article_count": 4,
+   "article_count": 5,
    "link": "https://www.news1.kr/local/moi/6403958",
    "articles": [
+    {
+     "title": "서울윈터페스티벌 누적 관람객 1000만명 돌파",
+     "link": "http://www.breaknews.com/1266097"
+    },
     {
      "title": "서울윈터페스티벌 20일 만에 1000만명 돌파…새해에도 열기 이어간다",
      "link": "https://www.fnnews.com/news/202612311434129755"
@@ -1467,13 +1476,13 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 4,
+   "recent_articles": 5,
    "signal": 10,
    "spread": false,
-   "score": 33,
+   "score": 36,
    "reasons": [
     "일정 확정",
-    "기사 4건"
+    "기사 5건"
    ],
    "important": false
   },
@@ -1806,13 +1815,13 @@
    "important": false
   },
   {
-   "id": "6a714fe8c7",
-   "brand": "입성",
+   "id": "a915612f39",
+   "brand": "헤비",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[입성] 헤비, 女 버추얼 솔로 최초 올림픽홀 입성…내년…",
+   "title": "[헤비] 女 버추얼 솔로 최초 올림픽홀 입성…내년…",
    "date": "2027-01-05",
    "end": null,
    "first_seen": "2026-12-28",
@@ -2304,13 +2313,13 @@
    "important": true
   },
   {
-   "id": "7c2c3c199b",
-   "brand": "아이브",
+   "id": "c2da151c7e",
+   "brand": "포스터",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아이브] 쇼 왓 아이 엠",
+   "title": "[포스터] 쇼 왓 아이 엠",
    "date": "2027-01-29",
    "end": "2026-12-31",
    "first_seen": "2026-12-11",
