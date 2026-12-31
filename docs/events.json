@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T14:50:05+09:00",
+ "updated_at": "2026-12-31T15:59:56+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -8,21 +8,21 @@
  "trending": [
   {
    "rank": 1,
-   "keyword": "LG생활건강 블루 펩타이드 에센스",
-   "change": "same",
-   "diff": 0,
+   "keyword": "파리바게뜨×카카오프렌즈",
+   "change": "up",
+   "diff": 1,
    "articles": 22,
-   "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160644",
-   "search": "https://search.naver.com/search.naver?where=news&query=LG%EC%83%9D%ED%99%9C%EA%B1%B4%EA%B0%95%20%EB%B8%94%EB%A3%A8%20%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C%20%EC%97%90%EC%84%BC%EC%8A%A4"
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518629",
+   "search": "https://search.naver.com/search.naver?where=news&query=%ED%8C%8C%EB%A6%AC%EB%B0%94%EA%B2%8C%EB%9C%A8%20%EC%B9%B4%EC%B9%B4%EC%98%A4%ED%94%84%EB%A0%8C%EC%A6%88"
   },
   {
    "rank": 2,
-   "keyword": "파리바게뜨×카카오프렌즈",
-   "change": "same",
-   "diff": 0,
-   "articles": 21,
-   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518629",
-   "search": "https://search.naver.com/search.naver?where=news&query=%ED%8C%8C%EB%A6%AC%EB%B0%94%EA%B2%8C%EB%9C%A8%20%EC%B9%B4%EC%B9%B4%EC%98%A4%ED%94%84%EB%A0%8C%EC%A6%88"
+   "keyword": "LG생활건강 블루 펩타이드 에센스",
+   "change": "down",
+   "diff": 1,
+   "articles": 22,
+   "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160644",
+   "search": "https://search.naver.com/search.naver?where=news&query=LG%EC%83%9D%ED%99%9C%EA%B1%B4%EA%B0%95%20%EB%B8%94%EB%A3%A8%20%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C%20%EC%97%90%EC%84%BC%EC%8A%A4"
   },
   {
    "rank": 3,
@@ -44,57 +44,57 @@
   },
   {
    "rank": 5,
-   "keyword": "매진 제로베이스원 전석",
-   "change": "same",
+   "keyword": "페스티벌 NBA 페스티벌",
+   "change": "new",
    "diff": 0,
+   "articles": 11,
+   "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045399",
+   "search": "https://search.naver.com/search.naver?where=news&query=%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20NBA%20%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C"
+  },
+  {
+   "rank": 6,
+   "keyword": "매진 제로베이스원 전석",
+   "change": "down",
+   "diff": 1,
    "articles": 10,
    "link": "https://www.bntnews.co.kr/article/view/bnt202612250090",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20%EC%A0%9C%EB%A1%9C%EB%B2%A0%EC%9D%B4%EC%8A%A4%EC%9B%90%20%EC%A0%84%EC%84%9D"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "삼성전자 오디세이 게이밍 모니터",
-   "change": "same",
-   "diff": 0,
+   "change": "down",
+   "diff": 1,
    "articles": 10,
    "link": "https://www.news1.kr/photos/8286461",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EC%98%A4%EB%94%94%EC%84%B8%EC%9D%B4%20%EA%B2%8C%EC%9D%B4%EB%B0%8D%20%EB%AA%A8%EB%8B%88%ED%84%B0"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "이마트24 샌드위치 QWER",
-   "change": "same",
-   "diff": 0,
+   "change": "down",
+   "diff": 1,
    "articles": 9,
    "link": "https://www.slist.kr/news/articleView.html?idxno=793213",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%A7%88%ED%8A%B824%20%EC%83%8C%EB%93%9C%EC%9C%84%EC%B9%98%20QWER"
   },
   {
-   "rank": 8,
-   "keyword": "올스타 NBA 올스타",
-   "change": "new",
-   "diff": 0,
-   "articles": 8,
-   "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045399",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%98%AC%EC%8A%A4%ED%83%80%20NBA%20%EC%98%AC%EC%8A%A4%ED%83%80"
-  },
-  {
    "rank": 9,
    "keyword": "KFC×폼폼푸린",
-   "change": "down",
-   "diff": 1,
-   "articles": 7,
+   "change": "same",
+   "diff": 0,
+   "articles": 8,
    "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509901",
    "search": "https://search.naver.com/search.naver?where=news&query=KFC%20%ED%8F%BC%ED%8F%BC%ED%91%B8%EB%A6%B0"
   },
   {
    "rank": 10,
-   "keyword": "FT아일랜드 FT아일랜드 데뷔",
-   "change": "down",
-   "diff": 1,
+   "keyword": "데뷔 FT아일랜드 데뷔",
+   "change": "new",
+   "diff": 0,
    "articles": 7,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16313608",
-   "search": "https://search.naver.com/search.naver?where=news&query=FT%EC%95%84%EC%9D%BC%EB%9E%9C%EB%93%9C%20FT%EC%95%84%EC%9D%BC%EB%9E%9C%EB%93%9C%20%EB%8D%B0%EB%B7%94"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%8D%B0%EB%B7%94%20FT%EC%95%84%EC%9D%BC%EB%9E%9C%EB%93%9C%20%EB%8D%B0%EB%B7%94"
   }
  ],
  "events": [
@@ -156,13 +156,13 @@
    "important": false
   },
   {
-   "id": "ea26eaa77b",
-   "brand": "아시아",
+   "id": "45c9b21cb2",
+   "brand": "유아",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아시아] 유아, 첫 아시아 팬미팅 투어 개최",
+   "title": "[유아] 첫 아시아 팬미팅 투어 개최",
    "date": "2026-12-24",
    "end": null,
    "first_seen": "2026-12-23",
@@ -298,13 +298,13 @@
    "important": false
   },
   {
-   "id": "b02dd04a84",
-   "brand": "크리스마스",
+   "id": "60d25c53fc",
+   "brand": "양준일",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
+   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
    "date": "2026-12-25",
    "end": null,
    "first_seen": "2026-11-17",
@@ -592,7 +592,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 4,
+   "recent_articles": 2,
    "signal": 30,
    "spread": false,
    "score": 80,
@@ -729,12 +729,16 @@
    "date": "2026-12-29",
    "end": "2027-01-03",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "limited": "수량한정",
    "has_date": true,
-   "article_count": 21,
+   "article_count": 22,
    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518629",
    "articles": [
+    {
+     "title": "파리바게뜨, 카카오프렌즈 협업 '춘식이 행복 키링' 한정 출시",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5101370"
+    },
     {
      "title": "파리바게뜨, '춘식이 행복 키링 세트'",
      "link": "https://cooknchefnews.com/news/view/1065585767829235"
@@ -750,16 +754,12 @@
     {
      "title": "파리바게뜨, 새해 맞이 ‘춘식이 행복 키링 세트’ 한정 출시",
      "link": "https://www.swtvnews.com/news/newsview.php?ncode=1065596756603123"
-    },
-    {
-     "title": "파리바게뜨, 카카오프렌즈 협업 '춘식이 행복 키링 세트' 한정 출시",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127708"
     }
    ],
    "verified": true,
    "collab": true,
    "label_ok": true,
-   "recent_articles": 21,
+   "recent_articles": 22,
    "signal": 40,
    "spread": false,
    "score": 90,
@@ -768,7 +768,7 @@
     "한정",
     "캐릭터",
     "일정 확정",
-    "기사 21건"
+    "기사 22건"
    ],
    "trend": {
     "latest": 0.0,
@@ -778,13 +778,13 @@
    "important": true
   },
   {
-   "id": "5920f3b0d3",
-   "brand": "FT아일랜드",
+   "id": "7e30402918",
+   "brand": "데뷔",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[FT아일랜드] 데뷔 20주년 콘서트 양일권 오픈…",
+   "title": "[데뷔] FT아일랜드, 데뷔 20주년 콘서트 양일권 오픈…",
    "date": "2026-12-29",
    "end": null,
    "first_seen": "2026-12-30",
@@ -827,11 +827,6 @@
     "일정 확정",
     "기사 7건"
    ],
-   "trend": {
-    "latest": 0.08,
-    "baseline": 0.08,
-    "ratio": 0.16
-   },
    "important": false
   },
   {
@@ -997,62 +992,55 @@
    "important": true
   },
   {
-   "id": "9e2aa10f63",
-   "brand": "LG생활건강",
+   "id": "3c75fee565",
+   "brand": "전석",
    "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "뷰티",
-   "title": "[LG생활건강] 닥터노비드",
+   "round": 2,
+   "group": "티켓팅",
+   "category": "공연·티켓",
+   "title": "[전석] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
    "date": "2026-12-30",
    "end": null,
-   "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "limited": "상시",
    "has_date": true,
-   "article_count": 5,
-   "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143357",
+   "article_count": 8,
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296372",
    "articles": [
     {
-     "title": "LG생활건강 ‘닥터노비드’, 가수 존박과 협업",
-     "link": "https://www.sportschosun.com/life/2026-12-31/202612310100178730013465"
+     "title": "변우석, 선예매부터 전석 매진…스타트렌드서 인기 폭발",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=571234"
     },
     {
-     "title": "LG생활건강, 닥터노비드 새 얼굴로 존박 발탁...SNS 협업 나선다",
-     "link": "http://www.bizwnews.com/news/articleView.html?idxno=156842"
+     "title": "몬스타엑스 기현, 너무 겸손했네…팬미팅 선예매로 ‘전석 매진’ [종합...",
+     "link": "https://sports.donga.com/ent/article/all/20261212/135188007/1"
     },
     {
-     "title": "LG생활건강 '닥터노비드', 가수 존박과 협업… 소비자와 소통 확대",
-     "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215750"
+     "title": "김재원, 연말 팬미팅 예매 오픈 직후 전석 매진",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612110192"
     },
     {
-     "title": "[뉴스워커_LG생활건강] 닥터노비드 앰버서더에 존박 발탁…SNS 협업 콘텐...",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=522156"
+     "title": "박시우 홍콩 팬미팅, 예매 시작과 동시에 전석 매진",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296985"
     },
     {
-     "title": "LG생활건강, 존박의 반전 매력에 두피과학을 더하다…'닥터노비드' 협업",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143357"
+     "title": "변우석, 서울서 앵콜 팬미팅…선예매 전석 매진",
+     "link": "https://www.xportsnews.com/article/2227097"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 5,
-   "signal": 40,
-   "spread": false,
-   "score": 76,
+   "recent_articles": 0,
+   "signal": 50,
+   "spread": true,
+   "score": 82,
    "reasons": [
-    "콜라보",
-    "대형 IP·유통",
-    "뷰티",
+    "확산",
     "일정 확정",
-    "기사 5건"
+    "기사 8건"
    ],
-   "trend": {
-    "latest": 1.19,
-    "baseline": 1.12,
-    "ratio": 1.07
-   },
    "important": false
   },
   {
@@ -1449,13 +1437,13 @@
    "important": false
   },
   {
-   "id": "dc4b571590",
-   "brand": "서울윈터페스티벌",
+   "id": "f859316f71",
+   "brand": "돌파",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[서울윈터페스티벌] 누적 관람객 1천만명 돌파...…",
+   "title": "[돌파] 서울윈터페스티벌 누적 관람객 1천만명 돌파...…",
    "date": "2027-01-02",
    "end": "2027-01-10",
    "first_seen": "2026-12-31",
@@ -1778,9 +1766,13 @@
    "last_seen": "2026-12-31",
    "limited": "수량한정",
    "has_date": true,
-   "article_count": 7,
+   "article_count": 8,
    "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509901",
    "articles": [
+    {
+     "title": "KFC, 새해 첫 협업 ‘폼폼푸린’",
+     "link": "https://cooknchefnews.com/news/view/1065552840245947"
+    },
     {
      "title": "KFC, 폼폼푸린 탄생 30주년 협업 ‘올댓치즈’ 새해 출시",
      "link": "https://www.viva100.com/article/20261231500032"
@@ -1796,25 +1788,21 @@
     {
      "title": "KFC, 폼폼푸린 협업 치즈 메뉴 6종 새해 출시",
      "link": "https://www.lawissue.co.kr/view.php?ud=202612301128317691204ead0791_12"
-    },
-    {
-     "title": "KFC, 폼폼푸린 30주년 기념 '올댓치즈' 6종 신메뉴 1월 5일 선봬",
-     "link": "https://www.wikitree.co.kr/articles/1187587"
     }
    ],
    "verified": true,
    "collab": true,
    "label_ok": true,
-   "recent_articles": 7,
+   "recent_articles": 8,
    "signal": 40,
    "spread": false,
-   "score": 80,
+   "score": 82,
    "reasons": [
     "콜라보",
     "한정",
     "캐릭터",
     "일정 확정",
-    "기사 7건"
+    "기사 8건"
    ],
    "trend": {
     "latest": 0.32,
@@ -2173,13 +2161,13 @@
    "important": false
   },
   {
-   "id": "216777c3f6",
-   "brand": "키라스",
+   "id": "a75da9c08e",
+   "brand": "말레이시아",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키라스] 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[말레이시아] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
