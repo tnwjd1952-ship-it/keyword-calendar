@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T09:01:51+09:00",
+ "updated_at": "2026-12-31T09:57:52+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -36,29 +36,29 @@
   {
    "rank": 4,
    "keyword": "삼성전자 오디세이 게이밍 모니터",
-   "change": "up",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 10,
    "link": "https://www.news1.kr/photos/8286461",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EC%98%A4%EB%94%94%EC%84%B8%EC%9D%B4%20%EA%B2%8C%EC%9D%B4%EB%B0%8D%20%EB%AA%A8%EB%8B%88%ED%84%B0"
   },
   {
    "rank": 5,
-   "keyword": "삼성전자 세일 페스타",
-   "change": "down",
-   "diff": 1,
-   "articles": 10,
-   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518175",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EC%84%B8%EC%9D%BC%20%ED%8E%98%EC%8A%A4%ED%83%80"
-  },
-  {
-   "rank": 6,
    "keyword": "이마트24 샌드위치 QWER",
-   "change": "same",
-   "diff": 0,
+   "change": "up",
+   "diff": 1,
    "articles": 9,
    "link": "https://www.slist.kr/news/articleView.html?idxno=793213",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%A7%88%ED%8A%B824%20%EC%83%8C%EB%93%9C%EC%9C%84%EC%B9%98%20QWER"
+  },
+  {
+   "rank": 6,
+   "keyword": "매진 전석 매진",
+   "change": "new",
+   "diff": 0,
+   "articles": 8,
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612250090",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20%EC%A0%84%EC%84%9D%20%EB%A7%A4%EC%A7%84"
   },
   {
    "rank": 7,
@@ -71,26 +71,26 @@
   },
   {
    "rank": 8,
-   "keyword": "매진 제로베이스원 전석",
+   "keyword": "KFC×폼폼푸린",
    "change": "new",
    "diff": 0,
    "articles": 7,
-   "link": "https://www.bntnews.co.kr/article/view/bnt202612250090",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20%EC%A0%9C%EB%A1%9C%EB%B2%A0%EC%9D%B4%EC%8A%A4%EC%9B%90%20%EC%A0%84%EC%84%9D"
+   "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509901",
+   "search": "https://search.naver.com/search.naver?where=news&query=KFC%20%ED%8F%BC%ED%8F%BC%ED%91%B8%EB%A6%B0"
   },
   {
    "rank": 9,
-   "keyword": "데뷔 데뷔 매진",
-   "change": "same",
+   "keyword": "FT아일랜드 FT아일랜드 데뷔",
+   "change": "new",
    "diff": 0,
    "articles": 7,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16313608",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%8D%B0%EB%B7%94%20%EB%8D%B0%EB%B7%94%20%EB%A7%A4%EC%A7%84"
+   "search": "https://search.naver.com/search.naver?where=news&query=FT%EC%95%84%EC%9D%BC%EB%9E%9C%EB%93%9C%20FT%EC%95%84%EC%9D%BC%EB%9E%9C%EB%93%9C%20%EB%8D%B0%EB%B7%94"
   },
   {
    "rank": 10,
    "keyword": "베이비몬스터 베이비몬스터 가오슝",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 7,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16311723",
@@ -149,9 +149,9 @@
     "기사 6건"
    ],
    "trend": {
-    "latest": 23.84,
-    "baseline": 29.85,
-    "ratio": 0.8
+    "latest": 23.93,
+    "baseline": 29.33,
+    "ratio": 0.82
    },
    "important": false
   },
@@ -255,13 +255,13 @@
    "important": false
   },
   {
-   "id": "5aa5e26c00",
-   "brand": "크러쉬",
+   "id": "cfd6b1385e",
+   "brand": "아이유",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[크러쉬] 아이유 6집 작곡·연말 콘서트",
+   "title": "[아이유] 크러쉬, 아이유 6집 작곡·연말 콘서트",
    "date": "2026-12-25",
    "end": "2026-12-27",
    "first_seen": "2026-12-22",
@@ -490,20 +490,20 @@
     "기사 17건"
    ],
    "trend": {
-    "latest": 68.16,
-    "baseline": 58.65,
+    "latest": 66.87,
+    "baseline": 57.77,
     "ratio": 1.16
    },
    "important": true
   },
   {
-   "id": "db71c1f1c1",
-   "brand": "페스티벌",
+   "id": "85a1120eec",
+   "brand": "그랜드",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[페스티벌] 코리아 그랜드 페스티벌 매출 9.2조원…전년比…",
+   "title": "[그랜드] 코리아 그랜드 페스티벌 매출 9.2조원…전년比…",
    "date": "2026-12-27",
    "end": null,
    "first_seen": "2026-12-27",
@@ -587,7 +587,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 5,
+   "recent_articles": 4,
    "signal": 30,
    "spread": false,
    "score": 80,
@@ -598,9 +598,9 @@
     "기사 17건"
    ],
    "trend": {
-    "latest": 1.17,
-    "baseline": 1.14,
-    "ratio": 1.03
+    "latest": 1.19,
+    "baseline": 1.12,
+    "ratio": 1.07
    },
    "important": true
   },
@@ -655,20 +655,20 @@
     "기사 25건"
    ],
    "trend": {
-    "latest": 20.51,
-    "baseline": 23.45,
-    "ratio": 0.87
+    "latest": 17.88,
+    "baseline": 23.71,
+    "ratio": 0.75
    },
    "important": true
   },
   {
-   "id": "66a2a4b1b3",
-   "brand": "매진",
+   "id": "07c621fa5a",
+   "brand": "김용빈",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] 2초 매진",
+   "title": "[김용빈] 2초 매진",
    "date": "2026-12-28",
    "end": null,
    "first_seen": "2026-12-28",
@@ -698,7 +698,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 2,
+   "recent_articles": 1,
    "signal": 40,
    "spread": true,
    "score": 63,
@@ -707,9 +707,9 @@
     "기사 4건"
    ],
    "trend": {
-    "latest": 0.04,
-    "baseline": 0.03,
-    "ratio": 0.08
+    "latest": 4.61,
+    "baseline": 5.27,
+    "ratio": 0.87
    },
    "important": false
   },
@@ -773,13 +773,13 @@
    "important": true
   },
   {
-   "id": "7e30402918",
-   "brand": "데뷔",
+   "id": "5920f3b0d3",
+   "brand": "FT아일랜드",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[데뷔] FT아일랜드, 데뷔 20주년 콘서트 양일권 오픈…",
+   "title": "[FT아일랜드] 데뷔 20주년 콘서트 양일권 오픈…",
    "date": "2026-12-29",
    "end": null,
    "first_seen": "2026-12-30",
@@ -822,6 +822,11 @@
     "일정 확정",
     "기사 7건"
    ],
+   "trend": {
+    "latest": 0.08,
+    "baseline": 0.08,
+    "ratio": 0.16
+   },
    "important": false
   },
   {
@@ -868,9 +873,9 @@
     "기사 3건"
    ],
    "trend": {
-    "latest": 0.27,
+    "latest": 0.03,
     "baseline": 0.0,
-    "ratio": 0.53
+    "ratio": 0.05
    },
    "important": false
   },
@@ -1199,9 +1204,9 @@
     "기사 35건"
    ],
    "trend": {
-    "latest": 1.17,
-    "baseline": 1.14,
-    "ratio": 1.03
+    "latest": 1.19,
+    "baseline": 1.12,
+    "ratio": 1.07
    },
    "important": true
   },
@@ -1299,7 +1304,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 10,
+   "recent_articles": 6,
    "signal": 25,
    "spread": false,
    "score": 65,
@@ -1309,8 +1314,8 @@
     "기사 19건"
    ],
    "trend": {
-    "latest": 68.16,
-    "baseline": 58.65,
+    "latest": 66.87,
+    "baseline": 57.77,
     "ratio": 1.16
    },
    "important": true
@@ -1409,9 +1414,9 @@
     "기사 4건"
    ],
    "trend": {
-    "latest": 83.7,
-    "baseline": 65.58,
-    "ratio": 1.28
+    "latest": 62.66,
+    "baseline": 65.52,
+    "ratio": 0.96
    },
    "important": false
   },
@@ -1510,9 +1515,9 @@
     "기사 21건"
    ],
    "trend": {
-    "latest": 1.17,
-    "baseline": 1.14,
-    "ratio": 1.03
+    "latest": 1.19,
+    "baseline": 1.12,
+    "ratio": 1.07
    },
    "important": true
   },
@@ -1623,8 +1628,8 @@
     "기사 10건"
    ],
    "trend": {
-    "latest": 68.16,
-    "baseline": 58.65,
+    "latest": 66.87,
+    "baseline": 57.77,
     "ratio": 1.16
    },
    "important": true
@@ -1691,16 +1696,20 @@
    "round": null,
    "group": "출시",
    "category": "캐릭터",
-   "title": "[KFC×폼폼푸린] 올댓치즈",
+   "title": "[KFC×폼폼푸린] 콜라보",
    "date": "2027-01-05",
-   "end": null,
+   "end": "2027-02-15",
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "limited": "수량한정",
    "has_date": true,
-   "article_count": 6,
+   "article_count": 7,
    "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509901",
    "articles": [
+    {
+     "title": "KFC, 폼폼푸린 탄생 30주년 협업 ‘올댓치즈’ 새해 출시",
+     "link": "https://www.viva100.com/article/20261231500032"
+    },
     {
      "title": "KFC, 폼폼푸린 협업 '올댓치즈' 내년 1월 5일 출시…앱 사전 투표 시 단...",
      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519246"
@@ -1716,36 +1725,37 @@
     {
      "title": "KFC, 폼폼푸린 30주년 기념 '올댓치즈' 6종 신메뉴 1월 5일 선봬",
      "link": "https://www.wikitree.co.kr/articles/1187587"
-    },
-    {
-     "title": "KFC \"폼폼푸린 협업 신메뉴 투표하면 30% 할인 쿠폰\"",
-     "link": "http://www.breaknews.com/1265333"
     }
    ],
    "verified": true,
    "collab": true,
-   "label_ok": false,
-   "recent_articles": 6,
+   "label_ok": true,
+   "recent_articles": 7,
    "signal": 40,
    "spread": false,
-   "score": 78,
+   "score": 80,
    "reasons": [
     "콜라보",
     "한정",
     "캐릭터",
     "일정 확정",
-    "기사 6건"
+    "기사 7건"
    ],
+   "trend": {
+    "latest": 0.32,
+    "baseline": 0.01,
+    "ratio": 0.64
+   },
    "important": false
   },
   {
-   "id": "a915612f39",
-   "brand": "헤비",
+   "id": "6a714fe8c7",
+   "brand": "입성",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[헤비] 女 버추얼 솔로 최초 올림픽홀 입성…내년…",
+   "title": "[입성] 헤비, 女 버추얼 솔로 최초 올림픽홀 입성…내년…",
    "date": "2027-01-05",
    "end": null,
    "first_seen": "2026-12-28",
@@ -1938,9 +1948,9 @@
     "기사 9건"
    ],
    "trend": {
-    "latest": 12.71,
-    "baseline": 12.68,
-    "ratio": 1.0
+    "latest": 12.72,
+    "baseline": 12.56,
+    "ratio": 1.01
    },
    "important": false
   },
@@ -2237,13 +2247,13 @@
    "important": true
   },
   {
-   "id": "7c2c3c199b",
-   "brand": "아이브",
+   "id": "c2da151c7e",
+   "brand": "포스터",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아이브] 쇼 왓 아이 엠",
+   "title": "[포스터] 쇼 왓 아이 엠",
    "date": "2027-01-29",
    "end": "2026-12-31",
    "first_seen": "2026-12-11",
