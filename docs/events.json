@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T17:11:18+09:00",
+ "updated_at": "2026-12-31T18:19:16+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -45,8 +45,8 @@
   {
    "rank": 5,
    "keyword": "매진 제로베이스원 전석",
-   "change": "up",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 11,
    "link": "https://www.bntnews.co.kr/article/view/bnt202612250090",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20%EC%A0%9C%EB%A1%9C%EB%B2%A0%EC%9D%B4%EC%8A%A4%EC%9B%90%20%EC%A0%84%EC%84%9D"
@@ -54,29 +54,29 @@
   {
    "rank": 6,
    "keyword": "삼성전자 오디세이 게이밍 모니터",
-   "change": "up",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 10,
    "link": "https://www.news1.kr/photos/8286461",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EC%98%A4%EB%94%94%EC%84%B8%EC%9D%B4%20%EA%B2%8C%EC%9D%B4%EB%B0%8D%20%EB%AA%A8%EB%8B%88%ED%84%B0"
   },
   {
    "rank": 7,
-   "keyword": "페스티벌 마크리 올스타",
-   "change": "new",
-   "diff": 0,
-   "articles": 10,
-   "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045399",
-   "search": "https://search.naver.com/search.naver?where=news&query=%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20%EB%A7%88%ED%81%AC%EB%A6%AC%20%EC%98%AC%EC%8A%A4%ED%83%80"
-  },
-  {
-   "rank": 8,
    "keyword": "이마트24 샌드위치 QWER",
-   "change": "same",
-   "diff": 0,
+   "change": "up",
+   "diff": 1,
    "articles": 9,
    "link": "https://www.slist.kr/news/articleView.html?idxno=793213",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%A7%88%ED%8A%B824%20%EC%83%8C%EB%93%9C%EC%9C%84%EC%B9%98%20QWER"
+  },
+  {
+   "rank": 8,
+   "keyword": "페스티벌 NBA 페스티벌",
+   "change": "new",
+   "diff": 0,
+   "articles": 9,
+   "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045399",
+   "search": "https://search.naver.com/search.naver?where=news&query=%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20NBA%20%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C"
   },
   {
    "rank": 9,
@@ -89,12 +89,12 @@
   },
   {
    "rank": 10,
-   "keyword": "데뷔 데뷔 매진",
+   "keyword": "데뷔 FT아일랜드 데뷔",
    "change": "new",
    "diff": 0,
    "articles": 7,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16313608",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%8D%B0%EB%B7%94%20%EB%8D%B0%EB%B7%94%20%EB%A7%A4%EC%A7%84"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%8D%B0%EB%B7%94%20FT%EC%95%84%EC%9D%BC%EB%9E%9C%EB%93%9C%20%EB%8D%B0%EB%B7%94"
   }
  ],
  "events": [
@@ -156,13 +156,13 @@
    "important": false
   },
   {
-   "id": "ea26eaa77b",
-   "brand": "아시아",
+   "id": "45c9b21cb2",
+   "brand": "유아",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아시아] 유아, 첫 아시아 팬미팅 투어 개최",
+   "title": "[유아] 첫 아시아 팬미팅 투어 개최",
    "date": "2026-12-24",
    "end": null,
    "first_seen": "2026-12-23",
@@ -298,13 +298,13 @@
    "important": false
   },
   {
-   "id": "b02dd04a84",
-   "brand": "크리스마스",
+   "id": "60d25c53fc",
+   "brand": "양준일",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
+   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
    "date": "2026-12-25",
    "end": null,
    "first_seen": "2026-11-17",
@@ -393,13 +393,13 @@
    "important": false
   },
   {
-   "id": "465b2b9728",
-   "brand": "JAPAN",
+   "id": "f47d787d0c",
+   "brand": "in",
    "ip": null,
    "round": 1,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[JAPAN] 2027 쇼! 음악중심 in JAPAN",
+   "title": "[in] 2027 쇼! 음악중심 in JAPAN",
    "date": "2026-12-26",
    "end": null,
    "first_seen": "2026-12-26",
@@ -480,7 +480,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 1,
+   "recent_articles": 0,
    "signal": 15,
    "spread": false,
    "score": 65,
@@ -605,6 +605,50 @@
    "important": true
   },
   {
+   "id": "af4afe727f",
+   "brand": "글로벌",
+   "ip": null,
+   "round": null,
+   "group": "공연",
+   "category": "공연·티켓",
+   "title": "[글로벌] 에스파, 8번째 밀리언셀러·월드투어 매진…넓어진…",
+   "date": "2026-12-28",
+   "end": "2026-12-29",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "limited": "기간한정",
+   "has_date": true,
+   "article_count": 3,
+   "link": "https://www.nc.press/news/articleView.html?idxno=634361",
+   "articles": [
+    {
+     "title": "에스파, 8번째 밀리언셀러·월드투어 매진…넓어진 글로벌 보폭",
+     "link": "https://www.nc.press/news/articleView.html?idxno=634361"
+    },
+    {
+     "title": "에스파, 8번째 밀리언셀러부터 월드투어까지..2026년 빛낸 글로벌 활약",
+     "link": "http://www.breaknews.com/1265960"
+    },
+    {
+     "title": "에스파, 통산 8번째 밀리언셀러부터 월드투어까지…2026년 글로벌 질주",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=793945"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 3,
+   "signal": 50,
+   "spread": true,
+   "score": 70,
+   "reasons": [
+    "확산",
+    "일정 확정",
+    "기사 3건"
+   ],
+   "important": false
+  },
+  {
    "id": "89e43a2e8d",
    "brand": "맥도날드",
    "ip": null,
@@ -660,58 +704,6 @@
     "ratio": 0.75
    },
    "important": true
-  },
-  {
-   "id": "07c621fa5a",
-   "brand": "김용빈",
-   "ip": null,
-   "round": null,
-   "group": "공연",
-   "category": "공연·티켓",
-   "title": "[김용빈] 2초 매진",
-   "date": "2026-12-28",
-   "end": null,
-   "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28",
-   "limited": "상시",
-   "has_date": false,
-   "article_count": 4,
-   "link": "https://www.slist.kr/news/articleView.html?idxno=792961",
-   "articles": [
-    {
-     "title": "김용빈, 콘서트 2초 만에 매진... 연예대상 시상자로도 활약",
-     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5081387"
-    },
-    {
-     "title": "김용빈, 노래도 예능도 전성시대…낮에는 ‘2초 매진’ 콘서트, 밤에는...",
-     "link": "https://www.sportsseoul.com/news/read/1659071?ref=naver"
-    },
-    {
-     "title": "김용빈, '2초 매진 콘서트' 티켓 파워에 예능 존재감까지…뜨거운 연말...",
-     "link": "https://mhnse.com/news/articleView.html?idxno=1754876"
-    },
-    {
-     "title": "김용빈, 낮에는 '2초 매진' 콘서트→밤엔 시상식 품격",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=792961"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 0,
-   "signal": 40,
-   "spread": true,
-   "score": 63,
-   "reasons": [
-    "확산",
-    "기사 4건"
-   ],
-   "trend": {
-    "latest": 4.61,
-    "baseline": 5.27,
-    "ratio": 0.87
-   },
-   "important": false
   },
   {
    "id": "518fb1e13a",
@@ -1273,13 +1265,13 @@
    "important": false
   },
   {
-   "id": "392c230eaa",
-   "brand": "스트레이",
+   "id": "ac238f39db",
+   "brand": "키즈",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -2118,13 +2110,13 @@
    "important": true
   },
   {
-   "id": "38f9c97386",
-   "brand": "가오슝",
+   "id": "1a3944553b",
+   "brand": "매진",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[가오슝] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
+   "title": "[매진] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
    "date": "2027-01-13",
    "end": null,
    "first_seen": "2026-12-17",
@@ -2153,23 +2145,24 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 85,
+   "score": 105,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건"
+    "기사 3건",
+    "후속 차수"
    ],
    "important": false
   },
   {
-   "id": "216777c3f6",
-   "brand": "키라스",
+   "id": "a75da9c08e",
+   "brand": "말레이시아",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키라스] 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[말레이시아] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -2311,13 +2304,13 @@
    "important": true
   },
   {
-   "id": "c2da151c7e",
-   "brand": "포스터",
+   "id": "7c2c3c199b",
+   "brand": "아이브",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[포스터] 쇼 왓 아이 엠",
+   "title": "[아이브] 쇼 왓 아이 엠",
    "date": "2027-01-29",
    "end": "2026-12-31",
    "first_seen": "2026-12-11",
