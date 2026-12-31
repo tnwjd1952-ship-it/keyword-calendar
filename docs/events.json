@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T11:48:02+09:00",
+ "updated_at": "2026-12-31T12:48:16+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -45,8 +45,8 @@
   {
    "rank": 5,
    "keyword": "매진 제로베이스원 전석",
-   "change": "up",
-   "diff": 2,
+   "change": "same",
+   "diff": 0,
    "articles": 10,
    "link": "https://www.bntnews.co.kr/article/view/bnt202612250090",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20%EC%A0%9C%EB%A1%9C%EB%B2%A0%EC%9D%B4%EC%8A%A4%EC%9B%90%20%EC%A0%84%EC%84%9D"
@@ -54,8 +54,8 @@
   {
    "rank": 6,
    "keyword": "삼성전자 오디세이 게이밍 모니터",
-   "change": "down",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 10,
    "link": "https://www.news1.kr/photos/8286461",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EC%98%A4%EB%94%94%EC%84%B8%EC%9D%B4%20%EA%B2%8C%EC%9D%B4%EB%B0%8D%20%EB%AA%A8%EB%8B%88%ED%84%B0"
@@ -63,38 +63,38 @@
   {
    "rank": 7,
    "keyword": "이마트24 샌드위치 QWER",
-   "change": "down",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 9,
    "link": "https://www.slist.kr/news/articleView.html?idxno=793213",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%A7%88%ED%8A%B824%20%EC%83%8C%EB%93%9C%EC%9C%84%EC%B9%98%20QWER"
   },
   {
    "rank": 8,
-   "keyword": "KFC×폼폼푸린",
-   "change": "same",
+   "keyword": "올스타 뮤직 페스티벌",
+   "change": "new",
    "diff": 0,
+   "articles": 8,
+   "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045399",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%98%AC%EC%8A%A4%ED%83%80%20%EB%AE%A4%EC%A7%81%20%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C"
+  },
+  {
+   "rank": 9,
+   "keyword": "KFC×폼폼푸린",
+   "change": "down",
+   "diff": 1,
    "articles": 7,
    "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509901",
    "search": "https://search.naver.com/search.naver?where=news&query=KFC%20%ED%8F%BC%ED%8F%BC%ED%91%B8%EB%A6%B0"
   },
   {
-   "rank": 9,
-   "keyword": "FT아일랜드 FT아일랜드 매진",
+   "rank": 10,
+   "keyword": "데뷔 데뷔 매진",
    "change": "new",
    "diff": 0,
    "articles": 7,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16313608",
-   "search": "https://search.naver.com/search.naver?where=news&query=FT%EC%95%84%EC%9D%BC%EB%9E%9C%EB%93%9C%20FT%EC%95%84%EC%9D%BC%EB%9E%9C%EB%93%9C%20%EB%A7%A4%EC%A7%84"
-  },
-  {
-   "rank": 10,
-   "keyword": "그랜드 그랜드 페스티벌",
-   "change": "new",
-   "diff": 0,
-   "articles": 7,
-   "link": "http://www.osen.co.kr/article/G1112928575",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EA%B7%B8%EB%9E%9C%EB%93%9C%20%EA%B7%B8%EB%9E%9C%EB%93%9C%20%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%8D%B0%EB%B7%94%20%EB%8D%B0%EB%B7%94%20%EB%A7%A4%EC%A7%84"
   }
  ],
  "events": [
@@ -393,13 +393,13 @@
    "important": false
   },
   {
-   "id": "f47d787d0c",
-   "brand": "in",
+   "id": "465b2b9728",
+   "brand": "JAPAN",
    "ip": null,
    "round": 1,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[in] 2027 쇼! 음악중심 in JAPAN",
+   "title": "[JAPAN] 2027 쇼! 음악중심 in JAPAN",
    "date": "2026-12-26",
    "end": null,
    "first_seen": "2026-12-26",
@@ -497,13 +497,13 @@
    "important": true
   },
   {
-   "id": "85a1120eec",
-   "brand": "그랜드",
+   "id": "db71c1f1c1",
+   "brand": "페스티벌",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[그랜드] 코리아 그랜드 페스티벌 매출 9.2조원…전년比…",
+   "title": "[페스티벌] 코리아 그랜드 페스티벌 매출 9.2조원…전년比…",
    "date": "2026-12-27",
    "end": null,
    "first_seen": "2026-12-27",
@@ -544,6 +544,11 @@
    "reasons": [
     "기사 8건"
    ],
+   "trend": {
+    "latest": 1.06,
+    "baseline": 0.88,
+    "ratio": 1.2
+   },
    "important": false
   },
   {
@@ -615,12 +620,16 @@
    "date": "2026-12-28",
    "end": null,
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-31",
    "limited": "기간한정",
    "has_date": true,
-   "article_count": 25,
+   "article_count": 26,
    "link": "https://www.news1.kr/industry/distribution/6397430",
    "articles": [
+    {
+     "title": "맥도날드, 행운버거 2종 출시…구매 때마다 100원 기부",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5101226"
+    },
     {
      "title": "맥도날드, '행운버거' 28일 출시...카리나 포토카드 담은 스페셜팩도",
      "link": "http://www.bizwnews.com/news/articleView.html?idxno=156590"
@@ -636,23 +645,19 @@
     {
      "title": "[기업] 맥도날드, 행운버거 2종 출시...개당 100원 기부",
      "link": "https://www.ytn.co.kr/_ln/0102_202612241821551563"
-    },
-    {
-     "title": "맥도날드, 연말 한정 메뉴 '행운버거' 2종 출시",
-     "link": "https://www.kpinews.kr/newsView/1065587823433015"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 1,
+   "recent_articles": 2,
    "signal": 25,
    "spread": false,
    "score": 65,
    "reasons": [
     "한정",
     "일정 확정",
-    "기사 25건"
+    "기사 26건"
    ],
    "trend": {
     "latest": 17.88,
@@ -773,13 +778,13 @@
    "important": true
   },
   {
-   "id": "5920f3b0d3",
-   "brand": "FT아일랜드",
+   "id": "7e30402918",
+   "brand": "데뷔",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[FT아일랜드] 데뷔 20주년 콘서트 양일권 오픈…",
+   "title": "[데뷔] FT아일랜드, 데뷔 20주년 콘서트 양일권 오픈…",
    "date": "2026-12-29",
    "end": null,
    "first_seen": "2026-12-30",
@@ -822,11 +827,6 @@
     "일정 확정",
     "기사 7건"
    ],
-   "trend": {
-    "latest": 0.08,
-    "baseline": 0.08,
-    "ratio": 0.16
-   },
    "important": false
   },
   {
@@ -992,58 +992,55 @@
    "important": true
   },
   {
-   "id": "9e2aa10f63",
-   "brand": "LG생활건강",
+   "id": "be30a682e6",
+   "brand": "전석",
    "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "뷰티",
-   "title": "[LG생활건강] 닥터노비드",
+   "round": 2,
+   "group": "공연",
+   "category": "공연·티켓",
+   "title": "[전석] 변우석, 서울 앙코르 팬미팅도 전석 매진…강력한…",
    "date": "2026-12-30",
    "end": null,
-   "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "first_seen": "2026-11-13",
+   "last_seen": "2026-12-08",
    "limited": "상시",
    "has_date": true,
-   "article_count": 4,
-   "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143357",
+   "article_count": 5,
+   "link": "https://enter.etoday.co.kr/news/view/305164",
    "articles": [
     {
-     "title": "LG생활건강, 닥터노비드 새 얼굴로 존박 발탁...SNS 협업 나선다",
-     "link": "http://www.bizwnews.com/news/articleView.html?idxno=156842"
+     "title": "변우석, 서울 앙코르 팬미팅도 전석 매진…강력한 티켓 파워",
+     "link": "https://www.news1.kr/entertain/celebrity-topic/6379529"
     },
     {
-     "title": "LG생활건강 '닥터노비드', 가수 존박과 협업… 소비자와 소통 확대",
-     "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215750"
+     "title": "변우석 ‘2026 MBC 연기대상’ 불참→시상식 당일 개최 팬미팅 전석 매진",
+     "link": "https://www.newsen.com/news_view.php?uid=202612081105250310"
     },
     {
-     "title": "[뉴스워커_LG생활건강] 닥터노비드 앰버서더에 존박 발탁…SNS 협업 콘텐...",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=522156"
+     "title": "변우석, 서울 앙코르 팬미팅 전석 매진…시제석까지 '완판'",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=788087"
     },
     {
-     "title": "LG생활건강, 존박의 반전 매력에 두피과학을 더하다…'닥터노비드' 협업",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143357"
+     "title": "DAY6, 연말 360도 콘서트 ‘The Present' 전석 매진 [공식]",
+     "link": "http://www.osen.co.kr/article/G1112913320"
+    },
+    {
+     "title": "성시경, 연말 콘서트 ‘성시경’ 전석 매진 \"티켓 파워\"",
+     "link": "https://enter.etoday.co.kr/news/view/305164"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 4,
-   "signal": 40,
-   "spread": false,
-   "score": 73,
+   "recent_articles": 0,
+   "signal": 50,
+   "spread": true,
+   "score": 76,
    "reasons": [
-    "콜라보",
-    "대형 IP·유통",
-    "뷰티",
+    "확산",
     "일정 확정",
-    "기사 4건"
+    "기사 5건"
    ],
-   "trend": {
-    "latest": 1.19,
-    "baseline": 1.12,
-    "ratio": 1.07
-   },
    "important": false
   },
   {
@@ -1313,7 +1310,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 2,
+   "recent_articles": 1,
    "signal": 25,
    "spread": false,
    "score": 65,
@@ -1762,13 +1759,13 @@
    "important": false
   },
   {
-   "id": "6a714fe8c7",
-   "brand": "입성",
+   "id": "a915612f39",
+   "brand": "헤비",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[입성] 헤비, 女 버추얼 솔로 최초 올림픽홀 입성…내년…",
+   "title": "[헤비] 女 버추얼 솔로 최초 올림픽홀 입성…내년…",
    "date": "2027-01-05",
    "end": null,
    "first_seen": "2026-12-28",
