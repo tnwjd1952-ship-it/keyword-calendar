@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T02:42:25+09:00",
+ "updated_at": "2027-01-01T03:41:20+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -89,12 +89,12 @@
   },
   {
    "rank": 10,
-   "keyword": "데뷔 FT아일랜드 데뷔",
+   "keyword": "데뷔 데뷔 매진",
    "change": "new",
    "diff": 0,
    "articles": 7,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16313608",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%8D%B0%EB%B7%94%20FT%EC%95%84%EC%9D%BC%EB%9E%9C%EB%93%9C%20%EB%8D%B0%EB%B7%94"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%8D%B0%EB%B7%94%20%EB%8D%B0%EB%B7%94%20%EB%A7%A4%EC%A7%84"
   }
  ],
  "events": [
@@ -142,13 +142,13 @@
    "important": false
   },
   {
-   "id": "b02dd04a84",
-   "brand": "크리스마스",
+   "id": "60d25c53fc",
+   "brand": "양준일",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
+   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
    "date": "2026-12-25",
    "end": null,
    "first_seen": "2026-11-17",
@@ -1275,13 +1275,13 @@
    "important": false
   },
   {
-   "id": "f859316f71",
-   "brand": "돌파",
+   "id": "dc4b571590",
+   "brand": "서울윈터페스티벌",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[돌파] 서울윈터페스티벌 누적 관람객 1천만명 돌파...…",
+   "title": "[서울윈터페스티벌] 누적 관람객 1천만명 돌파...…",
    "date": "2027-01-02",
    "end": "2027-01-10",
    "first_seen": "2026-12-31",
@@ -1654,13 +1654,13 @@
    "important": false
   },
   {
-   "id": "6a714fe8c7",
-   "brand": "입성",
+   "id": "a915612f39",
+   "brand": "헤비",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[입성] 헤비, 女 버추얼 솔로 최초 올림픽홀 입성…내년…",
+   "title": "[헤비] 女 버추얼 솔로 최초 올림픽홀 입성…내년…",
    "date": "2027-01-05",
    "end": null,
    "first_seen": "2026-12-28",
@@ -2003,13 +2003,13 @@
    "important": false
   },
   {
-   "id": "95e390cf76",
-   "brand": "매진",
+   "id": "216777c3f6",
+   "brand": "키라스",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[키라스] 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -2038,13 +2038,12 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 105,
+   "score": 85,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건",
-    "후속 차수"
+    "기사 3건"
    ],
    "important": false
   },
@@ -2147,13 +2146,13 @@
    "important": true
   },
   {
-   "id": "7c2c3c199b",
-   "brand": "아이브",
+   "id": "c2da151c7e",
+   "brand": "포스터",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아이브] 쇼 왓 아이 엠",
+   "title": "[포스터] 쇼 왓 아이 엠",
    "date": "2027-01-29",
    "end": "2026-12-31",
    "first_seen": "2026-12-11",
