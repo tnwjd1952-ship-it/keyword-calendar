@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T12:48:16+09:00",
+ "updated_at": "2026-12-31T13:52:50+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -8,21 +8,21 @@
  "trending": [
   {
    "rank": 1,
-   "keyword": "파리바게뜨×카카오프렌즈",
-   "change": "same",
-   "diff": 0,
-   "articles": 21,
-   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518629",
-   "search": "https://search.naver.com/search.naver?where=news&query=%ED%8C%8C%EB%A6%AC%EB%B0%94%EA%B2%8C%EB%9C%A8%20%EC%B9%B4%EC%B9%B4%EC%98%A4%ED%94%84%EB%A0%8C%EC%A6%88"
+   "keyword": "LG생활건강 블루 펩타이드 에센스",
+   "change": "up",
+   "diff": 1,
+   "articles": 22,
+   "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160644",
+   "search": "https://search.naver.com/search.naver?where=news&query=LG%EC%83%9D%ED%99%9C%EA%B1%B4%EA%B0%95%20%EB%B8%94%EB%A3%A8%20%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C%20%EC%97%90%EC%84%BC%EC%8A%A4"
   },
   {
    "rank": 2,
-   "keyword": "LG생활건강 블루 펩타이드 에센스",
-   "change": "same",
-   "diff": 0,
+   "keyword": "파리바게뜨×카카오프렌즈",
+   "change": "down",
+   "diff": 1,
    "articles": 21,
-   "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160644",
-   "search": "https://search.naver.com/search.naver?where=news&query=LG%EC%83%9D%ED%99%9C%EA%B1%B4%EA%B0%95%20%EB%B8%94%EB%A3%A8%20%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C%20%EC%97%90%EC%84%BC%EC%8A%A4"
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518629",
+   "search": "https://search.naver.com/search.naver?where=news&query=%ED%8C%8C%EB%A6%AC%EB%B0%94%EA%B2%8C%EB%9C%A8%20%EC%B9%B4%EC%B9%B4%EC%98%A4%ED%94%84%EB%A0%8C%EC%A6%88"
   },
   {
    "rank": 3,
@@ -71,30 +71,30 @@
   },
   {
    "rank": 8,
-   "keyword": "올스타 뮤직 페스티벌",
-   "change": "new",
-   "diff": 0,
-   "articles": 8,
-   "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045399",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%98%AC%EC%8A%A4%ED%83%80%20%EB%AE%A4%EC%A7%81%20%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C"
-  },
-  {
-   "rank": 9,
    "keyword": "KFC×폼폼푸린",
-   "change": "down",
+   "change": "up",
    "diff": 1,
    "articles": 7,
    "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509901",
    "search": "https://search.naver.com/search.naver?where=news&query=KFC%20%ED%8F%BC%ED%8F%BC%ED%91%B8%EB%A6%B0"
   },
   {
-   "rank": 10,
-   "keyword": "데뷔 데뷔 매진",
+   "rank": 9,
+   "keyword": "FT아일랜드 FT아일랜드 데뷔",
    "change": "new",
    "diff": 0,
    "articles": 7,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16313608",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%8D%B0%EB%B7%94%20%EB%8D%B0%EB%B7%94%20%EB%A7%A4%EC%A7%84"
+   "search": "https://search.naver.com/search.naver?where=news&query=FT%EC%95%84%EC%9D%BC%EB%9E%9C%EB%93%9C%20FT%EC%95%84%EC%9D%BC%EB%9E%9C%EB%93%9C%20%EB%8D%B0%EB%B7%94"
+  },
+  {
+   "rank": 10,
+   "keyword": "올스타 올스타 뮤직",
+   "change": "new",
+   "diff": 0,
+   "articles": 7,
+   "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045399",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%98%AC%EC%8A%A4%ED%83%80%20%EC%98%AC%EC%8A%A4%ED%83%80%20%EB%AE%A4%EC%A7%81"
   }
  ],
  "events": [
@@ -156,13 +156,13 @@
    "important": false
   },
   {
-   "id": "ea26eaa77b",
-   "brand": "아시아",
+   "id": "45c9b21cb2",
+   "brand": "유아",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아시아] 유아, 첫 아시아 팬미팅 투어 개최",
+   "title": "[유아] 첫 아시아 팬미팅 투어 개최",
    "date": "2026-12-24",
    "end": null,
    "first_seen": "2026-12-23",
@@ -255,13 +255,13 @@
    "important": false
   },
   {
-   "id": "cfd6b1385e",
-   "brand": "아이유",
+   "id": "5aa5e26c00",
+   "brand": "크러쉬",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아이유] 크러쉬, 아이유 6집 작곡·연말 콘서트",
+   "title": "[크러쉬] 아이유 6집 작곡·연말 콘서트",
    "date": "2026-12-25",
    "end": "2026-12-27",
    "first_seen": "2026-12-22",
@@ -298,13 +298,13 @@
    "important": false
   },
   {
-   "id": "60d25c53fc",
-   "brand": "양준일",
+   "id": "b02dd04a84",
+   "brand": "크리스마스",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
+   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
    "date": "2026-12-25",
    "end": null,
    "first_seen": "2026-11-17",
@@ -393,13 +393,13 @@
    "important": false
   },
   {
-   "id": "465b2b9728",
-   "brand": "JAPAN",
+   "id": "f47d787d0c",
+   "brand": "in",
    "ip": null,
    "round": 1,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[JAPAN] 2027 쇼! 음악중심 in JAPAN",
+   "title": "[in] 2027 쇼! 음악중심 in JAPAN",
    "date": "2026-12-26",
    "end": null,
    "first_seen": "2026-12-26",
@@ -497,13 +497,13 @@
    "important": true
   },
   {
-   "id": "db71c1f1c1",
-   "brand": "페스티벌",
+   "id": "85a1120eec",
+   "brand": "그랜드",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[페스티벌] 코리아 그랜드 페스티벌 매출 9.2조원…전년比…",
+   "title": "[그랜드] 코리아 그랜드 페스티벌 매출 9.2조원…전년比…",
    "date": "2026-12-27",
    "end": null,
    "first_seen": "2026-12-27",
@@ -544,11 +544,6 @@
    "reasons": [
     "기사 8건"
    ],
-   "trend": {
-    "latest": 1.06,
-    "baseline": 0.88,
-    "ratio": 1.2
-   },
    "important": false
   },
   {
@@ -650,7 +645,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 2,
+   "recent_articles": 1,
    "signal": 25,
    "spread": false,
    "score": 65,
@@ -667,13 +662,13 @@
    "important": true
   },
   {
-   "id": "66a2a4b1b3",
-   "brand": "매진",
+   "id": "07c621fa5a",
+   "brand": "김용빈",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] 2초 매진",
+   "title": "[김용빈] 2초 매진",
    "date": "2026-12-28",
    "end": null,
    "first_seen": "2026-12-28",
@@ -712,9 +707,9 @@
     "기사 4건"
    ],
    "trend": {
-    "latest": 0.04,
-    "baseline": 0.03,
-    "ratio": 0.08
+    "latest": 4.61,
+    "baseline": 5.27,
+    "ratio": 0.87
    },
    "important": false
   },
@@ -778,13 +773,13 @@
    "important": true
   },
   {
-   "id": "7e30402918",
-   "brand": "데뷔",
+   "id": "5920f3b0d3",
+   "brand": "FT아일랜드",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[데뷔] FT아일랜드, 데뷔 20주년 콘서트 양일권 오픈…",
+   "title": "[FT아일랜드] 데뷔 20주년 콘서트 양일권 오픈…",
    "date": "2026-12-29",
    "end": null,
    "first_seen": "2026-12-30",
@@ -827,6 +822,11 @@
     "일정 확정",
     "기사 7건"
    ],
+   "trend": {
+    "latest": 0.08,
+    "baseline": 0.08,
+    "ratio": 0.16
+   },
    "important": false
   },
   {
@@ -992,41 +992,41 @@
    "important": true
   },
   {
-   "id": "be30a682e6",
+   "id": "3c75fee565",
    "brand": "전석",
    "ip": null,
    "round": 2,
-   "group": "공연",
+   "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[전석] 변우석, 서울 앙코르 팬미팅도 전석 매진…강력한…",
+   "title": "[전석] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
    "date": "2026-12-30",
    "end": null,
-   "first_seen": "2026-11-13",
-   "last_seen": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-15",
    "limited": "상시",
    "has_date": true,
-   "article_count": 5,
-   "link": "https://enter.etoday.co.kr/news/view/305164",
+   "article_count": 8,
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296372",
    "articles": [
     {
-     "title": "변우석, 서울 앙코르 팬미팅도 전석 매진…강력한 티켓 파워",
-     "link": "https://www.news1.kr/entertain/celebrity-topic/6379529"
+     "title": "변우석, 선예매부터 전석 매진…스타트렌드서 인기 폭발",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=571234"
     },
     {
-     "title": "변우석 ‘2026 MBC 연기대상’ 불참→시상식 당일 개최 팬미팅 전석 매진",
-     "link": "https://www.newsen.com/news_view.php?uid=202612081105250310"
+     "title": "몬스타엑스 기현, 너무 겸손했네…팬미팅 선예매로 ‘전석 매진’ [종합...",
+     "link": "https://sports.donga.com/ent/article/all/20261212/135188007/1"
     },
     {
-     "title": "변우석, 서울 앙코르 팬미팅 전석 매진…시제석까지 '완판'",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=788087"
+     "title": "김재원, 연말 팬미팅 예매 오픈 직후 전석 매진",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612110192"
     },
     {
-     "title": "DAY6, 연말 360도 콘서트 ‘The Present' 전석 매진 [공식]",
-     "link": "http://www.osen.co.kr/article/G1112913320"
+     "title": "박시우 홍콩 팬미팅, 예매 시작과 동시에 전석 매진",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296985"
     },
     {
-     "title": "성시경, 연말 콘서트 ‘성시경’ 전석 매진 \"티켓 파워\"",
-     "link": "https://enter.etoday.co.kr/news/view/305164"
+     "title": "변우석, 서울서 앵콜 팬미팅…선예매 전석 매진",
+     "link": "https://www.xportsnews.com/article/2227097"
     }
    ],
    "verified": true,
@@ -1035,11 +1035,11 @@
    "recent_articles": 0,
    "signal": 50,
    "spread": true,
-   "score": 76,
+   "score": 82,
    "reasons": [
     "확산",
     "일정 확정",
-    "기사 5건"
+    "기사 8건"
    ],
    "important": false
   },
@@ -1217,13 +1217,67 @@
    "important": true
   },
   {
-   "id": "ac238f39db",
-   "brand": "키즈",
+   "id": "417e196f54",
+   "brand": "세븐일레븐",
+   "ip": "산리오",
+   "round": null,
+   "group": "출시",
+   "category": "캐릭터",
+   "title": "[세븐일레븐×산리오] MD 출시",
+   "date": "2027-01-01",
+   "end": null,
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 5,
+   "link": "http://www.inews24.com/view/9993912",
+   "articles": [
+    {
+     "title": "[유통24시] 세븐일레븐, 굿즈로 돌아온 '산리오캐릭터즈' 外",
+     "link": "https://news.dealsitetv.com/articles/180785"
+    },
+    {
+     "title": "세븐일레븐, 산리오 신년 굿즈 7종 출시…캐릭터 상품 흥행 잇는다",
+     "link": "http://www.inews24.com/view/9993912"
+    },
+    {
+     "title": "세븐일레븐, 산리오 캐릭터 굿즈 출시... 가격·라인업은?",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1202710"
+    },
+    {
+     "title": "세븐일레븐, 산리오캐릭터즈 신년 굿즈 7종 출시 … 캐릭터 마케팅 강화",
+     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=94680"
+    },
+    {
+     "title": "세븐일레븐, 정미년 겨냥 '산리오캐릭터즈 신년 굿즈' 7종 출시",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=146024"
+    }
+   ],
+   "verified": true,
+   "collab": true,
+   "label_ok": true,
+   "recent_articles": 5,
+   "signal": 65,
+   "spread": true,
+   "score": 101,
+   "reasons": [
+    "확산",
+    "대형 IP·유통",
+    "캐릭터",
+    "일정 확정",
+    "기사 5건"
+   ],
+   "important": false
+  },
+  {
+   "id": "392c230eaa",
+   "brand": "스트레이",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -1310,7 +1364,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 1,
+   "recent_articles": 0,
    "signal": 25,
    "spread": false,
    "score": 65,
@@ -1325,54 +1379,6 @@
     "ratio": 1.16
    },
    "important": true
-  },
-  {
-   "id": "6be231e0dc",
-   "brand": "삼성전자",
-   "ip": "갤럭시",
-   "round": null,
-   "group": "세일",
-   "category": "쇼핑·세일",
-   "title": "[삼성전자 갤럭시] 갤럭시Z폴드8 107만원에…롯데하이마트, 새해…",
-   "date": "2027-01-01",
-   "end": "2027-02-15",
-   "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
-   "limited": "기간한정",
-   "has_date": true,
-   "article_count": 4,
-   "link": "https://view.asiae.co.kr/article/2026122917130600089",
-   "articles": [
-    {
-     "title": "롯데하이마트, 새해 첫 세일... 갤럭시Z폴드 할인 혜택 등 제공",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=365322"
-    },
-    {
-     "title": "롯데하이마트, 1월 새해 할인 행사…갤럭시Z폴드8 107만원",
-     "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2433372"
-    },
-    {
-     "title": "롯데하이마트, 새해 첫 할인 행사…갤럭시 Z폴드8 107만원에",
-     "link": "https://www.ddaily.co.kr/page/view/2026123008355479842"
-    },
-    {
-     "title": "갤럭시Z폴드8 107만원에…롯데하이마트, 새해 첫 세일",
-     "link": "https://view.asiae.co.kr/article/2026122917130600089"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 4,
-   "signal": 25,
-   "spread": false,
-   "score": 48,
-   "reasons": [
-    "대형 IP·유통",
-    "일정 확정",
-    "기사 4건"
-   ],
-   "important": false
   },
   {
    "id": "4e66ff4fcc",
@@ -1474,6 +1480,49 @@
    "important": false
   },
   {
+   "id": "7b56abd371",
+   "brand": "서울윈터페스티벌",
+   "ip": null,
+   "round": null,
+   "group": "공연",
+   "category": "공연·티켓",
+   "title": "[서울윈터페스티벌] 누적 관람객 1000만명 돌파……",
+   "date": "2027-01-02",
+   "end": "2027-01-10",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "limited": "기간한정",
+   "has_date": true,
+   "article_count": 3,
+   "link": "https://www.news1.kr/local/moi/6403958",
+   "articles": [
+    {
+     "title": "서울윈터페스티벌 누적 관람객 1000만명 돌파…내달 말까지 계속",
+     "link": "https://www.dailian.co.kr/news/view/1734386/?sc=Naver"
+    },
+    {
+     "title": "서울윈터페스티벌 누적 관람객 1천만명 돌파...새해에도 축제 계속",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4128002"
+    },
+    {
+     "title": "서울윈터페스티벌, 개막 20일 만에 누적 관람객 1000만 명 돌파",
+     "link": "https://www.news1.kr/local/moi/6403958"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 3,
+   "signal": 10,
+   "spread": false,
+   "score": 30,
+   "reasons": [
+    "일정 확정",
+    "기사 3건"
+   ],
+   "important": false
+  },
+  {
    "id": "7a2f23b918",
    "brand": "LG생활건강",
    "ip": null,
@@ -1484,12 +1533,16 @@
    "date": "2027-01-03",
    "end": null,
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "limited": "상시",
    "has_date": true,
-   "article_count": 21,
+   "article_count": 22,
    "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160644",
    "articles": [
+    {
+     "title": "LG생건, 구리 펩타이드 활용 '실크테라피 블루 펩타이드 에센스' 출시",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=333815"
+    },
     {
      "title": "[LG생활건강] 실크테라피 '블루 펩타이드 에센스' 출시…닥터노비드 앰...",
      "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2434688"
@@ -1505,16 +1558,12 @@
     {
      "title": "LG생건 실크테라피, 41주년 신제품 '블루 펩타이드 에센스' 출시",
      "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=373229"
-    },
-    {
-     "title": "LG생활건강 실크테라피, 41주년 기념 '블루 펩타이드 에센스' 출시",
-     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=413385"
     }
    ],
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 21,
+   "recent_articles": 22,
    "signal": 25,
    "spread": false,
    "score": 75,
@@ -1522,7 +1571,7 @@
     "대형 IP·유통",
     "뷰티",
     "일정 확정",
-    "기사 21건"
+    "기사 22건"
    ],
    "trend": {
     "latest": 1.19,
@@ -1791,7 +1840,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 1,
+   "recent_articles": 0,
    "signal": 25,
    "spread": false,
    "score": 45,
@@ -2109,13 +2158,13 @@
    "important": false
   },
   {
-   "id": "95e390cf76",
-   "brand": "매진",
+   "id": "216777c3f6",
+   "brand": "키라스",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[매진] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[키라스] 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -2144,13 +2193,12 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 105,
+   "score": 85,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건",
-    "후속 차수"
+    "기사 3건"
    ],
    "important": false
   },
@@ -2258,13 +2306,13 @@
    "important": true
   },
   {
-   "id": "7c2c3c199b",
-   "brand": "아이브",
+   "id": "c2da151c7e",
+   "brand": "포스터",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아이브] 쇼 왓 아이 엠",
+   "title": "[포스터] 쇼 왓 아이 엠",
    "date": "2027-01-29",
    "end": "2026-12-31",
    "first_seen": "2026-12-11",
