@@ -1,7 +1,291 @@
 {
- "updated_at": "2027-01-01T06:30:38+09:00",
- "count": 23410,
+ "updated_at": "2027-01-01T07:33:00+09:00",
+ "count": 23435,
  "articles": [
+  {
+   "title": "비싸서 못 마셨는데…3000원대 생딸기주스 등장에 달라진 카페 시장",
+   "link": "https://www.segye.com/newsView/20270101501207?OutUrl=naver",
+   "published_at": "2027-01-01T07:32:00+09:00",
+   "queries": [
+    "신메뉴 출시",
+    "한정 메뉴 출시",
+    "커피 신메뉴"
+   ],
+   "collected_at": "2027-01-01T07:33:00+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "백석빌딩 기업 유치 속도전 \"AI·드론·바이오 선도기업 입주 청신호\"",
+   "link": "http://www.mygoyang.com/news/articleView.html?idxno=91944",
+   "published_at": "2027-01-01T07:32:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T07:33:00+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "뉴진스 혜인이 벌써 스무 살이라니…2027년 성인 되는 K팝 스타들 [TEN피...",
+   "link": "https://www.tenasia.co.kr/article/2026123136474",
+   "published_at": "2027-01-01T07:31:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T07:33:00+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "트리플에스, 대표곡 2곡 연달아 선보이며 연말 장식…1월 신곡 및 일본...",
+   "link": "https://mhnse.com/news/articleView.html?idxno=1761653",
+   "published_at": "2027-01-01T07:18:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T07:33:00+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "이종석, 2027 팬미팅 투어 확정…‘재혼 황후’ 속 하인리 대사 ‘나의...",
+   "link": "https://www.wikitree.co.kr/articles/1188186",
+   "published_at": "2027-01-01T07:16:00+09:00",
+   "queries": [
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2027-01-01T07:33:00+09:00",
+   "event_start": "2026-12-31",
+   "event_end": null
+  },
+  {
+   "title": "트리플에스, MBC '가요대제전'서 한 해 대표곡 연속 무대",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16315707",
+   "published_at": "2027-01-01T07:16:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T07:33:00+09:00",
+   "event_start": "2027-02-11",
+   "event_end": null
+  },
+  {
+   "title": "임영웅→핑클 이효리·베스티 유지·아이브 안유진…정미년 빛낼 '양띠...",
+   "link": "https://www.news1.kr/entertain/music/6404045",
+   "published_at": "2027-01-01T07:15:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T07:33:00+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "금한승 기후부 제1차관 \"환경보전, 지속가능한 발전의 전제조건\"",
+   "link": "https://www.electimes.com/news/articleView.html?idxno=376637",
+   "published_at": "2027-01-01T07:12:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2027-01-01T07:33:00+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"한옥마을만 보고 가기엔 아쉽다\"…아이와 떠나는 2000년 전 시간여행[아...",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01771206648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "published_at": "2027-01-01T07:08:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2027-01-01T07:33:00+09:00",
+   "event_start": "2027-01-01",
+   "event_end": null
+  },
+  {
+   "title": "안유진·카즈하부터 위하준·강훈까지…2027년 빛낼 양띠 스타들 [MP이슈...",
+   "link": "https://www.mediapen.com/news/view/1148294",
+   "published_at": "2027-01-01T07:06:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T07:33:00+09:00",
+   "event_start": "2026-12-29",
+   "event_end": "2026-12-31"
+  },
+  {
+   "title": "새해 첫 장바구니 잡아라···백화점·대형마트, 신년 할인 경쟁",
+   "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=426158",
+   "published_at": "2027-01-01T07:06:00+09:00",
+   "queries": [
+    "연말 세일"
+   ],
+   "collected_at": "2027-01-01T07:33:00+09:00",
+   "event_start": "2027-01-02",
+   "event_end": "2027-01-17"
+  },
+  {
+   "title": "술 안 마신다는 MZ세대...'품절주' 앞에선 오픈런",
+   "link": "https://news.dealsitetv.com/articles/180628",
+   "published_at": "2027-01-01T07:02:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2027-01-01T07:33:00+09:00",
+   "event_start": "2027-01-18",
+   "event_end": "2027-01-27"
+  },
+  {
+   "title": "한 시간씩 불평하던 잡스, 이재용을 집으로 불렀다 [백서원의 나우앤덴...",
+   "link": "https://www.dailian.co.kr/news/view/1734313/?sc=Naver",
+   "published_at": "2027-01-01T07:00:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2027-01-01T07:33:00+09:00",
+   "event_start": "2027-06-07",
+   "event_end": null
+  },
+  {
+   "title": "저가부터 프리미엄·PHEV까지…새해도 중국車, 韓공습 거세진다",
+   "link": "https://www.newsis.com/view/NISX20261208_0003900509",
+   "published_at": "2027-01-01T07:00:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2027-01-01T07:33:00+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "유메타랩 호리AI, 새해 소망 풀어주는 '2027 다 이루어질지니' 이벤트",
+   "link": "https://www.public25.com/news/articleView.html?idxno=61488",
+   "published_at": "2027-01-01T07:00:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2027-01-01T07:33:00+09:00",
+   "event_start": "2027-01-01",
+   "event_end": "2027-01-07"
+  },
+  {
+   "title": "똘똘한 '비서' 뒀더니...'딸깍' 한 번에 '뚝딱', 돈도 시간도 아꼈다",
+   "link": "https://www.mt.co.kr/tech/2027/01/01/2026123109433526214",
+   "published_at": "2027-01-01T07:00:00+09:00",
+   "queries": [
+    "티켓 오픈",
+    "블랙프라이데이"
+   ],
+   "collected_at": "2027-01-01T07:33:00+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "이효리·임영웅→변우석·안유진…'붉은 양의 기운'으로 2027년 빛낼 양띠...",
+   "link": "http://www.starnewsk.com/news/articleView.html?idxno=62781",
+   "published_at": "2027-01-01T07:00:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T07:33:00+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"올해는 꼭 살 뺀다\"…유통업계, 새해 '결심 소비' 공략",
+   "link": "https://www.newsis.com/view/NISX20261231_0003931474",
+   "published_at": "2027-01-01T07:00:00+09:00",
+   "queries": [
+    "연말 세일",
+    "할인 행사 시작"
+   ],
+   "collected_at": "2027-01-01T07:33:00+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "올해도 대전은 '빵'이지!…빵야장·빵크닉에 빵물관까지",
+   "link": "https://www.yna.co.kr/view/AKR20261231075200063?input=1195m",
+   "published_at": "2027-01-01T07:00:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2027-01-01T07:33:00+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[신년사] 강진원 강진군수 \"기본소득 안착·1GW AI 데이터센터 완공\"",
+   "link": "https://www.news1.kr/local/gwangju-jeonnam/6404685",
+   "published_at": "2027-01-01T07:00:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2027-01-01T07:33:00+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'야구·K팝' 열기 담을 돔구장‥부산·인천 낙점",
+   "link": "https://imnews.imbc.com/replay/2027/nwtoday/article/10004611_37012.html",
+   "published_at": "2027-01-01T06:55:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T07:33:00+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "신동빈·한성숙부터 임영웅·안유진까지…‘의기양양’ 양띠 인물열전",
+   "link": "https://www.mk.co.kr/article/12247588",
+   "published_at": "2027-01-01T06:54:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2027-01-01T07:33:00+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "양털 케이크부터 양키링까지 “해피 뉴 이어양”…유통가 휩쓴 양 신년...",
+   "link": "https://www.sedaily.com/article/20133158?ref=naver",
+   "published_at": "2027-01-01T06:46:00+09:00",
+   "queries": [
+    "스타벅스 굿즈",
+    "스타벅스 증정",
+    "컬래버 한정판",
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2027-01-01T07:33:00+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "포항 과메기, 겨울철 별미에서 900억원대 산업으로",
+   "link": "https://www.imaeil.com/page/view/2026122416542737865",
+   "published_at": "2027-01-01T06:32:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2027-01-01T07:33:00+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'붉은 양의 해' 떠올랐다…새해 시즌 음료·디저트 맛볼까",
+   "link": "https://view.asiae.co.kr/article/2026123109582721642",
+   "published_at": "2027-01-01T06:31:00+09:00",
+   "queries": [
+    "스타벅스 굿즈",
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2027-01-01T07:33:00+09:00",
+   "event_start": "2027-01-01",
+   "event_end": "2027-01-27"
+  },
   {
    "title": "에어팟 프로3 펌웨어 오류로 아이폰 저장공간 120GB 넘게 증발…애플 수...",
    "link": "https://www.wikitree.co.kr/articles/1188182",
