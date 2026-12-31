@@ -1,7 +1,84 @@
 {
- "updated_at": "2026-12-31T20:13:45+09:00",
- "count": 23355,
+ "updated_at": "2026-12-31T21:08:26+09:00",
+ "count": 23362,
  "articles": [
+  {
+   "title": "인기 폭발 AI 비서…넘어야 할 산 많네 [CEO 라운지]",
+   "link": "https://www.mk.co.kr/article/12242233",
+   "published_at": "2026-12-31T21:01:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-31T21:08:26+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "NCT 재현, 홀로 KSPO DOME 입성…3월 첫 단콘 개최",
+   "link": "https://news.jtbc.co.kr/article/NB12335781?influxDiv=NAVER",
+   "published_at": "2026-12-31T20:59:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2026-12-31T21:08:26+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "에스파 ‘레모네이드’, 콤플렉스 K팝 앨범 결산 2위…새해 유럽 9개 도...",
+   "link": "https://www.tvreport.co.kr/2309422",
+   "published_at": "2026-12-31T20:45:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-31T21:08:26+09:00",
+   "event_start": "2027-01-07",
+   "event_end": "2027-01-08"
+  },
+  {
+   "title": "네이버 AI ‘버드’, 자영업자 비서로 변신…대화만으로 매장 관리·매출...",
+   "link": "https://news-s.kr/view.html?id=L26123120354640d7",
+   "published_at": "2026-12-31T20:42:00+09:00",
+   "queries": [
+    "신메뉴 출시"
+   ],
+   "collected_at": "2026-12-31T21:08:26+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "‘데뷔 3주년’ ONE PACT(원팩트), 2026년 세계 22개 도시 누볐다!",
+   "link": "https://sports.khan.co.kr/article/202612312039003?pt=nv",
+   "published_at": "2026-12-31T20:40:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-31T21:08:26+09:00",
+   "event_start": "2026-09-20",
+   "event_end": null
+  },
+  {
+   "title": "내 차를 해외에서 멈춰 세운다면?…강대식, 자동차 국가안보법 발의",
+   "link": "http://www.breaknews.com/1266115",
+   "published_at": "2026-12-31T20:28:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2026-12-31T21:08:26+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'프로야구·K팝' 열기 담을 돔구장‥부산·인천 낙점",
+   "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/10004557_37004.html",
+   "published_at": "2026-12-31T20:26:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2026-12-31T21:08:26+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "명현관 해남군수, ‘AI·에너지’로 농어촌수도 기반 다지고 군민 살림...",
    "link": "https://www.geconomy.co.kr/news/article.html?no=327294",
