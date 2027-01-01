@@ -1,7 +1,129 @@
 {
- "updated_at": "2027-01-01T11:47:49+09:00",
- "count": 23559,
+ "updated_at": "2027-01-01T12:50:50+09:00",
+ "count": 23569,
  "articles": [
+  {
+   "title": "[출시 그후] 1000만개 팔린 삼양식품 ‘짜르르’…우지로 튀긴 짜장라면...",
+   "link": "https://www.thepowernews.co.kr/view.php?ud=202701011240401118de3f0aa1be_7",
+   "published_at": "2027-01-01T12:44:00+09:00",
+   "queries": [
+    "사전 예약 시작",
+    "할인 행사 시작"
+   ],
+   "collected_at": "2027-01-01T12:50:50+09:00",
+   "event_start": "2027-01-08",
+   "event_end": null
+  },
+  {
+   "title": "LG유플러스 'Simply. U+' 1주년…고객 9만명 사연 모였다",
+   "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=309968",
+   "published_at": "2027-01-01T12:40:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2027-01-01T12:50:50+09:00",
+   "event_start": "2026-12-31",
+   "event_end": null
+  },
+  {
+   "title": "'군인 가족' 에스파 윈터 새해 생일 맞아 순직·부상 군인에 2억원 기부",
+   "link": "https://www.insight.co.kr/news/588217",
+   "published_at": "2027-01-01T12:40:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T12:50:50+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "호주·영국·캐나다... 1월 1일에 가정폭력 신고 많은 이유",
+   "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003299005&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+   "published_at": "2027-01-01T12:12:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2027-01-01T12:50:50+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "에스파 윈터, 생일 맞아 2억 원 기부…군인·환자 지원",
+   "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634611",
+   "published_at": "2027-01-01T12:04:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T12:50:50+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "거창군, 군민들 ‘아림1004운동’ 성금 163만여원 기탁",
+   "link": "https://www.metroseoul.co.kr/article/20261231500317",
+   "published_at": "2027-01-01T12:02:00+09:00",
+   "queries": [
+    "연말 세일"
+   ],
+   "collected_at": "2027-01-01T12:50:50+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[르포] 한류 호기심 넘어 '일상소비'로…도쿄 핵심상권 꿰찬 K브랜드 [한...",
+   "link": "https://www.newsis.com/view/NISX20261216_0003910556",
+   "published_at": "2027-01-01T12:00:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2027-01-01T12:50:50+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "“‘붐팔라’, 여전히 뜨겁네”…르세라핌 퍼포먼스 필름 1억 뷰 돌파",
+   "link": "https://www.sportsseoul.com/news/read/1660065?ref=naver",
+   "published_at": "2027-01-01T11:58:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T12:50:50+09:00",
+   "event_start": "2026-11-13",
+   "event_end": null
+  },
+  {
+   "title": "데이식스 원필, 4년 연속 새해 역주행…역시 행운의 사나이[차트오피스...",
+   "link": "https://www.newsen.com/news_view.php?uid=202701011152320410",
+   "published_at": "2027-01-01T11:54:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T12:50:50+09:00",
+   "event_start": "2026-07-03",
+   "event_end": "2027-01-05"
+  },
+  {
+   "title": "고객 아이디어가 뮤지컬 공연으로…LGU+, 1170명 초청 행사",
+   "link": "https://www.ddaily.co.kr/page/view/2027010111505234149",
+   "published_at": "2027-01-01T11:53:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2027-01-01T12:50:50+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "AI가 피부 상태 읽고 맞춤형 립스틱 만든다… 국내 뷰티업계, CES서 기술...",
+   "link": "https://www.newscj.com/news/articleView.html?idxno=3462778",
+   "published_at": "2027-01-01T11:52:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2027-01-01T12:50:50+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "BMW X7 긴장할 디자인…벤츠 차세대 GLS의 파격 변신",
    "link": "https://thedrive.co.kr/news/newsview.php?ncode=1065580819589614",
@@ -1814,6 +1936,17 @@
     "쇼핑 축제"
    ],
    "collected_at": "2027-01-01T06:30:38+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[산업소식] 통합 대한항공, 새해 첫 입국편 승객 환영 행사",
+   "link": "http://www.4th.kr/news/articleView.html?idxno=2125336",
+   "published_at": "2027-01-01T06:00:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2027-01-01T12:50:50+09:00",
    "event_start": null,
    "event_end": null
   },
@@ -262239,29 +262372,6 @@
     "애플 신제품 공개 행사"
    ],
    "collected_at": "2026-12-11T17:54:26+09:00",
-   "event_start": null,
-   "event_end": null
-  },
-  {
-   "title": "엔씨 ‘아스오라’ 글로벌 첫 시험…스토리·전투 선보인다[오늘의 게임...",
-   "link": "https://www.sedaily.com/article/20097847?ref=naver",
-   "published_at": "2026-10-03T12:02:00+09:00",
-   "queries": [
-    "잔망루피 콜라보"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00",
-   "event_start": null,
-   "event_end": null
-  },
-  {
-   "title": "캐릭터 입은 K뷰티, 틈새 공략 나선다 [최기자의 화장품 털기]",
-   "link": "https://www.meconomynews.com/news/articleView.html?idxno=202212",
-   "published_at": "2026-10-03T12:02:00+09:00",
-   "queries": [
-    "올리브영 콜라보",
-    "화장품 콜라보 출시"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00",
    "event_start": null,
    "event_end": null
   }
