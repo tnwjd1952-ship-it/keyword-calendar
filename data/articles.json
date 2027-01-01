@@ -1,7 +1,62 @@
 {
- "updated_at": "2027-01-01T23:25:49+09:00",
- "count": 23639,
+ "updated_at": "2027-01-02T00:20:34+09:00",
+ "count": 23644,
  "articles": [
+  {
+   "title": "12월 주가 100% 이상 상승 25종목…보안·바이오 강세",
+   "link": "https://www.kjdaily.com/article.php?aid=1798816182696867276",
+   "published_at": "2027-01-02T00:10:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2027-01-02T00:20:34+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "이프아이, 팬이 추천한 챌린지 선보인다…1월 17일 미니 팬미팅",
+   "link": "https://www.tvreport.co.kr/2309493",
+   "published_at": "2027-01-02T00:01:00+09:00",
+   "queries": [
+    "팬미팅 예매"
+   ],
+   "collected_at": "2027-01-02T00:20:34+09:00",
+   "event_start": "2027-01-06",
+   "event_end": null
+  },
+  {
+   "title": "루시드, 5만 달러 미만 전기차로 승부수…2027년 반등 모색",
+   "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99582",
+   "published_at": "2027-01-02T00:00:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2027-01-02T00:20:34+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "엔하이픈, 1월 31일 서울서 팬미팅…신라면세점, 댓글 추첨으로 5명 초대",
+   "link": "https://www.tvreport.co.kr/2309495",
+   "published_at": "2027-01-02T00:00:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-02T00:20:34+09:00",
+   "event_start": "2027-01-06",
+   "event_end": "2027-01-07"
+  },
+  {
+   "title": "인천 문학경기장, 약 6200억원 규모 '복합돔' 최종 후보지 선정",
+   "link": "https://www.etnews.com/20270101000118",
+   "published_at": "2027-01-01T23:52:00+09:00",
+   "queries": [
+    "신제품 발표회"
+   ],
+   "collected_at": "2027-01-02T00:20:34+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "뉴나, 2027년 새해 첫 라이브 및 리프 커브 선런칭",
    "link": "https://sports.khan.co.kr/article/202701012245003?pt=nv",
