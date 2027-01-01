@@ -1,13 +1,465 @@
 {
- "updated_at": "2027-01-01T09:05:23+09:00",
- "count": 23492,
+ "updated_at": "2027-01-01T10:44:06+09:00",
+ "count": 23531,
  "articles": [
+  {
+   "title": "스트레이 키즈, 美 CNN 새해 전야 특집 방송으로 2026년 대미 장식 → 20...",
+   "link": "https://sports.khan.co.kr/article/202701011042003?pt=nv",
+   "published_at": "2027-01-01T10:43:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T10:44:06+09:00",
+   "event_start": "2027-01-01",
+   "event_end": null
+  },
+  {
+   "title": "아이브, '뱅뱅'부터 안유진 솔로까지 연말 무대 장악",
+   "link": "https://www.bntnews.co.kr/article/view/bnt202701010134",
+   "published_at": "2027-01-01T10:40:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T10:44:06+09:00",
+   "event_start": "2026-12-29",
+   "event_end": "2026-12-31"
+  },
+  {
+   "title": "BYD부터 지커까지…새해 더 거세질 중국차 파상공세",
+   "link": "https://www.mk.co.kr/article/12247651",
+   "published_at": "2027-01-01T10:38:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2027-01-01T10:44:06+09:00",
+   "event_start": "2026-12-23",
+   "event_end": null
+  },
+  {
+   "title": "스트레이 키즈, CNN 새해 특집 장식…2027년 3개 앨범 예고",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16315916",
+   "published_at": "2027-01-01T10:38:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T10:44:06+09:00",
+   "event_start": "2027-01-01",
+   "event_end": null
+  },
+  {
+   "title": "르세라핌 'BOOMPALA' 퍼포먼스, 유튜브 1억 뷰 돌파",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16315918",
+   "published_at": "2027-01-01T10:38:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T10:44:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "한국영화감독협회, \"제30회 춘사국제영화제\" 성료",
+   "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=413431",
+   "published_at": "2027-01-01T10:36:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2027-01-01T10:44:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[2027 반도체 전망] HBM에 쏠린 생산능력…AI칩 확산에 D램도 귀해진다",
+   "link": "https://thetracker.co.kr/View.aspx?No=4382145",
+   "published_at": "2027-01-01T10:34:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2027-01-01T10:44:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "LG유플러스, 고객 제안으로 마련한 브랜드 1주년 행사…1170명 초청",
+   "link": "https://www.ziksir.com/news/articleView.html?idxno=159286",
+   "published_at": "2027-01-01T10:32:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2027-01-01T10:44:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "에스파 윈터, 생일 맞아 통 큰 나눔…군인·환자 위해 2억 원 기부",
+   "link": "https://www.tenasia.co.kr/article/2027010148134",
+   "published_at": "2027-01-01T10:30:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T10:44:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자 세일페스타 삼세페 개막… 트레이더스 블랙원데이·삼성스토어...",
+   "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089598",
+   "published_at": "2027-01-01T10:26:00+09:00",
+   "queries": [
+    "사전 예약 시작",
+    "할인 행사 시작"
+   ],
+   "collected_at": "2027-01-01T10:44:06+09:00",
+   "event_start": "2027-02-01",
+   "event_end": "2027-02-15"
+  },
+  {
+   "title": "아이브, 연말 방송3사 음악방송 장식…2027년 투어 예고",
+   "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640571",
+   "published_at": "2027-01-01T10:18:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T10:44:06+09:00",
+   "event_start": "2027-01-29",
+   "event_end": null
+  },
+  {
+   "title": "아이브, '가요대제전' 뱅뱅 무대로 연말 장식",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16315901",
+   "published_at": "2027-01-01T10:18:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T10:44:06+09:00",
+   "event_start": "2026-12-29",
+   "event_end": "2026-12-31"
+  },
+  {
+   "title": "마마무·권은비·원위, 새해 인사…2027년에도 활발한 활동 예고",
+   "link": "https://www.tvreport.co.kr/2309442",
+   "published_at": "2027-01-01T10:15:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T10:44:06+09:00",
+   "event_start": "2027-01-06",
+   "event_end": null
+  },
+  {
+   "title": "“스마트폰 교체 계획 미뤄야겠네”…모바일 D램값 최대 21% 상승할 듯",
+   "link": "https://www.mk.co.kr/article/12247644",
+   "published_at": "2027-01-01T10:12:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2027-01-01T10:44:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "취향 좇는 팔로어가 고객...인플루언서와 손 잡은 유통업계",
+   "link": "https://www.hani.co.kr/arti/economy/consumer/1294629.html",
+   "published_at": "2027-01-01T10:12:00+09:00",
+   "queries": [
+    "블랙프라이데이"
+   ],
+   "collected_at": "2027-01-01T10:44:06+09:00",
+   "event_start": "2026-11-22",
+   "event_end": "2026-12-02"
+  },
+  {
+   "title": "[매장탐방] 크리스마스 특수보다 GTA 6·마법사의 밤?",
+   "link": "https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1786659",
+   "published_at": "2027-01-01T10:10:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개",
+    "협업 굿즈 출시",
+    "사전 예약 시작"
+   ],
+   "collected_at": "2027-01-01T10:44:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[전망] AI 확산과 반작용! 2027년 대한민국 패션시장을 관통할 패션 키워...",
+   "link": "http://www.fashionn.com/board/read_new.php?table=1004&number=63674",
+   "published_at": "2027-01-01T10:06:00+09:00",
+   "queries": [
+    "굿즈 오픈런",
+    "굿즈 품절 대란",
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2027-01-01T10:44:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "아이브 안유진·올데프 우찬, 'Only One'으로 특별한 호흡…연말 무대 피...",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=794148",
+   "published_at": "2027-01-01T10:06:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T10:44:06+09:00",
+   "event_start": "2026-12-29",
+   "event_end": "2026-12-31"
+  },
+  {
+   "title": "고객이 낸 아이디어로 연 LG유플러스 1주년 무대",
+   "link": "https://www.econovill.com/news/articleView.html?idxno=763129",
+   "published_at": "2027-01-01T10:02:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2027-01-01T10:44:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "새해 첫날부터 1500개 상품 할인…유통가가 노리는 ‘작심삼일’ 지갑",
+   "link": "https://www.segye.com/newsView/20270101503099?OutUrl=naver",
+   "published_at": "2027-01-01T10:02:00+09:00",
+   "queries": [
+    "연말 세일",
+    "할인 행사 시작"
+   ],
+   "collected_at": "2027-01-01T10:44:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[CES 미리보기] ③ 에이전틱·피지컬 AI 확산…반도체부터 TV까지 격전",
+   "link": "https://www.ddaily.co.kr/page/view/2026123014314791262",
+   "published_at": "2027-01-01T10:01:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2027-01-01T10:44:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"9900원 김 옆에 4000만원 위스키\"…극과 극 소비 풍경 [2026 트렌드워치...",
+   "link": "https://www.hankyung.com/article/202612302282i",
+   "published_at": "2027-01-01T10:01:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2027-01-01T10:44:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"한 잔에 담은 겨울 딸기\" 컴포즈커피, 시즌 메뉴 7종 출시",
+   "link": "https://www.newsis.com/view/NISX20261231_0003930837",
+   "published_at": "2027-01-01T10:01:00+09:00",
+   "queries": [
+    "신메뉴 출시",
+    "한정 메뉴 출시",
+    "커피 신메뉴"
+   ],
+   "collected_at": "2027-01-01T10:44:06+09:00",
+   "event_start": null,
+   "event_end": "2027-01-18"
+  },
+  {
+   "title": "피닉스다트, QWER과 함께 즐기는 다트…18개국서 참여형 이벤트 전개",
+   "link": "https://isplus.com/article/view/isp202612300092",
+   "published_at": "2027-01-01T10:00:00+09:00",
+   "queries": [
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2027-01-01T10:44:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "KB 페이(KB Pay) '리브메이트', 1월 1일 금요일 자 '오늘의 퀴즈' 정답은...",
+   "link": "http://www.bizwnews.com/news/articleView.html?idxno=157197",
+   "published_at": "2027-01-01T09:56:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2027-01-01T10:44:06+09:00",
+   "event_start": "2026-12-30",
+   "event_end": null
+  },
+  {
+   "title": "러블리즈 케이, 홍대서 단독 팬미팅 두 차례",
+   "link": "https://www.tvreport.co.kr/2309441",
+   "published_at": "2027-01-01T09:55:00+09:00",
+   "queries": [
+    "팬미팅 예매"
+   ],
+   "collected_at": "2027-01-01T10:44:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[미리보는 CES 2027] 韓기업, 피지컬 AI·로봇 총출동…가전 넘어 산업 현...",
+   "link": "https://www.theguru.co.kr/news/article.html?no=111786",
+   "published_at": "2027-01-01T09:48:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2027-01-01T10:44:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "LG유플러스, 고객 1년 사연 공모해 뮤지컬 시카고 초청 행사 개최",
+   "link": "https://www.lawissue.co.kr/view.php?ud=2027010108265019059817d053b9_12",
+   "published_at": "2027-01-01T09:48:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2027-01-01T10:44:06+09:00",
+   "event_start": "2026-12-31",
+   "event_end": null
+  },
+  {
+   "title": "[게임리뷰] 컴투스홀딩스 웰메이드 RPG '스타 세일러', 신규 경쟁 콘텐츠...",
+   "link": "https://www.theguru.co.kr/news/article.html?no=111784",
+   "published_at": "2027-01-01T09:46:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2027-01-01T10:44:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "임영웅·변우석도 '날삼재'…2027년 빛낼 양띠 스타들",
+   "link": "https://www.hankyung.com/article/2027010147567",
+   "published_at": "2027-01-01T09:44:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T10:44:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "LG유플러스, 고객과 함께한 'Simply. U+' 첫돌…1170명 초청해 특별 공연",
+   "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=94711",
+   "published_at": "2027-01-01T09:40:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2027-01-01T10:44:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "새해엔 살 빼고 돈 모으자…유통가가 1월마다 노리는 ‘결심 소비’",
+   "link": "https://www.segye.com/newsView/20270101503093?OutUrl=naver",
+   "published_at": "2027-01-01T09:32:00+09:00",
+   "queries": [
+    "연말 세일",
+    "할인 행사 시작"
+   ],
+   "collected_at": "2027-01-01T10:44:06+09:00",
+   "event_start": null,
+   "event_end": "2027-01-05"
+  },
+  {
+   "title": "애플마저 30% 인상 수용?…새해 스마트폰 가격 비상",
+   "link": "https://www.newsis.com/view/NISX20261231_0003930581",
+   "published_at": "2027-01-01T09:30:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2027-01-01T10:44:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "LG유플러스, 고객 아이디어로 만든 'Simply. U+' 1주년 행사",
+   "link": "https://www.itdaily.kr/news/articleView.html?idxno=244081",
+   "published_at": "2027-01-01T09:28:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2027-01-01T10:44:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "LG전자 베스트샵 불당대로점, 개점 20주년 할인행사…OLED TV부터 워시콤...",
+   "link": "http://www.e2news.com/news/articleView.html?idxno=337631",
+   "published_at": "2027-01-01T09:26:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2027-01-01T10:44:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "제로베이스원, 서울 공연 3회 매진시키더니…마카오 공연까지 추가",
+   "link": "https://www.tenasia.co.kr/article/2027010146894",
+   "published_at": "2027-01-01T09:16:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T10:44:06+09:00",
+   "event_start": "2027-01-20",
+   "event_end": "2027-01-21"
+  },
+  {
+   "title": "롯데백화점, 명동 본점서 새해 카운트다운 행사...5만여명 참여",
+   "link": "https://www.thepowernews.co.kr/view.php?ud=2027010109133145786cf2d78c68_7",
+   "published_at": "2027-01-01T09:16:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2027-01-01T10:44:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "르노코리아, 새해 첫 구매 혜택 공개⋯ 유류비 최대 200만원 지원",
+   "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603311",
+   "published_at": "2027-01-01T09:10:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2027-01-01T10:44:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[신년사] 김현수 하동군수, \"2027년, 민선 9기 설계·실행 첫해…힘차게...",
+   "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2510914",
+   "published_at": "2027-01-01T09:10:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2027-01-01T10:44:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "아우라, 인도 2만 관객과 연말 피날레",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16315842",
+   "published_at": "2027-01-01T09:08:00+09:00",
+   "queries": [
+    "페스티벌 라인업"
+   ],
+   "collected_at": "2027-01-01T10:44:06+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "단품 세일 저물고 구독 락인...삼성·LG전자, 새해 판촉 행사 변화",
    "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=278442",
    "published_at": "2027-01-01T09:06:00+09:00",
    "queries": [
-    "쇼핑 축제"
+    "쇼핑 축제",
+    "연말 세일"
    ],
    "collected_at": "2027-01-01T09:05:23+09:00",
    "event_start": "2027-02-18",
@@ -261492,17 +261944,6 @@
    "queries": [
     "올리브영 콜라보",
     "화장품 콜라보 출시"
-   ],
-   "collected_at": "2026-12-03T21:51:14+09:00",
-   "event_start": null,
-   "event_end": null
-  },
-  {
-   "title": "[취재일기] 빵을 뜯다가 책을 찾아봤다…종이가 독자를 만나는 새로운 ...",
-   "link": "https://www.sisajournal.com/news/articleView.html?idxno=388946",
-   "published_at": "2026-10-03T10:00:00+09:00",
-   "queries": [
-    "굿즈 품절 대란"
    ],
    "collected_at": "2026-12-03T21:51:14+09:00",
    "event_start": null,
