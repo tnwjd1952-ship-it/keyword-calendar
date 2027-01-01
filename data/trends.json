@@ -1,104 +1,104 @@
 {
- "checked_on": "2026-12-31",
+ "checked_on": "2027-01-01",
  "period": [
-  "2026-12-01",
-  "2026-12-30"
+  "2026-12-02",
+  "2026-12-31"
  ],
  "results": {
+  "세븐일레븐×헬로키티": {
+   "latest": 0.23,
+   "baseline": 0.34,
+   "ratio": 0.46
+  },
+  "LG생활건강": {
+   "latest": 1.15,
+   "baseline": 1.11,
+   "ratio": 1.04
+  },
+  "올리브영": {
+   "latest": 56.52,
+   "baseline": 52.07,
+   "ratio": 1.09
+  },
+  "아모레퍼시픽": {
+   "latest": 2.79,
+   "baseline": 4.01,
+   "ratio": 0.7
+  },
   "매진": {
    "latest": 0.04,
    "baseline": 0.03,
-   "ratio": 0.08
+   "ratio": 0.09
   },
-  "LG생활건강": {
-   "latest": 1.19,
-   "baseline": 1.12,
-   "ratio": 1.07
-  },
-  "올리브영": {
-   "latest": 47.55,
-   "baseline": 53.4,
-   "ratio": 0.89
-  },
-  "아모레퍼시픽": {
-   "latest": 3.01,
-   "baseline": 4.05,
-   "ratio": 0.74
-  },
-  "포켓몬": {
-   "latest": 2.21,
-   "baseline": 2.49,
-   "ratio": 0.89
+  "세븐일레븐×산리오": {
+   "latest": 0.01,
+   "baseline": 0.0,
+   "ratio": 0.02
   },
   "파리바게뜨×카카오프렌즈": {
    "latest": 0.0,
    "baseline": 0.0,
    "ratio": 0.0
   },
-  "삼성전자": {
-   "latest": 66.87,
-   "baseline": 57.77,
-   "ratio": 1.16
+  "bhc": {
+   "latest": 3.6,
+   "baseline": 1.95,
+   "ratio": 1.85
   },
-  "스타벅스×헬로키티": {
-   "latest": 0.11,
-   "baseline": 1.58,
-   "ratio": 0.07
+  "삼성전자": {
+   "latest": 61.52,
+   "baseline": 56.7,
+   "ratio": 1.08
   },
   "KFC×폼폼푸린": {
-   "latest": 0.32,
-   "baseline": 0.01,
-   "ratio": 0.64
+   "latest": 0.19,
+   "baseline": 0.02,
+   "ratio": 0.38
   },
   "FT아일랜드": {
-   "latest": 0.08,
-   "baseline": 0.08,
-   "ratio": 0.16
-  },
-  "bhc": {
-   "latest": 14.67,
-   "baseline": 16.39,
-   "ratio": 0.89
+   "latest": 1.36,
+   "baseline": 0.68,
+   "ratio": 1.99
   },
   "LG전자": {
-   "latest": 51.3,
-   "baseline": 43.94,
-   "ratio": 1.17
-  },
-  "메가커피": {
-   "latest": 48.79,
-   "baseline": 45.81,
-   "ratio": 1.07
-  },
-  "스타벅스": {
-   "latest": 43.52,
-   "baseline": 50.49,
-   "ratio": 0.86
-  },
-  "이마트": {
-   "latest": 54.24,
-   "baseline": 52.9,
+   "latest": 44.94,
+   "baseline": 43.69,
    "ratio": 1.03
   },
+  "스타벅스": {
+   "latest": 55.8,
+   "baseline": 49.21,
+   "ratio": 1.13
+  },
+  "밀리언셀러": {
+   "latest": 0.0,
+   "baseline": 0.01,
+   "ratio": 0.0
+  },
+  "이마트": {
+   "latest": 94.58,
+   "baseline": 53.18,
+   "ratio": 1.78
+  },
   "맥도날드": {
-   "latest": 17.88,
-   "baseline": 23.71,
-   "ratio": 0.75
+   "latest": 17.31,
+   "baseline": 23.86,
+   "ratio": 0.73
   },
   "맘스터치": {
-   "latest": 19.65,
-   "baseline": 14.77,
-   "ratio": 1.33
+   "latest": 17.32,
+   "baseline": 15.11,
+   "ratio": 1.15
   },
   "김용빈": {
-   "latest": 4.61,
-   "baseline": 5.27,
-   "ratio": 0.87
+   "latest": 5.45,
+   "baseline": 5.29,
+   "ratio": 1.03
   },
   "KFC×산리오": {
-   "latest": 0.03,
+   "latest": 0.01,
    "baseline": 0.0,
-   "ratio": 0.05
+   "ratio": 0.03
   },
   "삼성전자×아이폰": {
    "latest": 0.0,
@@ -106,29 +106,29 @@
    "ratio": 0.0
   },
   "이마트24": {
-   "latest": 12.72,
-   "baseline": 12.56,
-   "ratio": 1.01
+   "latest": 13.38,
+   "baseline": 12.48,
+   "ratio": 1.07
   },
-  "세븐일레븐": {
-   "latest": 23.93,
-   "baseline": 29.33,
-   "ratio": 0.82
+  "재현": {
+   "latest": 2.16,
+   "baseline": 1.67,
+   "ratio": 1.29
   },
   "롯데백화점": {
-   "latest": 62.66,
-   "baseline": 65.52,
-   "ratio": 0.96
+   "latest": 98.96,
+   "baseline": 65.59,
+   "ratio": 1.51
   },
   "아이소이": {
-   "latest": 3.07,
-   "baseline": 2.05,
-   "ratio": 1.49
+   "latest": 2.85,
+   "baseline": 2.06,
+   "ratio": 1.38
   },
-  "페스티벌": {
-   "latest": 1.06,
-   "baseline": 0.88,
-   "ratio": 1.2
+  "신세계": {
+   "latest": 34.25,
+   "baseline": 31.25,
+   "ratio": 1.1
   }
  }
 }

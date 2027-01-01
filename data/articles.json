@@ -1,7 +1,378 @@
 {
- "updated_at": "2027-01-01T08:29:28+09:00",
- "count": 23459,
+ "updated_at": "2027-01-01T09:05:23+09:00",
+ "count": 23492,
  "articles": [
+  {
+   "title": "단품 세일 저물고 구독 락인...삼성·LG전자, 새해 판촉 행사 변화",
+   "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=278442",
+   "published_at": "2027-01-01T09:06:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2027-01-01T09:05:23+09:00",
+   "event_start": "2027-02-18",
+   "event_end": null
+  },
+  {
+   "title": "갤럭시코퍼레이션, 2027년 피지컬 AI 비전 제시… “로봇의 혼 만드는 기...",
+   "link": "https://www.seoul.co.kr/news/economy/2026/12/31/20261231500074?wlog_tag3=naver",
+   "published_at": "2027-01-01T09:02:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T09:05:23+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성스토어 모바일, 전국 트레이더스 20개점 동시 개점",
+   "link": "https://www.segye.com/newsView/20261230513888?OutUrl=naver",
+   "published_at": "2027-01-01T09:02:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2027-01-01T09:05:23+09:00",
+   "event_start": "2027-01-01",
+   "event_end": null
+  },
+  {
+   "title": "삼성스토어 모바일, 트레이더스 20개점 동시 오픈…프로모션 진행",
+   "link": "https://www.sentv.co.kr/article/view/sentv202612310029",
+   "published_at": "2027-01-01T09:02:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2027-01-01T09:05:23+09:00",
+   "event_start": "2027-01-01",
+   "event_end": null
+  },
+  {
+   "title": "리솔, ‘데이저’ 새해 첫 할인 행사…최대 48% 할인",
+   "link": "https://www.sentv.co.kr/article/view/sentv202612290101",
+   "published_at": "2027-01-01T09:02:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2027-01-01T09:05:23+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "“조 단위 신규 투자 필요 없다고?”…‘플립’으로 OLED 판 뒤집는다 [...",
+   "link": "https://biz.heraldcorp.com/article/10985647?ref=naver",
+   "published_at": "2027-01-01T09:01:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2027-01-01T09:05:23+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "피자 포장 40% 할인, 치킨 1+1…새해 외식 ‘맛있는 할인’ 쏟아진다",
+   "link": "https://www.mk.co.kr/article/12247623",
+   "published_at": "2027-01-01T09:01:00+09:00",
+   "queries": [
+    "신메뉴 출시",
+    "버거 신메뉴",
+    "커피 신메뉴"
+   ],
+   "collected_at": "2027-01-01T09:05:23+09:00",
+   "event_start": "2027-01-05",
+   "event_end": "2027-02-15"
+  },
+  {
+   "title": "갤럭시코퍼레이션, ‘소울웨어’로 로봇에 개성 입힌다… 글로벌 20개 도...",
+   "link": "https://economist.co.kr/article/view/ecn202612310017",
+   "published_at": "2027-01-01T09:01:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T09:05:23+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "갤럭시코퍼레이션, 2027년 피지컬 AI 사업·글로벌 로봇 공연 확대",
+   "link": "https://biz.heraldcorp.com/article/10985206?ref=naver",
+   "published_at": "2027-01-01T09:01:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T09:05:23+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성스토어 모바일, 2027년 1월 1일 전국 트레이더스 20개점 동시 오픈",
+   "link": "https://biz.heraldcorp.com/article/10984958?ref=naver",
+   "published_at": "2027-01-01T09:01:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2027-01-01T09:05:23+09:00",
+   "event_start": "2027-01-01",
+   "event_end": null
+  },
+  {
+   "title": "메노킨 30초 버블팩, 올리브영 '해리포터 콜라보 에디션'으로 새해 공략...",
+   "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065575128198505",
+   "published_at": "2027-01-01T09:00:00+09:00",
+   "queries": [
+    "올리브영 콜라보",
+    "콜라보 출시",
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2027-01-01T09:05:23+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "그라펜, 자연스러운 발색부터 촉촉한 립 케어까지...'트리플립 PRO' 해리...",
+   "link": "https://www.thebigdata.co.kr/view.php?ud=20261231133332390937600e7ec7_23",
+   "published_at": "2027-01-01T09:00:00+09:00",
+   "queries": [
+    "올리브영 콜라보",
+    "콜라보 출시"
+   ],
+   "collected_at": "2027-01-01T09:05:23+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "크런틴, 베이커리형 단백질바 'NO밀가루 휘낭시에바' 2종 출시",
+   "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065584189946371",
+   "published_at": "2027-01-01T09:00:00+09:00",
+   "queries": [
+    "올리브영 콜라보",
+    "콜라보 출시"
+   ],
+   "collected_at": "2027-01-01T09:05:23+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[인벤캘린더] '무한대'와 '스트레인저 댄 헤븐'이 같은 날! 1월 기대작 ...",
+   "link": "https://www.inven.co.kr/webzine/news/?news=325061",
+   "published_at": "2027-01-01T09:00:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개",
+    "페스티벌 라인업"
+   ],
+   "collected_at": "2027-01-01T09:05:23+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "맞춤형 립 제조·피부 노화 30초 진단…K-뷰티, CES 2027 출격",
+   "link": "https://www.sentv.co.kr/article/view/sentv202701010007",
+   "published_at": "2027-01-01T09:00:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2027-01-01T09:05:23+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "해돋이부터 도심 나들이까지…새해 연휴 투썸플레이스에서 보낼까",
+   "link": "https://www.newsis.com/view/NISX20261231_0003930731",
+   "published_at": "2027-01-01T09:00:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2027-01-01T09:05:23+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "LG유플러스, 'Simply. U+' 출범 1주년…고객 초청 행사 개최",
+   "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726836",
+   "published_at": "2027-01-01T09:00:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2027-01-01T09:05:23+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "LG유플러스, '심플리 유플러스' 1주년…고객 소통 강화",
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900450",
+   "published_at": "2027-01-01T09:00:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2027-01-01T09:05:23+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성전자, 트레이더스 20개점에 ‘삼성스토어 모바일’ 개점… 삼세페·...",
+   "link": "https://www.fnnews.com/news/202612310931584368",
+   "published_at": "2027-01-01T09:00:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2027-01-01T09:05:23+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "새해 카운트다운에 명동 5만명 운집...롯데百 '롯데타운 라이트' 진행",
+   "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=278555",
+   "published_at": "2027-01-01T09:00:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2027-01-01T09:05:23+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "LG베스트샵 불당대로점, 20주년 고객 감사 이벤트 진행 \"가전 상담받고...",
+   "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=57975",
+   "published_at": "2027-01-01T08:58:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2027-01-01T09:05:23+09:00",
+   "event_start": "2027-01-01",
+   "event_end": null
+  },
+  {
+   "title": "LG전자 베스트샵 이천본점, 1월 '리뉴얼 GRAND OPEN' 가전 행사 돌입",
+   "link": "https://www.globalepic.co.kr/view.php?ud=20261231093949427937600e7ec7_29",
+   "published_at": "2027-01-01T08:56:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2027-01-01T09:05:23+09:00",
+   "event_start": "2027-01-01",
+   "event_end": "2027-01-21"
+  },
+  {
+   "title": "운전석도 핸들도 없다… 안양 자율주행 셔틀 ‘주야로’ 타보니",
+   "link": "https://www.kyeongin.com/article/1778077",
+   "published_at": "2027-01-01T08:54:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2027-01-01T09:05:23+09:00",
+   "event_start": "2027-01-23",
+   "event_end": null
+  },
+  {
+   "title": "아이폰 3분의 1 위험 노출 우려…사회관계망 공개 뒤 433회 고쳐진 공격...",
+   "link": "https://www.g-enews.com/view.php?ud=202701010755363505fda4f5ab74_1",
+   "published_at": "2027-01-01T08:52:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2027-01-01T09:05:23+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "보이넥스트도어, 4연속 밀리언셀링 이어 월드투어",
+   "link": "https://www.bntnews.co.kr/article/view/bnt202701010104",
+   "published_at": "2027-01-01T08:50:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T09:05:23+09:00",
+   "event_start": "2027-01-08",
+   "event_end": "2027-01-10"
+  },
+  {
+   "title": "올해 더 빵빵해진 대전 빵 축제… 지역 대표 축제 도약",
+   "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2324386",
+   "published_at": "2027-01-01T08:49:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2027-01-01T09:05:23+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[기업이 만드는 미래 下] 일자리 늘리고 협력사와 나누고…동반 성장의...",
+   "link": "https://www.banronbodo.com/news/articleView.html?idxno=33635",
+   "published_at": "2027-01-01T08:48:00+09:00",
+   "queries": [
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2027-01-01T09:05:23+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "서울윈터페스티벌 누적 관람객, 1000만명 넘어섰다…2년 연속",
+   "link": "https://biz.heraldcorp.com/article/10985466?ref=naver",
+   "published_at": "2027-01-01T08:46:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2027-01-01T09:05:23+09:00",
+   "event_start": null,
+   "event_end": "2026-12-29"
+  },
+  {
+   "title": "보이넥스트도어, 가요대제전 장식…월드 투어로 2027 잇는다",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16315831",
+   "published_at": "2027-01-01T08:40:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T09:05:23+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'창억떡·포켓몬·김햄찌'에 인파…백화점 흥행 카드 된 팝업",
+   "link": "https://www.yna.co.kr/view/AKR20261231148100030?input=1195m",
+   "published_at": "2027-01-01T08:37:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "사전 예약 시작"
+   ],
+   "collected_at": "2027-01-01T09:05:23+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "보이넥스트도어, 韓日 연말 무대 섭렵…새해 첫 월드투어·스타디움 입...",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=794116",
+   "published_at": "2027-01-01T08:36:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T09:05:23+09:00",
+   "event_start": "2027-01-08",
+   "event_end": "2027-01-10"
+  },
+  {
+   "title": "中 선전, 6000위안 넘는 스마트폰만 지원…삼성 갤럭시 할인 셈법 바뀐...",
+   "link": "https://www.g-enews.com/view.php?ud=202612311757184847fbbec65dfb_1",
+   "published_at": "2027-01-01T08:32:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2027-01-01T09:05:23+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "맞춤형 립 제조·피부 노화 30초 진단…K-뷰티, 2027 CES 출격",
+   "link": "https://www.yna.co.kr/view/AKR20270101017800030?input=1195m",
+   "published_at": "2027-01-01T08:30:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2027-01-01T09:05:23+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "'대충격' 월드컵 16강 확정 경기장 사라진다…스포츠·공연 복합형 돔구...",
    "link": "https://www.xportsnews.com/article/2234326",
