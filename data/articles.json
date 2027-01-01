@@ -1,7 +1,100 @@
 {
- "updated_at": "2027-01-02T06:08:16+09:00",
- "count": 23668,
+ "updated_at": "2027-01-02T07:03:09+09:00",
+ "count": 23676,
  "articles": [
+  {
+   "title": "AI에 넘어가는 소비 주도권, 유통업 성공방정식 바뀐다",
+   "link": "https://dealsite.co.kr/articles/175616",
+   "published_at": "2027-01-02T07:02:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "화장품 신제품 출시",
+    "할인 행사 시작"
+   ],
+   "collected_at": "2027-01-02T07:03:09+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "AI가 알아서 집안일 척척…삼성·LG전자가 그리는 AI홈은?[CES 프리뷰③]",
+   "link": "https://www.newsis.com/view/NISX20261231_0003931405",
+   "published_at": "2027-01-02T07:00:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2027-01-02T07:03:09+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "이게 싹 다 1000원이라니… 다이소 선정, 극강의 가성비템 BEST 5",
+   "link": "https://www.wikitree.co.kr/articles/1188080",
+   "published_at": "2027-01-02T07:00:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2027-01-02T07:03:09+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "한겨울 반팔 입고 얼음물 풍덩…강원 겨울축제 릴레이 개막",
+   "link": "https://www.joongang.co.kr/article/25492788",
+   "published_at": "2027-01-02T07:00:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2027-01-02T07:03:09+09:00",
+   "event_start": "2027-01-29",
+   "event_end": "2027-02-09"
+  },
+  {
+   "title": "\"밀크티도 이제 가볍게 마신다\"...공차코리아, 티 업계 저당 트렌드 선...",
+   "link": "https://www.newswhoplus.com/news/articleView.html?idxno=78534",
+   "published_at": "2027-01-02T07:00:00+09:00",
+   "queries": [
+    "신메뉴 출시",
+    "한정 메뉴 출시",
+    "커피 신메뉴"
+   ],
+   "collected_at": "2027-01-02T07:03:09+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "올림픽 없지만…충청 U대회·여자월드컵·아시안컵으로 뜨거울 정미년",
+   "link": "https://www.news1.kr/sports/general-sport/6405025",
+   "published_at": "2027-01-02T06:55:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2027-01-02T07:03:09+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "테니스는 관중석에서, 자전거는 도로에서…호주 브리즈번 여행법",
+   "link": "https://www.news1.kr/industry/hotel-tourism/6402461",
+   "published_at": "2027-01-02T06:50:00+09:00",
+   "queries": [
+    "페스티벌 라인업"
+   ],
+   "collected_at": "2027-01-02T07:03:09+09:00",
+   "event_start": "2027-03-17",
+   "event_end": null
+  },
+  {
+   "title": "매크로는 안 되고 AI 비서는 된다?…공연 예매의 새로운 변수 [이수진의...",
+   "link": "https://isplus.com/article/view/isp202612300079",
+   "published_at": "2027-01-02T06:20:00+09:00",
+   "queries": [
+    "콘서트 티켓팅"
+   ],
+   "collected_at": "2027-01-02T07:03:09+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "‘따이궁’ 떠나고 인디 뷰티 뜬다…면세점 지고 올리브영 독주",
    "link": "https://www.newstopkorea.com/ko-kr/articles/50066",
