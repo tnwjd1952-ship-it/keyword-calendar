@@ -1,7 +1,29 @@
 {
- "updated_at": "2027-01-01T22:29:46+09:00",
- "count": 23637,
+ "updated_at": "2027-01-01T23:25:49+09:00",
+ "count": 23639,
  "articles": [
+  {
+   "title": "뉴나, 2027년 새해 첫 라이브 및 리프 커브 선런칭",
+   "link": "https://sports.khan.co.kr/article/202701012245003?pt=nv",
+   "published_at": "2027-01-01T22:46:00+09:00",
+   "queries": [
+    "올리브영 단독 출시"
+   ],
+   "collected_at": "2027-01-01T23:25:49+09:00",
+   "event_start": "2027-01-27",
+   "event_end": null
+  },
+  {
+   "title": "이태성, 류효영과 방송 밖에서도 핑크빛⋯개인전까지 함께 '훈훈'",
+   "link": "https://www.etoday.co.kr/news/view/2667588",
+   "published_at": "2027-01-01T22:44:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2027-01-01T23:25:49+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "AI 녹음기 '플라우드', 클라우드 저장소 외부 무단접근 사고…사용자 파...",
    "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=83580",
