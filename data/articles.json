@@ -1,7 +1,95 @@
 {
- "updated_at": "2027-01-01T14:52:23+09:00",
- "count": 23590,
+ "updated_at": "2027-01-01T15:59:42+09:00",
+ "count": 23598,
  "articles": [
+  {
+   "title": "[중국 경제·통상 데일리 뉴스 브리핑] 한국무역신문 2027년 1월 1일",
+   "link": "https://weeklytrade.co.kr/news/view.html?section=1&category=136&item=&no=102992",
+   "published_at": "2027-01-01T15:56:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2027-01-01T15:59:42+09:00",
+   "event_start": "2026-12-31",
+   "event_end": null
+  },
+  {
+   "title": "BTS 오고 ‘음반 1억 장’ 회복… 2027년 K팝 팬덤, 다음 과제는?",
+   "link": "https://sports.khan.co.kr/article/202701011528003?pt=nv",
+   "published_at": "2027-01-01T15:30:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T15:59:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "송가인, 검은 드레스 입고 새해 인사 사진 3장 공개…팬들 향한 따스한...",
+   "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000102167",
+   "published_at": "2027-01-01T15:24:00+09:00",
+   "queries": [
+    "팬미팅 예매"
+   ],
+   "collected_at": "2027-01-01T15:59:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "스트레이 키즈, 美 CNN 새해 전야 특집 출연…올해 음반 3장 예고",
+   "link": "https://www.newsis.com/view/NISX20270101_0003932337",
+   "published_at": "2027-01-01T15:15:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T15:59:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "아이브, ‘MBC 가요대제전’서 서부극 무대..안유진은 보아 커버",
+   "link": "http://www.breaknews.com/1266278",
+   "published_at": "2027-01-01T15:12:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T15:59:42+09:00",
+   "event_start": "2026-12-29",
+   "event_end": "2026-12-31"
+  },
+  {
+   "title": "르세라핌, ‘BOOMPALA’ 퍼포먼스 필름 1억뷰 돌파..연말연시 역주행",
+   "link": "http://www.breaknews.com/1266283",
+   "published_at": "2027-01-01T15:12:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T15:59:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "스트레이 키즈, 美 CNN 새해 전야 특집 출연..올해 앨범 3장 예고",
+   "link": "http://www.breaknews.com/1266281",
+   "published_at": "2027-01-01T15:12:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T15:59:42+09:00",
+   "event_start": "2027-01-01",
+   "event_end": null
+  },
+  {
+   "title": "안방선 中 전기차 공세 밖에선 美 관세 압박…韓 완성차 '이중고'",
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900481",
+   "published_at": "2027-01-01T15:00:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2027-01-01T15:59:42+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "침대 3개에 샤워실까지…노부부가 주문한 1억 원대 멋진 캠핑카",
    "link": "https://www.thedrive.co.kr/news/newsview.php?ncode=1065589224327499",
