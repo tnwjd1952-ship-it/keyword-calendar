@@ -1,7 +1,154 @@
 {
- "updated_at": "2027-01-01T15:59:42+09:00",
- "count": 23598,
+ "updated_at": "2027-01-01T17:13:17+09:00",
+ "count": 23611,
  "articles": [
+  {
+   "title": "검색의 종말…숏폼이 유혹하고 AI가 결제한다",
+   "link": "https://www.hankyung.com/article/2027010151771",
+   "published_at": "2027-01-01T17:14:00+09:00",
+   "queries": [
+    "할인 행사 시작"
+   ],
+   "collected_at": "2027-01-01T17:13:17+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"어설프고 엉뚱해야 뜬다\"…유통가 휩쓰는 토종 캐릭터",
+   "link": "https://www.hankyung.com/article/2027010151751",
+   "published_at": "2027-01-01T17:13:00+09:00",
+   "queries": [
+    "올리브영 단독 출시"
+   ],
+   "collected_at": "2027-01-01T17:13:17+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "젠레스 존 제로 3.5, 폴리크롬 66억 푼다…작년 40억 이벤트보다 커졌다",
+   "link": "https://www.wikitree.co.kr/articles/1188299",
+   "published_at": "2027-01-01T17:06:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2027-01-01T17:13:17+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "\"TV사업 위기 돌파구는 게이밍 모니터\"",
+   "link": "https://www.mk.co.kr/article/12247773",
+   "published_at": "2027-01-01T16:55:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2027-01-01T17:13:17+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "아이브 리즈, 제주 기름유출 성금",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316026",
+   "published_at": "2027-01-01T16:54:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T17:13:17+09:00",
+   "event_start": "2026-07-03",
+   "event_end": "2026-12-31"
+  },
+  {
+   "title": "아우라, 2만 인도 관객 홀린 특급 무대..페스티벌 헤드라이너",
+   "link": "http://www.osen.co.kr/article/G1112931057",
+   "published_at": "2027-01-01T16:46:00+09:00",
+   "queries": [
+    "페스티벌 라인업"
+   ],
+   "collected_at": "2027-01-01T17:13:17+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "아이폰마저 해킹 위험…바로 업데이트하세요",
+   "link": "https://www.mk.co.kr/article/12247757",
+   "published_at": "2027-01-01T16:41:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2027-01-01T17:13:17+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "삼성 갤럭시S27, 2월 출격 유력…달라지는 핵심 기능은?",
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900492",
+   "published_at": "2027-01-01T16:32:00+09:00",
+   "queries": [
+    "갤럭시 언팩",
+    "아이폰 공개",
+    "언팩 개최"
+   ],
+   "collected_at": "2027-01-01T17:13:17+09:00",
+   "event_start": "2027-02-17",
+   "event_end": null
+  },
+  {
+   "title": "\"신년 소비 잡아라\"···유통가, 2027 마케팅 승부수는?",
+   "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2510964",
+   "published_at": "2027-01-01T16:20:00+09:00",
+   "queries": [
+    "연말 세일"
+   ],
+   "collected_at": "2027-01-01T17:13:17+09:00",
+   "event_start": "2027-01-02",
+   "event_end": "2027-01-17"
+  },
+  {
+   "title": "손빈아, TOP7 활동 마무리하고 원소속사로...2027년 솔로 행보 시작",
+   "link": "https://www.nc.press/news/articleView.html?idxno=634395",
+   "published_at": "2027-01-01T16:18:00+09:00",
+   "queries": [
+    "팬미팅 예매"
+   ],
+   "collected_at": "2027-01-01T17:13:17+09:00",
+   "event_start": "2026-12-13",
+   "event_end": null
+  },
+  {
+   "title": "방탄소년단부터 OWIS까지…영상·손글씨·전광판으로 전한 새해 인사",
+   "link": "https://www.nc.press/news/articleView.html?idxno=634394",
+   "published_at": "2027-01-01T16:12:00+09:00",
+   "queries": [
+    "월드투어 서울 공연",
+    "페스티벌 라인업"
+   ],
+   "collected_at": "2027-01-01T17:13:17+09:00",
+   "event_start": "2027-01-02",
+   "event_end": "2027-01-03"
+  },
+  {
+   "title": "패션계가 기다리는 2027년 결정적 순간들",
+   "link": "https://www.vogue.co.kr/2027/01/01/%ed%8c%a8%ec%85%98%ea%b3%84%ea%b0%80-%ea%b8%b0%eb%8b%a4%eb%a6%ac%eb%8a%94-2027%eb%85%84-%ea%b2%b0%ec%a0%95%ec%a0%81-%ec%88%9c%ea%b0%84%eb%93%a4/?utm_source=naver&utm_medium=partnership",
+   "published_at": "2027-01-01T16:02:00+09:00",
+   "queries": [
+    "페스티벌 라인업"
+   ],
+   "collected_at": "2027-01-01T17:13:17+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "4000만원대 전기차 내놓더니 '불티'…1위 쏘렌토마저 제쳤다 [최수진의...",
+   "link": "https://www.hankyung.com/article/202612313740g",
+   "published_at": "2027-01-01T16:01:00+09:00",
+   "queries": [
+    "연말 세일"
+   ],
+   "collected_at": "2027-01-01T17:13:17+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "[중국 경제·통상 데일리 뉴스 브리핑] 한국무역신문 2027년 1월 1일",
    "link": "https://weeklytrade.co.kr/news/view.html?section=1&category=136&item=&no=102992",
