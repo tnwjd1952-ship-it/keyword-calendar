@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T20:16:30+09:00",
+ "updated_at": "2027-01-01T21:09:53+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -35,17 +35,17 @@
   },
   {
    "rank": 4,
-   "keyword": "매진 전석 매진",
-   "change": "same",
+   "keyword": "매진 제로베이스원 매진",
+   "change": "new",
    "diff": 0,
    "articles": 12,
    "link": "https://www.bntnews.co.kr/article/view/bnt202612250090",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20%EC%A0%84%EC%84%9D%20%EB%A7%A4%EC%A7%84"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20%EC%A0%9C%EB%A1%9C%EB%B2%A0%EC%9D%B4%EC%8A%A4%EC%9B%90%20%EB%A7%A4%EC%A7%84"
   },
   {
    "rank": 5,
    "keyword": "페스티벌 페스티벌 뮤직",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 11,
    "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045399",
@@ -63,7 +63,7 @@
   {
    "rank": 7,
    "keyword": "컴포즈커피 생딸기 겨울",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 8,
    "link": "http://www.beyondpost.co.kr/view.php?ud=20261231085357892546a9e4dd7f_30",
@@ -72,40 +72,40 @@
   {
    "rank": 8,
    "keyword": "삼성전자 오디세이 게이밍 모니터",
-   "change": "down",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 7,
    "link": "https://www.news1.kr/photos/8286461",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EC%98%A4%EB%94%94%EC%84%B8%EC%9D%B4%20%EA%B2%8C%EC%9D%B4%EB%B0%8D%20%EB%AA%A8%EB%8B%88%ED%84%B0"
   },
   {
    "rank": 9,
-   "keyword": "데뷔 FT아일랜드 데뷔",
+   "keyword": "데뷔 데뷔 매진",
    "change": "new",
    "diff": 0,
    "articles": 7,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16313608",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%8D%B0%EB%B7%94%20FT%EC%95%84%EC%9D%BC%EB%9E%9C%EB%93%9C%20%EB%8D%B0%EB%B7%94"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%8D%B0%EB%B7%94%20%EB%8D%B0%EB%B7%94%20%EB%A7%A4%EC%A7%84"
   },
   {
    "rank": 10,
-   "keyword": "서울윈터페스티벌 서울윈터페스티벌 누적",
-   "change": "same",
+   "keyword": "서울윈터페스티벌 서울윈터페스티벌 관람객",
+   "change": "new",
    "diff": 0,
    "articles": 7,
    "link": "https://www.news1.kr/local/moi/6403958",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%9C%EC%9A%B8%EC%9C%88%ED%84%B0%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20%EC%84%9C%EC%9A%B8%EC%9C%88%ED%84%B0%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20%EB%88%84%EC%A0%81"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%9C%EC%9A%B8%EC%9C%88%ED%84%B0%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20%EC%84%9C%EC%9A%B8%EC%9C%88%ED%84%B0%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20%EA%B4%80%EB%9E%8C%EA%B0%9D"
   }
  ],
  "events": [
   {
-   "id": "cfd6b1385e",
-   "brand": "아이유",
+   "id": "5aa5e26c00",
+   "brand": "크러쉬",
    "ip": null,
    "round": 1,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아이유] 크러쉬, 아이유 6집 작곡·연말 콘서트",
+   "title": "[크러쉬] 아이유 6집 작곡·연말 콘서트",
    "date": "2026-12-25",
    "end": "2026-12-27",
    "first_seen": "2026-12-22",
@@ -142,13 +142,13 @@
    "important": false
   },
   {
-   "id": "b02dd04a84",
-   "brand": "크리스마스",
+   "id": "60d25c53fc",
+   "brand": "양준일",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[크리스마스] 콘서트 예고한 양준일, 팬들과 특별한…",
+   "title": "[양준일] 크리스마스 콘서트 예고한 양준일, 팬들과 특별한…",
    "date": "2026-12-25",
    "end": null,
    "first_seen": "2026-11-17",
@@ -237,13 +237,13 @@
    "important": false
   },
   {
-   "id": "317ba64d3c",
-   "brand": "음악중심",
+   "id": "465b2b9728",
+   "brand": "JAPAN",
    "ip": null,
    "round": 1,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[음악중심] 2027 쇼! 음악중심 in JAPAN",
+   "title": "[JAPAN] 2027 쇼! 음악중심 in JAPAN",
    "date": "2026-12-26",
    "end": null,
    "first_seen": "2026-12-26",
@@ -341,13 +341,13 @@
    "important": true
   },
   {
-   "id": "85a1120eec",
-   "brand": "그랜드",
+   "id": "db71c1f1c1",
+   "brand": "페스티벌",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[그랜드] 코리아 그랜드 페스티벌 매출 9.2조원…전년比…",
+   "title": "[페스티벌] 코리아 그랜드 페스티벌 매출 9.2조원…전년比…",
    "date": "2026-12-27",
    "end": null,
    "first_seen": "2026-12-27",
@@ -765,6 +765,59 @@
    "important": true
   },
   {
+   "id": "f85af2069c",
+   "brand": "매진",
+   "ip": null,
+   "round": 2,
+   "group": "공연",
+   "category": "공연·티켓",
+   "title": "[매진] 변우석, 서울 앙코르 팬미팅도 전석 매진…강력한…",
+   "date": "2026-12-30",
+   "end": null,
+   "first_seen": "2026-11-13",
+   "last_seen": "2026-12-08",
+   "limited": "상시",
+   "has_date": true,
+   "article_count": 5,
+   "link": "https://enter.etoday.co.kr/news/view/305164",
+   "articles": [
+    {
+     "title": "변우석, 서울 앙코르 팬미팅도 전석 매진…강력한 티켓 파워",
+     "link": "https://www.news1.kr/entertain/celebrity-topic/6379529"
+    },
+    {
+     "title": "변우석 ‘2026 MBC 연기대상’ 불참→시상식 당일 개최 팬미팅 전석 매진",
+     "link": "https://www.newsen.com/news_view.php?uid=202612081105250310"
+    },
+    {
+     "title": "변우석, 서울 앙코르 팬미팅 전석 매진…시제석까지 '완판'",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=788087"
+    },
+    {
+     "title": "DAY6, 연말 360도 콘서트 ‘The Present' 전석 매진 [공식]",
+     "link": "http://www.osen.co.kr/article/G1112913320"
+    },
+    {
+     "title": "성시경, 연말 콘서트 ‘성시경’ 전석 매진 \"티켓 파워\"",
+     "link": "https://enter.etoday.co.kr/news/view/305164"
+    }
+   ],
+   "verified": true,
+   "collab": false,
+   "label_ok": true,
+   "recent_articles": 0,
+   "signal": 50,
+   "spread": true,
+   "score": 96,
+   "reasons": [
+    "확산",
+    "일정 확정",
+    "기사 5건",
+    "후속 차수"
+   ],
+   "important": false
+  },
+  {
    "id": "3c75fee565",
    "brand": "전석",
    "ip": null,
@@ -814,65 +867,6 @@
     "일정 확정",
     "기사 8건"
    ],
-   "important": false
-  },
-  {
-   "id": "9e2aa10f63",
-   "brand": "LG생활건강",
-   "ip": null,
-   "round": null,
-   "group": "출시",
-   "category": "뷰티",
-   "title": "[LG생활건강] 닥터노비드",
-   "date": "2026-12-30",
-   "end": null,
-   "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
-   "limited": "상시",
-   "has_date": true,
-   "article_count": 5,
-   "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143357",
-   "articles": [
-    {
-     "title": "LG생활건강 ‘닥터노비드’, 가수 존박과 협업",
-     "link": "https://www.sportschosun.com/life/2026-12-31/202612310100178730013465"
-    },
-    {
-     "title": "LG생활건강, 닥터노비드 새 얼굴로 존박 발탁...SNS 협업 나선다",
-     "link": "http://www.bizwnews.com/news/articleView.html?idxno=156842"
-    },
-    {
-     "title": "LG생활건강 '닥터노비드', 가수 존박과 협업… 소비자와 소통 확대",
-     "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215750"
-    },
-    {
-     "title": "[뉴스워커_LG생활건강] 닥터노비드 앰버서더에 존박 발탁…SNS 협업 콘텐...",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=522156"
-    },
-    {
-     "title": "LG생활건강, 존박의 반전 매력에 두피과학을 더하다…'닥터노비드' 협업",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143357"
-    }
-   ],
-   "verified": true,
-   "collab": false,
-   "label_ok": true,
-   "recent_articles": 2,
-   "signal": 40,
-   "spread": false,
-   "score": 76,
-   "reasons": [
-    "콜라보",
-    "대형 IP·유통",
-    "뷰티",
-    "일정 확정",
-    "기사 5건"
-   ],
-   "trend": {
-    "latest": 1.15,
-    "baseline": 1.11,
-    "ratio": 1.04
-   },
    "important": false
   },
   {
@@ -1115,13 +1109,13 @@
    "important": false
   },
   {
-   "id": "ac238f39db",
-   "brand": "키즈",
+   "id": "392c230eaa",
+   "brand": "스트레이",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -1964,13 +1958,13 @@
    "important": true
   },
   {
-   "id": "38f9c97386",
-   "brand": "가오슝",
+   "id": "1a3944553b",
+   "brand": "매진",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[가오슝] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
+   "title": "[매진] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
    "date": "2027-01-13",
    "end": null,
    "first_seen": "2026-12-17",
@@ -1999,23 +1993,24 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 85,
+   "score": 105,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건"
+    "기사 3건",
+    "후속 차수"
    ],
    "important": false
   },
   {
-   "id": "a75da9c08e",
-   "brand": "말레이시아",
+   "id": "216777c3f6",
+   "brand": "키라스",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[말레이시아] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[키라스] 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
