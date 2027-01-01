@@ -1,7 +1,86 @@
 {
- "updated_at": "2027-01-01T12:50:50+09:00",
- "count": 23569,
+ "updated_at": "2027-01-01T13:54:12+09:00",
+ "count": 23576,
  "articles": [
+  {
+   "title": "12월 주가 100% 이상 상승 25종목…보안·바이오 강세",
+   "link": "https://www.kjdaily.com/article.php?aid=1798730862696867276",
+   "published_at": "2027-01-01T13:40:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2027-01-01T13:54:12+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[토픽]해외게임통신 601호, \"스팀 올해 최고의 인기 게임 발표\"",
+   "link": "https://www.fomos.kr/redirect/news_view?news_cate_id=7&entry_id=158642",
+   "published_at": "2027-01-01T13:26:00+09:00",
+   "queries": [
+    "협업 굿즈 출시",
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2027-01-01T13:54:12+09:00",
+   "event_start": "2027-01-08",
+   "event_end": null
+  },
+  {
+   "title": "제로베이스원, 새해부터 기세 좋다…월드투어 추가 공연 확정",
+   "link": "https://www.mydaily.co.kr/page/view/2027010113205586457",
+   "published_at": "2027-01-01T13:21:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T13:54:12+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "제로베이스원, 월드투어 추가 공연…새해부터 글로벌 존재감",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=794172",
+   "published_at": "2027-01-01T13:20:00+09:00",
+   "queries": [
+    "티켓 오픈",
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T13:54:12+09:00",
+   "event_start": "2027-01-05",
+   "event_end": "2027-01-07"
+  },
+  {
+   "title": "지난해 수출 1조1931억달러…‘세계 4위’ 달성에도 새해 풀어야 할 숙제...",
+   "link": "https://www.khan.co.kr/article/202701011304001",
+   "published_at": "2027-01-01T13:04:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2027-01-01T13:54:12+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "카카오게임즈 '도깨비의세계', 신년 방송서 '융합 도술' 12종 예고",
+   "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=63654",
+   "published_at": "2027-01-01T13:00:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2027-01-01T13:54:12+09:00",
+   "event_start": "2027-01-05",
+   "event_end": null
+  },
+  {
+   "title": "[셰프의 Pick]28년 차 셰프의 조리복은 오늘도 더럽다",
+   "link": "https://news.bizwatch.co.kr/article/consumer/2026/12/30/0026",
+   "published_at": "2027-01-01T13:00:00+09:00",
+   "queries": [
+    "신메뉴 출시"
+   ],
+   "collected_at": "2027-01-01T13:54:12+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "[출시 그후] 1000만개 팔린 삼양식품 ‘짜르르’…우지로 튀긴 짜장라면...",
    "link": "https://www.thepowernews.co.kr/view.php?ud=202701011240401118de3f0aa1be_7",
