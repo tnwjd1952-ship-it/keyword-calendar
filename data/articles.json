@@ -1,7 +1,124 @@
 {
- "updated_at": "2027-01-02T05:07:38+09:00",
- "count": 23658,
+ "updated_at": "2027-01-02T06:08:16+09:00",
+ "count": 23668,
  "articles": [
+  {
+   "title": "‘따이궁’ 떠나고 인디 뷰티 뜬다…면세점 지고 올리브영 독주",
+   "link": "https://www.newstopkorea.com/ko-kr/articles/50066",
+   "published_at": "2027-01-02T06:02:00+09:00",
+   "queries": [
+    "블랙프라이데이",
+    "할인 행사 시작"
+   ],
+   "collected_at": "2027-01-02T06:08:16+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[뉴겜] 서브컬처·오픈월드·익스트랙션까지…새해 K게임 신작 쏟아진다",
+   "link": "https://www.ddaily.co.kr/page/view/2026123116103311712",
+   "published_at": "2027-01-02T06:01:00+09:00",
+   "queries": [
+    "닌텐도 신작 공개"
+   ],
+   "collected_at": "2027-01-02T06:08:16+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[AI 쇼핑 전쟁] ② 피부 고민 털어놓고 코디 상담까지… 쇼핑몰마다 ‘...",
+   "link": "https://biz.chosun.com/distribution/channel/2027/01/02/BZKX7I6L7REV3CF3TPS3G7X2TY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "published_at": "2027-01-02T06:01:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시"
+   ],
+   "collected_at": "2027-01-02T06:08:16+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "라이벌 없는 K팝엔 구경꾼도 없다[임진모의 K팝 이야기](12)",
+   "link": "https://weekly.khan.co.kr/article/202701020600041",
+   "published_at": "2027-01-02T06:01:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-02T06:08:16+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[굿모닝! K리테일] 아모레퍼시픽 헤라, 파운데이션 신제품 日 론칭",
+   "link": "https://www.goodkyung.com/news/articleView.html?idxno=295014",
+   "published_at": "2027-01-02T06:00:00+09:00",
+   "queries": [
+    "올리브영 콜라보",
+    "뷰티 콜라보"
+   ],
+   "collected_at": "2027-01-02T06:08:16+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "20개월 만에 5000만개 팔렸다…‘PDRN’은 어떻게 대세가 됐나 [2027 K뷰티...",
+   "link": "https://economist.co.kr/article/view/ecn202612290034",
+   "published_at": "2027-01-02T06:00:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시",
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2027-01-02T06:08:16+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "버거부터 여행상품까지, 신년 할인 행사 풍성[주말e커머스]",
+   "link": "https://www.newsis.com/view/NISX20261231_0003931354",
+   "published_at": "2027-01-02T06:00:00+09:00",
+   "queries": [
+    "뷰티 콜라보",
+    "콜라보 메뉴",
+    "연말 세일",
+    "할인 행사 시작"
+   ],
+   "collected_at": "2027-01-02T06:08:16+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
+  {
+   "title": "삼성전자·SK하이닉스, 연초부터 美라스베이거스서 반도체 '물밑 영업전...",
+   "link": "https://www.newsis.com/view/NISX20261230_0003929574",
+   "published_at": "2027-01-02T06:00:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2027-01-02T06:08:16+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "JYP·SM·YG 신인 대전부터 핑클 귀환·패노메논까지...K팝 3대 키워드 [...",
+   "link": "https://isplus.com/article/view/isp202612310040",
+   "published_at": "2027-01-02T06:00:00+09:00",
+   "queries": [
+    "페스티벌 라인업"
+   ],
+   "collected_at": "2027-01-02T06:08:16+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "맥북 네오 2세대, 2027년 2~3월 A19 프로·램 12GB 탑재설…외관은 색상만...",
+   "link": "https://www.wikitree.co.kr/articles/1188377",
+   "published_at": "2027-01-02T05:28:00+09:00",
+   "queries": [
+    "애플 신제품 발표",
+    "아이폰 공개"
+   ],
+   "collected_at": "2027-01-02T06:08:16+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "제미나이, 신호 끊겨도 Gemma 4로 답한다…2.6GB 오프라인 채팅 코드 발...",
    "link": "https://www.wikitree.co.kr/articles/1188376",
