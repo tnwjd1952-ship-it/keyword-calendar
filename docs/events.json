@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T01:17:58+09:00",
+ "updated_at": "2027-01-02T02:14:25+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -35,21 +35,21 @@
   },
   {
    "rank": 4,
-   "keyword": "매진 전석 매진",
-   "change": "same",
+   "keyword": "매진 제로베이스원 매진",
+   "change": "new",
    "diff": 0,
    "articles": 12,
    "link": "https://www.bntnews.co.kr/article/view/bnt202612250090",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20%EC%A0%84%EC%84%9D%20%EB%A7%A4%EC%A7%84"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20%EC%A0%9C%EB%A1%9C%EB%B2%A0%EC%9D%B4%EC%8A%A4%EC%9B%90%20%EB%A7%A4%EC%A7%84"
   },
   {
    "rank": 5,
-   "keyword": "페스티벌 페스티벌 뮤직",
-   "change": "same",
+   "keyword": "페스티벌 페스티벌 마크리",
+   "change": "new",
    "diff": 0,
    "articles": 11,
    "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045399",
-   "search": "https://search.naver.com/search.naver?where=news&query=%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20%EB%AE%A4%EC%A7%81"
+   "search": "https://search.naver.com/search.naver?where=news&query=%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20%EB%A7%88%ED%81%AC%EB%A6%AC"
   },
   {
    "rank": 6,
@@ -80,21 +80,21 @@
   },
   {
    "rank": 9,
-   "keyword": "데뷔 FT아일랜드 데뷔",
+   "keyword": "데뷔 데뷔 매진",
    "change": "new",
    "diff": 0,
    "articles": 7,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16313608",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EB%8D%B0%EB%B7%94%20FT%EC%95%84%EC%9D%BC%EB%9E%9C%EB%93%9C%20%EB%8D%B0%EB%B7%94"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%8D%B0%EB%B7%94%20%EB%8D%B0%EB%B7%94%20%EB%A7%A4%EC%A7%84"
   },
   {
    "rank": 10,
-   "keyword": "서울윈터페스티벌 서울윈터페스티벌 누적",
-   "change": "same",
+   "keyword": "서울윈터페스티벌 서울윈터페스티벌 관람객",
+   "change": "new",
    "diff": 0,
    "articles": 7,
    "link": "https://www.news1.kr/local/moi/6403958",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%9C%EC%9A%B8%EC%9C%88%ED%84%B0%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20%EC%84%9C%EC%9A%B8%EC%9C%88%ED%84%B0%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20%EB%88%84%EC%A0%81"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%9C%EC%9A%B8%EC%9C%88%ED%84%B0%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20%EC%84%9C%EC%9A%B8%EC%9C%88%ED%84%B0%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20%EA%B4%80%EB%9E%8C%EA%B0%9D"
   }
  ],
  "events": [
@@ -151,13 +151,13 @@
    "important": false
   },
   {
-   "id": "465b2b9728",
-   "brand": "JAPAN",
+   "id": "317ba64d3c",
+   "brand": "음악중심",
    "ip": null,
    "round": 1,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[JAPAN] 2027 쇼! 음악중심 in JAPAN",
+   "title": "[음악중심] 2027 쇼! 음악중심 in JAPAN",
    "date": "2026-12-26",
    "end": null,
    "first_seen": "2026-12-26",
@@ -255,13 +255,13 @@
    "important": true
   },
   {
-   "id": "85a1120eec",
-   "brand": "그랜드",
+   "id": "db71c1f1c1",
+   "brand": "페스티벌",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[그랜드] 코리아 그랜드 페스티벌 매출 9.2조원…전년比…",
+   "title": "[페스티벌] 코리아 그랜드 페스티벌 매출 9.2조원…전년比…",
    "date": "2026-12-27",
    "end": null,
    "first_seen": "2026-12-27",
@@ -363,13 +363,13 @@
    "important": true
   },
   {
-   "id": "e08cb62962",
-   "brand": "밀리언셀러",
+   "id": "af4afe727f",
+   "brand": "글로벌",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[밀리언셀러] 에스파, 8번째 밀리언셀러·월드투어 매진…넓어진…",
+   "title": "[글로벌] 에스파, 8번째 밀리언셀러·월드투어 매진…넓어진…",
    "date": "2026-12-28",
    "end": "2026-12-29",
    "first_seen": "2026-12-31",
@@ -404,11 +404,6 @@
     "일정 확정",
     "기사 3건"
    ],
-   "trend": {
-    "latest": 0.0,
-    "baseline": 0.01,
-    "ratio": 0.0
-   },
    "important": false
   },
   {
@@ -1886,13 +1881,13 @@
    "important": true
   },
   {
-   "id": "38f9c97386",
-   "brand": "가오슝",
+   "id": "1a3944553b",
+   "brand": "매진",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[가오슝] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
+   "title": "[매진] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
    "date": "2027-01-13",
    "end": null,
    "first_seen": "2026-12-17",
@@ -1921,23 +1916,24 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 85,
+   "score": 105,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건"
+    "기사 3건",
+    "후속 차수"
    ],
    "important": false
   },
   {
-   "id": "216777c3f6",
-   "brand": "키라스",
+   "id": "95e390cf76",
+   "brand": "매진",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키라스] 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[매진] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -1966,12 +1962,13 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 85,
+   "score": 105,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건"
+    "기사 3건",
+    "후속 차수"
    ],
    "important": false
   },

@@ -1,7 +1,63 @@
 {
- "updated_at": "2027-01-02T01:16:07+09:00",
- "count": 23648,
+ "updated_at": "2027-01-02T02:12:37+09:00",
+ "count": 23653,
  "articles": [
+  {
+   "title": "제로베이스원, 마카오 추가…월드투어 11개 도시·16회",
+   "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634639",
+   "published_at": "2027-01-02T01:58:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-02T02:12:37+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "있지 유나의 '행복의 조각들'…손엔 아이스크림",
+   "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000102319",
+   "published_at": "2027-01-02T01:55:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-02T02:12:37+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "건기식 시장 ‘주춤’…제약사들의 새로운 격전지 ‘다이소’",
+   "link": "https://www.mydaily.co.kr/page/view/2026123020075409150",
+   "published_at": "2027-01-02T01:54:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2027-01-02T02:12:37+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "아우라, 인도 베칼 페스티벌 헤드라이너로 2만 관객 만나",
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900557",
+   "published_at": "2027-01-02T01:32:00+09:00",
+   "queries": [
+    "페스티벌 라인업"
+   ],
+   "collected_at": "2027-01-02T02:12:37+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[뉴스이슈&비즈] 머스크 9,430억달러 '부자 1위'…젠슨 황 16위·이재용 ...",
+   "link": "http://www.issuenbiz.com/news/articleView.html?idxno=83243",
+   "published_at": "2027-01-02T01:30:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "신차 공개"
+   ],
+   "collected_at": "2027-01-02T02:12:37+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "'파판7'·'갓 오브 워'·'포켓몬' 신작 몰린 2027년…국내 게임사도 1분...",
    "link": "https://www.xportsnews.com/article/2234360",
