@@ -1,7 +1,323 @@
 {
- "updated_at": "2027-01-01T10:44:06+09:00",
- "count": 23531,
+ "updated_at": "2027-01-01T11:47:49+09:00",
+ "count": 23559,
  "articles": [
+  {
+   "title": "BMW X7 긴장할 디자인…벤츠 차세대 GLS의 파격 변신",
+   "link": "https://thedrive.co.kr/news/newsview.php?ncode=1065580819589614",
+   "published_at": "2027-01-01T11:46:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2027-01-01T11:47:49+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "노태문 삼성전자 사장, 한국전자정보통신산업진흥회장 취임",
+   "link": "https://zdnet.co.kr/view/?no=20270101110407",
+   "published_at": "2027-01-01T11:45:00+09:00",
+   "queries": [
+    "갤럭시 언팩"
+   ],
+   "collected_at": "2027-01-01T11:47:49+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "르세라핌, 새해 다짐곡으로 떠오르더니…'BOOMPALA' 퍼포먼스 필름 1억 ...",
+   "link": "https://www.tenasia.co.kr/article/2027010148904",
+   "published_at": "2027-01-01T11:41:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T11:47:49+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "2027년 새해 달라진 중고차 구매 기준…차량 가격 넘어 유지비와 사후보...",
+   "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=92577",
+   "published_at": "2027-01-01T11:38:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2027-01-01T11:47:49+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "DK센텔리안 '센텔리안24', 리락쿠마 협업 한정판 에디션 선봬",
+   "link": "http://www.bizwnews.com/news/articleView.html?idxno=157078",
+   "published_at": "2027-01-01T11:36:00+09:00",
+   "queries": [
+    "올리브영 한정판"
+   ],
+   "collected_at": "2027-01-01T11:47:49+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "지난해 수출 1조1931억달러 역대 최대···세계 4위 전망",
+   "link": "https://www.smartbizn.com/news/articleView.html?idxno=164090",
+   "published_at": "2027-01-01T11:36:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2027-01-01T11:47:49+09:00",
+   "event_start": "2027-01-01",
+   "event_end": null
+  },
+  {
+   "title": "스트레이 키즈, 美 CNN 새해 전야 특집 마무리…올해 3개 앨범 예고",
+   "link": "https://enter.etoday.co.kr/news/view/307476",
+   "published_at": "2027-01-01T11:32:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T11:47:49+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "우리 기업들이 보는 2027년 수출은?… 환율·지정학·통상이슈 우려",
+   "link": "https://weeklytrade.co.kr/news/view.html?section=1&category=3&item=&no=102990",
+   "published_at": "2027-01-01T11:30:00+09:00",
+   "queries": [
+    "화장품 신제품 출시"
+   ],
+   "collected_at": "2027-01-01T11:47:49+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "스트레이 키즈, 美 CNN 새해 전야 특집 장식→오늘(1일) 고척돔 공연 포...",
+   "link": "http://www.osen.co.kr/article/G1112931024",
+   "published_at": "2027-01-01T11:26:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T11:47:49+09:00",
+   "event_start": "2027-01-01",
+   "event_end": null
+  },
+  {
+   "title": "'군인 가족' 에스파 윈터, 새해 생일 맞아 2억 기부…순직·부상 군인에...",
+   "link": "https://www.news1.kr/entertain/celebrity-topic/6405258",
+   "published_at": "2027-01-01T11:26:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T11:47:49+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "초고주사율 게이밍 모니터 경쟁 속도전… 삼성전자, 2027년형 '오디세이...",
+   "link": "https://kr.aving.net/news/articleView.html?idxno=1818749",
+   "published_at": "2027-01-01T11:24:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2027-01-01T11:47:49+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "컴포즈커피, 생딸기 신메뉴 7종 5일 출시...음료 3종·디저트 4종",
+   "link": "https://www.thepowernews.co.kr/view.php?ud=2027010111131357036cf2d78c68_7",
+   "published_at": "2027-01-01T11:16:00+09:00",
+   "queries": [
+    "신메뉴 출시",
+    "한정 메뉴 출시",
+    "커피 신메뉴"
+   ],
+   "collected_at": "2027-01-01T11:47:49+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'창억떡·포켓몬·김햄찌'까지…백화점 흥행 주역은 '팝업'",
+   "link": "https://biz.sbs.co.kr/article_hub/20000356234?division=NAVER",
+   "published_at": "2027-01-01T11:15:00+09:00",
+   "queries": [
+    "팝업스토어 오픈",
+    "사전 예약 시작"
+   ],
+   "collected_at": "2027-01-01T11:47:49+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[60년, 길을 내다]① 현대차, 라인업 재편…신차 사이클로 판매 반등 시...",
+   "link": "https://www.asiatime.co.kr/article/20261231500328",
+   "published_at": "2027-01-01T11:14:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2027-01-01T11:47:49+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "스트레이 키즈, 미 CNN 새해 전야 특집 방송 떴다",
+   "link": "https://www.mk.co.kr/article/12247664",
+   "published_at": "2027-01-01T11:12:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T11:47:49+09:00",
+   "event_start": "2027-01-01",
+   "event_end": null
+  },
+  {
+   "title": "스마트폰 넘어 냉장고·세탁기까지… 샤오미, 인도서 삼성·LG에 도전",
+   "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=734344",
+   "published_at": "2027-01-01T11:08:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2027-01-01T11:47:49+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "현대차·기아, 미국 3분기 신차 등록서 12.2%로 포드 제치고 첫 3위 등극",
+   "link": "https://www.g-enews.com/view.php?ud=2027010110520180572bd56fbc3c_1",
+   "published_at": "2027-01-01T11:06:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2027-01-01T11:47:49+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "배진영, 오사카·도쿄서 솔로 팬미팅 네 차례 연다",
+   "link": "https://www.tvreport.co.kr/2309446",
+   "published_at": "2027-01-01T11:04:00+09:00",
+   "queries": [
+    "팬미팅 예매"
+   ],
+   "collected_at": "2027-01-01T11:47:49+09:00",
+   "event_start": "2027-01-07",
+   "event_end": null
+  },
+  {
+   "title": "\"차승원표 제육볶음을 집에서\" 아워홈, 편스토랑 협업 신제품 선봬",
+   "link": "https://www.newsis.com/view/NISX20261231_0003930589",
+   "published_at": "2027-01-01T11:01:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2027-01-01T11:47:49+09:00",
+   "event_start": null,
+   "event_end": "2027-01-07"
+  },
+  {
+   "title": "스트레이 키즈, 데뷔 10년 차에도 쉴 틈 없네…올해만 앨범 3개 발매 예...",
+   "link": "https://www.tenasia.co.kr/article/2027010148684",
+   "published_at": "2027-01-01T11:01:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T11:47:49+09:00",
+   "event_start": "2027-01-01",
+   "event_end": "2027-01-02"
+  },
+  {
+   "title": "1000만 관중 시대, ‘날씨 변수’ 지운다…부산·인천 돔구장 건립으로...",
+   "link": "https://www.sedaily.com/article/20133204?ref=naver",
+   "published_at": "2027-01-01T11:01:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T11:47:49+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "정기세일·반값 한우·양띠 한정판…백화점·마트·편의점 새해 마케팅...",
+   "link": "https://www.ekn.kr/web/view.php?key=20261231026199951",
+   "published_at": "2027-01-01T11:00:00+09:00",
+   "queries": [
+    "설화수 한정판",
+    "뷰티 한정판 출시",
+    "명품 뷰티 한정판",
+    "출시 기념 이벤트",
+    "연말 세일"
+   ],
+   "collected_at": "2027-01-01T11:47:49+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "스트레이 키즈, 美 CNN 새해 전야 특집 방송으로 2026 대미 장식",
+   "link": "https://www.bntnews.co.kr/article/view/bnt202701010142",
+   "published_at": "2027-01-01T10:54:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T11:47:49+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "캐릭터부터 게임까지…백화점 집객 전략으로 떠오른 팝업스토어",
+   "link": "https://www.sentv.co.kr/article/view/sentv202701010016",
+   "published_at": "2027-01-01T10:52:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2027-01-01T11:47:49+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "보이넥스트도어, 첫 월드투어부터 매진 행렬이더니…올해는 韓·日 스타...",
+   "link": "https://www.tenasia.co.kr/article/2027010148154",
+   "published_at": "2027-01-01T10:51:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T11:47:49+09:00",
+   "event_start": "2027-01-08",
+   "event_end": "2027-01-10"
+  },
+  {
+   "title": "'데뷔 10년 차' 스트레이 키즈, 美 안방 거쳐 고척돔으로…새해 첫날 단...",
+   "link": "https://ent.sbs.co.kr/news/article.do?article_id=E10010327317&plink=ORI&cooper=NAVER",
+   "published_at": "2027-01-01T10:49:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-01T11:47:49+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "아우라, 인도 베칼 국제 비치 페스티벌 헤드라이너 공연 성료… 2만 관객...",
+   "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640584",
+   "published_at": "2027-01-01T10:48:00+09:00",
+   "queries": [
+    "페스티벌 라인업"
+   ],
+   "collected_at": "2027-01-01T11:47:49+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "명동·잠실 밤하늘 밝힌 빛의 향연⋯롯데, 창립 60주년 열었다 [종합]",
+   "link": "https://www.etoday.co.kr/news/view/2667567",
+   "published_at": "2027-01-01T10:48:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2027-01-01T11:47:49+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "스트레이 키즈, 美 CNN 새해 전야 특집 방송으로 2026년 대미 장식 → 20...",
    "link": "https://sports.khan.co.kr/article/202701011042003?pt=nv",
