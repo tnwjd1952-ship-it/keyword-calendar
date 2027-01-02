@@ -1,7 +1,98 @@
 {
- "updated_at": "2027-01-02T12:40:47+09:00",
- "count": 23757,
+ "updated_at": "2027-01-02T13:41:36+09:00",
+ "count": 23765,
  "articles": [
+  {
+   "title": "청라돔 옆 문학돔, 정말 인천이 최선일까",
+   "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003299167&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+   "published_at": "2027-01-02T13:42:00+09:00",
+   "queries": [
+    "팬미팅 예매",
+    "내한 공연 확정"
+   ],
+   "collected_at": "2027-01-02T13:41:36+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "아르테미스, 1월 3일 타이베이 공연으로 월드투어 재개",
+   "link": "https://www.tvreport.co.kr/2309558",
+   "published_at": "2027-01-02T13:31:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-02T13:41:36+09:00",
+   "event_start": "2027-01-03",
+   "event_end": null
+  },
+  {
+   "title": "정상회담부터 전쟁까지 내 손으로! 국가 경영 전략 '월드 파워' 출시 기...",
+   "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229933",
+   "published_at": "2027-01-02T13:18:00+09:00",
+   "queries": [
+    "한정 메뉴 출시"
+   ],
+   "collected_at": "2027-01-02T13:41:36+09:00",
+   "event_start": "2027-01-05",
+   "event_end": null
+  },
+  {
+   "title": "CES 때마다 들썩이는 로봇株…3개년 주가 흐름 보니 [이런국장 저런주식...",
+   "link": "https://www.sedaily.com/article/20133478?ref=naver",
+   "published_at": "2027-01-02T13:01:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2027-01-02T13:41:36+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[해불양수] 섬 주민에게 여객선은 버스와 지하철이다",
+   "link": "https://www.incheontoday.com/news/articleView.html?idxno=328597",
+   "published_at": "2027-01-02T13:00:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2027-01-02T13:41:36+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "“캔인데 흡사 생맥주”…나흘 된 카스, 두 달 된 캔과 마셔보니 [먹어...",
+   "link": "https://www.ekn.kr/web/view.php?key=20261231029028375",
+   "published_at": "2027-01-02T13:00:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2027-01-02T13:41:36+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[주간 쿠팡플레이] '어벤져스'·'듄' 제친 '해리 포터', 드디어 호그와트...",
+   "link": "https://www.mediapen.com/news/view/1148465",
+   "published_at": "2027-01-02T12:52:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-02T13:41:36+09:00",
+   "event_start": "2027-01-02",
+   "event_end": null
+  },
+  {
+   "title": "[CES 2027] 삼성전자·SK하이닉스·LG전자, AI 메모리·AI홈·로봇 총력전",
+   "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=309988",
+   "published_at": "2027-01-02T12:42:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2027-01-02T13:41:36+09:00",
+   "event_start": "2026-12-23",
+   "event_end": null
+  },
   {
    "title": "누적 판매량 50만개 돌파···bhc, '콰삭모짜킹' 판매 채널 넓힌다",
    "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2511015",
