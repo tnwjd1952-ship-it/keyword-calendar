@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T21:46:44+09:00",
+ "updated_at": "2027-01-02T22:42:51+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -44,39 +44,39 @@
   },
   {
    "rank": 5,
-   "keyword": "페스티벌 페스티벌 뮤직",
+   "keyword": "페스티벌 페스티벌 올스타",
    "change": "new",
    "diff": 0,
    "articles": 11,
    "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045399",
-   "search": "https://search.naver.com/search.naver?where=news&query=%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20%EB%AE%A4%EC%A7%81"
+   "search": "https://search.naver.com/search.naver?where=news&query=%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20%EC%98%AC%EC%8A%A4%ED%83%80"
   },
   {
    "rank": 6,
-   "keyword": "컴포즈커피 생딸기 겨울",
-   "change": "same",
+   "keyword": "컴포즈커피 생딸기 메뉴",
+   "change": "new",
    "diff": 0,
    "articles": 9,
    "link": "http://www.beyondpost.co.kr/view.php?ud=20261231085357892546a9e4dd7f_30",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%BB%B4%ED%8F%AC%EC%A6%88%EC%BB%A4%ED%94%BC%20%EC%83%9D%EB%94%B8%EA%B8%B0%20%EA%B2%A8%EC%9A%B8"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%BB%B4%ED%8F%AC%EC%A6%88%EC%BB%A4%ED%94%BC%20%EC%83%9D%EB%94%B8%EA%B8%B0%20%EB%A9%94%EB%89%B4"
   },
   {
    "rank": 7,
-   "keyword": "서울윈터페스티벌 서울윈터페스티벌 관람객",
+   "keyword": "서울윈터페스티벌 서울윈터페스티벌 누적",
    "change": "new",
    "diff": 0,
    "articles": 7,
    "link": "https://www.news1.kr/local/moi/6403958",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%9C%EC%9A%B8%EC%9C%88%ED%84%B0%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20%EC%84%9C%EC%9A%B8%EC%9C%88%ED%84%B0%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20%EA%B4%80%EB%9E%8C%EA%B0%9D"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%9C%EC%9A%B8%EC%9C%88%ED%84%B0%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20%EC%84%9C%EC%9A%B8%EC%9C%88%ED%84%B0%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20%EB%88%84%EC%A0%81"
   },
   {
    "rank": 8,
-   "keyword": "제로베이스원 제로베이스원 추가",
+   "keyword": "추가 제로베이스원 추가",
    "change": "new",
    "diff": 0,
    "articles": 6,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16315784",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%9C%EB%A1%9C%EB%B2%A0%EC%9D%B4%EC%8A%A4%EC%9B%90%20%EC%A0%9C%EB%A1%9C%EB%B2%A0%EC%9D%B4%EC%8A%A4%EC%9B%90%20%EC%B6%94%EA%B0%80"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%B6%94%EA%B0%80%20%EC%A0%9C%EB%A1%9C%EB%B2%A0%EC%9D%B4%EC%8A%A4%EC%9B%90%20%EC%B6%94%EA%B0%80"
   },
   {
    "rank": 9,
@@ -90,7 +90,7 @@
   {
    "rank": 10,
    "keyword": "재현 NCT 재현",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 5,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16314990",
@@ -295,7 +295,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 1,
+   "recent_articles": 0,
    "signal": 0,
    "spread": false,
    "score": 32,
@@ -363,13 +363,13 @@
    "important": true
   },
   {
-   "id": "8389adf4a2",
-   "brand": "에스파",
+   "id": "af4afe727f",
+   "brand": "글로벌",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[에스파] 8번째 밀리언셀러·월드투어 매진…넓어진…",
+   "title": "[글로벌] 에스파, 8번째 밀리언셀러·월드투어 매진…넓어진…",
    "date": "2026-12-28",
    "end": "2026-12-29",
    "first_seen": "2026-12-31",
@@ -684,13 +684,13 @@
    "important": true
   },
   {
-   "id": "016944c911",
-   "brand": "매진",
+   "id": "3c75fee565",
+   "brand": "전석",
    "ip": null,
    "round": 2,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[매진] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
+   "title": "[전석] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
    "date": "2026-12-30",
    "end": null,
    "first_seen": "2026-12-08",
@@ -727,12 +727,11 @@
    "recent_articles": 0,
    "signal": 50,
    "spread": true,
-   "score": 102,
+   "score": 82,
    "reasons": [
     "확산",
     "일정 확정",
-    "기사 8건",
-    "후속 차수"
+    "기사 8건"
    ],
    "important": false
   },
@@ -1337,7 +1336,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 3,
+   "recent_articles": 2,
    "signal": 25,
    "spread": false,
    "score": 75,
@@ -1582,13 +1581,13 @@
    "important": false
   },
   {
-   "id": "6a714fe8c7",
-   "brand": "입성",
+   "id": "a915612f39",
+   "brand": "헤비",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[입성] 헤비, 女 버추얼 솔로 최초 올림픽홀 입성…내년…",
+   "title": "[헤비] 女 버추얼 솔로 최초 올림픽홀 입성…내년…",
    "date": "2027-01-05",
    "end": null,
    "first_seen": "2026-12-28",
