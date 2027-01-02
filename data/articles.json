@@ -1,7 +1,52 @@
 {
- "updated_at": "2027-01-02T22:41:05+09:00",
- "count": 23804,
+ "updated_at": "2027-01-02T23:30:21+09:00",
+ "count": 23808,
  "articles": [
+  {
+   "title": "[주간 브리핑 1.1] CES 2027 미리보기 AI 경쟁력은 산업 현장에서 증명된...",
+   "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160731",
+   "published_at": "2027-01-02T23:18:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2027-01-02T23:30:21+09:00",
+   "event_start": "2027-01-06",
+   "event_end": "2027-01-09"
+  },
+  {
+   "title": "지예은·바타, 깨가 쏟아지는 신혼집 공개…결혼식 뒷이야기 포착",
+   "link": "http://www.tvdaily.co.kr/read.php3?aid=17988926311816019002",
+   "published_at": "2027-01-02T23:17:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2027-01-02T23:30:21+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "장원영, 이런 모습 처음이야...민낯으로 욕조 셀카 '순둥순둥하네'",
+   "link": "http://www.joynews24.com/view/9994466",
+   "published_at": "2027-01-02T23:00:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-02T23:30:21+09:00",
+   "event_start": "2027-01-29",
+   "event_end": null
+  },
+  {
+   "title": "이재용, 삼성 사장단 50여명과 신년 만찬…새해 경영 행보 시작",
+   "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20270102.99099000095",
+   "published_at": "2027-01-02T22:50:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2027-01-02T23:30:21+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "오늘의운세 1월3일 띠별운세",
    "link": "https://www.bntnews.co.kr/article/view/bnt202701020114",
