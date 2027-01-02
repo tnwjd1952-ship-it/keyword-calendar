@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T20:06:48+09:00",
+ "updated_at": "2027-01-02T21:00:51+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -29,7 +29,7 @@
    "keyword": "매진 전석 매진",
    "change": "same",
    "diff": 0,
-   "articles": 14,
+   "articles": 15,
    "link": "https://www.bntnews.co.kr/article/view/bnt202612250090",
    "search": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%EC%A7%84%20%EC%A0%84%EC%84%9D%20%EB%A7%A4%EC%A7%84"
   },
@@ -44,12 +44,12 @@
   },
   {
    "rank": 5,
-   "keyword": "페스티벌 페스티벌 NBA",
-   "change": "same",
+   "keyword": "페스티벌 페스티벌 마크리",
+   "change": "new",
    "diff": 0,
    "articles": 11,
    "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045399",
-   "search": "https://search.naver.com/search.naver?where=news&query=%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20NBA"
+   "search": "https://search.naver.com/search.naver?where=news&query=%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20%EB%A7%88%ED%81%AC%EB%A6%AC"
   },
   {
    "rank": 6,
@@ -72,7 +72,7 @@
   {
    "rank": 8,
    "keyword": "추가 제로베이스원 추가",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 6,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16315784",
@@ -90,7 +90,7 @@
   {
    "rank": 10,
    "keyword": "NCT NCT 재현",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 5,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16314990",
@@ -255,13 +255,13 @@
    "important": true
   },
   {
-   "id": "85a1120eec",
-   "brand": "그랜드",
+   "id": "db71c1f1c1",
+   "brand": "페스티벌",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[그랜드] 코리아 그랜드 페스티벌 매출 9.2조원…전년比…",
+   "title": "[페스티벌] 코리아 그랜드 페스티벌 매출 9.2조원…전년比…",
    "date": "2026-12-27",
    "end": null,
    "first_seen": "2026-12-27",
@@ -363,13 +363,13 @@
    "important": true
   },
   {
-   "id": "8389adf4a2",
-   "brand": "에스파",
+   "id": "e08cb62962",
+   "brand": "밀리언셀러",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[에스파] 8번째 밀리언셀러·월드투어 매진…넓어진…",
+   "title": "[밀리언셀러] 에스파, 8번째 밀리언셀러·월드투어 매진…넓어진…",
    "date": "2026-12-28",
    "end": "2026-12-29",
    "first_seen": "2026-12-31",
@@ -404,6 +404,11 @@
     "일정 확정",
     "기사 3건"
    ],
+   "trend": {
+    "latest": 0.0,
+    "baseline": 0.0,
+    "ratio": 0.01
+   },
    "important": false
   },
   {
@@ -2074,13 +2079,13 @@
    "important": true
   },
   {
-   "id": "7c2c3c199b",
-   "brand": "아이브",
+   "id": "c2da151c7e",
+   "brand": "포스터",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[아이브] 쇼 왓 아이 엠",
+   "title": "[포스터] 쇼 왓 아이 엠",
    "date": "2027-01-29",
    "end": "2026-12-31",
    "first_seen": "2026-12-11",
