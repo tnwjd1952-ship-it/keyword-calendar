@@ -1,7 +1,30 @@
 {
- "updated_at": "2027-01-02T18:32:16+09:00",
- "count": 23787,
+ "updated_at": "2027-01-02T19:28:59+09:00",
+ "count": 23789,
  "articles": [
+  {
+   "title": "신들이 온다, 전쟁이 시작됐다! 카카오게임즈 '오딘Q', 실사 영상으로 ...",
+   "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229951",
+   "published_at": "2027-01-02T18:44:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2027-01-02T19:28:59+09:00",
+   "event_start": "2027-01-14",
+   "event_end": "2027-01-21"
+  },
+  {
+   "title": "'버블파이터:리로디드', 디렉터의 편지와 함께 UI 공개",
+   "link": "https://www.ggilbo.com/news/articleView.html?idxno=1202111",
+   "published_at": "2027-01-02T18:40:00+09:00",
+   "queries": [
+    "한정판 콜라보",
+    "콜라보 출시"
+   ],
+   "collected_at": "2027-01-02T19:28:59+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "[분석] 중국은 로봇, 미국은 로보택시, 독일은 전기차…CES 2027로 본 세계...",
    "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99634",
