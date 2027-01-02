@@ -1,7 +1,87 @@
 {
- "updated_at": "2027-01-02T10:33:13+09:00",
- "count": 23745,
+ "updated_at": "2027-01-02T11:41:44+09:00",
+ "count": 23752,
  "articles": [
+  {
+   "title": "\"생딸기 듬뿍\"···컴포즈커피, 겨울 시즌 메뉴 출시",
+   "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2511011",
+   "published_at": "2027-01-02T11:10:00+09:00",
+   "queries": [
+    "신메뉴 출시",
+    "한정 메뉴 출시",
+    "커피 신메뉴"
+   ],
+   "collected_at": "2027-01-02T11:41:44+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "GDR골프아카데미 동대문점, 오픈 3주년 기념 ‘MY PICK’ 패키지 출시…...",
+   "link": "https://www.gosiweek.com/article/1065581079967581",
+   "published_at": "2027-01-02T11:06:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2027-01-02T11:41:44+09:00",
+   "event_start": null,
+   "event_end": "2027-01-31"
+  },
+  {
+   "title": "\"아이폰20 프로, 베젤 없앤다\"…화면 가장자리 빛 굴절 기술 주목",
+   "link": "https://zdnet.co.kr/view/?no=20270102073955",
+   "published_at": "2027-01-02T11:01:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2027-01-02T11:41:44+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "컴포즈커피 ‘생딸기 신메뉴’·아워홈 ‘차승원의 진짜 제육볶음’ 외...",
+   "link": "https://www.etoday.co.kr/news/view/2667244",
+   "published_at": "2027-01-02T11:00:00+09:00",
+   "queries": [
+    "신메뉴 출시",
+    "커피 신메뉴"
+   ],
+   "collected_at": "2027-01-02T11:41:44+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "GDR골프아카데미 동대문점, 3주년 업그레이드 이벤트·'MY PICK' 패키지 출...",
+   "link": "https://www.gpkorea.com/news/articleView.html?idxno=150129",
+   "published_at": "2027-01-02T11:00:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2027-01-02T11:41:44+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "휴대폰 구매 꿀팁… \"공짜폰\"엔 6개월 고가요금제와 연 5.9% 할부가 붙는...",
+   "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089718",
+   "published_at": "2027-01-02T10:50:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2027-01-02T11:41:44+09:00",
+   "event_start": "2026-11-20",
+   "event_end": null
+  },
+  {
+   "title": "새해에는 ‘만복(萬福)’을… 복어 먹고 복 받는 日 시모노세키 미식 여...",
+   "link": "https://www.sportsworldi.com/newsView/20261227505866",
+   "published_at": "2027-01-02T10:37:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2027-01-02T11:41:44+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "지난겨울 73만잔 팔린 생딸기주스…올해는 3800원에 당류 75% 줄인 라떼까...",
    "link": "https://www.segye.com/newsView/20270102502024?OutUrl=naver",
