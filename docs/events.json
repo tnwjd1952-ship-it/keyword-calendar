@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T17:40:40+09:00",
+ "updated_at": "2027-01-02T18:34:13+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -53,17 +53,17 @@
   },
   {
    "rank": 6,
-   "keyword": "컴포즈커피 생딸기 메뉴",
+   "keyword": "컴포즈커피 생딸기 겨울",
    "change": "new",
    "diff": 0,
    "articles": 9,
    "link": "http://www.beyondpost.co.kr/view.php?ud=20261231085357892546a9e4dd7f_30",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%BB%B4%ED%8F%AC%EC%A6%88%EC%BB%A4%ED%94%BC%20%EC%83%9D%EB%94%B8%EA%B8%B0%20%EB%A9%94%EB%89%B4"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%BB%B4%ED%8F%AC%EC%A6%88%EC%BB%A4%ED%94%BC%20%EC%83%9D%EB%94%B8%EA%B8%B0%20%EA%B2%A8%EC%9A%B8"
   },
   {
    "rank": 7,
    "keyword": "서울윈터페스티벌 서울윈터페스티벌 관람객",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 7,
    "link": "https://www.news1.kr/local/moi/6403958",
@@ -72,7 +72,7 @@
   {
    "rank": 8,
    "keyword": "추가 제로베이스원 추가",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 6,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16315784",
@@ -89,12 +89,12 @@
   },
   {
    "rank": 10,
-   "keyword": "재현 NCT 재현",
+   "keyword": "NCT NCT 재현",
    "change": "new",
    "diff": 0,
    "articles": 5,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16314990",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9E%AC%ED%98%84%20NCT%20%EC%9E%AC%ED%98%84"
+   "search": "https://search.naver.com/search.naver?where=news&query=NCT%20NCT%20%EC%9E%AC%ED%98%84"
   }
  ],
  "events": [
@@ -1035,13 +1035,13 @@
    "important": false
   },
   {
-   "id": "ac238f39db",
-   "brand": "키즈",
+   "id": "392c230eaa",
+   "brand": "스트레이",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -1932,13 +1932,13 @@
    "important": false
   },
   {
-   "id": "216777c3f6",
-   "brand": "키라스",
+   "id": "95e390cf76",
+   "brand": "매진",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키라스] 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[매진] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -1967,12 +1967,13 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 85,
+   "score": 105,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건"
+    "기사 3건",
+    "후속 차수"
    ],
    "important": false
   },

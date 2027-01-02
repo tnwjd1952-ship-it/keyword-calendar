@@ -1,7 +1,52 @@
 {
- "updated_at": "2027-01-02T17:38:49+09:00",
- "count": 23783,
+ "updated_at": "2027-01-02T18:32:16+09:00",
+ "count": 23787,
  "articles": [
+  {
+   "title": "[분석] 중국은 로봇, 미국은 로보택시, 독일은 전기차…CES 2027로 본 세계...",
+   "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99634",
+   "published_at": "2027-01-02T18:16:00+09:00",
+   "queries": [
+    "삼성 신제품 공개",
+    "LG전자 신제품 공개"
+   ],
+   "collected_at": "2027-01-02T18:32:16+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "2026.12·2027.1월 파크골프 업계 동향 : 비수기에도 이어지는 파크골프...",
+   "link": "https://www.golfjournal.co.kr/news/articleView.html?idxno=11275",
+   "published_at": "2027-01-02T18:14:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2027-01-02T18:32:16+09:00",
+   "event_start": "2026-12-08",
+   "event_end": "2027-01-31"
+  },
+  {
+   "title": "르세라핌 'BOOMPALA', 새해 벽두 1억 뷰 돌파...7개월 만에 다시 터진 인...",
+   "link": "https://www.ppss.kr/news/articleView.html?idxno=329615",
+   "published_at": "2027-01-02T17:55:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-02T18:32:16+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "트와이스 정연, DAZED 감성 화보 같은 강렬 비주얼",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316550",
+   "published_at": "2027-01-02T17:46:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-02T18:32:16+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "아이브 레이, 아이돌 집밥 향우회",
    "link": "https://www.bntnews.co.kr/article/view/bnt202701020108",
