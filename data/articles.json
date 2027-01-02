@@ -1,7 +1,54 @@
 {
- "updated_at": "2027-01-02T19:28:59+09:00",
- "count": 23789,
+ "updated_at": "2027-01-02T20:05:04+09:00",
+ "count": 23793,
  "articles": [
+  {
+   "title": "이재용 회장, 새해 첫 행보는 사장단 신년 만찬…올해 경영 구상 논의 ...",
+   "link": "https://www.news1.kr/industry/general-industry/6405754",
+   "published_at": "2027-01-02T20:04:00+09:00",
+   "queries": [
+    "삼성 신제품 공개"
+   ],
+   "collected_at": "2027-01-02T20:05:04+09:00",
+   "event_start": "2027-01-09",
+   "event_end": null
+  },
+  {
+   "title": "'무한도전' 관상 특집이 맘스터치에… 새해 한정 버거·굿즈 나온다",
+   "link": "https://www.ggilbo.com/news/articleView.html?idxno=1202109",
+   "published_at": "2027-01-02T20:00:00+09:00",
+   "queries": [
+    "협업 굿즈 출시",
+    "신메뉴 출시",
+    "한정 메뉴 출시",
+    "버거 신메뉴"
+   ],
+   "collected_at": "2027-01-02T20:05:04+09:00",
+   "event_start": "2027-01-02",
+   "event_end": null
+  },
+  {
+   "title": "초가집 한 채와 제자 한 명에서 시작하는 천하제일 문파! '선문물어' 출...",
+   "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229953",
+   "published_at": "2027-01-02T19:52:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2027-01-02T20:05:04+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "비수기 무색한 K뷰티…유럽 수출 190% 급증에 화장품주 재평가 기대",
+   "link": "http://www.bizwnews.com/news/articleView.html?idxno=157217",
+   "published_at": "2027-01-02T19:34:00+09:00",
+   "queries": [
+    "블랙프라이데이"
+   ],
+   "collected_at": "2027-01-02T20:05:04+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "신들이 온다, 전쟁이 시작됐다! 카카오게임즈 '오딘Q', 실사 영상으로 ...",
    "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229951",

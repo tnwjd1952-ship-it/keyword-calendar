@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T19:30:46+09:00",
+ "updated_at": "2027-01-02T20:06:48+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -45,7 +45,7 @@
   {
    "rank": 5,
    "keyword": "페스티벌 페스티벌 NBA",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 11,
    "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045399",
@@ -63,7 +63,7 @@
   {
    "rank": 7,
    "keyword": "서울윈터페스티벌 서울윈터페스티벌 누적",
-   "change": "new",
+   "change": "same",
    "diff": 0,
    "articles": 7,
    "link": "https://www.news1.kr/local/moi/6403958",
@@ -71,12 +71,12 @@
   },
   {
    "rank": 8,
-   "keyword": "제로베이스원 제로베이스원 추가",
+   "keyword": "추가 제로베이스원 추가",
    "change": "new",
    "diff": 0,
    "articles": 6,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16315784",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%9C%EB%A1%9C%EB%B2%A0%EC%9D%B4%EC%8A%A4%EC%9B%90%20%EC%A0%9C%EB%A1%9C%EB%B2%A0%EC%9D%B4%EC%8A%A4%EC%9B%90%20%EC%B6%94%EA%B0%80"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%B6%94%EA%B0%80%20%EC%A0%9C%EB%A1%9C%EB%B2%A0%EC%9D%B4%EC%8A%A4%EC%9B%90%20%EC%B6%94%EA%B0%80"
   },
   {
    "rank": 9,
@@ -89,12 +89,12 @@
   },
   {
    "rank": 10,
-   "keyword": "재현 NCT 재현",
+   "keyword": "NCT NCT 재현",
    "change": "new",
    "diff": 0,
    "articles": 5,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16314990",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9E%AC%ED%98%84%20NCT%20%EC%9E%AC%ED%98%84"
+   "search": "https://search.naver.com/search.naver?where=news&query=NCT%20NCT%20%EC%9E%AC%ED%98%84"
   }
  ],
  "events": [
@@ -523,13 +523,13 @@
    "important": true
   },
   {
-   "id": "7e30402918",
-   "brand": "데뷔",
+   "id": "5920f3b0d3",
+   "brand": "FT아일랜드",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[데뷔] FT아일랜드, 데뷔 20주년 콘서트 양일권 오픈…",
+   "title": "[FT아일랜드] 데뷔 20주년 콘서트 양일권 오픈…",
    "date": "2026-12-29",
    "end": null,
    "first_seen": "2026-12-30",
@@ -572,6 +572,11 @@
     "일정 확정",
     "기사 7건"
    ],
+   "trend": {
+    "latest": 0.67,
+    "baseline": 0.34,
+    "ratio": 1.34
+   },
    "important": false
   },
   {
@@ -1577,13 +1582,13 @@
    "important": false
   },
   {
-   "id": "a915612f39",
-   "brand": "헤비",
+   "id": "6a714fe8c7",
+   "brand": "입성",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[헤비] 女 버추얼 솔로 최초 올림픽홀 입성…내년…",
+   "title": "[입성] 헤비, 女 버추얼 솔로 최초 올림픽홀 입성…내년…",
    "date": "2027-01-05",
    "end": null,
    "first_seen": "2026-12-28",
@@ -1926,13 +1931,13 @@
    "important": false
   },
   {
-   "id": "216777c3f6",
-   "brand": "키라스",
+   "id": "a75da9c08e",
+   "brand": "말레이시아",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키라스] 말레이시아도 통했다…첫 단독 팬콘 10…",
+   "title": "[말레이시아] 키라스, 말레이시아도 통했다…첫 단독 팬콘 10…",
    "date": "2027-01-16",
    "end": null,
    "first_seen": "2026-12-15",
@@ -2069,13 +2074,13 @@
    "important": true
   },
   {
-   "id": "c2da151c7e",
-   "brand": "포스터",
+   "id": "7c2c3c199b",
+   "brand": "아이브",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[포스터] 쇼 왓 아이 엠",
+   "title": "[아이브] 쇼 왓 아이 엠",
    "date": "2027-01-29",
    "end": "2026-12-31",
    "first_seen": "2026-12-11",
