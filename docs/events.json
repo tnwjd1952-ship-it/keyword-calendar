@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T09:02:16+09:00",
+ "updated_at": "2027-01-02T10:34:57+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -11,7 +11,7 @@
    "keyword": "LG생활건강 블루 펩타이드 에센스",
    "change": "same",
    "diff": 0,
-   "articles": 22,
+   "articles": 16,
    "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160644",
    "search": "https://search.naver.com/search.naver?where=news&query=LG%EC%83%9D%ED%99%9C%EA%B1%B4%EA%B0%95%20%EB%B8%94%EB%A3%A8%20%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C%20%EC%97%90%EC%84%BC%EC%8A%A4"
   },
@@ -26,75 +26,75 @@
   },
   {
    "rank": 3,
-   "keyword": "아모레퍼시픽 일리윤 해리포터",
-   "change": "same",
-   "diff": 0,
-   "articles": 13,
-   "link": "https://hbnpress.com/news/view/1065573697422980",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%95%84%EB%AA%A8%EB%A0%88%ED%8D%BC%EC%8B%9C%ED%94%BD%20%EC%9D%BC%EB%A6%AC%EC%9C%A4%20%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0"
-  },
-  {
-   "rank": 4,
    "keyword": "bhc 콰삭모짜킹",
-   "change": "same",
-   "diff": 0,
+   "change": "up",
+   "diff": 1,
    "articles": 13,
    "link": "https://news.tf.co.kr/read/economy/2407461.htm",
    "search": "https://search.naver.com/search.naver?where=news&query=bhc%20%EC%BD%B0%EC%82%AD%EB%AA%A8%EC%A7%9C%ED%82%B9"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "keyword": "페스티벌 페스티벌 NBA",
-   "change": "new",
-   "diff": 0,
+   "change": "up",
+   "diff": 1,
    "articles": 11,
    "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045399",
    "search": "https://search.naver.com/search.naver?where=news&query=%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20NBA"
   },
   {
+   "rank": 5,
+   "keyword": "아모레퍼시픽 일리윤 해리포터",
+   "change": "down",
+   "diff": 2,
+   "articles": 10,
+   "link": "https://hbnpress.com/news/view/1065573697422980",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%95%84%EB%AA%A8%EB%A0%88%ED%8D%BC%EC%8B%9C%ED%94%BD%20%EC%9D%BC%EB%A6%AC%EC%9C%A4%20%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0"
+  },
+  {
    "rank": 6,
    "keyword": "컴포즈커피 생딸기 겨울",
-   "change": "up",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 8,
    "link": "http://www.beyondpost.co.kr/view.php?ud=20261231085357892546a9e4dd7f_30",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%BB%B4%ED%8F%AC%EC%A6%88%EC%BB%A4%ED%94%BC%20%EC%83%9D%EB%94%B8%EA%B8%B0%20%EA%B2%A8%EC%9A%B8"
   },
   {
    "rank": 7,
-   "keyword": "KFC×폼폼푸린",
-   "change": "down",
-   "diff": 1,
-   "articles": 7,
-   "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509901",
-   "search": "https://search.naver.com/search.naver?where=news&query=KFC%20%ED%8F%BC%ED%8F%BC%ED%91%B8%EB%A6%B0"
-  },
-  {
-   "rank": 8,
-   "keyword": "FT아일랜드 FT아일랜드 데뷔",
+   "keyword": "데뷔 데뷔 매진",
    "change": "new",
    "diff": 0,
    "articles": 7,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16313608",
-   "search": "https://search.naver.com/search.naver?where=news&query=FT%EC%95%84%EC%9D%BC%EB%9E%9C%EB%93%9C%20FT%EC%95%84%EC%9D%BC%EB%9E%9C%EB%93%9C%20%EB%8D%B0%EB%B7%94"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EB%8D%B0%EB%B7%94%20%EB%8D%B0%EB%B7%94%20%EB%A7%A4%EC%A7%84"
   },
   {
-   "rank": 9,
-   "keyword": "서울윈터페스티벌 서울윈터페스티벌 누적",
+   "rank": 8,
+   "keyword": "서울윈터페스티벌 서울윈터페스티벌 관람객",
    "change": "new",
    "diff": 0,
    "articles": 7,
    "link": "https://www.news1.kr/local/moi/6403958",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%9C%EC%9A%B8%EC%9C%88%ED%84%B0%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20%EC%84%9C%EC%9A%B8%EC%9C%88%ED%84%B0%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20%EB%88%84%EC%A0%81"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%9C%EC%9A%B8%EC%9C%88%ED%84%B0%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20%EC%84%9C%EC%9A%B8%EC%9C%88%ED%84%B0%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20%EA%B4%80%EB%9E%8C%EA%B0%9D"
   },
   {
-   "rank": 10,
-   "keyword": "그랜드 코리아 그랜드",
+   "rank": 9,
+   "keyword": "그랜드 코리아 매출",
    "change": "new",
    "diff": 0,
    "articles": 7,
    "link": "http://www.osen.co.kr/article/G1112928575",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EA%B7%B8%EB%9E%9C%EB%93%9C%20%EC%BD%94%EB%A6%AC%EC%95%84%20%EA%B7%B8%EB%9E%9C%EB%93%9C"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EA%B7%B8%EB%9E%9C%EB%93%9C%20%EC%BD%94%EB%A6%AC%EC%95%84%20%EB%A7%A4%EC%B6%9C"
+  },
+  {
+   "rank": 10,
+   "keyword": "KFC×폼폼푸린",
+   "change": "down",
+   "diff": 3,
+   "articles": 6,
+   "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509901",
+   "search": "https://search.naver.com/search.naver?where=news&query=KFC%20%ED%8F%BC%ED%8F%BC%ED%91%B8%EB%A6%B0"
   }
  ],
  "events": [
@@ -363,13 +363,13 @@
    "important": true
   },
   {
-   "id": "8389adf4a2",
-   "brand": "에스파",
+   "id": "af4afe727f",
+   "brand": "글로벌",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[에스파] 8번째 밀리언셀러·월드투어 매진…넓어진…",
+   "title": "[글로벌] 에스파, 8번째 밀리언셀러·월드투어 매진…넓어진…",
    "date": "2026-12-28",
    "end": "2026-12-29",
    "first_seen": "2026-12-31",
@@ -523,13 +523,13 @@
    "important": true
   },
   {
-   "id": "5920f3b0d3",
-   "brand": "FT아일랜드",
+   "id": "7e30402918",
+   "brand": "데뷔",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[FT아일랜드] 데뷔 20주년 콘서트 양일권 오픈…",
+   "title": "[데뷔] FT아일랜드, 데뷔 20주년 콘서트 양일권 오픈…",
    "date": "2026-12-29",
    "end": null,
    "first_seen": "2026-12-30",
@@ -572,11 +572,6 @@
     "일정 확정",
     "기사 7건"
    ],
-   "trend": {
-    "latest": 1.36,
-    "baseline": 0.68,
-    "ratio": 1.99
-   },
    "important": false
   },
   {
@@ -684,13 +679,13 @@
    "important": true
   },
   {
-   "id": "3c75fee565",
-   "brand": "전석",
+   "id": "016944c911",
+   "brand": "매진",
    "ip": null,
    "round": 2,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[전석] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
+   "title": "[매진] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
    "date": "2026-12-30",
    "end": null,
    "first_seen": "2026-12-08",
@@ -727,11 +722,12 @@
    "recent_articles": 0,
    "signal": 50,
    "spread": true,
-   "score": 82,
+   "score": 102,
    "reasons": [
     "확산",
     "일정 확정",
-    "기사 8건"
+    "기사 8건",
+    "후속 차수"
    ],
    "important": false
   },
@@ -895,7 +891,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 3,
+   "recent_articles": 1,
    "signal": 55,
    "spread": false,
    "score": 105,
@@ -955,7 +951,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 13,
+   "recent_articles": 10,
    "signal": 55,
    "spread": false,
    "score": 105,
@@ -1034,13 +1030,13 @@
    "important": false
   },
   {
-   "id": "ac238f39db",
-   "brand": "키즈",
+   "id": "392c230eaa",
+   "brand": "스트레이",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[키즈] 스트레이 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
+   "title": "[스트레이] 키즈 고척돔 콘서트, 안방서 본다…쿠팡…",
    "date": "2027-01-01",
    "end": "2027-01-02",
    "first_seen": "2026-12-14",
@@ -1336,7 +1332,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 22,
+   "recent_articles": 16,
    "signal": 25,
    "spread": false,
    "score": 75,
@@ -1448,7 +1444,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 4,
+   "recent_articles": 3,
    "signal": 40,
    "spread": false,
    "score": 85,
@@ -1562,7 +1558,7 @@
    "verified": true,
    "collab": true,
    "label_ok": true,
-   "recent_articles": 7,
+   "recent_articles": 6,
    "signal": 40,
    "spread": false,
    "score": 82,
@@ -1885,13 +1881,13 @@
    "important": true
   },
   {
-   "id": "38f9c97386",
-   "brand": "가오슝",
+   "id": "1a3944553b",
+   "brand": "매진",
    "ip": null,
    "round": 2,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[가오슝] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
+   "title": "[매진] TXT, 가오슝 공연 전석 매진에 추가 회차 편…",
    "date": "2027-01-13",
    "end": null,
    "first_seen": "2026-12-17",
@@ -1920,12 +1916,13 @@
    "recent_articles": 0,
    "signal": 65,
    "spread": true,
-   "score": 85,
+   "score": 105,
    "reasons": [
     "확산",
     "한정",
     "일정 확정",
-    "기사 3건"
+    "기사 3건",
+    "후속 차수"
    ],
    "important": false
   },

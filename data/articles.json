@@ -1,7 +1,351 @@
 {
- "updated_at": "2027-01-02T09:00:16+09:00",
- "count": 23712,
+ "updated_at": "2027-01-02T10:33:13+09:00",
+ "count": 23745,
  "articles": [
+  {
+   "title": "지난겨울 73만잔 팔린 생딸기주스…올해는 3800원에 당류 75% 줄인 라떼까...",
+   "link": "https://www.segye.com/newsView/20270102502024?OutUrl=naver",
+   "published_at": "2027-01-02T10:32:00+09:00",
+   "queries": [
+    "한정 메뉴 출시",
+    "신제품 출시 예정"
+   ],
+   "collected_at": "2027-01-02T10:33:13+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
+  {
+   "title": "아르테미스, 3일 타이베이서 ‘Art of BLUE BLOOD’ 재개",
+   "link": "https://enter.etoday.co.kr/news/view/307503",
+   "published_at": "2027-01-02T10:32:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-02T10:33:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "애플페이 3곳뿐·통화녹음은 수동… 갤럭시 S26 울트라에 밀린 아이폰 1...",
+   "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089710",
+   "published_at": "2027-01-02T10:28:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2027-01-02T10:33:13+09:00",
+   "event_start": "2027-01-06",
+   "event_end": null
+  },
+  {
+   "title": "'K팝 가장 미학적인 아이돌' 아르테미스, 타이베이 공연으로 2027년 월드...",
+   "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640715",
+   "published_at": "2027-01-02T10:24:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-02T10:33:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "아이폰 취약점 공격 코드 공개 14시간 만에 실제 웹사이트서 포착…로그...",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210659",
+   "published_at": "2027-01-02T10:20:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2027-01-02T10:33:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "롯데리아 뜨고 세븐일레븐 지고…롯데웰푸드 '납품 지형' 바뀌었다",
+   "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1735517",
+   "published_at": "2027-01-02T10:20:00+09:00",
+   "queries": [
+    "신메뉴 출시",
+    "버거 신메뉴"
+   ],
+   "collected_at": "2027-01-02T10:33:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "갤럭시S27 울트라·프로 모형 유출…확 달라진 후면 카메라 눈길",
+   "link": "https://zdnet.co.kr/view/?no=20270102080049",
+   "published_at": "2027-01-02T10:12:00+09:00",
+   "queries": [
+    "갤럭시 언팩"
+   ],
+   "collected_at": "2027-01-02T10:33:13+09:00",
+   "event_start": "2027-02-17",
+   "event_end": null
+  },
+  {
+   "title": "파스쿠찌, 예예 작가와 딸기 시즌 협업…뭉게 캐릭터 담은 음료·디저트...",
+   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5101538",
+   "published_at": "2027-01-02T10:10:00+09:00",
+   "queries": [
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2027-01-02T10:33:13+09:00",
+   "event_start": "2027-01-04",
+   "event_end": null
+  },
+  {
+   "title": "레이싱 감성은 빌리고 기름값은 아꼈다…미니 컨트리맨 S JCW 팩[야! 타 볼...",
+   "link": "https://www.newsway.co.kr/news/view?ud=2026123013500250076",
+   "published_at": "2027-01-02T10:02:00+09:00",
+   "queries": [
+    "커피 신메뉴"
+   ],
+   "collected_at": "2027-01-02T10:33:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "GDR골프아카데미 동대문점, 오픈 3주년 맞아 'MY PICK' 패키지 출시",
+   "link": "http://www.e2news.com/news/articleView.html?idxno=337701",
+   "published_at": "2027-01-02T10:00:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2027-01-02T10:33:13+09:00",
+   "event_start": null,
+   "event_end": "2027-01-31"
+  },
+  {
+   "title": "KB 페이(KB Pay) '리브메이트', 1월 2일 토요일 자 '오늘의 퀴즈' 정답은...",
+   "link": "http://www.bizwnews.com/news/articleView.html?idxno=157198",
+   "published_at": "2027-01-02T09:56:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2027-01-02T10:33:13+09:00",
+   "event_start": "2026-12-30",
+   "event_end": null
+  },
+  {
+   "title": "화사, 민낯에 수영복? 새해부터 화끈…2027년을 맞이하는 태도",
+   "link": "https://www.newsen.com/news_view.php?uid=202701020803062310",
+   "published_at": "2027-01-02T09:54:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-02T10:33:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[르포] 롯데 60주년 여는 카운트다운…‘붉은 양의 해’ 맞은 월드타워",
+   "link": "https://www.mediapen.com/news/view/1148481",
+   "published_at": "2027-01-02T09:54:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2027-01-02T10:33:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "LG전자 베스트샵 불당대로점, 천안·아산 고객과 함께한 20년…1월 감사...",
+   "link": "https://www.itbiznews.com/news/articleView.html?idxno=236070",
+   "published_at": "2027-01-02T09:46:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2027-01-02T10:33:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "강석주 시장, 새해 산업기반 확충 등 '강한 통영' 드라이브 건다",
+   "link": "https://www.sidae.com/article/2027010209090970632",
+   "published_at": "2027-01-02T09:39:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2027-01-02T10:33:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[유통가 패트롤] 새해부터 지갑 열기 경쟁...백화점 3사, 첫 정기세일 돌...",
+   "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=149130",
+   "published_at": "2027-01-02T09:36:00+09:00",
+   "queries": [
+    "아이폰 공개"
+   ],
+   "collected_at": "2027-01-02T10:33:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "‘예약 대란’ 더현대 서울 크리스마스 마을, 17일까지 연장 운영",
+   "link": "https://www.sedaily.com/article/20133297?ref=naver",
+   "published_at": "2027-01-02T09:33:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2027-01-02T10:33:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "햄버거 세트 반값에 숙박 1박 3만원대…새해 첫 주말, 지갑 여는 할인전",
+   "link": "https://www.segye.com/newsView/20270102501472?OutUrl=naver",
+   "published_at": "2027-01-02T09:32:00+09:00",
+   "queries": [
+    "연말 세일"
+   ],
+   "collected_at": "2027-01-02T10:33:13+09:00",
+   "event_start": null,
+   "event_end": "2027-01-03"
+  },
+  {
+   "title": "\"정답 찾기식 교육 벗어나야...AI시대 맞춤교육-마음건강에 방점\"",
+   "link": "https://www.jejusori.net/news/articleView.html?idxno=509818",
+   "published_at": "2027-01-02T09:28:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2027-01-02T10:33:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "10살 연상 여배우와 열애설에 양다리 의혹까지…中 당구 세계 1위, 새해...",
+   "link": "https://mhnse.com/news/articleView.html?idxno=1762607",
+   "published_at": "2027-01-02T09:25:00+09:00",
+   "queries": [
+    "티켓 오픈"
+   ],
+   "collected_at": "2027-01-02T10:33:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "아르테미스, 글로벌 발걸음으로 '2027년' 문 연다",
+   "link": "https://www.etnews.com/20270102000013",
+   "published_at": "2027-01-02T09:25:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-02T10:33:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "18개 도시 돌고 온 마마무, 마지막 무대는 다시 서울",
+   "link": "https://www.etnews.com/20270102000012",
+   "published_at": "2027-01-02T09:21:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-02T10:33:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "EU 관세 확정에 중국산 타이어 비상…한국타이어 경쟁력 높아지나",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519908",
+   "published_at": "2027-01-02T09:12:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2027-01-02T10:33:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[출시 그후] 제네시스 GV80 하이브리드, 695만원 더 낼 가치 있을까",
+   "link": "https://www.thepowernews.co.kr/view.php?ud=202701011242538164de3f0aa1be_7",
+   "published_at": "2027-01-02T09:12:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2027-01-02T10:33:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "새학기 시작과 함께 시작될 새로운 교육의 방향 들여다본다",
+   "link": "https://www.mediajeju.com/news/articleView.html?idxno=368234",
+   "published_at": "2027-01-02T09:06:00+09:00",
+   "queries": [
+    "사전 예약 시작"
+   ],
+   "collected_at": "2027-01-02T10:33:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "GDR골프아카데미 동대문점, 오픈 3주년 기념 'MY PICK' 패키지 출시… 중...",
+   "link": "https://www.itbiznews.com/news/articleView.html?idxno=236175",
+   "published_at": "2027-01-02T09:06:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2027-01-02T10:33:13+09:00",
+   "event_start": null,
+   "event_end": "2027-01-31"
+  },
+  {
+   "title": "메노킨, 해리포터 굿즈 담은 버블팩·미스트 5종 선보여",
+   "link": "http://www.beyondpost.co.kr/view.php?ud=2026122817132397349aeda69934_30",
+   "published_at": "2027-01-02T09:02:00+09:00",
+   "queries": [
+    "올리브영 콜라보",
+    "콜라보 출시"
+   ],
+   "collected_at": "2027-01-02T10:33:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "메다비타, 신세계 강남점서 AI 두피 진단·맞춤 상담 제공",
+   "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229980",
+   "published_at": "2027-01-02T09:02:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2027-01-02T10:33:13+09:00",
+   "event_start": "2027-01-02",
+   "event_end": null
+  },
+  {
+   "title": "LG전자 베스트샵 신세계 센텀점, 1월 2일부터 팝업스토어 'GRAND OPEN' 행사...",
+   "link": "https://www.hinews.co.kr/view.php?ud=2026122913521364309284fa285d_48",
+   "published_at": "2027-01-02T09:02:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2027-01-02T10:33:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "LG전자 베스트샵 신세계 사우스시티점, ‘엘라쇼’ 새해 첫 세일 특별행...",
+   "link": "https://www.thepowernews.co.kr/view.php?ud=2026123009532618269aeda69934_7",
+   "published_at": "2027-01-02T09:02:00+09:00",
+   "queries": [
+    "연말 세일"
+   ],
+   "collected_at": "2027-01-02T10:33:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "LG전자 베스트샵 불당대로점, 개점 20주년 ‘OPEN SALE’ 개최...내년 1월...",
+   "link": "https://www.lawissue.co.kr/view.php?ud=2026123011012946319aeda69934_12",
+   "published_at": "2027-01-02T09:02:00+09:00",
+   "queries": [
+    "쇼핑 축제"
+   ],
+   "collected_at": "2027-01-02T10:33:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "[리테일 위클리] 새해 디저트는 쫀득·바삭…캐릭터 협업 상품도 줄이어",
    "link": "https://www.seoultimes.news/news/article.html?no=2000104268",
@@ -15,7 +359,13 @@
     "콜라보 출시",
     "협업 굿즈 출시",
     "한정 메뉴 출시",
-    "콜라보 메뉴"
+    "콜라보 메뉴",
+    "헬로키티 콜라보",
+    "헬로키티 한정",
+    "산리오 콜라보",
+    "마이멜로디 콜라보",
+    "올리브영 한정판",
+    "올리브영 콜라보"
    ],
    "collected_at": "2027-01-02T09:00:16+09:00",
    "event_start": null,
@@ -43,7 +393,11 @@
     "LG생활건강 출시",
     "뷰티 콜라보",
     "콜라보 출시",
-    "협업 굿즈 출시"
+    "협업 굿즈 출시",
+    "올리브영 한정판",
+    "올리브영 콜라보",
+    "뷰티 한정판 출시",
+    "한정판 콜라보"
    ],
    "collected_at": "2027-01-02T09:00:16+09:00",
    "event_start": null,
@@ -112,6 +466,28 @@
     "쇼핑 축제"
    ],
    "collected_at": "2027-01-02T09:00:16+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "[2027 유통 전망] 소비 회복만 기다릴 수 없다…유통업계, 차별화 승부수",
+   "link": "https://sports.hankooki.com/news/articleView.html?idxno=6946205",
+   "published_at": "2027-01-02T09:00:00+09:00",
+   "queries": [
+    "다이소 뷰티 한정"
+   ],
+   "collected_at": "2027-01-02T10:33:13+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "LG전자 베스트샵 신세계 대전점, 2027년 새해맞이 팝업스토어 오픈 행사...",
+   "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=413491",
+   "published_at": "2027-01-02T09:00:00+09:00",
+   "queries": [
+    "팝업스토어 오픈"
+   ],
+   "collected_at": "2027-01-02T10:33:13+09:00",
    "event_start": null,
    "event_end": null
   },
