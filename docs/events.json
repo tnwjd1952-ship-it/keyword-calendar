@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T16:49:59+09:00",
+ "updated_at": "2027-01-02T17:40:40+09:00",
  "days_ahead": 30,
  "days_back": 7,
  "min_score": 30,
@@ -53,48 +53,48 @@
   },
   {
    "rank": 6,
-   "keyword": "컴포즈커피 생딸기 겨울",
-   "change": "same",
+   "keyword": "컴포즈커피 생딸기 메뉴",
+   "change": "new",
    "diff": 0,
    "articles": 9,
    "link": "http://www.beyondpost.co.kr/view.php?ud=20261231085357892546a9e4dd7f_30",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%BB%B4%ED%8F%AC%EC%A6%88%EC%BB%A4%ED%94%BC%20%EC%83%9D%EB%94%B8%EA%B8%B0%20%EA%B2%A8%EC%9A%B8"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%BB%B4%ED%8F%AC%EC%A6%88%EC%BB%A4%ED%94%BC%20%EC%83%9D%EB%94%B8%EA%B8%B0%20%EB%A9%94%EB%89%B4"
   },
   {
    "rank": 7,
-   "keyword": "서울윈터페스티벌 서울윈터페스티벌 누적",
+   "keyword": "서울윈터페스티벌 서울윈터페스티벌 관람객",
    "change": "new",
    "diff": 0,
    "articles": 7,
    "link": "https://www.news1.kr/local/moi/6403958",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%9C%EC%9A%B8%EC%9C%88%ED%84%B0%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20%EC%84%9C%EC%9A%B8%EC%9C%88%ED%84%B0%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20%EB%88%84%EC%A0%81"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%9C%EC%9A%B8%EC%9C%88%ED%84%B0%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20%EC%84%9C%EC%9A%B8%EC%9C%88%ED%84%B0%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%20%EA%B4%80%EB%9E%8C%EA%B0%9D"
   },
   {
    "rank": 8,
-   "keyword": "제로베이스원 제로베이스원 추가",
+   "keyword": "추가 제로베이스원 추가",
    "change": "new",
    "diff": 0,
    "articles": 6,
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16315784",
-   "search": "https://search.naver.com/search.naver?where=news&query=%EC%A0%9C%EB%A1%9C%EB%B2%A0%EC%9D%B4%EC%8A%A4%EC%9B%90%20%EC%A0%9C%EB%A1%9C%EB%B2%A0%EC%9D%B4%EC%8A%A4%EC%9B%90%20%EC%B6%94%EA%B0%80"
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%B6%94%EA%B0%80%20%EC%A0%9C%EB%A1%9C%EB%B2%A0%EC%9D%B4%EC%8A%A4%EC%9B%90%20%EC%B6%94%EA%B0%80"
   },
   {
    "rank": 9,
    "keyword": "세븐일레븐×산리오",
-   "change": "up",
-   "diff": 1,
+   "change": "same",
+   "diff": 0,
    "articles": 5,
    "link": "http://www.inews24.com/view/9993912",
    "search": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90%20%EC%82%B0%EB%A6%AC%EC%98%A4"
   },
   {
    "rank": 10,
-   "keyword": "LG생활건강 블루 펩타이드 에센스",
-   "change": "down",
-   "diff": 2,
+   "keyword": "재현 NCT 재현",
+   "change": "new",
+   "diff": 0,
    "articles": 5,
-   "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160644",
-   "search": "https://search.naver.com/search.naver?where=news&query=LG%EC%83%9D%ED%99%9C%EA%B1%B4%EA%B0%95%20%EB%B8%94%EB%A3%A8%20%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C%20%EC%97%90%EC%84%BC%EC%8A%A4"
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16314990",
+   "search": "https://search.naver.com/search.naver?where=news&query=%EC%9E%AC%ED%98%84%20NCT%20%EC%9E%AC%ED%98%84"
   }
  ],
  "events": [
@@ -151,13 +151,13 @@
    "important": false
   },
   {
-   "id": "317ba64d3c",
-   "brand": "음악중심",
+   "id": "465b2b9728",
+   "brand": "JAPAN",
    "ip": null,
    "round": 1,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[음악중심] 2027 쇼! 음악중심 in JAPAN",
+   "title": "[JAPAN] 2027 쇼! 음악중심 in JAPAN",
    "date": "2026-12-26",
    "end": null,
    "first_seen": "2026-12-26",
@@ -363,13 +363,13 @@
    "important": true
   },
   {
-   "id": "e08cb62962",
-   "brand": "밀리언셀러",
+   "id": "8389adf4a2",
+   "brand": "에스파",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[밀리언셀러] 에스파, 8번째 밀리언셀러·월드투어 매진…넓어진…",
+   "title": "[에스파] 8번째 밀리언셀러·월드투어 매진…넓어진…",
    "date": "2026-12-28",
    "end": "2026-12-29",
    "first_seen": "2026-12-31",
@@ -404,11 +404,6 @@
     "일정 확정",
     "기사 3건"
    ],
-   "trend": {
-    "latest": 0.0,
-    "baseline": 0.0,
-    "ratio": 0.01
-   },
    "important": false
   },
   {
@@ -528,13 +523,13 @@
    "important": true
   },
   {
-   "id": "7e30402918",
-   "brand": "데뷔",
+   "id": "5920f3b0d3",
+   "brand": "FT아일랜드",
    "ip": null,
    "round": null,
    "group": "공연",
    "category": "공연·티켓",
-   "title": "[데뷔] FT아일랜드, 데뷔 20주년 콘서트 양일권 오픈…",
+   "title": "[FT아일랜드] 데뷔 20주년 콘서트 양일권 오픈…",
    "date": "2026-12-29",
    "end": null,
    "first_seen": "2026-12-30",
@@ -577,6 +572,11 @@
     "일정 확정",
     "기사 7건"
    ],
+   "trend": {
+    "latest": 0.67,
+    "baseline": 0.34,
+    "ratio": 1.34
+   },
    "important": false
   },
   {
@@ -684,13 +684,13 @@
    "important": true
   },
   {
-   "id": "3c75fee565",
-   "brand": "전석",
+   "id": "016944c911",
+   "brand": "매진",
    "ip": null,
    "round": 2,
    "group": "티켓팅",
    "category": "공연·티켓",
-   "title": "[전석] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
+   "title": "[매진] 변우석 서울 앵콜 팬미팅 선예매 전석 매진",
    "date": "2026-12-30",
    "end": null,
    "first_seen": "2026-12-08",
@@ -727,11 +727,12 @@
    "recent_articles": 0,
    "signal": 50,
    "spread": true,
-   "score": 82,
+   "score": 102,
    "reasons": [
     "확산",
     "일정 확정",
-    "기사 8건"
+    "기사 8건",
+    "후속 차수"
    ],
    "important": false
   },
@@ -955,7 +956,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 2,
+   "recent_articles": 0,
    "signal": 55,
    "spread": false,
    "score": 105,
@@ -1336,7 +1337,7 @@
    "verified": true,
    "collab": false,
    "label_ok": true,
-   "recent_articles": 5,
+   "recent_articles": 3,
    "signal": 25,
    "spread": false,
    "score": 75,
