@@ -1,7 +1,63 @@
 {
- "updated_at": "2027-01-02T11:41:44+09:00",
- "count": 23752,
+ "updated_at": "2027-01-02T12:40:47+09:00",
+ "count": 23757,
  "articles": [
+  {
+   "title": "누적 판매량 50만개 돌파···bhc, '콰삭모짜킹' 판매 채널 넓힌다",
+   "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2511015",
+   "published_at": "2027-01-02T12:30:00+09:00",
+   "queries": [
+    "신메뉴 출시"
+   ],
+   "collected_at": "2027-01-02T12:40:47+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "레이앤이본, 돼지고기 화식 3종 출시…반려견 맞춤 영양관리",
+   "link": "https://www.news1.kr/industry/general-industry/6405593",
+   "published_at": "2027-01-02T12:17:00+09:00",
+   "queries": [
+    "출시 기념 이벤트"
+   ],
+   "collected_at": "2027-01-02T12:40:47+09:00",
+   "event_start": null,
+   "event_end": "2027-01-03"
+  },
+  {
+   "title": "\"어릴 때 보던 해리포터인데\"…3040 지갑 열게 한 마법 [권용훈의 트렌...",
+   "link": "https://www.hankyung.com/article/202612312611i",
+   "published_at": "2027-01-02T12:01:00+09:00",
+   "queries": [
+    "아모레퍼시픽 출시",
+    "협업 굿즈 출시"
+   ],
+   "collected_at": "2027-01-02T12:40:47+09:00",
+   "event_start": null,
+   "event_end": null
+  },
+  {
+   "title": "'韓침공' BYD·지커 작년 국내 11개월 판매, 현대차·기아 中현지 전기차...",
+   "link": "https://www.newsis.com/view/NISX20261210_0003904243",
+   "published_at": "2027-01-02T12:00:00+09:00",
+   "queries": [
+    "신차 공개"
+   ],
+   "collected_at": "2027-01-02T12:40:47+09:00",
+   "event_start": "2026-09-29",
+   "event_end": null
+  },
+  {
+   "title": "QWER, 홍콩 아시아월드 엑스포에 다시 선다…두 번째 투어 이어가",
+   "link": "https://www.tvreport.co.kr/2309543",
+   "published_at": "2027-01-02T11:48:00+09:00",
+   "queries": [
+    "월드투어 서울 공연"
+   ],
+   "collected_at": "2027-01-02T12:40:47+09:00",
+   "event_start": null,
+   "event_end": null
+  },
   {
    "title": "\"생딸기 듬뿍\"···컴포즈커피, 겨울 시즌 메뉴 출시",
    "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2511011",
